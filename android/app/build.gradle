@@ -1,0 +1,54 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Versi diisi oleh GitHub Actions (nomor run). Build lokal memakai 1 / 1.0.0.
+def envCode = System.getenv("VERSION_CODE")
+def envName = System.getenv("VERSION_NAME")
+
+android {
+    namespace 'id.tocfl.harian'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'id.tocfl.harian'
+        minSdk 26
+        targetSdk 34
+        versionCode envCode ? Integer.parseInt(envCode) : 1
+        versionName envName ?: '1.0.0'
+        buildConfigField 'String', 'UPDATE_REPO', '"romeoarp/Mandarin-Learning"'
+    }
+
+    signingConfigs {
+        release {
+            def ks = System.getenv("KEYSTORE_FILE")
+            if (ks) {
+                storeFile file(ks)
+                storePassword System.getenv("KEYSTORE_PASSWORD")
+                keyAlias System.getenv("KEY_ALIAS")
+                keyPassword System.getenv("KEY_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig System.getenv("KEYSTORE_FILE") ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.11.0'
+    implementation 'androidx.core:core:1.13.1'
+}

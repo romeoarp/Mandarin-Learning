@@ -1,0 +1,498 @@
+#A2
+早餐|zǎocān|sarapan|我每天早上七點吃早餐。|Setiap pagi jam tujuh saya sarapan.
+午餐|wǔcān|makan siang|我們中午一起吃午餐吧。|Ayo kita makan siang bersama.
+晚餐|wǎncān|makan malam|今天的晚餐是媽媽做的。|Makan malam hari ini dimasak ibu.
+菜單|càidān|menu|請給我看一下菜單。|Tolong perlihatkan menunya.
+服務生|fúwùshēng|pelayan|服務生，請給我一杯水。|Pelayan, tolong segelas air.
+飲料|yǐnliào|minuman|你要喝什麼飲料？|Kamu mau minum apa?
+果汁|guǒzhī|jus buah|這杯果汁是新鮮的。|Jus ini segar.
+水果|shuǐguǒ|buah|台灣的水果又多又好吃。|Buah di Taiwan banyak dan enak.
+蔬菜|shūcài|sayuran|多吃蔬菜對身體好。|Banyak makan sayur baik untuk tubuh.
+雞蛋|jīdàn|telur ayam|我早上吃了兩個雞蛋。|Pagi ini saya makan dua telur.
+牛奶|niúnǎi|susu sapi|冰箱裡還有牛奶嗎？|Di kulkas masih ada susu?
+麵包|miànbāo|roti|這家麵包店的麵包很香。|Roti di toko roti ini harum.
+餐廳|cāntīng|restoran|這家餐廳要先訂位。|Restoran ini harus reservasi dulu.
+好吃|hǎochī|enak (makanan)|這碗牛肉麵真好吃！|Mi sapi ini enak sekali!
+好喝|hǎohē|enak (minuman)|這杯奶茶很好喝。|Teh susu ini enak.
+鹹|xián|asin|這個湯有點鹹。|Sup ini agak asin.
+酸|suān|asam|這個水果有一點酸。|Buah ini agak asam.
+苦|kǔ|pahit|這杯咖啡太苦了。|Kopi ini terlalu pahit.
+新鮮|xīnxiān|segar|市場的魚很新鮮。|Ikan di pasar sangat segar.
+飽|bǎo|kenyang|我吃飽了，謝謝。|Saya sudah kenyang, terima kasih.
+餓|è|lapar|我好餓，我們去吃飯吧。|Saya lapar sekali, ayo makan.
+渴|kě|haus|天氣太熱，我好渴。|Cuacanya panas sekali, saya haus.
+超市|chāoshì|supermarket|我下班以後去超市買菜。|Setelah pulang kerja saya ke supermarket belanja bahan makanan.
+市場|shìchǎng|pasar|傳統市場的東西比較便宜。|Barang di pasar tradisional lebih murah.
+商店|shāngdiàn|toko|這條街有很多商店。|Di jalan ini banyak toko.
+百貨公司|bǎihuò gōngsī|mal, department store|週年慶的時候百貨公司人很多。|Saat ulang tahun toko, mal sangat ramai.
+衣服|yīfú|baju|這件衣服多少錢？|Baju ini berapa?
+褲子|kùzi|celana|這條褲子太長了。|Celana ini terlalu panjang.
+裙子|qúnzi|rok|她今天穿了一條紅色的裙子。|Hari ini dia memakai rok merah.
+鞋子|xiézi|sepatu|我想買一雙新鞋子。|Saya ingin membeli sepasang sepatu baru.
+帽子|màozi|topi|太陽很大，記得戴帽子。|Mataharinya terik, ingat pakai topi.
+外套|wàitào|jaket|晚上很冷，要穿外套。|Malam dingin, harus pakai jaket.
+顏色|yánsè|warna|你喜歡什麼顏色？|Kamu suka warna apa?
+尺寸|chǐcùn|ukuran|這件有沒有大一點的尺寸？|Ada ukuran yang lebih besar?
+便宜|piányí|murah|夜市的東西很便宜。|Barang di pasar malam murah.
+貴|guì|mahal|台北的房子很貴。|Rumah di Taipei mahal.
+發票|fāpiào|struk resmi (faktur)|在台灣買東西會拿到發票。|Di Taiwan belanja akan dapat struk resmi.
+現金|xiànjīn|uang tunai|這裡只能付現金。|Di sini hanya bisa bayar tunai.
+找錢|zhǎoqián|memberi kembalian|老闆，你還沒找錢給我。|Bos, kamu belum memberi kembalian.
+銀行|yínháng|bank|銀行下午三點半關門。|Bank tutup jam setengah empat sore.
+提款機|tíkuǎnjī|ATM|附近有提款機嗎？|Di dekat sini ada ATM?
+領錢|lǐngqián|menarik uang|我要去提款機領錢。|Saya mau tarik uang di ATM.
+公車站|gōngchēzhàn|halte bus|公車站就在學校門口。|Halte bus tepat di depan sekolah.
+火車站|huǒchēzhàn|stasiun kereta|我們在火車站見面吧。|Kita ketemu di stasiun kereta saja.
+機場|jīchǎng|bandara|坐捷運可以到桃園機場。|Naik MRT bisa sampai Bandara Taoyuan.
+飛機|fēijī|pesawat|飛機晚了一個小時。|Pesawatnya terlambat satu jam.
+搭|dā|naik (kendaraan)|我每天搭公車上學。|Setiap hari saya naik bus ke sekolah.
+開車|kāichē|menyetir mobil|我還不會開車。|Saya belum bisa menyetir.
+走路|zǒulù|jalan kaki|從這裡走路到車站要十分鐘。|Dari sini jalan kaki ke stasiun sepuluh menit.
+路口|lùkǒu|persimpangan|在下一個路口左轉。|Belok kiri di persimpangan berikutnya.
+紅綠燈|hónglǜdēng|lampu lalu lintas|過了紅綠燈就到了。|Lewat lampu lalu lintas sudah sampai.
+過馬路|guò mǎlù|menyeberang jalan|過馬路要小心。|Menyeberang jalan harus hati-hati.
+對面|duìmiàn|seberang|銀行在郵局對面。|Bank ada di seberang kantor pos.
+旁邊|pángbiān|sebelah|我家旁邊有一家咖啡店。|Di sebelah rumah saya ada kafe.
+前面|qiánmiàn|depan|前面有一家便利商店。|Di depan ada minimarket.
+後面|hòumiàn|belakang|廁所在餐廳後面。|Toilet ada di belakang restoran.
+裡面|lǐmiàn|dalam|包包裡面有什麼？|Di dalam tas ada apa?
+外面|wàimiàn|luar|外面在下雨。|Di luar sedang hujan.
+中間|zhōngjiān|tengah, di antara|我坐在他們兩個人中間。|Saya duduk di antara mereka berdua.
+左邊|zuǒbiān|sebelah kiri|電梯在左邊。|Lift ada di sebelah kiri.
+右邊|yòubiān|sebelah kanan|請往右邊走。|Silakan jalan ke kanan.
+樓上|lóushàng|lantai atas|我的房間在樓上。|Kamar saya di lantai atas.
+樓下|lóuxià|lantai bawah|樓下有一家早餐店。|Di lantai bawah ada warung sarapan.
+廁所|cèsuǒ|toilet|請問廁所在哪裡？|Permisi, toilet di mana?
+電梯|diàntī|lift|電梯壞了，我們走樓梯吧。|Liftnya rusak, kita naik tangga saja.
+房間|fángjiān|kamar|這個房間很亮。|Kamar ini terang.
+床|chuáng|tempat tidur|這張床有點硬。|Kasur ini agak keras.
+桌子|zhuōzi|meja|書在桌子上。|Bukunya di atas meja.
+椅子|yǐzi|kursi|這把椅子很舒服。|Kursi ini nyaman.
+窗戶|chuānghù|jendela|請把窗戶關起來。|Tolong tutup jendelanya.
+門|mén|pintu|出門的時候要鎖門。|Saat keluar harus kunci pintu.
+冰箱|bīngxiāng|kulkas|把牛奶放進冰箱。|Masukkan susu ke kulkas.
+電視|diànshì|televisi|晚上我們一起看電視。|Malam kita nonton TV bersama.
+電腦|diànnǎo|komputer|我的電腦太慢了。|Komputer saya terlalu lambat.
+手機|shǒujī|HP, ponsel|我的手機沒電了。|HP saya habis baterai.
+照片|zhàopiàn|foto|這張照片是在日月潭拍的。|Foto ini diambil di Danau Sun Moon.
+相機|xiàngjī|kamera|他買了一台新相機。|Dia membeli kamera baru.
+耳機|ěrjī|earphone|在捷運上聽音樂要戴耳機。|Mendengar musik di MRT harus pakai earphone.
+電話|diànhuà|telepon|我等一下打電話給你。|Nanti saya telepon kamu.
+號碼|hàomǎ|nomor|你的電話號碼是多少？|Nomor teleponmu berapa?
+地址|dìzhǐ|alamat|請寫下你的地址。|Tolong tulis alamatmu.
+名字|míngzi|nama|你叫什麼名字？|Siapa namamu?
+年紀|niánjì|usia|你爺爺年紀多大了？|Kakekmu umurnya berapa?
+生日|shēngrì|ulang tahun|祝你生日快樂！|Selamat ulang tahun!
+家人|jiārén|keluarga|過年的時候我想回家看家人。|Saat Imlek saya ingin pulang menjenguk keluarga.
+父母|fùmǔ|orang tua|我的父母住在雅加達。|Orang tua saya tinggal di Jakarta.
+孩子|háizi|anak|他們有兩個孩子。|Mereka punya dua anak.
+先生|xiānshēng|suami; tuan|她先生是工程師。|Suaminya seorang insinyur.
+太太|tàitai|istri; nyonya|王太太是我的鄰居。|Bu Wang adalah tetangga saya.
+男朋友|nánpéngyǒu|pacar (laki-laki)|她的男朋友是台灣人。|Pacarnya orang Taiwan.
+女朋友|nǚpéngyǒu|pacar (perempuan)|他想送女朋友一束花。|Dia ingin memberi pacarnya seikat bunga.
+同學|tóngxué|teman sekelas|我跟同學一起準備考試。|Saya menyiapkan ujian bersama teman sekelas.
+學生|xuéshēng|pelajar, mahasiswa|這家店學生有打折。|Toko ini ada diskon pelajar.
+醫生|yīshēng|dokter|醫生說我要多休息。|Dokter bilang saya harus banyak istirahat.
+護士|hùshì|perawat|護士請我在這裡等一下。|Perawat meminta saya menunggu di sini.
+警察|jǐngchá|polisi|有問題可以問警察。|Kalau ada masalah bisa tanya polisi.
+司機|sījī|sopir|公車司機開得很快。|Sopir bus menyetir sangat cepat.
+工程師|gōngchéngshī|insinyur|他在科技公司當工程師。|Dia bekerja sebagai insinyur di perusahaan teknologi.
+店員|diànyuán|pegawai toko|店員幫我找到了我的尺寸。|Pegawai toko membantu menemukan ukuran saya.
+頭|tóu|kepala|我頭很痛。|Kepala saya sakit sekali.
+肚子|dùzi|perut|我肚子不舒服。|Perut saya tidak enak.
+牙齒|yáchǐ|gigi|我的牙齒很痛，要去看牙醫。|Gigi saya sakit, harus ke dokter gigi.
+眼睛|yǎnjīng|mata|看太久手機，眼睛會累。|Terlalu lama melihat HP, mata akan lelah.
+喉嚨|hóulóng|tenggorokan|我喉嚨痛，說不出話來。|Tenggorokan saya sakit, tidak bisa bicara.
+咳嗽|késòu|batuk|他咳嗽咳了一個星期。|Dia batuk selama seminggu.
+流鼻水|liú bíshuǐ|pilek|我感冒了，一直流鼻水。|Saya flu, terus pilek.
+受傷|shòushāng|terluka|他打籃球的時候受傷了。|Dia terluka saat main basket.
+疼|téng|sakit, nyeri|我的腳很疼。|Kaki saya sangat nyeri.
+看醫生|kàn yīshēng|berobat ke dokter|你不舒服就去看醫生吧。|Kalau tidak enak badan, berobatlah ke dokter.
+醫院|yīyuàn|rumah sakit|他住院了，我們去醫院看他吧。|Dia dirawat, ayo jenguk dia di rumah sakit.
+藥局|yàojú|apotek|藥局在醫院旁邊。|Apotek ada di sebelah rumah sakit.
+健保卡|jiànbǎokǎ|kartu asuransi kesehatan (NHI)|看病的時候要帶健保卡。|Saat berobat harus bawa kartu NHI.
+睡覺|shuìjiào|tidur|我昨天十二點才睡覺。|Kemarin saya baru tidur jam dua belas.
+起床|qǐchuáng|bangun tidur|我每天六點半起床。|Setiap hari saya bangun jam setengah tujuh.
+洗澡|xǐzǎo|mandi|運動完要洗澡。|Selesai olahraga harus mandi.
+刷牙|shuāyá|sikat gigi|睡覺以前要刷牙。|Sebelum tidur harus sikat gigi.
+洗衣服|xǐ yīfú|mencuci baju|我週末才有時間洗衣服。|Saya baru sempat cuci baju di akhir pekan.
+做飯|zuòfàn|memasak|我室友很會做飯。|Teman sekamar saya pandai memasak.
+上班|shàngbān|masuk kerja|你幾點上班？|Kamu masuk kerja jam berapa?
+下班|xiàbān|pulang kerja|下班以後我想去運動。|Setelah pulang kerja saya ingin olahraga.
+上課|shàngkè|masuk kelas|我們九點開始上課。|Kami mulai kelas jam sembilan.
+下課|xiàkè|selesai kelas|下課以後要不要去吃東西？|Setelah kelas mau makan?
+功課|gōngkè|PR, pekerjaan rumah|我今天的功課很多。|PR saya hari ini banyak.
+考試|kǎoshì|ujian|下個星期有中文考試。|Minggu depan ada ujian Mandarin.
+問題|wèntí|pertanyaan; masalah|有問題可以問我。|Kalau ada pertanyaan boleh tanya saya.
+答案|dá'àn|jawaban|這題的答案是什麼？|Jawaban soal ini apa?
+句子|jùzi|kalimat|請用這個字造一個句子。|Tolong buat satu kalimat dengan kata ini.
+生詞|shēngcí|kosakata baru|這一課有二十個生詞。|Pelajaran ini ada dua puluh kosakata baru.
+字典|zìdiǎn|kamus|不懂的字可以查字典。|Kata yang tidak dimengerti bisa dicari di kamus.
+查|chá|mencari (info), memeriksa|我上網查一下時間。|Saya cek waktunya di internet.
+教室|jiàoshì|ruang kelas|教室在三樓。|Ruang kelas di lantai tiga.
+宿舍|sùshè|asrama|我住在學校宿舍。|Saya tinggal di asrama kampus.
+圖書館|túshūguǎn|perpustakaan|圖書館晚上十點關門。|Perpustakaan tutup jam sepuluh malam.
+學期|xuéqí|semester|這個學期我選了五門課。|Semester ini saya ambil lima mata kuliah.
+畢業|bìyè|lulus|他明年大學畢業。|Tahun depan dia lulus kuliah.
+留學|liúxué|kuliah di luar negeri|我想去台灣留學。|Saya ingin kuliah di Taiwan.
+留學生|liúxuéshēng|mahasiswa asing|我們學校有很多留學生。|Kampus kami punya banyak mahasiswa asing.
+寫|xiě|menulis|你會寫這個字嗎？|Kamu bisa menulis huruf ini?
+念|niàn|membaca keras; belajar|請你念一下這個句子。|Tolong bacakan kalimat ini.
+聽|tīng|mendengar|我喜歡聽中文歌。|Saya suka mendengarkan lagu Mandarin.
+唱歌|chànggē|menyanyi|週末我們去KTV唱歌。|Akhir pekan kami karaoke di KTV.
+跳舞|tiàowǔ|menari|她從小就喜歡跳舞。|Sejak kecil dia suka menari.
+游泳|yóuyǒng|berenang|夏天我常常去游泳。|Musim panas saya sering berenang.
+爬山|páshān|naik gunung|我們週末去陽明山爬山。|Akhir pekan kami mendaki Yangmingshan.
+打球|dǎqiú|main bola|下課以後我們去打球吧。|Setelah kelas ayo main bola.
+籃球|lánqiú|basket|他是籃球隊的。|Dia anggota tim basket.
+散步|sànbù|jalan-jalan santai|吃完晚飯我們去公園散步。|Setelah makan malam kami jalan-jalan di taman.
+逛街|guàngjiē|jalan-jalan belanja|她週末喜歡跟朋友逛街。|Akhir pekan dia suka jalan-jalan belanja dengan teman.
+看電影|kàn diànyǐng|nonton film|今天晚上要不要去看電影？|Malam ini mau nonton film?
+電影院|diànyǐngyuàn|bioskop|電影院在百貨公司七樓。|Bioskop ada di lantai tujuh mal.
+音樂|yīnyuè|musik|你喜歡聽什麼音樂？|Kamu suka musik apa?
+遊戲|yóuxì|permainan, game|他每天晚上都玩手機遊戲。|Setiap malam dia main game HP.
+書|shū|buku|這本書我看過了。|Buku ini sudah saya baca.
+小說|xiǎoshuō|novel|她很喜歡看愛情小說。|Dia suka membaca novel romantis.
+雜誌|zázhì|majalah|飛機上有免費的雜誌。|Di pesawat ada majalah gratis.
+報紙|bàozhǐ|koran|現在很少人看報紙了。|Sekarang sedikit orang membaca koran.
+公園|gōngyuán|taman|公園裡有很多人在運動。|Di taman banyak orang berolahraga.
+海邊|hǎibiān|pantai|夏天我們去海邊玩吧。|Musim panas ayo main ke pantai.
+城市|chéngshì|kota|台北是一個很方便的城市。|Taipei adalah kota yang praktis.
+鄉下|xiāngxià|desa|我爺爺奶奶住在鄉下。|Kakek nenek saya tinggal di desa.
+國家|guójiā|negara|你去過幾個國家？|Kamu sudah pernah ke berapa negara?
+天氣預報|tiānqì yùbào|prakiraan cuaca|天氣預報說明天會下雨。|Prakiraan cuaca bilang besok hujan.
+晴天|qíngtiān|cerah|今天是晴天，很適合出去玩。|Hari ini cerah, cocok untuk jalan-jalan.
+陰天|yīntiān|mendung|陰天的時候我比較想睡覺。|Saat mendung saya lebih mengantuk.
+下雪|xiàxuě|turun salju|台灣很少下雪。|Di Taiwan jarang turun salju.
+熱|rè|panas|台北的夏天又熱又濕。|Musim panas Taipei panas dan lembap.
+冷|lěng|dingin|今天好冷，多穿一件外套吧。|Hari ini dingin sekali, pakai jaket tambahan.
+暖和|nuǎnhuo|hangat|春天的天氣很暖和。|Cuaca musim semi hangat.
+濕|shī|lembap, basah|衣服還是濕的。|Bajunya masih basah.
+春天|chūntiān|musim semi|春天的花很漂亮。|Bunga di musim semi indah.
+夏天|xiàtiān|musim panas|夏天要多喝水。|Musim panas harus banyak minum.
+秋天|qiūtiān|musim gugur|秋天是我最喜歡的季節。|Musim gugur adalah musim favorit saya.
+冬天|dōngtiān|musim dingin|台北的冬天常常下雨。|Musim dingin di Taipei sering hujan.
+早上|zǎoshàng|pagi|早上的捷運人很多。|MRT pagi hari sangat penuh.
+中午|zhōngwǔ|siang|中午休息一個小時。|Siang istirahat satu jam.
+下午|xiàwǔ|sore|下午三點我們開會。|Jam tiga sore kita rapat.
+晚上|wǎnshàng|malam|晚上別一個人出去。|Malam jangan keluar sendirian.
+半夜|bànyè|tengah malam|他半夜還在玩遊戲。|Tengah malam dia masih main game.
+週末|zhōumò|akhir pekan|這個週末你有什麼打算？|Akhir pekan ini apa rencanamu?
+平常|píngcháng|biasanya|我平常不太喝咖啡。|Biasanya saya jarang minum kopi.
+每天|měitiān|setiap hari|我每天都學十個生詞。|Setiap hari saya belajar sepuluh kosakata baru.
+有空|yǒukòng|ada waktu luang|你明天有空嗎？|Besok kamu ada waktu?
+時間|shíjiān|waktu|我沒有時間吃早餐。|Saya tidak ada waktu sarapan.
+小時|xiǎoshí|jam (lamanya)|我每天睡七個小時。|Setiap hari saya tidur tujuh jam.
+分鐘|fēnzhōng|menit|再等我五分鐘。|Tunggu saya lima menit lagi.
+剛剛|gānggāng|barusan|他剛剛出去了。|Dia barusan keluar.
+等一下|děng yíxià|sebentar lagi; tunggu|等一下我再打給你。|Sebentar lagi saya telepon kamu.
+快要|kuàiyào|hampir, akan segera|電影快要開始了。|Filmnya hampir mulai.
+正在|zhèngzài|sedang|我正在開會，等一下回你。|Saya sedang rapat, nanti saya balas.
+還沒|háiméi|belum|我還沒吃晚飯。|Saya belum makan malam.
+再|zài|lagi (yang akan datang)|請你再說一次。|Tolong ulangi sekali lagi.
+又|yòu|lagi (yang sudah terjadi)|他又忘了帶鑰匙。|Dia lupa bawa kunci lagi.
+才|cái|baru (lebih lambat)|他十點才起床。|Dia baru bangun jam sepuluh.
+就|jiù|langsung; sudah|我一到家就睡了。|Begitu sampai rumah saya langsung tidur.
+都|dōu|semua|我們都喜歡逛夜市。|Kami semua suka jalan ke pasar malam.
+也|yě|juga|我也想去。|Saya juga mau pergi.
+只|zhǐ|hanya|我只有一百塊。|Saya hanya punya seratus.
+非常|fēicháng|sangat|這部電影非常好看。|Film ini sangat bagus.
+有一點|yǒu yìdiǎn|agak|今天有一點冷。|Hari ini agak dingin.
+一點|yìdiǎn|sedikit|可以便宜一點嗎？|Bisa lebih murah sedikit?
+太|tài|terlalu|這個太貴了。|Ini terlalu mahal.
+最|zuì|paling|他是我們班最高的人。|Dia orang paling tinggi di kelas kami.
+更|gèng|lebih|今天比昨天更冷。|Hari ini lebih dingin dari kemarin.
+一樣|yíyàng|sama|我的手機跟你的一樣。|HP saya sama dengan punyamu.
+不一樣|bù yíyàng|berbeda|台灣的菜跟印尼的菜很不一樣。|Masakan Taiwan sangat berbeda dengan masakan Indonesia.
+差|chà|kurang|現在差五分九點。|Sekarang jam sembilan kurang lima menit.
+因為|yīnwèi|karena|因為下雨，比賽取消了。|Karena hujan, pertandingan dibatalkan.
+但是|dànshì|tetapi|我想去，但是沒有錢。|Saya mau pergi, tetapi tidak punya uang.
+可是|kěshì|tetapi|這家店很好吃，可是很貴。|Toko ini enak, tapi mahal.
+然後|ránhòu|lalu, kemudian|我先洗澡，然後吃飯。|Saya mandi dulu, lalu makan.
+先|xiān|dulu, terlebih dahulu|你先走，我等一下就來。|Kamu duluan, saya segera menyusul.
+一起|yìqǐ|bersama|我們一起去吧。|Ayo kita pergi bersama.
+跟|gēn|dengan|我跟朋友去看電影。|Saya nonton film dengan teman.
+給|gěi|memberi; untuk, kepada|我給媽媽買了一個禮物。|Saya membelikan ibu sebuah hadiah.
+對|duì|benar; terhadap|你說得對。|Kamu benar.
+為什麼|wèishénme|kenapa|你為什麼不來？|Kenapa kamu tidak datang?
+怎麼|zěnme|bagaimana|這個字怎麼念？|Huruf ini dibaca bagaimana?
+怎麼樣|zěnmeyàng|bagaimana (pendapat)|這家餐廳怎麼樣？|Restoran ini bagaimana?
+多少|duōshǎo|berapa|這個多少錢？|Ini berapa harganya?
+幾|jǐ|berapa (jumlah kecil)|你家有幾個人？|Keluargamu ada berapa orang?
+哪裡|nǎlǐ|di mana, ke mana|你住在哪裡？|Kamu tinggal di mana?
+誰|shéi|siapa|這是誰的書？|Ini buku siapa?
+喜歡|xǐhuān|suka|我很喜歡台灣的小吃。|Saya sangat suka jajanan Taiwan.
+覺得|juéde|merasa, menurut saya|你覺得這件衣服好看嗎？|Menurutmu baju ini bagus?
+想|xiǎng|ingin; rindu; berpikir|我很想家。|Saya sangat rindu rumah.
+知道|zhīdào|tahu|你知道捷運站在哪裡嗎？|Kamu tahu stasiun MRT di mana?
+會|huì|bisa; akan|明天會下雨嗎？|Besok akan hujan?
+能|néng|bisa, dapat|你明天能來嗎？|Besok kamu bisa datang?
+要|yào|mau; harus|我要一杯咖啡。|Saya mau secangkir kopi.
+開|kāi|membuka; menyalakan|請開一下冷氣。|Tolong nyalakan AC.
+關|guān|menutup; mematikan|出門以前要關燈。|Sebelum keluar matikan lampu.
+找|zhǎo|mencari|我在找我的眼鏡。|Saya sedang mencari kacamata saya.
+拿|ná|mengambil, memegang|請幫我拿一下這個。|Tolong pegangkan ini sebentar.
+放|fàng|menaruh|你把書放在哪裡了？|Bukunya kamu taruh di mana?
+用|yòng|memakai|可以用一下你的筆嗎？|Boleh pakai pulpenmu sebentar?
+坐|zuò|duduk; naik (kendaraan)|請坐！|Silakan duduk!
+站|zhàn|berdiri; stasiun|捷運上沒有位子，我只好站著。|Di MRT tidak ada kursi, terpaksa saya berdiri.
+住|zhù|tinggal|我住在學校附近。|Saya tinggal dekat kampus.
+穿|chuān|memakai (baju)|今天很冷，你要多穿一點。|Hari ini dingin, pakailah baju lebih tebal.
+戴|dài|memakai (helm, topi, kacamata)|騎機車要戴安全帽。|Naik motor harus pakai helm.
+洗|xǐ|mencuci|吃飯以前要洗手。|Sebelum makan harus cuci tangan.
+賣|mài|menjual|這家店賣什麼？|Toko ini menjual apa?
+教|jiāo|mengajar|她在大學教中文。|Dia mengajar Mandarin di universitas.
+學|xué|belajar|你學中文學了多久？|Sudah berapa lama kamu belajar Mandarin?
+問|wèn|bertanya|我可以問你一個問題嗎？|Boleh saya tanya satu hal?
+告訴|gàosù|memberi tahu|請告訴我你的想法。|Tolong beri tahu saya pendapatmu.
+回來|huílái|kembali (ke sini)|你幾點回來？|Kamu kembali jam berapa?
+出去|chūqù|keluar|我們出去走走吧。|Ayo keluar jalan-jalan.
+#B1
+經理|jīnglǐ|manajer|經理今天不在辦公室。|Manajer hari ini tidak di kantor.
+辦公室|bàngōngshì|kantor (ruangan)|我的辦公室在十樓。|Kantor saya di lantai sepuluh.
+會議|huìyì|rapat|下午的會議改到明天了。|Rapat sore dipindah ke besok.
+開會|kāihuì|rapat|我們每個星期一開會。|Kami rapat setiap hari Senin.
+客戶|kèhù|klien|這個客戶很重要。|Klien ini sangat penting.
+產品|chǎnpǐn|produk|這家公司的產品很受歡迎。|Produk perusahaan ini sangat populer.
+受歡迎|shòu huānyíng|populer, disukai|這家店的珍珠奶茶很受歡迎。|Bubble tea di toko ini sangat populer.
+價格|jiàgé|harga|這兩家店的價格差不多。|Harga dua toko ini hampir sama.
+品質|pǐnzhí|kualitas|這個東西便宜，但是品質不好。|Barang ini murah tapi kualitasnya jelek.
+服務|fúwù|layanan|這家飯店的服務很好。|Layanan hotel ini sangat baik.
+顧客|gùkè|pelanggan|老闆對顧客很客氣。|Bos sangat sopan kepada pelanggan.
+公司|gōngsī|perusahaan|他在一家貿易公司上班。|Dia bekerja di perusahaan dagang.
+員工|yuángōng|karyawan|這家公司有五百個員工。|Perusahaan ini punya lima ratus karyawan.
+老闆娘|lǎobǎnniáng|bos wanita, istri pemilik toko|老闆娘送了我們一盤小菜。|Bu pemilik toko memberi kami sepiring lauk.
+收入|shōurù|pendapatan|他的收入不太穩定。|Pendapatannya kurang stabil.
+穩定|wěndìng|stabil|我想找一份穩定的工作。|Saya ingin mencari pekerjaan yang stabil.
+升遷|shēngqiān|naik jabatan|他工作很努力，所以很快就升遷了。|Dia bekerja keras, jadi cepat naik jabatan.
+同時|tóngshí|bersamaan, sekaligus|我沒辦法同時做兩件事。|Saya tidak bisa mengerjakan dua hal sekaligus.
+效率|xiàolǜ|efisiensi|用電腦工作比較有效率。|Bekerja dengan komputer lebih efisien.
+任務|rènwù|tugas|這個任務很難完成。|Tugas ini sulit diselesaikan.
+完成|wánchéng|menyelesaikan|我終於完成了報告。|Akhirnya saya menyelesaikan laporan.
+安排|ānpái|mengatur|旅行的行程我已經安排好了。|Jadwal perjalanan sudah saya atur.
+行程|xíngchéng|jadwal perjalanan|這次的行程有點趕。|Jadwal perjalanan kali ini agak padat.
+預約|yùyuē|membuat janji, reservasi|看牙醫要先預約。|Ke dokter gigi harus buat janji dulu.
+取消|qǔxiāo|membatalkan|因為下雨，活動取消了。|Karena hujan, acaranya dibatalkan.
+延期|yánqí|ditunda|考試延期到下個月。|Ujian ditunda ke bulan depan.
+確定|quèdìng|memastikan; yakin|你確定明天要去嗎？|Kamu yakin besok mau pergi?
+聯絡|liánluò|menghubungi|有問題請跟我聯絡。|Kalau ada masalah silakan hubungi saya.
+回覆|huífù|membalas|請盡快回覆這封信。|Tolong balas surat ini secepatnya.
+盡快|jǐnkuài|secepatnya|我會盡快把資料寄給你。|Saya akan segera mengirim datanya.
+電子郵件|diànzǐ yóujiàn|email|請用電子郵件聯絡我。|Silakan hubungi saya lewat email.
+包裹|bāoguǒ|paket|你的包裹放在管理員那裡。|Paketmu dititipkan di pengelola gedung.
+管理員|guǎnlǐyuán|pengelola gedung, satpam|大樓管理員人很好。|Pengelola gedung orangnya baik.
+大樓|dàlóu|gedung bertingkat|我住在一棟二十層的大樓。|Saya tinggal di gedung dua puluh lantai.
+公寓|gōngyù|apartemen|這間公寓有兩個房間。|Apartemen ini punya dua kamar.
+房東|fángdōng|pemilik rumah|房東說下個月要漲房租。|Pemilik rumah bilang bulan depan sewa naik.
+漲|zhǎng|naik (harga)|最近菜價又漲了。|Akhir-akhir ini harga sayur naik lagi.
+降|jiàng|turun|明天氣溫會下降。|Besok suhu akan turun.
+修理|xiūlǐ|memperbaiki|冷氣壞了，要找人來修理。|AC rusak, harus panggil orang untuk memperbaiki.
+壞|huài|rusak; jahat|我的手機壞了。|HP saya rusak.
+弄丟|nòngdiū|menghilangkan|我把悠遊卡弄丟了。|Saya menghilangkan EasyCard saya.
+找到|zhǎodào|menemukan, mendapatkan|你找到工作了嗎？|Kamu sudah dapat kerja?
+遺失|yíshī|kehilangan (resmi)|如果遺失護照，要馬上報警。|Kalau paspor hilang, harus segera lapor polisi.
+報警|bàojǐng|lapor polisi|發生車禍要馬上報警。|Kalau terjadi kecelakaan harus segera lapor polisi.
+車禍|chēhuò|kecelakaan lalu lintas|前面發生了車禍。|Di depan terjadi kecelakaan.
+救護車|jiùhùchē|ambulans|請快叫救護車！|Tolong cepat panggil ambulans!
+緊急|jǐnjí|darurat|緊急的時候打一一九。|Saat darurat telepon 119.
+地震|dìzhèn|gempa bumi|台灣常常有地震。|Taiwan sering gempa.
+停電|tíngdiàn|listrik padam|颱風天常常停電。|Saat topan listrik sering padam.
+過敏|guòmǐn|alergi|我對海鮮過敏。|Saya alergi makanan laut.
+海鮮|hǎixiān|makanan laut|基隆的海鮮很新鮮。|Makanan laut di Keelung sangat segar.
+素食|sùshí|makanan vegetarian|這家餐廳有素食嗎？|Restoran ini ada menu vegetarian?
+清淡|qīngdàn|ringan, tidak berminyak|生病的時候要吃清淡一點。|Saat sakit harus makan yang ringan.
+營養|yíngyǎng|gizi|這道菜很有營養。|Masakan ini bergizi.
+減肥|jiǎnféi|diet (menurunkan berat badan)|很多人過年以後想減肥。|Banyak orang ingin diet setelah Imlek.
+胖|pàng|gemuk|這隻貓很胖。|Kucing ini gemuk.
+瘦|shòu|kurus|他最近變瘦了。|Akhir-akhir ini dia jadi kurus.
+身材|shēncái|bentuk tubuh|他常常運動，身材很好。|Dia sering olahraga, badannya bagus.
+個性|gèxìng|kepribadian|她的個性很活潑。|Kepribadiannya sangat ceria.
+活潑|huópō|ceria, lincah|這個小孩很活潑。|Anak ini sangat lincah.
+害羞|hàixiū|pemalu|他很害羞，不太敢說話。|Dia pemalu, tidak berani bicara.
+認真|rènzhēn|serius, tekun|他上課很認真。|Dia sangat tekun di kelas.
+細心|xìxīn|teliti|做這個工作要很細心。|Pekerjaan ini harus teliti.
+粗心|cūxīn|ceroboh|我太粗心了，又寫錯了。|Saya terlalu ceroboh, salah tulis lagi.
+耐心|nàixīn|sabar|老師對學生很有耐心。|Guru sangat sabar terhadap murid.
+禮貌|lǐmào|sopan santun|他是一個很有禮貌的孩子。|Dia anak yang sangat sopan.
+誠實|chéngshí|jujur|做人要誠實。|Jadi orang harus jujur.
+自信|zìxìn|percaya diri|說中文的時候要有自信。|Saat bicara Mandarin harus percaya diri.
+勇敢|yǒnggǎn|berani|她很勇敢，一個人來台灣工作。|Dia berani, datang sendirian ke Taiwan untuk bekerja.
+懶|lǎn|malas|週末我很懶，不想出門。|Akhir pekan saya malas, tidak mau keluar.
+開心|kāixīn|senang|跟朋友在一起很開心。|Bersama teman sangat menyenangkan.
+高興|gāoxìng|senang|你能來，我很高興。|Saya senang kamu bisa datang.
+興奮|xīngfèn|bersemangat, gembira|明天要去旅行，我很興奮。|Besok mau berwisata, saya sangat bersemangat.
+寂寞|jímò|kesepian|一個人在國外有時候會覺得寂寞。|Sendirian di luar negeri kadang merasa kesepian.
+想念|xiǎngniàn|merindukan|我很想念我的家人。|Saya sangat merindukan keluarga saya.
+討厭|tǎoyàn|benci, tidak suka|我討厭下雨天。|Saya tidak suka hari hujan.
+後悔|hòuhuǐ|menyesal|我很後悔沒有早一點學中文。|Saya menyesal tidak belajar Mandarin lebih awal.
+驚訝|jīngyà|terkejut, heran|聽到這個消息，大家都很驚訝。|Mendengar kabar ini semua orang terkejut.
+放心|fàngxīn|tenang, tidak khawatir|放心，我會照顧自己。|Tenang saja, saya akan jaga diri.
+適應|shìyìng|beradaptasi|我已經適應台灣的生活了。|Saya sudah beradaptasi dengan kehidupan di Taiwan.
+生活|shēnghuó|kehidupan|在台灣的生活很方便。|Kehidupan di Taiwan sangat praktis.
+經常|jīngcháng|sering|他經常加班到很晚。|Dia sering lembur sampai larut.
+偶爾|ǒu'ěr|sesekali|我偶爾會自己做飯。|Sesekali saya masak sendiri.
+從來|cónglái|selama ini (tidak pernah)|我從來沒去過日本。|Saya tidak pernah ke Jepang.
+永遠|yǒngyuǎn|selamanya|我永遠不會忘記你。|Saya tidak akan pernah melupakanmu.
+曾經|céngjīng|pernah|我曾經在台中住過兩年。|Saya pernah tinggal dua tahun di Taichung.
+仍然|réngrán|masih, tetap|雖然下雨，比賽仍然舉行。|Walaupun hujan, pertandingan tetap diadakan.
+舉行|jǔxíng|mengadakan|婚禮在飯店舉行。|Pernikahan diadakan di hotel.
+婚禮|hūnlǐ|pernikahan|下個月我要參加朋友的婚禮。|Bulan depan saya akan menghadiri pernikahan teman.
+結婚|jiéhūn|menikah|他們明年要結婚。|Mereka akan menikah tahun depan.
+出生|chūshēng|lahir|我是在泗水出生的。|Saya lahir di Surabaya.
+長大|zhǎngdà|tumbuh besar|她在雅加達長大。|Dia besar di Jakarta.
+年輕|niánqīng|muda|年輕人喜歡用手機買東西。|Anak muda suka belanja pakai HP.
+老人|lǎorén|lansia|在捷運上要讓位給老人。|Di MRT harus memberi kursi kepada lansia.
+讓|ràng|membuat; membiarkan|這件事讓我很生氣。|Hal ini membuat saya marah.
+博愛座|bó'àizuò|kursi prioritas|博愛座是給需要的人坐的。|Kursi prioritas untuk orang yang membutuhkan.
+乘客|chéngkè|penumpang|請乘客排隊上車。|Penumpang harap antre naik.
+月台|yuètái|peron|往淡水的捷運在二號月台。|MRT arah Tamsui ada di peron dua.
+車票|chēpiào|tiket kendaraan|我已經買好車票了。|Saya sudah beli tiket.
+來回票|láihuípiào|tiket pulang-pergi|買來回票比較便宜。|Beli tiket pulang-pergi lebih murah.
+單程|dānchéng|sekali jalan|單程票多少錢？|Tiket sekali jalan berapa?
+轉車|zhuǎnchē|ganti kendaraan, transit|到花蓮要在台北轉車。|Ke Hualien harus ganti kereta di Taipei.
+直達|zhídá|langsung (tanpa transit)|這班車直達高雄。|Kereta ini langsung ke Kaohsiung.
+誤點|wùdiǎn|terlambat (jadwal kendaraan)|因為下大雨，火車誤點了。|Karena hujan deras, keretanya terlambat.
+出發|chūfā|berangkat|我們明天早上八點出發。|Kami berangkat besok jam delapan pagi.
+到達|dàodá|tiba|飛機幾點到達？|Pesawat tiba jam berapa?
+行李|xínglǐ|bagasi, barang bawaan|你的行李太重了。|Bagasimu terlalu berat.
+行李箱|xínglǐxiāng|koper|我買了一個新的行李箱。|Saya membeli koper baru.
+背包|bèibāo|tas ransel|我把相機放在背包裡。|Kamera saya taruh di tas ransel.
+導遊|dǎoyóu|pemandu wisata|導遊帶我們去參觀故宮。|Pemandu wisata mengajak kami mengunjungi Museum Istana.
+景點|jǐngdiǎn|tempat wisata|九份是很有名的景點。|Jiufen adalah tempat wisata terkenal.
+觀光|guānguāng|wisata|很多人來台灣觀光。|Banyak orang datang ke Taiwan untuk wisata.
+紀念品|jìniànpǐn|suvenir|我買了一些紀念品送給朋友。|Saya membeli beberapa suvenir untuk teman.
+名產|míngchǎn|produk khas daerah|鳳梨酥是台灣的名產。|Kue nanas adalah produk khas Taiwan.
+溫泉|wēnquán|pemandian air panas|冬天去泡溫泉很舒服。|Musim dingin berendam di air panas sangat nyaman.
+泡|pào|berendam; menyeduh|我想去北投泡溫泉。|Saya ingin berendam air panas di Beitou.
+夜景|yèjǐng|pemandangan malam|從象山看台北的夜景很漂亮。|Pemandangan malam Taipei dari Xiangshan sangat indah.
+門票|ménpiào|tiket masuk|動物園的門票不貴。|Tiket masuk kebun binatang tidak mahal.
+人山人海|rén shān rén hǎi|lautan manusia, sangat ramai|跨年的時候，101附近人山人海。|Saat malam tahun baru, sekitar 101 lautan manusia.
+擠|jǐ|penuh sesak|下班時間的捷運很擠。|MRT saat jam pulang kerja sangat penuh.
+位子|wèizi|tempat duduk|這個位子有人坐嗎？|Kursi ini ada yang duduk?
+預訂|yùdìng|memesan lebih dulu|我預訂了三個晚上的房間。|Saya memesan kamar untuk tiga malam.
+退房|tuìfáng|check-out|我們明天十一點以前要退房。|Besok kita harus check-out sebelum jam sebelas.
+入住|rùzhù|check-in, menginap|飯店下午三點可以入住。|Hotel bisa check-in jam tiga sore.
+櫃檯|guìtái|meja resepsionis, kasir|請到櫃檯付錢。|Silakan bayar di kasir.
+結帳|jiézhàng|membayar tagihan|服務生，我們要結帳。|Pelayan, kami mau bayar.
+收費|shōufèi|biaya; memungut biaya|這個停車場怎麼收費？|Parkiran ini biayanya bagaimana?
+優惠|yōuhuì|promo, potongan harga|學生有優惠價。|Pelajar dapat harga promo.
+特價|tèjià|harga spesial|這件衣服今天特價。|Baju ini hari ini harga spesial.
+划算|huásuàn|menguntungkan, sepadan|買一送一很划算。|Beli satu gratis satu sangat menguntungkan.
+退貨|tuìhuò|mengembalikan barang|東西有問題可以退貨。|Kalau barangnya bermasalah bisa dikembalikan.
+保固|bǎogù|garansi|這台電腦有兩年保固。|Komputer ini bergaransi dua tahun.
+網購|wǎnggòu|belanja online|網購的東西明天會送到。|Barang belanja online akan sampai besok.
+宅配|zháipèi|antar ke rumah|這個可以宅配到家嗎？|Ini bisa diantar ke rumah?
+外送|wàisòng|pesan antar|下雨天我常常叫外送。|Saat hujan saya sering pesan antar.
+份|fèn|porsi; eksemplar|我要一份炒飯。|Saya mau satu porsi nasi goreng.
+炒飯|chǎofàn|nasi goreng|這家的炒飯很香。|Nasi goreng di sini harum.
+豆漿|dòujiāng|susu kedelai|我早上喜歡喝豆漿。|Pagi saya suka minum susu kedelai.
+早餐店|zǎocāndiàn|warung sarapan|台灣的早餐店很多。|Di Taiwan banyak warung sarapan.
+飲料店|yǐnliàodiàn|kedai minuman|學校附近有很多飲料店。|Dekat sekolah banyak kedai minuman.
+吸管|xīguǎn|sedotan|現在很多店不給吸管了。|Sekarang banyak toko tidak memberi sedotan.
+環保|huánbǎo|ramah lingkungan|帶自己的杯子比較環保。|Membawa gelas sendiri lebih ramah lingkungan.
+回收|huíshōu|daur ulang|寶特瓶可以回收。|Botol plastik bisa didaur ulang.
+分類|fēnlèi|memilah|垃圾要先分類再丟。|Sampah harus dipilah dulu baru dibuang.
+節約|jiéyuē|menghemat|我們應該節約用水。|Kita harus menghemat air.
+能源|néngyuán|energi|太陽能是一種乾淨的能源。|Tenaga surya adalah energi bersih.
+空氣|kōngqì|udara|山上的空氣很新鮮。|Udara di gunung sangat segar.
+自然|zìrán|alam; alami|我喜歡去大自然走走。|Saya suka jalan-jalan di alam.
+動物|dòngwù|hewan|動物園裡有很多動物。|Di kebun binatang ada banyak hewan.
+植物|zhíwù|tumbuhan|她在陽台種了很多植物。|Dia menanam banyak tanaman di balkon.
+寵物|chǒngwù|hewan peliharaan|這間公寓可以養寵物嗎？|Apartemen ini boleh memelihara hewan?
+養|yǎng|memelihara|我養了一隻狗。|Saya memelihara seekor anjing.
+科技|kējì|teknologi|科技讓生活更方便。|Teknologi membuat hidup lebih praktis.
+網站|wǎngzhàn|situs web|你可以在這個網站報名。|Kamu bisa mendaftar di situs ini.
+下載|xiàzài|mengunduh|請先下載這個App。|Silakan unduh aplikasi ini dulu.
+上傳|shàngchuán|mengunggah|我把照片上傳到網路上了。|Saya sudah mengunggah foto ke internet.
+帳號|zhànghào|akun|你有沒有這個網站的帳號？|Kamu punya akun di situs ini?
+登入|dēngrù|masuk (login)|請用你的帳號登入。|Silakan login dengan akunmu.
+訊號|xùnhào|sinyal|山上的手機訊號不好。|Sinyal HP di gunung jelek.
+傳|chuán|mengirim (pesan)|我等一下傳地址給你。|Nanti saya kirim alamatnya ke kamu.
+截圖|jiétú|tangkapan layar|你可以截圖給我看嗎？|Bisa kirim tangkapan layarnya?
+分享|fēnxiǎng|berbagi|謝謝你跟我們分享你的經驗。|Terima kasih sudah berbagi pengalamanmu.
+資訊|zīxùn|informasi|網路上的資訊不一定是對的。|Informasi di internet belum tentu benar.
+正確|zhèngquè|benar, tepat|請選出正確的答案。|Silakan pilih jawaban yang benar.
+錯誤|cuòwù|kesalahan; salah|這篇文章有很多錯誤。|Artikel ini banyak kesalahannya.
+文章|wénzhāng|artikel, tulisan|這篇文章寫得很好。|Artikel ini ditulis dengan baik.
+內容|nèiróng|isi|這本書的內容很有意思。|Isi buku ini menarik.
+主題|zhǔtí|topik, tema|今天討論的主題是環保。|Topik diskusi hari ini adalah lingkungan.
+例子|lìzi|contoh|你可以舉一個例子嗎？|Bisa beri satu contoh?
+比如|bǐrú|misalnya|我喜歡運動，比如游泳和跑步。|Saya suka olahraga, misalnya berenang dan lari.
+重點|zhòngdiǎn|poin penting|老師說這是考試的重點。|Guru bilang ini poin penting ujian.
+建議|jiànyì|saran; menyarankan|醫生建議我多休息。|Dokter menyarankan saya banyak istirahat.
+決心|juéxīn|tekad|他下定決心要學好中文。|Dia bertekad belajar Mandarin dengan baik.
+堅持|jiānchí|bertahan, gigih|只要堅持下去，就會成功。|Asal terus bertahan, pasti berhasil.
+放棄|fàngqì|menyerah|遇到困難也不要放棄。|Saat menghadapi kesulitan jangan menyerah.
+挑戰|tiǎozhàn|tantangan|學中文對我來說是一個挑戰。|Belajar Mandarin bagi saya adalah tantangan.
+夢想|mèngxiǎng|impian|我的夢想是開一家咖啡店。|Impian saya membuka kafe.
+實現|shíxiàn|mewujudkan|希望你的夢想可以實現。|Semoga impianmu terwujud.
+希望|xīwàng|berharap; harapan|我希望明天天氣好一點。|Saya harap besok cuaca lebih baik.
+願望|yuànwàng|keinginan, permintaan|你的生日願望是什麼？|Apa permintaan ulang tahunmu?
+恭喜|gōngxǐ|selamat|恭喜你找到新工作！|Selamat atas pekerjaan barumu!
+感謝|gǎnxiè|berterima kasih|感謝大家的幫忙。|Terima kasih atas bantuan semuanya.
+道歉|dàoqiàn|meminta maaf|你應該跟他道歉。|Kamu seharusnya minta maaf padanya.
+拒絕|jùjué|menolak|他拒絕了我的邀請。|Dia menolak undangan saya.
+邀請|yāoqǐng|mengundang; undangan|謝謝你邀請我參加你的生日派對。|Terima kasih sudah mengundang saya ke pesta ulang tahunmu.
+派對|pàiduì|pesta|週末朋友家有一個派對。|Akhir pekan ada pesta di rumah teman.
+答應|dāyìng|menyanggupi, berjanji|他答應我明天會來。|Dia berjanji pada saya besok akan datang.
+約定|yuēdìng|kesepakatan; berjanji|我們約定好了，不能改。|Kita sudah sepakat, tidak boleh diubah.
+推薦|tuījiàn|merekomendasikan|你可以推薦一家好吃的餐廳嗎？|Bisa rekomendasikan restoran enak?
+差別|chābié|perbedaan|這兩個字有什麼差別？|Apa perbedaan dua kata ini?
+相同|xiāngtóng|sama|我們的興趣相同。|Hobi kami sama.
+不同|bùtóng|berbeda|每個人的想法不同。|Pendapat setiap orang berbeda.
+優點|yōudiǎn|kelebihan|住在市區的優點是交通方便。|Kelebihan tinggal di kota adalah transportasinya praktis.
+缺點|quēdiǎn|kekurangan|他的缺點是太粗心。|Kekurangannya terlalu ceroboh.
+好處|hǎochù|manfaat|多運動有很多好處。|Banyak olahraga punya banyak manfaat.
+壞處|huàichù|keburukan, dampak buruk|熬夜有很多壞處。|Begadang punya banyak dampak buruk.
+熬夜|áoyè|begadang|考試以前他常常熬夜念書。|Sebelum ujian dia sering begadang belajar.
+失眠|shīmián|susah tidur|壓力太大會失眠。|Stres berlebihan bisa membuat susah tidur.
+頭暈|tóuyūn|pusing|我有點頭暈，想坐一下。|Saya agak pusing, mau duduk sebentar.
+不舒服|bù shūfú|tidak enak badan|我今天不舒服，想請假。|Hari ini saya tidak enak badan, mau izin.
+恢復|huīfù|pulih|他的身體已經恢復了。|Tubuhnya sudah pulih.
+檢查|jiǎnchá|memeriksa|醫生幫我檢查身體。|Dokter memeriksa tubuh saya.
+打針|dǎzhēn|disuntik|小孩子很怕打針。|Anak kecil takut disuntik.
+住院|zhùyuàn|rawat inap|他開刀以後要住院一個星期。|Setelah operasi dia harus dirawat seminggu.
+開刀|kāidāo|operasi|醫生說要開刀。|Dokter bilang harus dioperasi.
+保險|bǎoxiǎn|asuransi|你有買旅遊保險嗎？|Kamu beli asuransi perjalanan?
+證件|zhèngjiàn|dokumen identitas|辦手續要帶證件。|Mengurus prosedur harus bawa kartu identitas.
+身分證|shēnfènzhèng|KTP|台灣人都有身分證。|Orang Taiwan semua punya KTP.
+簽名|qiānmíng|tanda tangan|請在這裡簽名。|Silakan tanda tangan di sini.
+文件|wénjiàn|dokumen|請把文件寄給我。|Tolong kirim dokumennya ke saya.
+帳單|zhàngdān|tagihan|帳單上的金額不對。|Jumlah di tagihan tidak benar.
+金額|jīn'é|jumlah uang|請確認一下金額。|Tolong pastikan jumlahnya.
+匯款|huìkuǎn|transfer uang|我每個月匯款回印尼。|Setiap bulan saya transfer uang ke Indonesia.
+利息|lìxí|bunga (bank)|現在銀行的利息很低。|Bunga bank sekarang sangat rendah.
+存款|cúnkuǎn|tabungan|他的存款不多。|Tabungannya tidak banyak.
+花錢|huāqián|menghabiskan uang|她很會花錢。|Dia pintar menghabiskan uang.
+省錢|shěngqián|hemat uang|自己做飯可以省錢。|Masak sendiri bisa hemat uang.
+生意|shēngyì|bisnis, usaha dagang|這家店的生意很好。|Usaha toko ini laris.
+競爭|jìngzhēng|persaingan|這個行業競爭很激烈。|Persaingan di industri ini sangat ketat.
+激烈|jīliè|sengit, ketat|比賽非常激烈。|Pertandingannya sangat sengit.
+成長|chéngzhǎng|tumbuh, berkembang|這幾年公司成長得很快。|Beberapa tahun ini perusahaan tumbuh pesat.
+提高|tígāo|meningkatkan|我想提高我的中文程度。|Saya ingin meningkatkan level Mandarin saya.
+程度|chéngdù|tingkat, level|你的中文程度很好。|Level Mandarinmu bagus.
+水準|shuǐzhǔn|standar, level|這家餐廳的水準很高。|Standar restoran ini tinggi.
+降低|jiàngdī|menurunkan|多運動可以降低生病的機會。|Banyak olahraga bisa mengurangi kemungkinan sakit.
+避免|bìmiǎn|menghindari|為了避免塞車，我們早一點出發。|Untuk menghindari macet, kita berangkat lebih awal.
+預防|yùfáng|mencegah|洗手可以預防感冒。|Cuci tangan bisa mencegah flu.
+發生|fāshēng|terjadi|昨天發生了什麼事？|Kemarin terjadi apa?
+情況|qíngkuàng|situasi, keadaan|現在的情況怎麼樣？|Bagaimana situasinya sekarang?
+處理|chǔlǐ|menangani|這件事我來處理。|Hal ini biar saya yang tangani.
+負擔|fùdān|beban|房租是我最大的負擔。|Sewa rumah adalah beban terbesar saya.
+責任|zérèn|tanggung jawab|照顧孩子是父母的責任。|Merawat anak adalah tanggung jawab orang tua.
+權利|quánlì|hak|每個人都有受教育的權利。|Setiap orang berhak mendapat pendidikan.
+法律|fǎlǜ|hukum|騎機車不戴安全帽是違反法律的。|Naik motor tanpa helm melanggar hukum.
+違反|wéifǎn|melanggar|違反規定要罰錢。|Melanggar peraturan didenda.
+罰|fá|menghukum, mendenda|他闖紅燈被罰了一千八。|Dia menerobos lampu merah dan didenda 1.800.
+政府|zhèngfǔ|pemerintah|政府宣布明天放颱風假。|Pemerintah mengumumkan besok libur topan.
+宣布|xuānbù|mengumumkan|公司宣布了新的規定。|Perusahaan mengumumkan peraturan baru.
+選舉|xuǎnjǔ|pemilu|台灣的選舉很熱鬧。|Pemilu di Taiwan sangat meriah.
+人口|rénkǒu|populasi, penduduk|台北的人口有兩百多萬。|Penduduk Taipei lebih dari dua juta.
+習俗|xísú|adat istiadat|每個國家都有不同的習俗。|Setiap negara punya adat yang berbeda.
+宗教|zōngjiào|agama|台灣有很多不同的宗教。|Di Taiwan ada banyak agama berbeda.
+廟|miào|kuil|台灣到處都有廟。|Di Taiwan ada kuil di mana-mana.
+拜拜|bàibài|bersembahyang (di kuil)|過年的時候很多人去廟裡拜拜。|Saat Imlek banyak orang sembahyang di kuil.
+紅包|hóngbāo|angpao|過年的時候小孩會拿到紅包。|Saat Imlek anak-anak mendapat angpao.
+元宵節|yuánxiāojié|Festival Lampion|元宵節的時候可以看燈會。|Saat Festival Lampion bisa melihat pameran lampion.
+清明節|qīngmíngjié|Festival Ceng Beng|清明節的時候大家去掃墓。|Saat Ceng Beng orang membersihkan makam.
+跨年|kuànián|pergantian tahun|今年跨年你要去哪裡？|Malam tahun baru ini kamu mau ke mana?

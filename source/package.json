@@ -1,0 +1,9 @@
+{
+  "name": "tocfl-harian-source",
+  "private": true,
+  "description": "Data untuk membangun ulang web/index.html (kamus CC-CEDICT dan data goresan Hanzi Writer)",
+  "dependencies": {
+    "hanzi": "^4.1.2",
+    "hanzi-writer-data": "^2.0.1"
+  }
+}

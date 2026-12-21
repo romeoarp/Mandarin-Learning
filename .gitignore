@@ -1,0 +1,18 @@
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/www/
+*.iml
+.idea/
+
+# Signing keys never go in the repo
+*.jks
+*.keystore
+keystore.properties
+
+# Build tooling for source/
+source/node_modules/
+__pycache__/
+.DS_Store

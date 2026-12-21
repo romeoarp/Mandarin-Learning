@@ -1,0 +1,1973 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生字 Harian TOCFL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600;900&family=LXGW+WenKai+TC:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a friendly, focused daily study companion, one thumb on a phone
+   IDEA: the Taiwanese school 生字卡 (new-character card) with its 田字格 practice grid
+   PICTURE: the word itself, huge, set in the red-lined grid; the quiz is the working thing
+   COLOUR and TYPE: Taiwan red band, white paper, gold for "mastered"; Noto Serif TC for the big characters, Noto Sans TC for Chinese text, Plus Jakarta Sans for Indonesian
+   LAYOUT: one column, red header with today's progress, word list, fixed bottom tabs; full-screen practice overlay */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141011);--card:light-dark(#ffffff,#1f191a);--soft:light-dark(#fbf0ee,#2a2021);--ink:light-dark(#22191a,#f4ecea);--mute:light-dark(#6c5c5d,#b8a8a7);--line:light-dark(#eedfdc,#3b2f30);--red:#c8102e;--rtx:light-dark(#b00d28,#ff8596);--gold:#ffc72c;--ok:light-dark(#17803d,#64d692);--okbg:light-dark(#e7f6ec,#163322);--bad:light-dark(#c0261c,#ff8a80);--badbg:light-dark(#fdeceb,#3a1c1a);--grid:light-dark(#f0b4ad,#6e3b3c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+:root{--zhf:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;--zsf:'Noto Serif TC','Noto Sans TC',serif;--tzw:600}
+:root[data-zf=ming]{--zhf:'Noto Serif TC','PMingLiU','Songti TC',serif;--zsf:var(--zhf);--tzw:500}
+:root[data-zf=kai]{--zhf:'LXGW WenKai TC','BiauKai','DFKai-SB','Kaiti TC',serif;--zsf:var(--zhf);--tzw:400}
+.zh{font-family:var(--zhf)}.zs{font-family:var(--zsf)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,li:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.top{background:var(--red);color:#fff;padding:16px max(5vw,18px) 22px;position:relative;overflow:hidden}
+.top::after{content:'學';position:absolute;right:-6px;bottom:-46px;font:900 190px/1 var(--zsf);color:rgba(255,255,255,.1);pointer-events:none}
+.topin{max-width:640px;margin:0 auto;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px}
+.brand span{opacity:.82;font-weight:400;font-size:14px}
+.icon{margin-left:auto;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;color:#fff}
+.date{margin:8px 0 0;opacity:.9;font-size:14px}
+.top h1{margin:2px 0 12px;font:700 clamp(30px,8vw,44px)/1.1 var(--zhf);text-wrap:balance}
+.meter{height:10px;border-radius:9px;background:rgba(0,0,0,.24);overflow:hidden}
+.meter i,.pbar i{display:block;height:100%;width:0;border-radius:9px;transition:width .5s}
+.meter i{background:var(--gold)}
+.meta{margin:10px 0 0;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 16px}
+.meta b{font-weight:800}
+main{max-width:640px;margin:0 auto;padding:18px max(4vw,14px) 110px}
+.btn{min-height:52px;border-radius:14px;border:0;padding:0 18px;font-weight:800;font-size:16px}
+.btn:disabled{opacity:.45;cursor:default}
+.primary{background:var(--red);color:#fff}
+.ghost{background:var(--soft);color:var(--ink)}
+.dark{background:#3b2a00;color:var(--gold)}
+.danger{color:var(--bad)}
+.wide{width:100%;margin-top:12px}
+.actions{display:grid;grid-template-columns:1fr 1.4fr;gap:10px}
+.hint{font-size:14px;color:var(--mute);margin:10px 0 14px}
+.sec{font-size:14px;font-weight:800;color:var(--mute);margin:24px 0 8px}
+.wlist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.wrow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:2px 14px;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card);cursor:pointer;transition:transform .15s}
+.wrow.pulse{transform:scale(.98)}
+.wrow .hz{grid-row:span 2;font-size:30px;font-weight:700;line-height:1.1}
+.wrow .py{color:var(--rtx);font-weight:600}
+.wrow .py small{margin-left:8px;font-size:11px;font-weight:800;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:0 5px}
+.wrow .mn{grid-column:2;font-size:14px;color:var(--mute);line-height:1.35}
+.dots{grid-column:3;grid-row:1/span 2;display:flex;gap:4px}
+.dots i{width:11px;height:11px;border-radius:50%;border:2px solid var(--line)}
+.dots i.on{background:var(--red);border-color:var(--red)}
+.wrow.m{background:var(--soft);border-color:transparent}
+.wrow.m .dots i{background:var(--gold);border-color:var(--gold)}
+.empty{padding:20px;text-align:center;color:var(--mute)}
+.done{text-align:center;padding:22px 18px;border-radius:22px;background:var(--gold);color:#3b2a00;margin-bottom:16px}
+.done .big{font-size:40px;font-weight:900;line-height:1.1}
+.done p{margin:8px 0 4px}
+.h2{font-size:30px;margin:4px 0 6px}.h2 span{font:600 16px 'Plus Jakarta Sans',sans-serif;color:var(--mute);margin-left:6px}
+.lead{font-size:18px;margin:0}
+.cal{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px}
+.cal i{aspect-ratio:1;border-radius:6px;background:var(--soft)}
+.cal i.on{background:var(--red)}.cal i.td{outline:2px solid var(--gold);outline-offset:1px}
+.search{width:100%;min-height:50px;font:16px inherit;border-radius:14px;border:2px solid var(--line);background:var(--card);padding:0 14px;color:var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:10px 0 14px;scrollbar-width:none}
+.chips button{flex:none;min-height:42px;padding:0 15px;border-radius:99px;border:2px solid var(--line);background:var(--card);font-weight:700;font-size:14px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:10}
+.tabs button{border:0;background:none;min-height:62px;font-size:10.5px;padding:4px 0;letter-spacing:-.01em;font-weight:700;color:var(--mute);display:grid;place-items:center;align-content:center;gap:3px}
+.tabs button b{font:700 17px/1 var(--zhf)}
+.tabs button[aria-current=true]{color:var(--rtx)}
+.ov{position:fixed;inset:0;background:var(--bg);z-index:20;overflow-y:auto;display:flex;flex-direction:column}
+.ov[hidden]{display:none}
+.ovbar{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;gap:12px;padding:10px max(4vw,14px);border-bottom:1px solid var(--line);z-index:2}
+.x{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--soft);font-size:24px;line-height:1}
+.pbar{flex:1;height:10px;border-radius:9px;background:var(--soft);overflow:hidden}.pbar i{background:var(--red)}
+.ptxt{font-size:13px;font-weight:600;color:var(--mute);white-space:nowrap}
+.ovin{max-width:640px;width:100%;margin:0 auto;padding:18px max(4vw,14px) 40px}
+.qlab{font-size:14px;font-weight:800;color:var(--mute);margin:0 0 10px}
+.qbig{text-align:center;padding:22px 14px;border-radius:22px;background:var(--soft);margin-bottom:16px;min-height:160px;display:grid;place-items:center}
+.qbig .w{font-size:clamp(48px,16vw,84px);font-weight:700;line-height:1.1}
+.qbig .m{font-size:26px;font-weight:800;line-height:1.25}
+.qbig .p{font-size:36px;font-weight:600;color:var(--rtx)}
+.qbig .s{font-size:22px;line-height:1.7;text-align:left}
+.qbig .t{display:block;font:14px/1.4 'Plus Jakarta Sans',sans-serif;color:var(--mute);margin-top:8px}
+.blank{display:inline-block;width:2.2em;border-bottom:3px solid var(--red);margin:0 3px;vertical-align:-2px}
+.opts{display:grid;gap:10px}
+.opt{min-height:58px;text-align:left;padding:12px 16px;border-radius:14px;border:2px solid var(--line);background:var(--card);font-size:17px;font-weight:600}
+.opt.zh{font-size:26px;text-align:center;font-weight:500}
+.opt.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok)}
+.opt.no{border-color:var(--bad);background:var(--badbg);color:var(--bad)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;border-radius:18px;padding:16px;background:var(--soft);animation:up .25s ease}
+.fb h4{margin:0 0 6px;font-size:16px}.fb.good h4{color:var(--ok)}.fb.bad h4{color:var(--bad)}
+.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.line .zh{font-size:30px;font-weight:700}.line .py{color:var(--rtx);font-weight:600;font-size:18px}
+.ex{margin:10px 0 0;font-size:18px;line-height:1.6}.ex mark{background:none;color:var(--rtx);font-weight:700;border-bottom:2px solid var(--gold)}
+.ext{margin:2px 0 0;font-size:14px;color:var(--mute)}
+.next{margin-top:14px;width:100%}
+.say{flex:none;border:0;background:var(--card);border-radius:50%;width:44px;height:44px;display:inline-grid;place-items:center;color:var(--rtx);vertical-align:middle;box-shadow:inset 0 0 0 1px var(--line)}
+.say.lg{width:96px;height:96px;background:var(--red);color:#fff;box-shadow:none}.say.lg svg{width:44px;height:44px}
+.say.sm{width:36px;height:36px}
+.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:2px 0 10px;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.card{flex:0 0 100%;scroll-snap-align:center;border:1px solid var(--line);border-radius:24px;padding:20px 16px;background:var(--card);text-align:center}
+.tag{display:inline-block;font-size:12px;font-weight:800;padding:2px 10px;border-radius:99px;background:var(--gold);color:#3b2a00}
+.tzw{display:flex;justify-content:center;gap:6px;margin:14px 0 10px;font-size:clamp(38px,calc(70vw / var(--n) / 1.3),92px)}
+.tz{width:1.3em;height:1.3em;display:grid;place-items:center;border:2px solid var(--grid);font-family:var(--zsf);font-weight:var(--tzw);line-height:1;background:linear-gradient(var(--grid),var(--grid)) center/100% 1px no-repeat,linear-gradient(var(--grid),var(--grid)) center/1px 100% no-repeat}
+.cpy{font-size:24px;color:var(--rtx);font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px}
+.cmn{font-size:20px;font-weight:800;margin:6px 0 14px}
+.cex{text-align:left;background:var(--soft);border-radius:16px;padding:10px 14px 12px}
+.cex .ex{margin-top:4px}.cex+.cex{margin-top:8px}
+.endc{display:flex;flex-direction:column;justify-content:center}
+.big2{font-size:clamp(36px,11vw,56px);font-weight:900;line-height:1.15;color:var(--rtx)}
+.nav2{display:flex;gap:10px;align-items:center;margin-top:12px}.nav2 .btn{flex:1;padding:0 8px}
+.count{font-size:14px;color:var(--mute);min-width:52px;text-align:center}
+.end{text-align:center;padding:40px 6px}
+.end p{font-size:17px}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.seg.s3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.seg button{min-height:48px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:800}
+.seg button[aria-pressed=true]{border-color:var(--red);background:var(--red);color:#fff}
+/* mock test, listening, toggles */
+.tg{flex:none;min-height:36px;padding:0 11px;border-radius:99px;border:2px solid var(--line);background:var(--card);font-size:13px;font-weight:800}
+.tg[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.nopy .pyx{display:none!important}.notr .trx{display:none!important}
+.pyl{margin:2px 0 0;font:500 14px/1.45 'Plus Jakarta Sans',sans-serif;color:var(--rtx)}
+.opt .pyl{display:block;font-size:13px;margin-top:2px}
+.opt.mk{text-align:left;font-size:20px}
+.opt.sel{border-color:var(--ink);background:var(--soft);box-shadow:inset 0 0 0 1px var(--ink)}
+.aud{display:flex;align-items:center;gap:14px;padding:16px;border-radius:20px;background:var(--soft);margin-bottom:16px}
+.aud .say.lg{width:72px;height:72px}.aud .say.lg svg{width:34px;height:34px}
+.aud.on .say.lg{animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.aud b{display:block;font-size:17px;line-height:1.3}.aud span.s2{font-size:14px;color:var(--mute)}
+.psg{padding:16px;border-radius:18px;background:var(--soft);margin-bottom:14px;font-size:19px;line-height:1.75}
+.q2{font-size:19px;font-weight:700;margin:0 0 12px}.q2 .pyl{display:block}
+.sect{font-size:13px;font-weight:800;color:var(--rtx);margin:0 0 8px}
+.score{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:6px 0 10px}
+.score div{padding:14px;border-radius:16px;background:var(--soft);font-size:14px;font-weight:600}.score b{display:block;font-size:30px}
+.rv{border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:10px}
+.rv h4{margin:0 0 4px;font-size:15px}.rv .ok{color:var(--ok)}.rv .no{color:var(--bad)}
+.tl{margin:8px 0;font-size:17px;line-height:1.55}.tl .who{font-weight:700;color:var(--mute)}
+.tl .pyl,.tl .ext{display:block}
+.hist{list-style:none;padding:0;margin:0;display:grid;gap:6px}.hist li{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 14px;background:var(--soft);border-radius:12px;font-size:15px}
+.seg.s2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lvh{font-size:13px;font-weight:800;color:var(--mute);margin:12px 0 6px}
+.lvg{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px}
+.lvb{min-height:46px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:800;font-size:15px}
+.lvb.d{background:var(--gold);border-color:var(--gold);color:#3b2a00}
+.lvb.c{border-color:var(--red);color:var(--rtx)}
+.lvb.s{outline:3px solid var(--ink);outline-offset:1px}
+.lvb:disabled{opacity:.38;cursor:default}
+.duebox{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 12px 12px 16px;border-radius:18px;background:var(--soft);margin-bottom:16px;font-size:15px}
+.duebox .btn{min-height:44px;background:var(--card)}
+.wrow.wk{border-color:var(--bad)}
+.tagw{display:inline-block;font-size:11px;font-weight:800;padding:1px 8px;border-radius:99px;background:var(--badbg);color:var(--bad);vertical-align:1px}
+.sndbox{padding:16px;border-radius:18px;border:2px solid var(--gold);background:var(--card);margin-bottom:16px}
+.sndbox b{font-size:17px}.sndbox p{margin:6px 0 10px;font-size:15px}.sndbox .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;margin:0 8px 8px 0;min-height:46px}
+.sndbox .hint{overflow-wrap:anywhere}
+.exb{margin-top:10px;padding:10px 12px;border-radius:12px;background:light-dark(#fff8e1,#2c2510);border-left:4px solid var(--gold)}
+.exb b{font-size:13px;color:light-dark(#7a5a00,#ffd666)}.exb p{margin:2px 0 0;font-size:15px;line-height:1.55}
+#rvl.onlybad .rv:not(.bad){display:none}
+.abil{padding:16px;border-radius:20px;border:1px solid var(--line);background:var(--card);margin-bottom:16px}
+.abh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.abs{font-size:40px;font-weight:800;line-height:1.05}.abs small{font-size:20px}
+.abl{margin:0;font-weight:700;color:var(--rtx)}
+.abr{flex:none;width:76px;height:76px;border-radius:50%;background:conic-gradient(var(--red) calc(var(--p)*1%),var(--soft) 0);display:grid;place-items:center;position:relative}
+.abr::before{content:'';position:absolute;inset:10px;border-radius:50%;background:var(--card)}
+.abr span{position:relative;font-weight:900;font-size:20px;color:var(--rtx)}
+.ab{display:grid;grid-template-columns:7.2em minmax(0,1fr) 5.4em;align-items:center;gap:10px;font-size:14px;margin-top:6px}
+.ab b{text-align:right;white-space:nowrap;font-size:13px}
+.abm{height:9px;border-radius:9px;background:var(--soft);overflow:hidden}.abm i{display:block;height:100%;background:var(--gold);border-radius:9px}
+.lmodes{display:grid;gap:8px;margin:14px 0 4px}
+.lmode{text-align:left;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:var(--card);display:grid;gap:2px}
+.lmode b{font-size:18px}.lmode span{font-size:14px;color:var(--mute)}
+.lmode:first-child{background:var(--red);border-color:var(--red);color:#fff}.lmode:first-child span{color:rgba(255,255,255,.85)}
+.wrl{margin:0;padding-left:20px;font-size:16px;line-height:1.7}
+select.vs{width:100%;min-height:48px;font-size:16px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:0 10px;margin-top:4px}
+.seg button .zs{display:block;font-size:22px;font-weight:400}
+.scn{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:8px}
+.scn .lmode:first-child{background:var(--card);border-color:var(--line);color:inherit}.scn .lmode:first-child span{color:var(--mute)}
+.scn .lmode b{font-size:19px}
+.chat{display:flex;flex-direction:column;gap:10px;margin:8px 0 12px}
+.bub{max-width:88%;padding:10px 14px;border-radius:18px;font-size:18px;line-height:1.55}
+.bub.a{align-self:flex-start;background:var(--soft);border-bottom-left-radius:6px}
+.bub.u{align-self:flex-end;background:var(--red);color:#fff;border-bottom-right-radius:6px}
+.bub .bh{display:flex;align-items:flex-start;gap:8px;justify-content:space-between}
+.bub .ext,.bub .pyl{margin:2px 0 0}
+.fix{margin-top:8px;padding:8px 10px;border-radius:12px;background:#fff;color:#22191a;font-size:15px}.fix .zh{font-size:17px}.fix .pyl{display:block}.fix p{margin:4px 0 0;font-size:14px;color:#6c5c5d}
+.okn{margin:6px 0 0;font-size:14px;opacity:.9}
+.typing{display:flex;gap:5px;padding:16px}.typing i{width:8px;height:8px;border-radius:50%;background:var(--mute);animation:pulse 1s infinite}.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+.hints{display:grid;gap:6px;margin-bottom:8px}.hintc{text-align:left;padding:10px 12px;border-radius:14px;border:2px dashed var(--line);background:var(--card);display:grid}.hintc .zh{font-size:17px}
+.cin{display:flex;gap:8px;align-items:center;position:sticky;bottom:0;background:var(--bg);padding:8px 0}
+.cin input{flex:1;min-height:52px;font-size:17px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px}
+.mic{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:var(--soft);color:var(--rtx);display:grid;place-items:center}
+.mic.on{background:var(--red);color:#fff;animation:pulse 1.2s infinite}
+.crow{display:grid;grid-template-columns:1fr 1fr;gap:8px}.crow .btn{min-height:46px;font-size:14px}
+.lk{cursor:pointer;border-radius:4px;transition:background .15s}.lk:active{background:light-dark(#fff1c2,#3a3112)}
+mark.lk{text-decoration:none}
+.opt.dn{cursor:pointer}
+.taph{margin:10px 0 0;font-size:13px;color:var(--mute)}
+.pop{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.35);display:flex;align-items:flex-end;justify-content:center}
+.pop[hidden]{display:none}
+.popc{width:100%;max-width:640px;max-height:85vh;overflow-y:auto;background:var(--bg);border-radius:22px 22px 0 0;padding:18px max(4vw,16px) calc(18px + env(safe-area-inset-bottom));animation:up .2s ease;text-align:center}
+.popc .line{justify-content:center}.pz{font-size:44px;font-weight:700}
+.pm{font-size:20px;font-weight:800;margin:4px 0 12px}
+.pw{display:block;width:100%;text-align:left;padding:10px 12px;margin-top:6px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:15px}
+.glist{display:grid;gap:8px}
+.grow{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;padding:12px 14px;border-radius:16px;border:1px solid var(--line);background:var(--card)}
+.gt{display:grid}.gt b{font-size:18px}.gt span{font-size:14px;color:var(--mute)}
+.gm{flex:none;width:88px;display:grid;gap:4px;text-align:right}.gm small{font-size:11px;color:var(--mute)}
+.sb{min-height:72px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px;border-radius:16px;border:2px dashed var(--line);margin-bottom:14px}
+.sb.good{border:2px solid var(--ok);background:var(--okbg)}.sb.bad{border:2px solid var(--bad);background:var(--badbg)}
+.endp{font-size:22px;color:var(--mute)}
+.pool{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{min-height:48px;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-size:21px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:disabled{opacity:.3}.sb .chip:disabled{opacity:1}
+.fbox{padding:12px 14px;border-radius:14px;background:var(--red);color:#fff;font-weight:700;font-size:16px;line-height:1.45}
+.okng{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:12px 0}
+.okx,.ngx{padding:10px 14px;border-radius:14px}.okx{background:var(--okbg)}.ngx{background:var(--badbg)}
+.okx b{color:var(--ok)}.ngx b{color:var(--bad)}.okx p,.ngx p{margin:4px 0 0;font-size:18px}
+.tip{position:fixed;z-index:50;max-width:280px;padding:8px 12px;border-radius:12px;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.45;pointer-events:none;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+.tip[hidden]{display:none}.tip .pyl{color:light-dark(#ffb3bf,#b00d28)}
+.lk:hover{background:light-dark(#fff1c2,#3a3112);border-radius:4px}
+.lmode.story{display:grid;margin:14px 0 0;background:var(--gold);border-color:var(--gold);color:#3b2a00;width:100%}.lmode.story span{color:#5c4600}
+.rt{width:100%;min-height:120px;font-size:17px;line-height:1.6;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:10px 12px;font-family:inherit}
+.spq{margin-bottom:18px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+#spmic{display:inline-flex;align-items:center;justify-content:center;gap:6px}#spmic.on{background:var(--red);color:#fff}
+.slv{display:grid;gap:8px}
+.slvb{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;padding:12px 14px;border-radius:16px;border:1px solid var(--line);background:var(--card)}
+.slvb .sln{width:40px;height:40px;border-radius:50%;background:var(--gold);color:#3b2a00;display:grid;place-items:center;font-weight:900;font-size:18px}
+.slvb .slt{display:grid;gap:3px}.slvb .slt b{font-size:16px}.slvb .slt>span{font-size:13px;color:var(--mute)}
+.slvb small{font-weight:800;font-size:14px}
+.slvb.lock{opacity:.5}.slvb.lock .sln{background:var(--soft);color:var(--mute)}
+.sents{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.sents .chip{font-size:14px;min-height:40px}
+.stkbtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;margin:4px 0 6px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:700;color:var(--rtx)}
+.stkbtn.sm{min-height:34px;padding:0 10px;font-size:13px;margin:0}
+.stk{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.stkc{display:grid;justify-items:center;gap:2px}
+.stkw{touch-action:none;border:2px solid var(--grid);border-radius:4px;background:linear-gradient(var(--grid),var(--grid)) center/100% 1px no-repeat,linear-gradient(var(--grid),var(--grid)) center/1px 100% no-repeat,var(--card)}
+.linkb{border:0;background:none;color:var(--rtx);font-weight:700;font-size:14px;text-decoration:underline;text-underline-offset:3px;padding:4px 0;min-height:36px;margin:-6px 0 8px}
+.qnote{padding:12px 14px;border-radius:14px;background:var(--soft);margin-bottom:14px;font-size:15px}
+.qbtn[aria-pressed=true]{background:#fff;color:var(--red)}
+.tg[data-act=quiet][aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.chsec{margin:16px 0 6px;text-align:left}
+.chb{text-align:left;padding:10px 12px;border-radius:14px;background:var(--soft);margin-bottom:8px}
+.chh{display:flex;align-items:center;gap:12px}.chc{font-size:36px;font-weight:700;line-height:1;width:44px;text-align:center}
+.chm{flex:1;display:grid}.chm .pyl{margin:0;font-size:15px}.chm b{font-size:16px}
+.chr{margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chr>span{font-size:13px;color:var(--mute);width:100%}
+.relw{min-height:38px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:18px}
+.relw em{font-style:normal;color:var(--rtx);font-weight:700}.relw.kn{border-color:var(--gold);box-shadow:inset 0 -3px 0 var(--gold)}
+.qccard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;width:100%;text-align:left;padding:14px 16px;margin:16px 0 4px;border-radius:18px;border:2px solid var(--ink);background:var(--card)}
+.qccard>.zh{width:54px;height:54px;border-radius:14px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:18px}
+.qccard>span:last-child{display:grid;gap:4px}.qccard b{font-size:16px}.qccard span span{font-size:13px;color:var(--mute)}
+@keyframes up{from{transform:translateY(8px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (min-width:700px){.wrow .hz{font-size:34px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin">
+  <div class="brand"><span class="zh" style="opacity:1;font-weight:700;font-size:16px">生字</span> Level <span>· TOCFL A2–B1</span>
+    <button class="icon qbtn" data-act="quiet" aria-pressed="false" aria-label="Mode tanpa suara" title="Mode tanpa suara"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg></button><button class="icon" data-act="set" aria-label="Pengaturan" style="margin-left:6px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+  </div>
+  <p class="date" id="hDate"></p>
+  <h1 id="hTitle">今天的生字</h1>
+  <div class="meter"><i id="hBar"></i></div>
+  <p class="meta" id="hMeta"></p>
+</div></header>
+<main id="view"></main>
+<nav class="tabs">
+  <button data-tab="home"><b>今天</b>Hari ini</button>
+  <button data-tab="review"><b>複習</b>Ulang</button>
+  <button data-tab="gram"><b>語法</b>Grammar</button>
+  <button data-tab="listen"><b>聽說</b>Ngobrol</button>
+  <button data-tab="mock"><b>模擬考</b>Mock test</button>
+  <button data-tab="words"><b>生字</b>Daftar</button>
+</nav>
+<div class="pop" id="pop" hidden></div>
+<div class="ov" id="ov" hidden role="dialog" aria-modal="true">
+  <div class="ovbar"><button class="x" data-act="close" aria-label="Tutup">×</button><div class="pbar"><i id="pb"></i></div><span class="ptxt" id="pt"></span><button class="tg" data-tog="py" aria-pressed="true">拼音</button><button class="tg" data-tog="tr" aria-pressed="true">ID</button><button class="tg" data-act="quiet" aria-pressed="false" aria-label="Mode tanpa suara">Senyap</button></div>
+  <div class="ovin" id="ovin"></div>
+</div>
+<!--HW-->
+<script>
+/* Android app bridge: the APK's WebView has no Web Speech API, so speechSynthesis is rebuilt on top of Android TextToSpeech (window.AndroidTTS) */
+(function(){if(!window.AndroidTTS||('speechSynthesis' in window&&window.speechSynthesis))return;
+  var pend={},seq=0,voices=[],ls=[];try{voices=JSON.parse(AndroidTTS.voices()||'[]')}catch(e){}
+  window.SpeechSynthesisUtterance=function(t){this.text=t;this.lang='zh-TW';this.rate=1;this.pitch=1;this.voice=null;this.onend=null;this.onerror=null};
+  var ss={speaking:false,pending:false,getVoices:function(){return voices},addEventListener:function(n,f){if(n==='voiceschanged')ls.push(f)},
+    speak:function(u){var id='u'+(++seq);pend[id]=u;ss.speaking=true;try{AndroidTTS.speak(id,String(u.text),u.lang||'zh-TW',+u.rate||1,+u.pitch||1,u.voice&&u.voice.name||'')}catch(e){window.__ttsDone(id,false)}},
+    cancel:function(){try{AndroidTTS.stop()}catch(e){}var k=Object.keys(pend);pend={};ss.speaking=false;k.forEach(function(){})}};
+  window.__ttsDone=function(id,ok){var u=pend[id];if(!u)return;delete pend[id];if(!Object.keys(pend).length)ss.speaking=false;var f=ok?u.onend:(u.onerror||u.onend);if(f)try{f({})}catch(e){}};
+  window.__ttsVoices=function(v){voices=v||[];ls.forEach(function(f){try{f()}catch(e){}})};
+  try{Object.defineProperty(window,'speechSynthesis',{value:ss,configurable:true})}catch(e){window.speechSynthesis=ss}})();
+</script>
+<script>
+{
+const RAW=`#A2
+方便|fāngbiàn|praktis, nyaman|住在捷運站附近很方便。|Tinggal dekat stasiun MRT sangat praktis.
+捷運|jiéyùn|MRT|我每天坐捷運上班。|Saya naik MRT ke kantor setiap hari.
+機車|jīchē|sepeda motor|在台灣很多人騎機車。|Di Taiwan banyak orang naik motor.
+腳踏車|jiǎotàchē|sepeda|週末我們去河邊騎腳踏車。|Akhir pekan kami bersepeda di tepi sungai.
+計程車|jìchéngchē|taksi|太晚了，我們坐計程車回去吧。|Sudah terlalu malam, kita naik taksi pulang saja.
+附近|fùjìn|sekitar, dekat|這附近有便利商店嗎？|Ada minimarket di sekitar sini?
+便利商店|biànlì shāngdiàn|minimarket|便利商店二十四小時都開。|Minimarket buka 24 jam.
+便當|biàndāng|nasi kotak (bento)|中午我買了一個雞腿便當。|Siang ini saya beli bento paha ayam.
+打算|dǎsuàn|berencana|你暑假打算做什麼？|Liburan musim panas kamu berencana apa?
+決定|juédìng|memutuskan|我決定明年去台灣念書。|Saya memutuskan kuliah di Taiwan tahun depan.
+習慣|xíguàn|terbiasa; kebiasaan|我還不習慣這裡的天氣。|Saya belum terbiasa dengan cuaca di sini.
+經驗|jīngyàn|pengalaman|他有很多教書的經驗。|Dia punya banyak pengalaman mengajar.
+參加|cānjiā|ikut serta|你要參加明天的比賽嗎？|Kamu mau ikut lomba besok?
+準備|zhǔnbèi|menyiapkan|我正在準備考試。|Saya sedang mempersiapkan ujian.
+練習|liànxí|berlatih|我每天練習說中文。|Saya berlatih bicara Mandarin setiap hari.
+複習|fùxí|mengulang pelajaran|考試前要好好複習。|Sebelum ujian harus mengulang dengan baik.
+成績|chéngjī|nilai (sekolah)|這次考試她的成績很好。|Nilai ujiannya kali ini bagus.
+簡單|jiǎndān|sederhana, mudah|這個問題很簡單。|Pertanyaan ini sangat mudah.
+容易|róngyì|mudah|中文不容易學。|Bahasa Mandarin tidak mudah dipelajari.
+困難|kùnnán|sulit; kesulitan|有困難可以找我。|Kalau ada kesulitan, cari saya saja.
+重要|zhòngyào|penting|健康最重要。|Kesehatan paling penting.
+需要|xūyào|perlu, butuh|你需要幫忙嗎？|Kamu perlu bantuan?
+應該|yīnggāi|seharusnya|你應該早點睡覺。|Kamu seharusnya tidur lebih awal.
+可能|kěnéng|mungkin|明天可能會下雨。|Besok mungkin hujan.
+一定|yídìng|pasti|我一定會去。|Saya pasti datang.
+已經|yǐjīng|sudah|我已經吃飽了。|Saya sudah kenyang.
+剛才|gāngcái|barusan, tadi|剛才誰打電話給我？|Barusan siapa yang menelepon saya?
+以前|yǐqián|dulu; sebelum|我以前住在高雄。|Dulu saya tinggal di Kaohsiung.
+以後|yǐhòu|nanti; setelah|下課以後我們去吃飯。|Setelah kelas kita pergi makan.
+最近|zuìjìn|akhir-akhir ini|你最近忙不忙？|Akhir-akhir ini kamu sibuk?
+終於|zhōngyú|akhirnya|等了一個小時，公車終於來了。|Setelah menunggu sejam, bus akhirnya datang.
+突然|túrán|tiba-tiba|突然下起大雨來了。|Tiba-tiba turun hujan deras.
+馬上|mǎshàng|segera|我馬上回來。|Saya segera kembali.
+常常|chángcháng|sering|他常常去圖書館。|Dia sering ke perpustakaan.
+有時候|yǒu shíhòu|kadang-kadang|有時候我自己做飯。|Kadang saya masak sendiri.
+一直|yìzhí|terus-menerus|雨一直下。|Hujan turun terus.
+比較|bǐjiào|relatif lebih; membandingkan|今天比較冷。|Hari ini lebih dingin.
+特別|tèbié|istimewa, khas|這道菜的味道很特別。|Rasa masakan ini sangat khas.
+而且|érqiě|lagi pula, dan juga|這家店便宜，而且很好吃。|Toko ini murah, dan juga enak.
+不過|búguò|tapi, hanya saja|我想去，不過沒有時間。|Saya mau pergi, tapi tidak ada waktu.
+所以|suǒyǐ|jadi, maka|我感冒了，所以沒去上課。|Saya flu, jadi tidak masuk kelas.
+雖然|suīrán|walaupun|雖然很累，但是很開心。|Walaupun capek, tapi senang.
+如果|rúguǒ|jika|如果明天天氣好，我們去爬山。|Jika besok cerah, kita naik gunung.
+或是|huòshì|atau (pernyataan)|你可以坐公車或是捷運。|Kamu bisa naik bus atau MRT.
+還是|háishì|atau (pertanyaan)|你要喝茶還是咖啡？|Kamu mau teh atau kopi?
+颱風|táifēng|topan|颱風來了，今天不用上班。|Ada topan, hari ini tidak perlu kerja.
+溫度|wēndù|suhu|今天的溫度是三十度。|Suhu hari ini 30 derajat.
+季節|jìjié|musim|你最喜歡哪個季節？|Musim apa yang paling kamu sukai?
+涼快|liángkuài|sejuk|秋天的天氣很涼快。|Cuaca musim gugur sejuk.
+舒服|shūfú|nyaman, enak (badan)|這張床很舒服。|Kasur ini nyaman.
+感冒|gǎnmào|flu, masuk angin|我感冒了，頭很痛。|Saya flu, kepala sakit sekali.
+發燒|fāshāo|demam|孩子發燒了，要去看醫生。|Anak demam, harus ke dokter.
+藥|yào|obat|飯後吃藥。|Minum obat setelah makan.
+掛號|guàhào|mendaftar (di klinik/RS)|看醫生以前要先掛號。|Sebelum ke dokter harus daftar dulu.
+休息|xiūxí|istirahat|你累了，休息一下吧。|Kamu capek, istirahatlah sebentar.
+運動|yùndòng|olahraga|我每天早上運動半個小時。|Setiap pagi saya olahraga setengah jam.
+健康|jiànkāng|sehat; kesehatan|多吃水果對健康好。|Banyak makan buah baik untuk kesehatan.
+冷氣|lěngqì|AC|房間太熱了，開冷氣吧。|Kamarnya terlalu panas, nyalakan AC.
+房租|fángzū|sewa rumah|台北的房租很貴。|Sewa rumah di Taipei mahal.
+搬家|bānjiā|pindah rumah|我下個月要搬家。|Bulan depan saya pindah rumah.
+客廳|kètīng|ruang tamu|我們在客廳看電視。|Kami nonton TV di ruang tamu.
+廚房|chúfáng|dapur|媽媽在廚房做飯。|Ibu memasak di dapur.
+洗衣機|xǐyījī|mesin cuci|洗衣機壞了。|Mesin cucinya rusak.
+垃圾|lèsè|sampah|台灣的垃圾車會放音樂。|Truk sampah di Taiwan memutar musik.
+打掃|dǎsǎo|bersih-bersih|週末我要打掃房間。|Akhir pekan saya mau membersihkan kamar.
+乾淨|gānjìng|bersih|這家餐廳很乾淨。|Restoran ini bersih.
+熱鬧|rènào|ramai, meriah|夜市晚上很熱鬧。|Pasar malam ramai di malam hari.
+安靜|ānjìng|tenang, sunyi|圖書館裡要安靜。|Di perpustakaan harus tenang.
+夜市|yèshì|pasar malam|我們去士林夜市吃小吃。|Kita ke pasar malam Shilin makan jajanan.
+小吃|xiǎochī|jajanan|台灣小吃又便宜又好吃。|Jajanan Taiwan murah dan enak.
+味道|wèidào|rasa, aroma|這個湯的味道怎麼樣？|Bagaimana rasa sup ini?
+辣|là|pedas|我不太能吃辣。|Saya kurang bisa makan pedas.
+甜|tián|manis|珍珠奶茶要半糖，不要太甜。|Bubble tea setengah gula, jangan terlalu manis.
+點菜|diǎncài|memesan makanan|服務生，我們要點菜。|Pelayan, kami mau pesan makanan.
+外帶|wàidài|dibawa pulang (take away)|內用還是外帶？|Makan di sini atau dibawa pulang?
+打包|dǎbāo|membungkus (sisa makanan)|吃不完可以打包。|Kalau tidak habis bisa dibungkus.
+打折|dǎzhé|diskon|這家店今天全部打折。|Hari ini semua barang di toko ini diskon.
+價錢|jiàqián|harga|這個價錢太貴了。|Harga ini terlalu mahal.
+付錢|fùqián|membayar|請問在哪裡付錢？|Permisi, bayarnya di mana?
+信用卡|xìnyòngkǎ|kartu kredit|可以用信用卡嗎？|Bisa pakai kartu kredit?
+零錢|língqián|uang receh|你有零錢嗎？|Kamu punya uang receh?
+換|huàn|menukar, ganti|我想換一件大一點的。|Saya mau tukar dengan yang lebih besar.
+試穿|shìchuān|mencoba (pakaian)|這件外套我可以試穿嗎？|Boleh saya coba jaket ini?
+合適|héshì|pas, cocok|這雙鞋子你穿很合適。|Sepatu ini pas kamu pakai.
+禮物|lǐwù|hadiah|這是送你的生日禮物。|Ini hadiah ulang tahun untukmu.
+旅行|lǚxíng|berwisata|我想去花蓮旅行。|Saya ingin berwisata ke Hualien.
+護照|hùzhào|paspor|別忘了帶護照。|Jangan lupa bawa paspor.
+飯店|fàndiàn|hotel|我們訂了一家海邊的飯店。|Kami memesan hotel di tepi pantai.
+訂|dìng|memesan (reservasi)|我已經訂好火車票了。|Saya sudah memesan tiket kereta.
+風景|fēngjǐng|pemandangan|日月潭的風景很美。|Pemandangan Danau Sun Moon indah.
+拍照|pāizhào|memotret|這裡可以拍照嗎？|Boleh foto di sini?
+地圖|dìtú|peta|我看手機上的地圖。|Saya lihat peta di HP.
+迷路|mílù|tersesat|我在台北迷路了。|Saya tersesat di Taipei.
+轉|zhuǎn|belok|到路口往右轉。|Di persimpangan belok kanan.
+出口|chūkǒu|pintu keluar|捷運站二號出口見。|Ketemu di pintu keluar 2 stasiun MRT.
+排隊|páiduì|antre|大家都在排隊買票。|Semua orang antre beli tiket.
+來得及|láidejí|masih sempat|現在出發還來得及。|Berangkat sekarang masih sempat.
+遲到|chídào|terlambat|對不起，我遲到了。|Maaf, saya terlambat.
+約|yuē|janjian|我跟朋友約好七點見面。|Saya janjian dengan teman ketemu jam 7.
+見面|jiànmiàn|bertemu|我們在哪裡見面？|Kita ketemu di mana?
+聊天|liáotiān|mengobrol|我們一邊喝咖啡一邊聊天。|Kami mengobrol sambil minum kopi.
+介紹|jièshào|memperkenalkan|我來介紹一下，這是我同事。|Saya perkenalkan, ini rekan kerja saya.
+認識|rènshì|kenal|很高興認識你。|Senang berkenalan denganmu.
+鄰居|línjū|tetangga|我的鄰居很友善。|Tetangga saya ramah.
+同事|tóngshì|rekan kerja|我跟同事一起吃午飯。|Saya makan siang dengan rekan kerja.
+老闆|lǎobǎn|bos, pemilik toko|老闆，這個多少錢？|Bos, ini berapa?
+薪水|xīnshuǐ|gaji|這份工作的薪水不錯。|Gaji pekerjaan ini lumayan.
+加班|jiābān|lembur|他今天又要加班。|Hari ini dia lembur lagi.
+請假|qǐngjià|minta izin (tidak masuk)|我生病了，想請假一天。|Saya sakit, mau izin sehari.
+放假|fàngjià|libur|春節放假七天。|Libur Imlek tujuh hari.
+興趣|xìngqù|minat, hobi|你有什麼興趣？|Apa hobimu?
+有名|yǒumíng|terkenal|台北101很有名。|Taipei 101 sangat terkenal.
+熱情|rèqíng|ramah, hangat|台灣人很熱情。|Orang Taiwan sangat ramah.
+擔心|dānxīn|khawatir|別擔心，沒問題。|Jangan khawatir, tidak masalah.
+害怕|hàipà|takut|我害怕一個人走夜路。|Saya takut jalan sendirian malam hari.
+緊張|jǐnzhāng|gugup, tegang|考試的時候我很緊張。|Saat ujian saya sangat gugup.
+生氣|shēngqì|marah|你為什麼生氣？|Kenapa kamu marah?
+難過|nánguò|sedih|聽到這個消息，我很難過。|Mendengar kabar ini, saya sedih.
+滿意|mǎnyì|puas|你對這個房間滿意嗎？|Kamu puas dengan kamar ini?
+忘記|wàngjì|lupa|我忘記帶鑰匙了。|Saya lupa bawa kunci.
+鑰匙|yàoshi|kunci|我的鑰匙不見了。|Kunci saya hilang.
+錢包|qiánbāo|dompet|我的錢包掉了。|Dompet saya jatuh.
+借|jiè|meminjam|可以借我一支筆嗎？|Boleh pinjam satu pulpen?
+還|huán|mengembalikan|書要在兩個星期內還。|Buku harus dikembalikan dalam dua minggu.
+幫忙|bāngmáng|membantu|謝謝你的幫忙。|Terima kasih atas bantuanmu.
+送|sòng|memberi; mengantar|我送你到車站。|Saya antar kamu ke stasiun.
+帶|dài|membawa|出門記得帶傘。|Kalau keluar ingat bawa payung.
+傘|sǎn|payung|外面下雨，你有帶傘嗎？|Di luar hujan, kamu bawa payung?
+充電|chōngdiàn|mengisi daya (cas)|我的手機沒電了，要充電。|HP saya habis baterai, harus dicas.
+網路|wǎnglù|internet|這裡的網路很快。|Internet di sini cepat.
+上網|shàngwǎng|online, pakai internet|我常常上網買東西。|Saya sering belanja online.
+密碼|mìmǎ|kata sandi|Wi-Fi的密碼是什麼？|Apa password Wi-Fi-nya?
+寄|jì|mengirim (pos)|我要寄這個包裹到印尼。|Saya mau kirim paket ini ke Indonesia.
+郵局|yóujú|kantor pos|郵局幾點關門？|Kantor pos tutup jam berapa?
+收到|shōudào|menerima|你收到我的訊息了嗎？|Kamu sudah terima pesanku?
+回答|huídá|menjawab|請回答這個問題。|Tolong jawab pertanyaan ini.
+意思|yìsi|arti, maksud|這個字是什麼意思？|Kata ini artinya apa?
+清楚|qīngchǔ|jelas|老師說得很清楚。|Guru menjelaskan dengan jelas.
+#B1
+環境|huánjìng|lingkungan|我們要保護環境。|Kita harus melindungi lingkungan.
+保護|bǎohù|melindungi|騎機車要戴安全帽保護自己。|Naik motor harus pakai helm untuk melindungi diri.
+污染|wūrǎn|polusi|城市的空氣污染很嚴重。|Polusi udara di kota sangat parah.
+嚴重|yánzhòng|parah, serius|他的病不嚴重。|Penyakitnya tidak parah.
+影響|yǐngxiǎng|pengaruh; memengaruhi|手機影響我的睡眠。|HP memengaruhi tidur saya.
+改變|gǎibiàn|mengubah; perubahan|這幾年台北改變很多。|Beberapa tahun ini Taipei banyak berubah.
+發展|fāzhǎn|berkembang|這個城市發展得很快。|Kota ini berkembang pesat.
+社會|shèhuì|masyarakat|現在的社會壓力很大。|Tekanan di masyarakat sekarang besar.
+壓力|yālì|tekanan, stres|工作壓力讓他睡不著。|Tekanan kerja membuatnya tak bisa tidur.
+減少|jiǎnshǎo|mengurangi|我們應該減少使用塑膠袋。|Kita harus mengurangi pemakaian kantong plastik.
+增加|zēngjiā|menambah, meningkat|來台灣的觀光客增加了。|Turis yang datang ke Taiwan bertambah.
+使用|shǐyòng|menggunakan|請按照說明使用。|Gunakan sesuai petunjuk.
+提供|tígōng|menyediakan|飯店提供免費早餐。|Hotel menyediakan sarapan gratis.
+免費|miǎnfèi|gratis|這個展覽免費參觀。|Pameran ini gratis dikunjungi.
+選擇|xuǎnzé|memilih; pilihan|你有兩個選擇。|Kamu punya dua pilihan.
+比賽|bǐsài|pertandingan, lomba|昨天的籃球比賽很精彩。|Pertandingan basket kemarin seru.
+精彩|jīngcǎi|seru, mengagumkan|這部電影非常精彩。|Film ini sangat seru.
+表演|biǎoyǎn|pertunjukan; tampil|晚上有傳統音樂表演。|Malam ini ada pertunjukan musik tradisional.
+傳統|chuántǒng|tradisi; tradisional|端午節的傳統是吃粽子。|Tradisi Festival Perahu Naga adalah makan bacang.
+文化|wénhuà|budaya|我對台灣文化很有興趣。|Saya tertarik dengan budaya Taiwan.
+節日|jiérì|hari raya, festival|中秋節是很重要的節日。|Festival Kue Bulan adalah hari raya penting.
+慶祝|qìngzhù|merayakan|我們一起慶祝新年。|Mari kita rayakan tahun baru bersama.
+活動|huódòng|kegiatan, acara|學校週末有很多活動。|Sekolah punya banyak kegiatan di akhir pekan.
+報名|bàomíng|mendaftar (ikut)|中文課已經開始報名了。|Pendaftaran kelas Mandarin sudah dibuka.
+申請|shēnqǐng|mengajukan, melamar|我在申請台灣的獎學金。|Saya sedang mendaftar beasiswa Taiwan.
+獎學金|jiǎngxuéjīn|beasiswa|她拿到了華語獎學金。|Dia mendapat beasiswa Huayu.
+簽證|qiānzhèng|visa|我的簽證下個月到期。|Visa saya habis bulan depan.
+居留證|jūliúzhèng|ARC (kartu izin tinggal)|外國人在台灣要辦居留證。|Orang asing di Taiwan harus mengurus ARC.
+手續|shǒuxù|prosedur, urusan administrasi|辦手續需要護照和照片。|Mengurus prosedurnya perlu paspor dan foto.
+資料|zīliào|data, dokumen|請填寫你的個人資料。|Silakan isi data pribadimu.
+填|tián|mengisi (formulir)|請先填這張表。|Silakan isi formulir ini dulu.
+表格|biǎogé|formulir, tabel|這個表格要用中文寫嗎？|Formulir ini harus ditulis dalam Mandarin?
+通知|tōngzhī|memberi tahu; pemberitahuan|有消息我會通知你。|Kalau ada kabar saya akan memberitahumu.
+消息|xiāoxí|kabar, berita|我有一個好消息要告訴你。|Saya punya kabar baik untukmu.
+新聞|xīnwén|berita (media)|我每天早上看新聞。|Setiap pagi saya nonton berita.
+報告|bàogào|laporan|這份報告明天要交。|Laporan ini harus dikumpulkan besok.
+討論|tǎolùn|berdiskusi|我們下午開會討論這個問題。|Sore ini kita rapat membahas masalah ini.
+意見|yìjiàn|pendapat|你有什麼意見？|Apa pendapatmu?
+同意|tóngyì|setuju|我同意你的看法。|Saya setuju dengan pandanganmu.
+反對|fǎnduì|menentang|很多人反對這個計畫。|Banyak orang menentang rencana ini.
+計畫|jìhuà|rencana|你明年有什麼計畫？|Apa rencanamu tahun depan?
+目標|mùbiāo|target, tujuan|我的目標是通過TOCFL B1。|Target saya lulus TOCFL B1.
+通過|tōngguò|lulus, melewati|恭喜你通過考試！|Selamat kamu lulus ujian!
+努力|nǔlì|berusaha keras|只要努力就會進步。|Asalkan berusaha pasti ada kemajuan.
+進步|jìnbù|kemajuan; maju|你的中文進步很多。|Bahasa Mandarinmu banyak kemajuan.
+機會|jīhuì|kesempatan|這是一個很好的機會。|Ini kesempatan yang sangat baik.
+能力|nénglì|kemampuan|他的工作能力很強。|Kemampuan kerjanya sangat bagus.
+負責|fùzé|bertanggung jawab|這件事由我負責。|Hal ini menjadi tanggung jawab saya.
+解決|jiějué|menyelesaikan (masalah)|這個問題很難解決。|Masalah ini sulit diselesaikan.
+辦法|bànfǎ|cara, jalan keluar|我們想個辦法吧。|Mari kita cari jalan keluar.
+方法|fāngfǎ|metode, cara|學中文最好的方法是多說。|Cara terbaik belajar Mandarin adalah banyak bicara.
+原因|yuányīn|alasan, penyebab|你知道他辭職的原因嗎？|Kamu tahu alasan dia resign?
+結果|jiéguǒ|hasil; akhirnya|比賽的結果怎麼樣？|Bagaimana hasil pertandingannya?
+經過|jīngguò|melewati|這班公車會經過台北車站。|Bus ini akan melewati Stasiun Taipei.
+發現|fāxiàn|menemukan, menyadari|我發現我的錢包不見了。|Saya sadar dompet saya hilang.
+注意|zhùyì|memperhatikan|過馬路要注意車子。|Menyeberang jalan harus memperhatikan kendaraan.
+小心|xiǎoxīn|hati-hati|地很滑，小心！|Lantainya licin, hati-hati!
+危險|wéixiǎn|berbahaya|颱風天去海邊很危險。|Pergi ke pantai saat topan sangat berbahaya.
+安全|ānquán|aman; keamanan|台灣晚上也很安全。|Taiwan tetap aman di malam hari.
+交通|jiāotōng|lalu lintas, transportasi|台北的交通很方便。|Transportasi di Taipei sangat praktis.
+塞車|sāichē|macet|下班時間常常塞車。|Jam pulang kerja sering macet.
+停車|tíngchē|parkir|這裡不可以停車。|Di sini tidak boleh parkir.
+高鐵|gāotiě|kereta cepat (HSR)|坐高鐵到高雄只要一個半小時。|Naik HSR ke Kaohsiung hanya satu setengah jam.
+悠遊卡|yōuyóukǎ|EasyCard (kartu transportasi)|上車請刷悠遊卡。|Saat naik silakan tap EasyCard.
+刷卡|shuākǎ|bayar pakai kartu, tap kartu|我可以刷卡嗎？|Bisa bayar pakai kartu?
+押金|yājīn|uang jaminan, deposit|租房子要付兩個月的押金。|Sewa rumah harus bayar deposit dua bulan.
+合約|héyuē|kontrak|簽合約以前要看清楚。|Sebelum tanda tangan kontrak harus dibaca teliti.
+水電費|shuǐdiànfèi|biaya air dan listrik|房租不包括水電費。|Sewa tidak termasuk biaya air dan listrik.
+包括|bāokuò|termasuk|價錢包括早餐。|Harganya termasuk sarapan.
+費用|fèiyòng|biaya|學費以外還有別的費用嗎？|Selain uang sekolah, ada biaya lain?
+存錢|cúnqián|menabung|我在存錢買新電腦。|Saya menabung untuk beli komputer baru.
+浪費|làngfèi|membuang-buang|不要浪費食物。|Jangan buang-buang makanan.
+節省|jiéshěng|menghemat|坐捷運可以節省時間。|Naik MRT bisa menghemat waktu.
+按照|ànzhào|sesuai dengan|請按照老師說的做。|Silakan lakukan sesuai yang dikatakan guru.
+規定|guīdìng|peraturan; menetapkan|公司規定九點上班。|Peraturan kantor masuk jam sembilan.
+允許|yǔnxǔ|mengizinkan|這裡不允許抽菸。|Di sini tidak diizinkan merokok.
+禁止|jìnzhǐ|melarang, dilarang|捷運上禁止吃東西。|Dilarang makan di dalam MRT.
+適合|shìhé|cocok untuk|這個工作很適合你。|Pekerjaan ini cocok untukmu.
+符合|fúhé|memenuhi (syarat)|你符合申請的條件。|Kamu memenuhi syarat pendaftaran.
+條件|tiáojiàn|syarat, kondisi|這份工作的條件很好。|Kondisi pekerjaan ini bagus.
+經濟|jīngjì|ekonomi|台灣的經濟發展得很好。|Ekonomi Taiwan berkembang dengan baik.
+工廠|gōngchǎng|pabrik|他在電子工廠工作。|Dia bekerja di pabrik elektronik.
+職業|zhíyè|profesi, pekerjaan|你的職業是什麼？|Apa profesimu?
+面試|miànshì|wawancara kerja|明天我有一個面試。|Besok saya ada wawancara kerja.
+履歷|lǚlì|CV, riwayat hidup|請把履歷寄給我們。|Silakan kirim CV kepada kami.
+辭職|cízhí|mengundurkan diri, resign|她上個月辭職了。|Dia resign bulan lalu.
+退休|tuìxiū|pensiun|我爸爸明年退休。|Ayah saya pensiun tahun depan.
+照顧|zhàogù|merawat, menjaga|她在台灣照顧一位老奶奶。|Dia merawat seorang nenek di Taiwan.
+關心|guānxīn|peduli, perhatian|謝謝你的關心。|Terima kasih atas perhatianmu.
+感動|gǎndòng|terharu|這個故事讓我很感動。|Cerita ini membuat saya terharu.
+失望|shīwàng|kecewa|結果讓大家很失望。|Hasilnya membuat semua orang kecewa.
+羨慕|xiànmù|iri (kagum)|我很羨慕你會說三種語言。|Saya iri kamu bisa tiga bahasa.
+抱歉|bàoqiàn|minta maaf, menyesal|很抱歉讓你久等了。|Maaf membuatmu menunggu lama.
+原諒|yuánliàng|memaafkan|請原諒我。|Tolong maafkan saya.
+誤會|wùhuì|salah paham|這是一個誤會。|Ini salah paham.
+解釋|jiěshì|menjelaskan|請你解釋一下。|Tolong jelaskan sebentar.
+相信|xiāngxìn|percaya|我相信你可以做到。|Saya percaya kamu bisa.
+懷疑|huáiyí|meragukan, curiga|我懷疑他說的不是真的。|Saya curiga yang dia katakan tidak benar.
+記得|jìde|ingat|你還記得我嗎？|Kamu masih ingat saya?
+懂|dǒng|mengerti|你聽得懂台語嗎？|Kamu mengerti bahasa Taiwan (Hokkien)?
+熟悉|shúxī|familiar, akrab|我對這裡還不太熟悉。|Saya belum terlalu familiar dengan daerah ini.
+陌生|mòshēng|asing, tidak dikenal|不要跟陌生人走。|Jangan ikut orang yang tidak dikenal.
+當地|dāngdì|setempat, lokal|我們吃了很多當地的小吃。|Kami makan banyak jajanan lokal.
+國外|guówài|luar negeri|他在國外住了五年。|Dia tinggal di luar negeri lima tahun.
+語言|yǔyán|bahasa|學語言需要時間。|Belajar bahasa butuh waktu.
+翻譯|fānyì|menerjemahkan; penerjemah|你可以幫我翻譯嗎？|Bisa bantu saya terjemahkan?
+溝通|gōutōng|berkomunikasi|我們用中文溝通。|Kami berkomunikasi pakai Mandarin.
+表達|biǎodá|mengungkapkan|我不知道怎麼表達。|Saya tidak tahu cara mengungkapkannya.
+印象|yìnxiàng|kesan|你對台灣的印象怎麼樣？|Bagaimana kesanmu tentang Taiwan?
+差不多|chàbùduō|kurang lebih, hampir|我們差不多到了。|Kita hampir sampai.
+幾乎|jīhū|hampir|他幾乎每天都喝咖啡。|Dia hampir setiap hari minum kopi.
+尤其|yóuqí|terutama|我喜歡水果，尤其是芒果。|Saya suka buah, terutama mangga.
+甚至|shènzhì|bahkan|他忙得甚至沒時間吃飯。|Dia sangat sibuk, bahkan tak sempat makan.
+另外|lìngwài|selain itu|另外，我還想問一個問題。|Selain itu, saya mau tanya satu hal lagi.
+不但|búdàn|tidak hanya|他不但會說中文，而且會說日文。|Dia tidak hanya bisa Mandarin, tapi juga Jepang.
+只要|zhǐyào|asalkan|只要你願意，就可以參加。|Asalkan kamu mau, kamu boleh ikut.
+除了|chúle|selain, kecuali|除了星期一，每天都開。|Selain hari Senin, buka setiap hari.
+既然|jìrán|karena sudah (begitu)|既然來了，就多玩幾天吧。|Karena sudah datang, mainlah beberapa hari lagi.
+於是|yúshì|lalu, maka|天氣很好，於是我們去爬山。|Cuacanya bagus, maka kami naik gunung.
+本來|běnlái|tadinya, semula|我本來想去，後來太忙了。|Tadinya saya mau pergi, tapi lalu terlalu sibuk.
+後來|hòulái|kemudian, belakangan|後來我們變成了好朋友。|Kemudian kami menjadi sahabat.
+其實|qíshí|sebenarnya|其實我不喜歡吃榴槤。|Sebenarnya saya tidak suka durian.
+果然|guǒrán|benar saja (sesuai dugaan)|氣象說會下雨，果然下雨了。|Prakiraan cuaca bilang hujan, benar saja hujan.
+居然|jūrán|ternyata (di luar dugaan)|他居然忘了我的生日。|Ternyata dia lupa ulang tahunku.
+到底|dàodǐ|sebenarnya (dalam pertanyaan)|你到底想說什麼？|Sebenarnya kamu mau bilang apa?
+隨便|suíbiàn|terserah, asal-asalan|吃什麼都可以，隨便。|Makan apa saja boleh, terserah.
+順便|shùnbiàn|sekalian|你去超市的時候，順便幫我買牛奶。|Saat ke supermarket, sekalian belikan susu.
+至少|zhìshǎo|setidaknya|從這裡走過去至少要二十分鐘。|Jalan kaki dari sini setidaknya 20 menit.
+越來越|yuèláiyuè|semakin|天氣越來越冷了。|Cuaca semakin dingin.
+收拾|shōushí|membereskan|出門前把房間收拾好。|Bereskan kamar sebelum keluar.
+整理|zhěnglǐ|merapikan, menyusun|我要整理一下筆記。|Saya mau merapikan catatan.
+準時|zhǔnshí|tepat waktu|台灣的火車很準時。|Kereta di Taiwan tepat waktu.
+輕鬆|qīngsōng|santai, ringan|這個週末過得很輕鬆。|Akhir pekan ini berlalu dengan santai.
+無聊|wúliáo|membosankan|這個節目很無聊。|Acara ini membosankan.
+有趣|yǒuqù|menarik, lucu|這本書很有趣。|Buku ini menarik.
+流行|liúxíng|populer, tren|這首歌現在很流行。|Lagu ini sedang populer.
+普通|pǔtōng|biasa|這家店的菜很普通。|Masakan di toko ini biasa saja.
+正式|zhèngshì|resmi, formal|面試要穿正式一點。|Wawancara harus berpakaian lebih formal.
+成功|chénggōng|sukses, berhasil|祝你成功！|Semoga sukses!
+失敗|shībài|gagal|失敗了也沒關係，再試一次。|Gagal pun tak apa, coba sekali lagi.
+#A2
+早餐|zǎocān|sarapan|我每天早上七點吃早餐。|Setiap pagi jam tujuh saya sarapan.
+午餐|wǔcān|makan siang|我們中午一起吃午餐吧。|Ayo kita makan siang bersama.
+晚餐|wǎncān|makan malam|今天的晚餐是媽媽做的。|Makan malam hari ini dimasak ibu.
+菜單|càidān|menu|請給我看一下菜單。|Tolong perlihatkan menunya.
+服務生|fúwùshēng|pelayan|服務生，請給我一杯水。|Pelayan, tolong segelas air.
+飲料|yǐnliào|minuman|你要喝什麼飲料？|Kamu mau minum apa?
+果汁|guǒzhī|jus buah|這杯果汁是新鮮的。|Jus ini segar.
+水果|shuǐguǒ|buah|台灣的水果又多又好吃。|Buah di Taiwan banyak dan enak.
+蔬菜|shūcài|sayuran|多吃蔬菜對身體好。|Banyak makan sayur baik untuk tubuh.
+雞蛋|jīdàn|telur ayam|我早上吃了兩個雞蛋。|Pagi ini saya makan dua telur.
+牛奶|niúnǎi|susu sapi|冰箱裡還有牛奶嗎？|Di kulkas masih ada susu?
+麵包|miànbāo|roti|這家麵包店的麵包很香。|Roti di toko roti ini harum.
+餐廳|cāntīng|restoran|這家餐廳要先訂位。|Restoran ini harus reservasi dulu.
+好吃|hǎochī|enak (makanan)|這碗牛肉麵真好吃！|Mi sapi ini enak sekali!
+好喝|hǎohē|enak (minuman)|這杯奶茶很好喝。|Teh susu ini enak.
+鹹|xián|asin|這個湯有點鹹。|Sup ini agak asin.
+酸|suān|asam|這個水果有一點酸。|Buah ini agak asam.
+苦|kǔ|pahit|這杯咖啡太苦了。|Kopi ini terlalu pahit.
+新鮮|xīnxiān|segar|市場的魚很新鮮。|Ikan di pasar sangat segar.
+飽|bǎo|kenyang|我吃飽了，謝謝。|Saya sudah kenyang, terima kasih.
+餓|è|lapar|我好餓，我們去吃飯吧。|Saya lapar sekali, ayo makan.
+渴|kě|haus|天氣太熱，我好渴。|Cuacanya panas sekali, saya haus.
+超市|chāoshì|supermarket|我下班以後去超市買菜。|Setelah pulang kerja saya ke supermarket belanja bahan makanan.
+市場|shìchǎng|pasar|傳統市場的東西比較便宜。|Barang di pasar tradisional lebih murah.
+商店|shāngdiàn|toko|這條街有很多商店。|Di jalan ini banyak toko.
+百貨公司|bǎihuò gōngsī|mal, department store|週年慶的時候百貨公司人很多。|Saat ulang tahun toko, mal sangat ramai.
+衣服|yīfú|baju|這件衣服多少錢？|Baju ini berapa?
+褲子|kùzi|celana|這條褲子太長了。|Celana ini terlalu panjang.
+裙子|qúnzi|rok|她今天穿了一條紅色的裙子。|Hari ini dia memakai rok merah.
+鞋子|xiézi|sepatu|我想買一雙新鞋子。|Saya ingin membeli sepasang sepatu baru.
+帽子|màozi|topi|太陽很大，記得戴帽子。|Mataharinya terik, ingat pakai topi.
+外套|wàitào|jaket|晚上很冷，要穿外套。|Malam dingin, harus pakai jaket.
+顏色|yánsè|warna|你喜歡什麼顏色？|Kamu suka warna apa?
+尺寸|chǐcùn|ukuran|這件有沒有大一點的尺寸？|Ada ukuran yang lebih besar?
+便宜|piányí|murah|夜市的東西很便宜。|Barang di pasar malam murah.
+貴|guì|mahal|台北的房子很貴。|Rumah di Taipei mahal.
+發票|fāpiào|struk resmi (faktur)|在台灣買東西會拿到發票。|Di Taiwan belanja akan dapat struk resmi.
+現金|xiànjīn|uang tunai|這裡只能付現金。|Di sini hanya bisa bayar tunai.
+找錢|zhǎoqián|memberi kembalian|老闆，你還沒找錢給我。|Bos, kamu belum memberi kembalian.
+銀行|yínháng|bank|銀行下午三點半關門。|Bank tutup jam setengah empat sore.
+提款機|tíkuǎnjī|ATM|附近有提款機嗎？|Di dekat sini ada ATM?
+領錢|lǐngqián|menarik uang|我要去提款機領錢。|Saya mau tarik uang di ATM.
+公車站|gōngchēzhàn|halte bus|公車站就在學校門口。|Halte bus tepat di depan sekolah.
+火車站|huǒchēzhàn|stasiun kereta|我們在火車站見面吧。|Kita ketemu di stasiun kereta saja.
+機場|jīchǎng|bandara|坐捷運可以到桃園機場。|Naik MRT bisa sampai Bandara Taoyuan.
+飛機|fēijī|pesawat|飛機晚了一個小時。|Pesawatnya terlambat satu jam.
+搭|dā|naik (kendaraan)|我每天搭公車上學。|Setiap hari saya naik bus ke sekolah.
+開車|kāichē|menyetir mobil|我還不會開車。|Saya belum bisa menyetir.
+走路|zǒulù|jalan kaki|從這裡走路到車站要十分鐘。|Dari sini jalan kaki ke stasiun sepuluh menit.
+路口|lùkǒu|persimpangan|在下一個路口左轉。|Belok kiri di persimpangan berikutnya.
+紅綠燈|hónglǜdēng|lampu lalu lintas|過了紅綠燈就到了。|Lewat lampu lalu lintas sudah sampai.
+過馬路|guò mǎlù|menyeberang jalan|過馬路要小心。|Menyeberang jalan harus hati-hati.
+對面|duìmiàn|seberang|銀行在郵局對面。|Bank ada di seberang kantor pos.
+旁邊|pángbiān|sebelah|我家旁邊有一家咖啡店。|Di sebelah rumah saya ada kafe.
+前面|qiánmiàn|depan|前面有一家便利商店。|Di depan ada minimarket.
+後面|hòumiàn|belakang|廁所在餐廳後面。|Toilet ada di belakang restoran.
+裡面|lǐmiàn|dalam|包包裡面有什麼？|Di dalam tas ada apa?
+外面|wàimiàn|luar|外面在下雨。|Di luar sedang hujan.
+中間|zhōngjiān|tengah, di antara|我坐在他們兩個人中間。|Saya duduk di antara mereka berdua.
+左邊|zuǒbiān|sebelah kiri|電梯在左邊。|Lift ada di sebelah kiri.
+右邊|yòubiān|sebelah kanan|請往右邊走。|Silakan jalan ke kanan.
+樓上|lóushàng|lantai atas|我的房間在樓上。|Kamar saya di lantai atas.
+樓下|lóuxià|lantai bawah|樓下有一家早餐店。|Di lantai bawah ada warung sarapan.
+廁所|cèsuǒ|toilet|請問廁所在哪裡？|Permisi, toilet di mana?
+電梯|diàntī|lift|電梯壞了，我們走樓梯吧。|Liftnya rusak, kita naik tangga saja.
+房間|fángjiān|kamar|這個房間很亮。|Kamar ini terang.
+床|chuáng|tempat tidur|這張床有點硬。|Kasur ini agak keras.
+桌子|zhuōzi|meja|書在桌子上。|Bukunya di atas meja.
+椅子|yǐzi|kursi|這把椅子很舒服。|Kursi ini nyaman.
+窗戶|chuānghù|jendela|請把窗戶關起來。|Tolong tutup jendelanya.
+門|mén|pintu|出門的時候要鎖門。|Saat keluar harus kunci pintu.
+冰箱|bīngxiāng|kulkas|把牛奶放進冰箱。|Masukkan susu ke kulkas.
+電視|diànshì|televisi|晚上我們一起看電視。|Malam kita nonton TV bersama.
+電腦|diànnǎo|komputer|我的電腦太慢了。|Komputer saya terlalu lambat.
+手機|shǒujī|HP, ponsel|我的手機沒電了。|HP saya habis baterai.
+照片|zhàopiàn|foto|這張照片是在日月潭拍的。|Foto ini diambil di Danau Sun Moon.
+相機|xiàngjī|kamera|他買了一台新相機。|Dia membeli kamera baru.
+耳機|ěrjī|earphone|在捷運上聽音樂要戴耳機。|Mendengar musik di MRT harus pakai earphone.
+電話|diànhuà|telepon|我等一下打電話給你。|Nanti saya telepon kamu.
+號碼|hàomǎ|nomor|你的電話號碼是多少？|Nomor teleponmu berapa?
+地址|dìzhǐ|alamat|請寫下你的地址。|Tolong tulis alamatmu.
+名字|míngzi|nama|你叫什麼名字？|Siapa namamu?
+年紀|niánjì|usia|你爺爺年紀多大了？|Kakekmu umurnya berapa?
+生日|shēngrì|ulang tahun|祝你生日快樂！|Selamat ulang tahun!
+家人|jiārén|keluarga|過年的時候我想回家看家人。|Saat Imlek saya ingin pulang menjenguk keluarga.
+父母|fùmǔ|orang tua|我的父母住在雅加達。|Orang tua saya tinggal di Jakarta.
+孩子|háizi|anak|他們有兩個孩子。|Mereka punya dua anak.
+先生|xiānshēng|suami; tuan|她先生是工程師。|Suaminya seorang insinyur.
+太太|tàitai|istri; nyonya|王太太是我的鄰居。|Bu Wang adalah tetangga saya.
+男朋友|nánpéngyǒu|pacar (laki-laki)|她的男朋友是台灣人。|Pacarnya orang Taiwan.
+女朋友|nǚpéngyǒu|pacar (perempuan)|他想送女朋友一束花。|Dia ingin memberi pacarnya seikat bunga.
+同學|tóngxué|teman sekelas|我跟同學一起準備考試。|Saya menyiapkan ujian bersama teman sekelas.
+學生|xuéshēng|pelajar, mahasiswa|這家店學生有打折。|Toko ini ada diskon pelajar.
+醫生|yīshēng|dokter|醫生說我要多休息。|Dokter bilang saya harus banyak istirahat.
+護士|hùshì|perawat|護士請我在這裡等一下。|Perawat meminta saya menunggu di sini.
+警察|jǐngchá|polisi|有問題可以問警察。|Kalau ada masalah bisa tanya polisi.
+司機|sījī|sopir|公車司機開得很快。|Sopir bus menyetir sangat cepat.
+工程師|gōngchéngshī|insinyur|他在科技公司當工程師。|Dia bekerja sebagai insinyur di perusahaan teknologi.
+店員|diànyuán|pegawai toko|店員幫我找到了我的尺寸。|Pegawai toko membantu menemukan ukuran saya.
+頭|tóu|kepala|我頭很痛。|Kepala saya sakit sekali.
+肚子|dùzi|perut|我肚子不舒服。|Perut saya tidak enak.
+牙齒|yáchǐ|gigi|我的牙齒很痛，要去看牙醫。|Gigi saya sakit, harus ke dokter gigi.
+眼睛|yǎnjīng|mata|看太久手機，眼睛會累。|Terlalu lama melihat HP, mata akan lelah.
+喉嚨|hóulóng|tenggorokan|我喉嚨痛，說不出話來。|Tenggorokan saya sakit, tidak bisa bicara.
+咳嗽|késòu|batuk|他咳嗽咳了一個星期。|Dia batuk selama seminggu.
+流鼻水|liú bíshuǐ|pilek|我感冒了，一直流鼻水。|Saya flu, terus pilek.
+受傷|shòushāng|terluka|他打籃球的時候受傷了。|Dia terluka saat main basket.
+疼|téng|sakit, nyeri|我的腳很疼。|Kaki saya sangat nyeri.
+看醫生|kàn yīshēng|berobat ke dokter|你不舒服就去看醫生吧。|Kalau tidak enak badan, berobatlah ke dokter.
+醫院|yīyuàn|rumah sakit|他住院了，我們去醫院看他吧。|Dia dirawat, ayo jenguk dia di rumah sakit.
+藥局|yàojú|apotek|藥局在醫院旁邊。|Apotek ada di sebelah rumah sakit.
+健保卡|jiànbǎokǎ|kartu asuransi kesehatan (NHI)|看病的時候要帶健保卡。|Saat berobat harus bawa kartu NHI.
+睡覺|shuìjiào|tidur|我昨天十二點才睡覺。|Kemarin saya baru tidur jam dua belas.
+起床|qǐchuáng|bangun tidur|我每天六點半起床。|Setiap hari saya bangun jam setengah tujuh.
+洗澡|xǐzǎo|mandi|運動完要洗澡。|Selesai olahraga harus mandi.
+刷牙|shuāyá|sikat gigi|睡覺以前要刷牙。|Sebelum tidur harus sikat gigi.
+洗衣服|xǐ yīfú|mencuci baju|我週末才有時間洗衣服。|Saya baru sempat cuci baju di akhir pekan.
+做飯|zuòfàn|memasak|我室友很會做飯。|Teman sekamar saya pandai memasak.
+上班|shàngbān|masuk kerja|你幾點上班？|Kamu masuk kerja jam berapa?
+下班|xiàbān|pulang kerja|下班以後我想去運動。|Setelah pulang kerja saya ingin olahraga.
+上課|shàngkè|masuk kelas|我們九點開始上課。|Kami mulai kelas jam sembilan.
+下課|xiàkè|selesai kelas|下課以後要不要去吃東西？|Setelah kelas mau makan?
+功課|gōngkè|PR, pekerjaan rumah|我今天的功課很多。|PR saya hari ini banyak.
+考試|kǎoshì|ujian|下個星期有中文考試。|Minggu depan ada ujian Mandarin.
+問題|wèntí|pertanyaan; masalah|有問題可以問我。|Kalau ada pertanyaan boleh tanya saya.
+答案|dá'àn|jawaban|這題的答案是什麼？|Jawaban soal ini apa?
+句子|jùzi|kalimat|請用這個字造一個句子。|Tolong buat satu kalimat dengan kata ini.
+生詞|shēngcí|kosakata baru|這一課有二十個生詞。|Pelajaran ini ada dua puluh kosakata baru.
+字典|zìdiǎn|kamus|不懂的字可以查字典。|Kata yang tidak dimengerti bisa dicari di kamus.
+查|chá|mencari (info), memeriksa|我上網查一下時間。|Saya cek waktunya di internet.
+教室|jiàoshì|ruang kelas|教室在三樓。|Ruang kelas di lantai tiga.
+宿舍|sùshè|asrama|我住在學校宿舍。|Saya tinggal di asrama kampus.
+圖書館|túshūguǎn|perpustakaan|圖書館晚上十點關門。|Perpustakaan tutup jam sepuluh malam.
+學期|xuéqí|semester|這個學期我選了五門課。|Semester ini saya ambil lima mata kuliah.
+畢業|bìyè|lulus|他明年大學畢業。|Tahun depan dia lulus kuliah.
+留學|liúxué|kuliah di luar negeri|我想去台灣留學。|Saya ingin kuliah di Taiwan.
+留學生|liúxuéshēng|mahasiswa asing|我們學校有很多留學生。|Kampus kami punya banyak mahasiswa asing.
+寫|xiě|menulis|你會寫這個字嗎？|Kamu bisa menulis huruf ini?
+念|niàn|membaca keras; belajar|請你念一下這個句子。|Tolong bacakan kalimat ini.
+聽|tīng|mendengar|我喜歡聽中文歌。|Saya suka mendengarkan lagu Mandarin.
+唱歌|chànggē|menyanyi|週末我們去KTV唱歌。|Akhir pekan kami karaoke di KTV.
+跳舞|tiàowǔ|menari|她從小就喜歡跳舞。|Sejak kecil dia suka menari.
+游泳|yóuyǒng|berenang|夏天我常常去游泳。|Musim panas saya sering berenang.
+爬山|páshān|naik gunung|我們週末去陽明山爬山。|Akhir pekan kami mendaki Yangmingshan.
+打球|dǎqiú|main bola|下課以後我們去打球吧。|Setelah kelas ayo main bola.
+籃球|lánqiú|basket|他是籃球隊的。|Dia anggota tim basket.
+散步|sànbù|jalan-jalan santai|吃完晚飯我們去公園散步。|Setelah makan malam kami jalan-jalan di taman.
+逛街|guàngjiē|jalan-jalan belanja|她週末喜歡跟朋友逛街。|Akhir pekan dia suka jalan-jalan belanja dengan teman.
+看電影|kàn diànyǐng|nonton film|今天晚上要不要去看電影？|Malam ini mau nonton film?
+電影院|diànyǐngyuàn|bioskop|電影院在百貨公司七樓。|Bioskop ada di lantai tujuh mal.
+音樂|yīnyuè|musik|你喜歡聽什麼音樂？|Kamu suka musik apa?
+遊戲|yóuxì|permainan, game|他每天晚上都玩手機遊戲。|Setiap malam dia main game HP.
+書|shū|buku|這本書我看過了。|Buku ini sudah saya baca.
+小說|xiǎoshuō|novel|她很喜歡看愛情小說。|Dia suka membaca novel romantis.
+雜誌|zázhì|majalah|飛機上有免費的雜誌。|Di pesawat ada majalah gratis.
+報紙|bàozhǐ|koran|現在很少人看報紙了。|Sekarang sedikit orang membaca koran.
+公園|gōngyuán|taman|公園裡有很多人在運動。|Di taman banyak orang berolahraga.
+海邊|hǎibiān|pantai|夏天我們去海邊玩吧。|Musim panas ayo main ke pantai.
+城市|chéngshì|kota|台北是一個很方便的城市。|Taipei adalah kota yang praktis.
+鄉下|xiāngxià|desa|我爺爺奶奶住在鄉下。|Kakek nenek saya tinggal di desa.
+國家|guójiā|negara|你去過幾個國家？|Kamu sudah pernah ke berapa negara?
+天氣預報|tiānqì yùbào|prakiraan cuaca|天氣預報說明天會下雨。|Prakiraan cuaca bilang besok hujan.
+晴天|qíngtiān|cerah|今天是晴天，很適合出去玩。|Hari ini cerah, cocok untuk jalan-jalan.
+陰天|yīntiān|mendung|陰天的時候我比較想睡覺。|Saat mendung saya lebih mengantuk.
+下雪|xiàxuě|turun salju|台灣很少下雪。|Di Taiwan jarang turun salju.
+熱|rè|panas|台北的夏天又熱又濕。|Musim panas Taipei panas dan lembap.
+冷|lěng|dingin|今天好冷，多穿一件外套吧。|Hari ini dingin sekali, pakai jaket tambahan.
+暖和|nuǎnhuo|hangat|春天的天氣很暖和。|Cuaca musim semi hangat.
+濕|shī|lembap, basah|衣服還是濕的。|Bajunya masih basah.
+春天|chūntiān|musim semi|春天的花很漂亮。|Bunga di musim semi indah.
+夏天|xiàtiān|musim panas|夏天要多喝水。|Musim panas harus banyak minum.
+秋天|qiūtiān|musim gugur|秋天是我最喜歡的季節。|Musim gugur adalah musim favorit saya.
+冬天|dōngtiān|musim dingin|台北的冬天常常下雨。|Musim dingin di Taipei sering hujan.
+早上|zǎoshàng|pagi|早上的捷運人很多。|MRT pagi hari sangat penuh.
+中午|zhōngwǔ|siang|中午休息一個小時。|Siang istirahat satu jam.
+下午|xiàwǔ|sore|下午三點我們開會。|Jam tiga sore kita rapat.
+晚上|wǎnshàng|malam|晚上別一個人出去。|Malam jangan keluar sendirian.
+半夜|bànyè|tengah malam|他半夜還在玩遊戲。|Tengah malam dia masih main game.
+週末|zhōumò|akhir pekan|這個週末你有什麼打算？|Akhir pekan ini apa rencanamu?
+平常|píngcháng|biasanya|我平常不太喝咖啡。|Biasanya saya jarang minum kopi.
+每天|měitiān|setiap hari|我每天都學十個生詞。|Setiap hari saya belajar sepuluh kosakata baru.
+有空|yǒukòng|ada waktu luang|你明天有空嗎？|Besok kamu ada waktu?
+時間|shíjiān|waktu|我沒有時間吃早餐。|Saya tidak ada waktu sarapan.
+小時|xiǎoshí|jam (lamanya)|我每天睡七個小時。|Setiap hari saya tidur tujuh jam.
+分鐘|fēnzhōng|menit|再等我五分鐘。|Tunggu saya lima menit lagi.
+剛剛|gānggāng|barusan|他剛剛出去了。|Dia barusan keluar.
+等一下|děng yíxià|sebentar lagi; tunggu|等一下我再打給你。|Sebentar lagi saya telepon kamu.
+快要|kuàiyào|hampir, akan segera|電影快要開始了。|Filmnya hampir mulai.
+正在|zhèngzài|sedang|我正在開會，等一下回你。|Saya sedang rapat, nanti saya balas.
+還沒|háiméi|belum|我還沒吃晚飯。|Saya belum makan malam.
+再|zài|lagi (yang akan datang)|請你再說一次。|Tolong ulangi sekali lagi.
+又|yòu|lagi (yang sudah terjadi)|他又忘了帶鑰匙。|Dia lupa bawa kunci lagi.
+才|cái|baru (lebih lambat)|他十點才起床。|Dia baru bangun jam sepuluh.
+就|jiù|langsung; sudah|我一到家就睡了。|Begitu sampai rumah saya langsung tidur.
+都|dōu|semua|我們都喜歡逛夜市。|Kami semua suka jalan ke pasar malam.
+也|yě|juga|我也想去。|Saya juga mau pergi.
+只|zhǐ|hanya|我只有一百塊。|Saya hanya punya seratus.
+非常|fēicháng|sangat|這部電影非常好看。|Film ini sangat bagus.
+有一點|yǒu yìdiǎn|agak|今天有一點冷。|Hari ini agak dingin.
+一點|yìdiǎn|sedikit|可以便宜一點嗎？|Bisa lebih murah sedikit?
+太|tài|terlalu|這個太貴了。|Ini terlalu mahal.
+最|zuì|paling|他是我們班最高的人。|Dia orang paling tinggi di kelas kami.
+更|gèng|lebih|今天比昨天更冷。|Hari ini lebih dingin dari kemarin.
+一樣|yíyàng|sama|我的手機跟你的一樣。|HP saya sama dengan punyamu.
+不一樣|bù yíyàng|berbeda|台灣的菜跟印尼的菜很不一樣。|Masakan Taiwan sangat berbeda dengan masakan Indonesia.
+差|chà|kurang|現在差五分九點。|Sekarang jam sembilan kurang lima menit.
+因為|yīnwèi|karena|因為下雨，比賽取消了。|Karena hujan, pertandingan dibatalkan.
+但是|dànshì|tetapi|我想去，但是沒有錢。|Saya mau pergi, tetapi tidak punya uang.
+可是|kěshì|tetapi|這家店很好吃，可是很貴。|Toko ini enak, tapi mahal.
+然後|ránhòu|lalu, kemudian|我先洗澡，然後吃飯。|Saya mandi dulu, lalu makan.
+先|xiān|dulu, terlebih dahulu|你先走，我等一下就來。|Kamu duluan, saya segera menyusul.
+一起|yìqǐ|bersama|我們一起去吧。|Ayo kita pergi bersama.
+跟|gēn|dengan|我跟朋友去看電影。|Saya nonton film dengan teman.
+給|gěi|memberi; untuk, kepada|我給媽媽買了一個禮物。|Saya membelikan ibu sebuah hadiah.
+對|duì|benar; terhadap|你說得對。|Kamu benar.
+為什麼|wèishénme|kenapa|你為什麼不來？|Kenapa kamu tidak datang?
+怎麼|zěnme|bagaimana|這個字怎麼念？|Huruf ini dibaca bagaimana?
+怎麼樣|zěnmeyàng|bagaimana (pendapat)|這家餐廳怎麼樣？|Restoran ini bagaimana?
+多少|duōshǎo|berapa|這個多少錢？|Ini berapa harganya?
+幾|jǐ|berapa (jumlah kecil)|你家有幾個人？|Keluargamu ada berapa orang?
+哪裡|nǎlǐ|di mana, ke mana|你住在哪裡？|Kamu tinggal di mana?
+誰|shéi|siapa|這是誰的書？|Ini buku siapa?
+喜歡|xǐhuān|suka|我很喜歡台灣的小吃。|Saya sangat suka jajanan Taiwan.
+覺得|juéde|merasa, menurut saya|你覺得這件衣服好看嗎？|Menurutmu baju ini bagus?
+想|xiǎng|ingin; rindu; berpikir|我很想家。|Saya sangat rindu rumah.
+知道|zhīdào|tahu|你知道捷運站在哪裡嗎？|Kamu tahu stasiun MRT di mana?
+會|huì|bisa; akan|明天會下雨嗎？|Besok akan hujan?
+能|néng|bisa, dapat|你明天能來嗎？|Besok kamu bisa datang?
+要|yào|mau; harus|我要一杯咖啡。|Saya mau secangkir kopi.
+開|kāi|membuka; menyalakan|請開一下冷氣。|Tolong nyalakan AC.
+關|guān|menutup; mematikan|出門以前要關燈。|Sebelum keluar matikan lampu.
+找|zhǎo|mencari|我在找我的眼鏡。|Saya sedang mencari kacamata saya.
+拿|ná|mengambil, memegang|請幫我拿一下這個。|Tolong pegangkan ini sebentar.
+放|fàng|menaruh|你把書放在哪裡了？|Bukunya kamu taruh di mana?
+用|yòng|memakai|可以用一下你的筆嗎？|Boleh pakai pulpenmu sebentar?
+坐|zuò|duduk; naik (kendaraan)|請坐！|Silakan duduk!
+站|zhàn|berdiri; stasiun|捷運上沒有位子，我只好站著。|Di MRT tidak ada kursi, terpaksa saya berdiri.
+住|zhù|tinggal|我住在學校附近。|Saya tinggal dekat kampus.
+穿|chuān|memakai (baju)|今天很冷，你要多穿一點。|Hari ini dingin, pakailah baju lebih tebal.
+戴|dài|memakai (helm, topi, kacamata)|騎機車要戴安全帽。|Naik motor harus pakai helm.
+洗|xǐ|mencuci|吃飯以前要洗手。|Sebelum makan harus cuci tangan.
+賣|mài|menjual|這家店賣什麼？|Toko ini menjual apa?
+教|jiāo|mengajar|她在大學教中文。|Dia mengajar Mandarin di universitas.
+學|xué|belajar|你學中文學了多久？|Sudah berapa lama kamu belajar Mandarin?
+問|wèn|bertanya|我可以問你一個問題嗎？|Boleh saya tanya satu hal?
+告訴|gàosù|memberi tahu|請告訴我你的想法。|Tolong beri tahu saya pendapatmu.
+回來|huílái|kembali (ke sini)|你幾點回來？|Kamu kembali jam berapa?
+出去|chūqù|keluar|我們出去走走吧。|Ayo keluar jalan-jalan.
+#B1
+經理|jīnglǐ|manajer|經理今天不在辦公室。|Manajer hari ini tidak di kantor.
+辦公室|bàngōngshì|kantor (ruangan)|我的辦公室在十樓。|Kantor saya di lantai sepuluh.
+會議|huìyì|rapat|下午的會議改到明天了。|Rapat sore dipindah ke besok.
+開會|kāihuì|rapat|我們每個星期一開會。|Kami rapat setiap hari Senin.
+客戶|kèhù|klien|這個客戶很重要。|Klien ini sangat penting.
+產品|chǎnpǐn|produk|這家公司的產品很受歡迎。|Produk perusahaan ini sangat populer.
+受歡迎|shòu huānyíng|populer, disukai|這家店的珍珠奶茶很受歡迎。|Bubble tea di toko ini sangat populer.
+價格|jiàgé|harga|這兩家店的價格差不多。|Harga dua toko ini hampir sama.
+品質|pǐnzhí|kualitas|這個東西便宜，但是品質不好。|Barang ini murah tapi kualitasnya jelek.
+服務|fúwù|layanan|這家飯店的服務很好。|Layanan hotel ini sangat baik.
+顧客|gùkè|pelanggan|老闆對顧客很客氣。|Bos sangat sopan kepada pelanggan.
+公司|gōngsī|perusahaan|他在一家貿易公司上班。|Dia bekerja di perusahaan dagang.
+員工|yuángōng|karyawan|這家公司有五百個員工。|Perusahaan ini punya lima ratus karyawan.
+老闆娘|lǎobǎnniáng|bos wanita, istri pemilik toko|老闆娘送了我們一盤小菜。|Bu pemilik toko memberi kami sepiring lauk.
+收入|shōurù|pendapatan|他的收入不太穩定。|Pendapatannya kurang stabil.
+穩定|wěndìng|stabil|我想找一份穩定的工作。|Saya ingin mencari pekerjaan yang stabil.
+升遷|shēngqiān|naik jabatan|他工作很努力，所以很快就升遷了。|Dia bekerja keras, jadi cepat naik jabatan.
+同時|tóngshí|bersamaan, sekaligus|我沒辦法同時做兩件事。|Saya tidak bisa mengerjakan dua hal sekaligus.
+效率|xiàolǜ|efisiensi|用電腦工作比較有效率。|Bekerja dengan komputer lebih efisien.
+任務|rènwù|tugas|這個任務很難完成。|Tugas ini sulit diselesaikan.
+完成|wánchéng|menyelesaikan|我終於完成了報告。|Akhirnya saya menyelesaikan laporan.
+安排|ānpái|mengatur|旅行的行程我已經安排好了。|Jadwal perjalanan sudah saya atur.
+行程|xíngchéng|jadwal perjalanan|這次的行程有點趕。|Jadwal perjalanan kali ini agak padat.
+預約|yùyuē|membuat janji, reservasi|看牙醫要先預約。|Ke dokter gigi harus buat janji dulu.
+取消|qǔxiāo|membatalkan|因為下雨，活動取消了。|Karena hujan, acaranya dibatalkan.
+延期|yánqí|ditunda|考試延期到下個月。|Ujian ditunda ke bulan depan.
+確定|quèdìng|memastikan; yakin|你確定明天要去嗎？|Kamu yakin besok mau pergi?
+聯絡|liánluò|menghubungi|有問題請跟我聯絡。|Kalau ada masalah silakan hubungi saya.
+回覆|huífù|membalas|請盡快回覆這封信。|Tolong balas surat ini secepatnya.
+盡快|jǐnkuài|secepatnya|我會盡快把資料寄給你。|Saya akan segera mengirim datanya.
+電子郵件|diànzǐ yóujiàn|email|請用電子郵件聯絡我。|Silakan hubungi saya lewat email.
+包裹|bāoguǒ|paket|你的包裹放在管理員那裡。|Paketmu dititipkan di pengelola gedung.
+管理員|guǎnlǐyuán|pengelola gedung, satpam|大樓管理員人很好。|Pengelola gedung orangnya baik.
+大樓|dàlóu|gedung bertingkat|我住在一棟二十層的大樓。|Saya tinggal di gedung dua puluh lantai.
+公寓|gōngyù|apartemen|這間公寓有兩個房間。|Apartemen ini punya dua kamar.
+房東|fángdōng|pemilik rumah|房東說下個月要漲房租。|Pemilik rumah bilang bulan depan sewa naik.
+漲|zhǎng|naik (harga)|最近菜價又漲了。|Akhir-akhir ini harga sayur naik lagi.
+降|jiàng|turun|明天氣溫會下降。|Besok suhu akan turun.
+修理|xiūlǐ|memperbaiki|冷氣壞了，要找人來修理。|AC rusak, harus panggil orang untuk memperbaiki.
+壞|huài|rusak; jahat|我的手機壞了。|HP saya rusak.
+弄丟|nòngdiū|menghilangkan|我把悠遊卡弄丟了。|Saya menghilangkan EasyCard saya.
+找到|zhǎodào|menemukan, mendapatkan|你找到工作了嗎？|Kamu sudah dapat kerja?
+遺失|yíshī|kehilangan (resmi)|如果遺失護照，要馬上報警。|Kalau paspor hilang, harus segera lapor polisi.
+報警|bàojǐng|lapor polisi|發生車禍要馬上報警。|Kalau terjadi kecelakaan harus segera lapor polisi.
+車禍|chēhuò|kecelakaan lalu lintas|前面發生了車禍。|Di depan terjadi kecelakaan.
+救護車|jiùhùchē|ambulans|請快叫救護車！|Tolong cepat panggil ambulans!
+緊急|jǐnjí|darurat|緊急的時候打一一九。|Saat darurat telepon 119.
+地震|dìzhèn|gempa bumi|台灣常常有地震。|Taiwan sering gempa.
+停電|tíngdiàn|listrik padam|颱風天常常停電。|Saat topan listrik sering padam.
+過敏|guòmǐn|alergi|我對海鮮過敏。|Saya alergi makanan laut.
+海鮮|hǎixiān|makanan laut|基隆的海鮮很新鮮。|Makanan laut di Keelung sangat segar.
+素食|sùshí|makanan vegetarian|這家餐廳有素食嗎？|Restoran ini ada menu vegetarian?
+清淡|qīngdàn|ringan, tidak berminyak|生病的時候要吃清淡一點。|Saat sakit harus makan yang ringan.
+營養|yíngyǎng|gizi|這道菜很有營養。|Masakan ini bergizi.
+減肥|jiǎnféi|diet (menurunkan berat badan)|很多人過年以後想減肥。|Banyak orang ingin diet setelah Imlek.
+胖|pàng|gemuk|這隻貓很胖。|Kucing ini gemuk.
+瘦|shòu|kurus|他最近變瘦了。|Akhir-akhir ini dia jadi kurus.
+身材|shēncái|bentuk tubuh|他常常運動，身材很好。|Dia sering olahraga, badannya bagus.
+個性|gèxìng|kepribadian|她的個性很活潑。|Kepribadiannya sangat ceria.
+活潑|huópō|ceria, lincah|這個小孩很活潑。|Anak ini sangat lincah.
+害羞|hàixiū|pemalu|他很害羞，不太敢說話。|Dia pemalu, tidak berani bicara.
+認真|rènzhēn|serius, tekun|他上課很認真。|Dia sangat tekun di kelas.
+細心|xìxīn|teliti|做這個工作要很細心。|Pekerjaan ini harus teliti.
+粗心|cūxīn|ceroboh|我太粗心了，又寫錯了。|Saya terlalu ceroboh, salah tulis lagi.
+耐心|nàixīn|sabar|老師對學生很有耐心。|Guru sangat sabar terhadap murid.
+禮貌|lǐmào|sopan santun|他是一個很有禮貌的孩子。|Dia anak yang sangat sopan.
+誠實|chéngshí|jujur|做人要誠實。|Jadi orang harus jujur.
+自信|zìxìn|percaya diri|說中文的時候要有自信。|Saat bicara Mandarin harus percaya diri.
+勇敢|yǒnggǎn|berani|她很勇敢，一個人來台灣工作。|Dia berani, datang sendirian ke Taiwan untuk bekerja.
+懶|lǎn|malas|週末我很懶，不想出門。|Akhir pekan saya malas, tidak mau keluar.
+開心|kāixīn|senang|跟朋友在一起很開心。|Bersama teman sangat menyenangkan.
+高興|gāoxìng|senang|你能來，我很高興。|Saya senang kamu bisa datang.
+興奮|xīngfèn|bersemangat, gembira|明天要去旅行，我很興奮。|Besok mau berwisata, saya sangat bersemangat.
+寂寞|jímò|kesepian|一個人在國外有時候會覺得寂寞。|Sendirian di luar negeri kadang merasa kesepian.
+想念|xiǎngniàn|merindukan|我很想念我的家人。|Saya sangat merindukan keluarga saya.
+討厭|tǎoyàn|benci, tidak suka|我討厭下雨天。|Saya tidak suka hari hujan.
+後悔|hòuhuǐ|menyesal|我很後悔沒有早一點學中文。|Saya menyesal tidak belajar Mandarin lebih awal.
+驚訝|jīngyà|terkejut, heran|聽到這個消息，大家都很驚訝。|Mendengar kabar ini semua orang terkejut.
+放心|fàngxīn|tenang, tidak khawatir|放心，我會照顧自己。|Tenang saja, saya akan jaga diri.
+適應|shìyìng|beradaptasi|我已經適應台灣的生活了。|Saya sudah beradaptasi dengan kehidupan di Taiwan.
+生活|shēnghuó|kehidupan|在台灣的生活很方便。|Kehidupan di Taiwan sangat praktis.
+經常|jīngcháng|sering|他經常加班到很晚。|Dia sering lembur sampai larut.
+偶爾|ǒu'ěr|sesekali|我偶爾會自己做飯。|Sesekali saya masak sendiri.
+從來|cónglái|selama ini (tidak pernah)|我從來沒去過日本。|Saya tidak pernah ke Jepang.
+永遠|yǒngyuǎn|selamanya|我永遠不會忘記你。|Saya tidak akan pernah melupakanmu.
+曾經|céngjīng|pernah|我曾經在台中住過兩年。|Saya pernah tinggal dua tahun di Taichung.
+仍然|réngrán|masih, tetap|雖然下雨，比賽仍然舉行。|Walaupun hujan, pertandingan tetap diadakan.
+舉行|jǔxíng|mengadakan|婚禮在飯店舉行。|Pernikahan diadakan di hotel.
+婚禮|hūnlǐ|pernikahan|下個月我要參加朋友的婚禮。|Bulan depan saya akan menghadiri pernikahan teman.
+結婚|jiéhūn|menikah|他們明年要結婚。|Mereka akan menikah tahun depan.
+出生|chūshēng|lahir|我是在泗水出生的。|Saya lahir di Surabaya.
+長大|zhǎngdà|tumbuh besar|她在雅加達長大。|Dia besar di Jakarta.
+年輕|niánqīng|muda|年輕人喜歡用手機買東西。|Anak muda suka belanja pakai HP.
+老人|lǎorén|lansia|在捷運上要讓位給老人。|Di MRT harus memberi kursi kepada lansia.
+讓|ràng|membuat; membiarkan|這件事讓我很生氣。|Hal ini membuat saya marah.
+博愛座|bó'àizuò|kursi prioritas|博愛座是給需要的人坐的。|Kursi prioritas untuk orang yang membutuhkan.
+乘客|chéngkè|penumpang|請乘客排隊上車。|Penumpang harap antre naik.
+月台|yuètái|peron|往淡水的捷運在二號月台。|MRT arah Tamsui ada di peron dua.
+車票|chēpiào|tiket kendaraan|我已經買好車票了。|Saya sudah beli tiket.
+來回票|láihuípiào|tiket pulang-pergi|買來回票比較便宜。|Beli tiket pulang-pergi lebih murah.
+單程|dānchéng|sekali jalan|單程票多少錢？|Tiket sekali jalan berapa?
+轉車|zhuǎnchē|ganti kendaraan, transit|到花蓮要在台北轉車。|Ke Hualien harus ganti kereta di Taipei.
+直達|zhídá|langsung (tanpa transit)|這班車直達高雄。|Kereta ini langsung ke Kaohsiung.
+誤點|wùdiǎn|terlambat (jadwal kendaraan)|因為下大雨，火車誤點了。|Karena hujan deras, keretanya terlambat.
+出發|chūfā|berangkat|我們明天早上八點出發。|Kami berangkat besok jam delapan pagi.
+到達|dàodá|tiba|飛機幾點到達？|Pesawat tiba jam berapa?
+行李|xínglǐ|bagasi, barang bawaan|你的行李太重了。|Bagasimu terlalu berat.
+行李箱|xínglǐxiāng|koper|我買了一個新的行李箱。|Saya membeli koper baru.
+背包|bèibāo|tas ransel|我把相機放在背包裡。|Kamera saya taruh di tas ransel.
+導遊|dǎoyóu|pemandu wisata|導遊帶我們去參觀故宮。|Pemandu wisata mengajak kami mengunjungi Museum Istana.
+景點|jǐngdiǎn|tempat wisata|九份是很有名的景點。|Jiufen adalah tempat wisata terkenal.
+觀光|guānguāng|wisata|很多人來台灣觀光。|Banyak orang datang ke Taiwan untuk wisata.
+紀念品|jìniànpǐn|suvenir|我買了一些紀念品送給朋友。|Saya membeli beberapa suvenir untuk teman.
+名產|míngchǎn|produk khas daerah|鳳梨酥是台灣的名產。|Kue nanas adalah produk khas Taiwan.
+溫泉|wēnquán|pemandian air panas|冬天去泡溫泉很舒服。|Musim dingin berendam di air panas sangat nyaman.
+泡|pào|berendam; menyeduh|我想去北投泡溫泉。|Saya ingin berendam air panas di Beitou.
+夜景|yèjǐng|pemandangan malam|從象山看台北的夜景很漂亮。|Pemandangan malam Taipei dari Xiangshan sangat indah.
+門票|ménpiào|tiket masuk|動物園的門票不貴。|Tiket masuk kebun binatang tidak mahal.
+人山人海|rén shān rén hǎi|lautan manusia, sangat ramai|跨年的時候，101附近人山人海。|Saat malam tahun baru, sekitar 101 lautan manusia.
+擠|jǐ|penuh sesak|下班時間的捷運很擠。|MRT saat jam pulang kerja sangat penuh.
+位子|wèizi|tempat duduk|這個位子有人坐嗎？|Kursi ini ada yang duduk?
+預訂|yùdìng|memesan lebih dulu|我預訂了三個晚上的房間。|Saya memesan kamar untuk tiga malam.
+退房|tuìfáng|check-out|我們明天十一點以前要退房。|Besok kita harus check-out sebelum jam sebelas.
+入住|rùzhù|check-in, menginap|飯店下午三點可以入住。|Hotel bisa check-in jam tiga sore.
+櫃檯|guìtái|meja resepsionis, kasir|請到櫃檯付錢。|Silakan bayar di kasir.
+結帳|jiézhàng|membayar tagihan|服務生，我們要結帳。|Pelayan, kami mau bayar.
+收費|shōufèi|biaya; memungut biaya|這個停車場怎麼收費？|Parkiran ini biayanya bagaimana?
+優惠|yōuhuì|promo, potongan harga|學生有優惠價。|Pelajar dapat harga promo.
+特價|tèjià|harga spesial|這件衣服今天特價。|Baju ini hari ini harga spesial.
+划算|huásuàn|menguntungkan, sepadan|買一送一很划算。|Beli satu gratis satu sangat menguntungkan.
+退貨|tuìhuò|mengembalikan barang|東西有問題可以退貨。|Kalau barangnya bermasalah bisa dikembalikan.
+保固|bǎogù|garansi|這台電腦有兩年保固。|Komputer ini bergaransi dua tahun.
+網購|wǎnggòu|belanja online|網購的東西明天會送到。|Barang belanja online akan sampai besok.
+宅配|zháipèi|antar ke rumah|這個可以宅配到家嗎？|Ini bisa diantar ke rumah?
+外送|wàisòng|pesan antar|下雨天我常常叫外送。|Saat hujan saya sering pesan antar.
+份|fèn|porsi; eksemplar|我要一份炒飯。|Saya mau satu porsi nasi goreng.
+炒飯|chǎofàn|nasi goreng|這家的炒飯很香。|Nasi goreng di sini harum.
+豆漿|dòujiāng|susu kedelai|我早上喜歡喝豆漿。|Pagi saya suka minum susu kedelai.
+早餐店|zǎocāndiàn|warung sarapan|台灣的早餐店很多。|Di Taiwan banyak warung sarapan.
+飲料店|yǐnliàodiàn|kedai minuman|學校附近有很多飲料店。|Dekat sekolah banyak kedai minuman.
+吸管|xīguǎn|sedotan|現在很多店不給吸管了。|Sekarang banyak toko tidak memberi sedotan.
+環保|huánbǎo|ramah lingkungan|帶自己的杯子比較環保。|Membawa gelas sendiri lebih ramah lingkungan.
+回收|huíshōu|daur ulang|寶特瓶可以回收。|Botol plastik bisa didaur ulang.
+分類|fēnlèi|memilah|垃圾要先分類再丟。|Sampah harus dipilah dulu baru dibuang.
+節約|jiéyuē|menghemat|我們應該節約用水。|Kita harus menghemat air.
+能源|néngyuán|energi|太陽能是一種乾淨的能源。|Tenaga surya adalah energi bersih.
+空氣|kōngqì|udara|山上的空氣很新鮮。|Udara di gunung sangat segar.
+自然|zìrán|alam; alami|我喜歡去大自然走走。|Saya suka jalan-jalan di alam.
+動物|dòngwù|hewan|動物園裡有很多動物。|Di kebun binatang ada banyak hewan.
+植物|zhíwù|tumbuhan|她在陽台種了很多植物。|Dia menanam banyak tanaman di balkon.
+寵物|chǒngwù|hewan peliharaan|這間公寓可以養寵物嗎？|Apartemen ini boleh memelihara hewan?
+養|yǎng|memelihara|我養了一隻狗。|Saya memelihara seekor anjing.
+科技|kējì|teknologi|科技讓生活更方便。|Teknologi membuat hidup lebih praktis.
+網站|wǎngzhàn|situs web|你可以在這個網站報名。|Kamu bisa mendaftar di situs ini.
+下載|xiàzài|mengunduh|請先下載這個App。|Silakan unduh aplikasi ini dulu.
+上傳|shàngchuán|mengunggah|我把照片上傳到網路上了。|Saya sudah mengunggah foto ke internet.
+帳號|zhànghào|akun|你有沒有這個網站的帳號？|Kamu punya akun di situs ini?
+登入|dēngrù|masuk (login)|請用你的帳號登入。|Silakan login dengan akunmu.
+訊號|xùnhào|sinyal|山上的手機訊號不好。|Sinyal HP di gunung jelek.
+傳|chuán|mengirim (pesan)|我等一下傳地址給你。|Nanti saya kirim alamatnya ke kamu.
+截圖|jiétú|tangkapan layar|你可以截圖給我看嗎？|Bisa kirim tangkapan layarnya?
+分享|fēnxiǎng|berbagi|謝謝你跟我們分享你的經驗。|Terima kasih sudah berbagi pengalamanmu.
+資訊|zīxùn|informasi|網路上的資訊不一定是對的。|Informasi di internet belum tentu benar.
+正確|zhèngquè|benar, tepat|請選出正確的答案。|Silakan pilih jawaban yang benar.
+錯誤|cuòwù|kesalahan; salah|這篇文章有很多錯誤。|Artikel ini banyak kesalahannya.
+文章|wénzhāng|artikel, tulisan|這篇文章寫得很好。|Artikel ini ditulis dengan baik.
+內容|nèiróng|isi|這本書的內容很有意思。|Isi buku ini menarik.
+主題|zhǔtí|topik, tema|今天討論的主題是環保。|Topik diskusi hari ini adalah lingkungan.
+例子|lìzi|contoh|你可以舉一個例子嗎？|Bisa beri satu contoh?
+比如|bǐrú|misalnya|我喜歡運動，比如游泳和跑步。|Saya suka olahraga, misalnya berenang dan lari.
+重點|zhòngdiǎn|poin penting|老師說這是考試的重點。|Guru bilang ini poin penting ujian.
+建議|jiànyì|saran; menyarankan|醫生建議我多休息。|Dokter menyarankan saya banyak istirahat.
+決心|juéxīn|tekad|他下定決心要學好中文。|Dia bertekad belajar Mandarin dengan baik.
+堅持|jiānchí|bertahan, gigih|只要堅持下去，就會成功。|Asal terus bertahan, pasti berhasil.
+放棄|fàngqì|menyerah|遇到困難也不要放棄。|Saat menghadapi kesulitan jangan menyerah.
+挑戰|tiǎozhàn|tantangan|學中文對我來說是一個挑戰。|Belajar Mandarin bagi saya adalah tantangan.
+夢想|mèngxiǎng|impian|我的夢想是開一家咖啡店。|Impian saya membuka kafe.
+實現|shíxiàn|mewujudkan|希望你的夢想可以實現。|Semoga impianmu terwujud.
+希望|xīwàng|berharap; harapan|我希望明天天氣好一點。|Saya harap besok cuaca lebih baik.
+願望|yuànwàng|keinginan, permintaan|你的生日願望是什麼？|Apa permintaan ulang tahunmu?
+恭喜|gōngxǐ|selamat|恭喜你找到新工作！|Selamat atas pekerjaan barumu!
+感謝|gǎnxiè|berterima kasih|感謝大家的幫忙。|Terima kasih atas bantuan semuanya.
+道歉|dàoqiàn|meminta maaf|你應該跟他道歉。|Kamu seharusnya minta maaf padanya.
+拒絕|jùjué|menolak|他拒絕了我的邀請。|Dia menolak undangan saya.
+邀請|yāoqǐng|mengundang; undangan|謝謝你邀請我參加你的生日派對。|Terima kasih sudah mengundang saya ke pesta ulang tahunmu.
+派對|pàiduì|pesta|週末朋友家有一個派對。|Akhir pekan ada pesta di rumah teman.
+答應|dāyìng|menyanggupi, berjanji|他答應我明天會來。|Dia berjanji pada saya besok akan datang.
+約定|yuēdìng|kesepakatan; berjanji|我們約定好了，不能改。|Kita sudah sepakat, tidak boleh diubah.
+推薦|tuījiàn|merekomendasikan|你可以推薦一家好吃的餐廳嗎？|Bisa rekomendasikan restoran enak?
+差別|chābié|perbedaan|這兩個字有什麼差別？|Apa perbedaan dua kata ini?
+相同|xiāngtóng|sama|我們的興趣相同。|Hobi kami sama.
+不同|bùtóng|berbeda|每個人的想法不同。|Pendapat setiap orang berbeda.
+優點|yōudiǎn|kelebihan|住在市區的優點是交通方便。|Kelebihan tinggal di kota adalah transportasinya praktis.
+缺點|quēdiǎn|kekurangan|他的缺點是太粗心。|Kekurangannya terlalu ceroboh.
+好處|hǎochù|manfaat|多運動有很多好處。|Banyak olahraga punya banyak manfaat.
+壞處|huàichù|keburukan, dampak buruk|熬夜有很多壞處。|Begadang punya banyak dampak buruk.
+熬夜|áoyè|begadang|考試以前他常常熬夜念書。|Sebelum ujian dia sering begadang belajar.
+失眠|shīmián|susah tidur|壓力太大會失眠。|Stres berlebihan bisa membuat susah tidur.
+頭暈|tóuyūn|pusing|我有點頭暈，想坐一下。|Saya agak pusing, mau duduk sebentar.
+不舒服|bù shūfú|tidak enak badan|我今天不舒服，想請假。|Hari ini saya tidak enak badan, mau izin.
+恢復|huīfù|pulih|他的身體已經恢復了。|Tubuhnya sudah pulih.
+檢查|jiǎnchá|memeriksa|醫生幫我檢查身體。|Dokter memeriksa tubuh saya.
+打針|dǎzhēn|disuntik|小孩子很怕打針。|Anak kecil takut disuntik.
+住院|zhùyuàn|rawat inap|他開刀以後要住院一個星期。|Setelah operasi dia harus dirawat seminggu.
+開刀|kāidāo|operasi|醫生說要開刀。|Dokter bilang harus dioperasi.
+保險|bǎoxiǎn|asuransi|你有買旅遊保險嗎？|Kamu beli asuransi perjalanan?
+證件|zhèngjiàn|dokumen identitas|辦手續要帶證件。|Mengurus prosedur harus bawa kartu identitas.
+身分證|shēnfènzhèng|KTP|台灣人都有身分證。|Orang Taiwan semua punya KTP.
+簽名|qiānmíng|tanda tangan|請在這裡簽名。|Silakan tanda tangan di sini.
+文件|wénjiàn|dokumen|請把文件寄給我。|Tolong kirim dokumennya ke saya.
+帳單|zhàngdān|tagihan|帳單上的金額不對。|Jumlah di tagihan tidak benar.
+金額|jīn'é|jumlah uang|請確認一下金額。|Tolong pastikan jumlahnya.
+匯款|huìkuǎn|transfer uang|我每個月匯款回印尼。|Setiap bulan saya transfer uang ke Indonesia.
+利息|lìxí|bunga (bank)|現在銀行的利息很低。|Bunga bank sekarang sangat rendah.
+存款|cúnkuǎn|tabungan|他的存款不多。|Tabungannya tidak banyak.
+花錢|huāqián|menghabiskan uang|她很會花錢。|Dia pintar menghabiskan uang.
+省錢|shěngqián|hemat uang|自己做飯可以省錢。|Masak sendiri bisa hemat uang.
+生意|shēngyì|bisnis, usaha dagang|這家店的生意很好。|Usaha toko ini laris.
+競爭|jìngzhēng|persaingan|這個行業競爭很激烈。|Persaingan di industri ini sangat ketat.
+激烈|jīliè|sengit, ketat|比賽非常激烈。|Pertandingannya sangat sengit.
+成長|chéngzhǎng|tumbuh, berkembang|這幾年公司成長得很快。|Beberapa tahun ini perusahaan tumbuh pesat.
+提高|tígāo|meningkatkan|我想提高我的中文程度。|Saya ingin meningkatkan level Mandarin saya.
+程度|chéngdù|tingkat, level|你的中文程度很好。|Level Mandarinmu bagus.
+水準|shuǐzhǔn|standar, level|這家餐廳的水準很高。|Standar restoran ini tinggi.
+降低|jiàngdī|menurunkan|多運動可以降低生病的機會。|Banyak olahraga bisa mengurangi kemungkinan sakit.
+避免|bìmiǎn|menghindari|為了避免塞車，我們早一點出發。|Untuk menghindari macet, kita berangkat lebih awal.
+預防|yùfáng|mencegah|洗手可以預防感冒。|Cuci tangan bisa mencegah flu.
+發生|fāshēng|terjadi|昨天發生了什麼事？|Kemarin terjadi apa?
+情況|qíngkuàng|situasi, keadaan|現在的情況怎麼樣？|Bagaimana situasinya sekarang?
+處理|chǔlǐ|menangani|這件事我來處理。|Hal ini biar saya yang tangani.
+負擔|fùdān|beban|房租是我最大的負擔。|Sewa rumah adalah beban terbesar saya.
+責任|zérèn|tanggung jawab|照顧孩子是父母的責任。|Merawat anak adalah tanggung jawab orang tua.
+權利|quánlì|hak|每個人都有受教育的權利。|Setiap orang berhak mendapat pendidikan.
+法律|fǎlǜ|hukum|騎機車不戴安全帽是違反法律的。|Naik motor tanpa helm melanggar hukum.
+違反|wéifǎn|melanggar|違反規定要罰錢。|Melanggar peraturan didenda.
+罰|fá|menghukum, mendenda|他闖紅燈被罰了一千八。|Dia menerobos lampu merah dan didenda 1.800.
+政府|zhèngfǔ|pemerintah|政府宣布明天放颱風假。|Pemerintah mengumumkan besok libur topan.
+宣布|xuānbù|mengumumkan|公司宣布了新的規定。|Perusahaan mengumumkan peraturan baru.
+選舉|xuǎnjǔ|pemilu|台灣的選舉很熱鬧。|Pemilu di Taiwan sangat meriah.
+人口|rénkǒu|populasi, penduduk|台北的人口有兩百多萬。|Penduduk Taipei lebih dari dua juta.
+習俗|xísú|adat istiadat|每個國家都有不同的習俗。|Setiap negara punya adat yang berbeda.
+宗教|zōngjiào|agama|台灣有很多不同的宗教。|Di Taiwan ada banyak agama berbeda.
+廟|miào|kuil|台灣到處都有廟。|Di Taiwan ada kuil di mana-mana.
+拜拜|bàibài|bersembahyang (di kuil)|過年的時候很多人去廟裡拜拜。|Saat Imlek banyak orang sembahyang di kuil.
+紅包|hóngbāo|angpao|過年的時候小孩會拿到紅包。|Saat Imlek anak-anak mendapat angpao.
+元宵節|yuánxiāojié|Festival Lampion|元宵節的時候可以看燈會。|Saat Festival Lampion bisa melihat pameran lampion.
+清明節|qīngmíngjié|Festival Ceng Beng|清明節的時候大家去掃墓。|Saat Ceng Beng orang membersihkan makam.
+跨年|kuànián|pergantian tahun|今年跨年你要去哪裡？|Malam tahun baru ini kamu mau ke mana?
+#QC
+品管|pǐnguǎn|QC, kendali mutu|我在鋼鐵公司做品管。|Saya bekerja di bagian QC perusahaan baja.
+品質管制|pǐnzhí guǎnzhì|pengendalian mutu|品質管制是工廠很重要的工作。|Pengendalian mutu adalah pekerjaan yang sangat penting di pabrik.
+品保|pǐnbǎo|QA, jaminan mutu|品保部門負責處理客戶的品質問題。|Departemen QA menangani masalah kualitas dari pelanggan.
+實習|shíxí|magang|我下個月開始在鋼鐵廠實習。|Bulan depan saya mulai magang di pabrik baja.
+實習生|shíxíshēng|peserta magang|實習生要先參加安全訓練。|Peserta magang harus ikut pelatihan keselamatan dulu.
+主管|zhǔguǎn|atasan, supervisor|有問題先問你的主管。|Kalau ada masalah tanya atasanmu dulu.
+組長|zǔzhǎng|ketua tim|組長每天早上分配工作。|Ketua tim membagi pekerjaan setiap pagi.
+部門|bùmén|departemen|你在哪個部門工作？|Kamu bekerja di departemen mana?
+生產線|shēngchǎnxiàn|lini produksi|這條生產線二十四小時運作。|Lini produksi ini beroperasi 24 jam.
+現場|xiànchǎng|lapangan, area produksi|品管人員要常常去現場檢查。|Petugas QC harus sering mengecek ke area produksi.
+輪班|lúnbān|kerja bergiliran (shift)|工廠的工人要輪班。|Pekerja pabrik bekerja bergiliran.
+早班|zǎobān|shift pagi|我這個星期上早班。|Minggu ini saya masuk shift pagi.
+夜班|yèbān|shift malam|下個月我要上夜班。|Bulan depan saya masuk shift malam.
+交接|jiāojiē|serah terima (shift)|換班的時候要做好交接。|Saat ganti shift harus melakukan serah terima dengan baik.
+訓練|xùnliàn|pelatihan|新人要先接受三天的訓練。|Karyawan baru harus ikut pelatihan tiga hari dulu.
+安全帽|ānquánmào|helm pengaman|進工廠一定要戴安全帽。|Masuk pabrik wajib memakai helm.
+安全鞋|ānquánxié|sepatu safety|在現場要穿安全鞋。|Di area produksi harus memakai sepatu safety.
+護目鏡|hùmùjìng|kacamata pelindung|切割鋼板的時候要戴護目鏡。|Saat memotong pelat baja harus memakai kacamata pelindung.
+手套|shǒutào|sarung tangan|搬鋼材的時候要戴手套。|Saat mengangkat material baja harus memakai sarung tangan.
+耳塞|ěrsāi|penyumbat telinga|機器很吵，要戴耳塞。|Mesinnya bising, harus memakai penyumbat telinga.
+工安|gōng'ān|keselamatan kerja|工安是工廠最重要的事。|Keselamatan kerja adalah hal terpenting di pabrik.
+意外|yìwài|kecelakaan; di luar dugaan|注意安全，避免發生意外。|Perhatikan keselamatan, hindari terjadinya kecelakaan.
+危險區域|wéixiǎn qūyù|area berbahaya|危險區域禁止進入。|Area berbahaya dilarang dimasuki.
+標示|biāoshì|tanda, label|每一批材料都要清楚標示。|Setiap batch material harus diberi label yang jelas.
+天車|tiānchē|overhead crane|天車在吊鋼捲的時候不要站在下面。|Saat crane mengangkat coil baja jangan berdiri di bawahnya.
+吊|diào|mengangkat (dengan crane)|這個鋼捲要用天車吊起來。|Coil baja ini harus diangkat dengan crane.
+堆高機|duīgāojī|forklift|倉庫裡有很多堆高機在工作。|Di gudang banyak forklift yang bekerja.
+倉庫|cāngkù|gudang|成品放在倉庫裡。|Produk jadi disimpan di gudang.
+鋼鐵|gāngtiě|besi baja|台灣的鋼鐵業很發達。|Industri baja Taiwan sangat maju.
+鋼|gāng|baja|這種鋼很硬。|Baja jenis ini sangat keras.
+鐵|tiě|besi|鐵放久了會生鏽。|Besi kalau disimpan lama akan berkarat.
+鋼材|gāngcái|material baja|這批鋼材要出口到日本。|Batch material baja ini akan diekspor ke Jepang.
+鋼板|gāngbǎn|pelat baja|這塊鋼板的厚度是十毫米。|Ketebalan pelat baja ini sepuluh milimeter.
+鋼捲|gāngjuǎn|coil baja|一個鋼捲大約有二十公噸。|Satu coil baja sekitar dua puluh ton.
+鋼筋|gāngjīn|besi beton (rebar)|蓋房子需要很多鋼筋。|Membangun rumah butuh banyak besi beton.
+型鋼|xínggāng|baja profil|H型鋼常用在大樓的結構。|Baja profil H sering dipakai untuk struktur gedung.
+鋼管|gāngguǎn|pipa baja|這批鋼管要做壓力測試。|Batch pipa baja ini harus diuji tekanan.
+不鏽鋼|búxiùgāng|baja tahan karat (stainless)|廚房的水槽是不鏽鋼做的。|Bak cuci dapur terbuat dari stainless steel.
+碳鋼|tàngāng|baja karbon|碳鋼比不鏽鋼便宜。|Baja karbon lebih murah dari stainless steel.
+合金|héjīn|paduan (alloy)|這種合金很耐高溫。|Paduan ini sangat tahan suhu tinggi.
+廢鋼|fèigāng|besi tua (scrap)|電爐用廢鋼來煉鋼。|Tanur listrik memakai besi tua untuk membuat baja.
+鋼胚|gāngpī|billet/slab baja|鋼胚加熱以後才能軋延。|Billet baja baru bisa dirol setelah dipanaskan.
+原料|yuánliào|bahan baku|原料進廠以前要先檢驗。|Bahan baku harus diinspeksi sebelum masuk pabrik.
+成品|chéngpǐn|produk jadi|成品出貨以前要檢查。|Produk jadi harus diperiksa sebelum dikirim.
+半成品|bànchéngpǐn|barang setengah jadi|半成品放在這一區。|Barang setengah jadi ditaruh di area ini.
+批|pī|batch, lot|這一批產品有問題。|Batch produk ini bermasalah.
+爐號|lúhào|nomor heat (nomor peleburan)|每個鋼捲都有自己的爐號。|Setiap coil baja punya nomor heat sendiri.
+規格|guīgé|spesifikasi|這批鋼板的規格是什麼？|Apa spesifikasi batch pelat baja ini?
+等級|děngjí|grade, tingkatan mutu|這種鋼的等級比較高。|Grade baja ini lebih tinggi.
+材質|cáizhí|jenis material|請確認材質是不是正確的。|Tolong pastikan jenis materialnya benar.
+煉鋼|liàngāng|peleburan baja|煉鋼的溫度超過一千五百度。|Suhu peleburan baja lebih dari 1.500 derajat.
+電爐|diànlú|tanur listrik (EAF)|這家工廠用電爐煉鋼。|Pabrik ini membuat baja dengan tanur listrik.
+高爐|gāolú|tanur tinggi (blast furnace)|高爐用鐵礦砂來煉鐵。|Tanur tinggi melebur bijih besi.
+熔化|rónghuà|melebur, mencair|廢鋼在電爐裡熔化。|Besi tua mencair di dalam tanur listrik.
+連續鑄造|liánxù zhùzào|pengecoran kontinu (continuous casting)|鋼水經過連續鑄造變成鋼胚。|Baja cair melalui pengecoran kontinu menjadi billet.
+軋延|yàyán|pengerolan (rolling)|鋼胚經過軋延變成鋼板。|Billet melalui pengerolan menjadi pelat baja.
+熱軋|rèyà|canai panas (hot rolled)|熱軋鋼捲的表面比較粗。|Permukaan coil canai panas lebih kasar.
+冷軋|lěngyà|canai dingin (cold rolled)|冷軋鋼板的表面很平滑。|Permukaan pelat canai dingin sangat halus.
+酸洗|suānxǐ|pickling (pencucian asam)|鋼板酸洗以後才能冷軋。|Pelat baja baru bisa dicanai dingin setelah pickling.
+鍍鋅|dùxīn|galvanis (lapis seng)|鍍鋅鋼板不容易生鏽。|Pelat galvanis tidak mudah berkarat.
+熱處理|rèchǔlǐ|perlakuan panas (heat treatment)|熱處理可以改變鋼的硬度。|Perlakuan panas bisa mengubah kekerasan baja.
+退火|tuìhuǒ|annealing|冷軋以後要退火。|Setelah canai dingin harus di-annealing.
+淬火|cuìhuǒ|quenching (pengerasan cepat)|淬火可以讓鋼變硬。|Quenching bisa membuat baja menjadi keras.
+切割|qiēgē|memotong|這塊鋼板要切割成兩半。|Pelat baja ini harus dipotong menjadi dua.
+焊接|hànjiē|pengelasan|焊接的地方要特別檢查。|Bagian yang dilas harus diperiksa khusus.
+加工|jiāgōng|pengolahan, proses lanjut|這批鋼材要再加工。|Batch material baja ini harus diproses lagi.
+冷卻|lěngquè|pendinginan|鋼板冷卻以後再量尺寸。|Ukur dimensi setelah pelat baja dingin.
+表面處理|biǎomiàn chǔlǐ|perlakuan permukaan|表面處理做得不好會生鏽。|Kalau perlakuan permukaan kurang baik akan berkarat.
+包裝|bāozhuāng|pengemasan|出貨以前要檢查包裝。|Sebelum dikirim kemasan harus diperiksa.
+出貨|chūhuò|pengiriman barang|這批貨明天出貨。|Barang batch ini dikirim besok.
+進料|jìnliào|material masuk (incoming)|進料檢驗不合格就要退回。|Material masuk yang gagal inspeksi harus dikembalikan.
+交期|jiāoqí|jadwal pengiriman (lead time)|客戶很在意交期。|Pelanggan sangat memperhatikan jadwal pengiriman.
+產量|chǎnliàng|volume produksi|這個月的產量比上個月高。|Volume produksi bulan ini lebih tinggi dari bulan lalu.
+良率|liánglǜ|yield (persentase produk baik)|我們要提高良率。|Kita harus meningkatkan yield.
+製程|zhìchéng|proses produksi|品管要了解每一個製程。|QC harus memahami setiap proses produksi.
+檢驗|jiǎnyàn|inspeksi, pengujian|每一批產品都要檢驗。|Setiap batch produk harus diinspeksi.
+抽樣|chōuyàng|pengambilan sampel|我們用抽樣的方式檢查。|Kami memeriksa dengan cara pengambilan sampel.
+樣品|yàngpǐn|sampel|請把樣品送到實驗室。|Tolong kirim sampelnya ke laboratorium.
+試片|shìpiàn|spesimen uji|從鋼板上切一塊試片。|Potong satu spesimen uji dari pelat baja.
+實驗室|shíyànshì|laboratorium|實驗室在品管大樓二樓。|Laboratorium ada di lantai dua gedung QC.
+測試|cèshì|tes, uji|這個測試要做三次。|Tes ini harus dilakukan tiga kali.
+拉伸試驗|lāshēn shìyàn|uji tarik|拉伸試驗可以知道鋼的強度。|Uji tarik bisa mengetahui kekuatan baja.
+強度|qiángdù|kekuatan|這種鋼的強度很高。|Kekuatan baja ini sangat tinggi.
+抗拉強度|kànglā qiángdù|kuat tarik (tensile strength)|抗拉強度要符合規格。|Kuat tarik harus memenuhi spesifikasi.
+降伏強度|xiángfú qiángdù|kuat luluh (yield strength)|降伏強度太低就不合格。|Kalau kuat luluh terlalu rendah berarti tidak lolos.
+伸長率|shēnchánglǜ|elongasi|伸長率要大於百分之二十。|Elongasi harus lebih dari 20%.
+硬度|yìngdù|kekerasan (hardness)|請量一下這塊鋼板的硬度。|Tolong ukur kekerasan pelat baja ini.
+衝擊試驗|chōngjí shìyàn|uji impak|衝擊試驗要在低溫下做。|Uji impak harus dilakukan pada suhu rendah.
+彎曲試驗|wānqū shìyàn|uji tekuk (bending test)|鋼筋要做彎曲試驗。|Besi beton harus menjalani uji tekuk.
+化學成分|huàxué chéngfèn|komposisi kimia|請檢查化學成分是不是合格。|Tolong periksa apakah komposisi kimianya memenuhi syarat.
+成分|chéngfèn|komposisi, kandungan|碳的成分不能太高。|Kandungan karbon tidak boleh terlalu tinggi.
+碳|tàn|karbon|碳越多，鋼越硬。|Semakin banyak karbon, baja semakin keras.
+厚度|hòudù|ketebalan|厚度的誤差不能超過零點一毫米。|Galat ketebalan tidak boleh lebih dari 0,1 mm.
+寬度|kuāndù|lebar|請量一下鋼捲的寬度。|Tolong ukur lebar coil baja.
+長度|chángdù|panjang|長度不夠就要重新切。|Kalau panjangnya kurang harus dipotong ulang.
+重量|zhòngliàng|berat|每個鋼捲都要秤重量。|Setiap coil baja harus ditimbang beratnya.
+誤差|wùchā|galat, selisih ukur|這個尺寸的誤差太大了。|Galat dimensi ini terlalu besar.
+公差|gōngchā|toleransi (teknik)|厚度的公差是正負零點零五毫米。|Toleransi ketebalan ±0,05 mm.
+標準|biāozhǔn|standar|這批產品符合國家標準。|Batch produk ini memenuhi standar nasional.
+規範|guīfàn|standar teknis, norma|檢驗要按照公司的規範。|Inspeksi harus sesuai standar perusahaan.
+合格|hégé|lolos, memenuhi syarat|這批鋼板檢驗合格。|Batch pelat baja ini lolos inspeksi.
+不合格|bù hégé|tidak lolos (NG)|不合格的產品要隔離。|Produk yang tidak lolos harus diisolasi.
+不良品|bùliángpǐn|produk cacat (NG)|不良品要放在紅色的區域。|Produk cacat harus ditaruh di area merah.
+隔離|gélí|memisahkan, mengisolasi|有問題的鋼捲先隔離起來。|Coil bermasalah dipisahkan dulu.
+判定|pàndìng|menetapkan (hasil uji)|品管人員負責判定產品合不合格。|Petugas QC bertugas menetapkan produk lolos atau tidak.
+重工|chónggōng|rework, dikerjakan ulang|這批產品需要重工。|Batch produk ini perlu di-rework.
+報廢|bàofèi|di-scrap, dibuang|缺陷太嚴重只能報廢。|Cacatnya terlalu parah, hanya bisa di-scrap.
+量|liáng|mengukur|請用卡尺量厚度。|Tolong ukur ketebalan dengan jangka sorong.
+測量|cèliáng|pengukuran|測量以前要先校正儀器。|Sebelum mengukur, alat harus dikalibrasi dulu.
+卡尺|kǎchǐ|jangka sorong|卡尺可以量很小的尺寸。|Jangka sorong bisa mengukur dimensi yang sangat kecil.
+分厘卡|fēnlíkǎ|mikrometer|分厘卡比卡尺更精準。|Mikrometer lebih presisi daripada jangka sorong.
+捲尺|juǎnchǐ|meteran gulung|用捲尺量鋼板的長度。|Ukur panjang pelat baja dengan meteran gulung.
+儀器|yíqì|instrumen, alat ukur|這台儀器很貴，要小心使用。|Instrumen ini mahal, harus hati-hati memakainya.
+校正|jiàozhèng|kalibrasi|儀器每年都要校正。|Instrumen harus dikalibrasi setiap tahun.
+精準|jīngzhǔn|presisi, akurat|測量的數字一定要精準。|Angka pengukuran harus akurat.
+數據|shùjù|data|請把測試的數據記錄下來。|Tolong catat data hasil tes.
+記錄|jìlù|mencatat; catatan|每次檢查都要記錄。|Setiap pemeriksaan harus dicatat.
+單位|dānwèi|satuan|厚度的單位是毫米。|Satuan ketebalan adalah milimeter.
+毫米|háomǐ|milimeter|這塊鋼板厚十二毫米。|Pelat baja ini tebalnya dua belas milimeter.
+公噸|gōngdūn|ton (metrik)|這個鋼捲重二十公噸。|Coil baja ini beratnya dua puluh ton.
+缺陷|quēxiàn|cacat|檢查鋼板表面有沒有缺陷。|Periksa apakah ada cacat di permukaan pelat baja.
+瑕疵|xiácī|cacat kecil|這塊鋼板有一點瑕疵。|Pelat baja ini ada sedikit cacat.
+刮傷|guāshāng|goresan|搬運的時候要小心，不要刮傷。|Hati-hati saat memindahkan, jangan sampai tergores.
+裂縫|lièfèng|retakan|焊接的地方有裂縫。|Ada retakan di bagian las.
+生鏽|shēngxiù|berkarat|鋼材放在外面容易生鏽。|Material baja yang ditaruh di luar mudah berkarat.
+變形|biànxíng|deformasi, berubah bentuk|鋼板冷卻不均勻會變形。|Pendinginan pelat yang tidak merata menyebabkan deformasi.
+凹陷|āoxiàn|penyok|這個地方有一個凹陷。|Di bagian ini ada penyok.
+氣泡|qìpào|gelembung, porositas|鍍層表面有小氣泡。|Ada gelembung kecil di permukaan lapisan.
+異常|yìcháng|abnormal, anomali|發現異常要馬上報告主管。|Kalau menemukan anomali harus segera lapor atasan.
+原因分析|yuányīn fēnxī|analisis penyebab|我們要做原因分析，找出問題。|Kita harus melakukan analisis penyebab untuk menemukan masalahnya.
+改善|gǎishàn|perbaikan; memperbaiki|這個問題需要改善。|Masalah ini perlu diperbaiki.
+對策|duìcè|tindakan penanggulangan|請提出改善對策。|Tolong ajukan tindakan perbaikan.
+追蹤|zhuīzōng|menelusuri, follow-up|問題改善以後還要追蹤。|Setelah masalah diperbaiki masih harus di-follow-up.
+客訴|kèsù|keluhan pelanggan|這個月有兩件客訴。|Bulan ini ada dua keluhan pelanggan.
+稽核|jīhé|audit|下個月有ISO稽核。|Bulan depan ada audit ISO.
+認證|rènzhèng|sertifikasi|這家工廠有ISO認證。|Pabrik ini punya sertifikasi ISO.
+報表|bàobiǎo|laporan (tabel)|每天下班以前要交報表。|Setiap hari sebelum pulang harus menyerahkan laporan.
+檢驗報告|jiǎnyàn bàogào|laporan inspeksi|客戶要求看檢驗報告。|Pelanggan meminta melihat laporan inspeksi.
+材質證明|cáizhí zhèngmíng|sertifikat material (mill certificate)|出貨的時候要附材質證明。|Saat pengiriman harus dilampirkan sertifikat material.
+簽核|qiānhé|persetujuan bertanda tangan|這份報告要主管簽核。|Laporan ini harus disetujui atasan.
+確認|quèrèn|memastikan, konfirmasi|請確認數字有沒有錯。|Tolong pastikan angkanya tidak salah.
+回報|huíbào|melapor balik|檢查完請回報結果。|Setelah selesai memeriksa, laporkan hasilnya.
+作業|zuòyè|pekerjaan, prosedur kerja|請按照標準作業流程做。|Silakan kerjakan sesuai prosedur kerja standar (SOP).
+流程|liúchéng|alur proses|你要先熟悉檢驗流程。|Kamu harus mengenal alur inspeksi dulu.
+土木工程|tǔmù gōngchéng|teknik sipil|我大學念的是土木工程。|Di kuliah saya belajar teknik sipil.
+工程|gōngchéng|proyek; rekayasa|這個工程明年完工。|Proyek ini selesai tahun depan.
+工地|gōngdì|lokasi proyek|在工地一定要戴安全帽。|Di lokasi proyek wajib memakai helm.
+結構|jiégòu|struktur|鋼結構的大樓比較抗震。|Gedung berstruktur baja lebih tahan gempa.
+建築|jiànzhú|bangunan; arsitektur|台北101是很有名的建築。|Taipei 101 adalah bangunan yang sangat terkenal.
+橋|qiáo|jembatan|這座橋是用鋼做的。|Jembatan ini terbuat dari baja.
+混凝土|hùnníngtǔ|beton|混凝土裡面要放鋼筋。|Di dalam beton harus dipasang besi beton.
+水泥|shuǐní|semen|水泥要放在乾燥的地方。|Semen harus disimpan di tempat kering.
+地基|dìjī|fondasi|地基要做得很穩。|Fondasi harus dibuat sangat kokoh.
+柱子|zhùzi|tiang, kolom|這棟樓的柱子很粗。|Kolom gedung ini sangat tebal.
+梁|liáng|balok|鋼梁要用螺栓固定。|Balok baja harus dikunci dengan baut.
+螺栓|luóshuān|baut|螺栓要鎖緊。|Baut harus dikencangkan.
+承受|chéngshòu|menahan (beban)|這根柱子可以承受很大的重量。|Kolom ini bisa menahan beban yang sangat berat.
+載重|zàizhòng|kapasitas beban|這座橋的載重是四十公噸。|Kapasitas beban jembatan ini empat puluh ton.
+抗震|kàngzhèn|tahan gempa|台灣的建築要抗震。|Bangunan di Taiwan harus tahan gempa.
+設計圖|shèjìtú|gambar desain|請照設計圖施工。|Silakan bangun sesuai gambar desain.
+施工|shīgōng|pelaksanaan konstruksi|這裡正在施工，請小心。|Di sini sedang ada pekerjaan konstruksi, harap hati-hati.
+完工|wángōng|selesai dibangun|這座橋明年完工。|Jembatan ini selesai dibangun tahun depan.
+監工|jiāngōng|pengawas lapangan|監工每天都會來工地檢查。|Pengawas lapangan datang mengecek lokasi proyek setiap hari.`;
+
+const W=[];{let lv='A2';for(let l of RAW.split('\n')){l=l.trim();if(!l)continue;if(l[0]==='#'){lv=l.slice(1);continue}const [h,p,m,e,et]=l.split('|');W.push({id:W.length,h,p,m,e,et,lv})}}
+/*DATA*/
+W.forEach((w,i)=>{w.xs=(EXX[i]||[[w.e,w.et,'']]).map(a=>({e:a[0],et:a[1],ep:a[2]}));w.ep=w.xs[0].ep});
+const rx=w=>{const c=w.xs.filter(x=>x.e.includes(w.h));return c.length?c[Math.floor(Math.random()*c.length)]:w.xs[0]};
+const A2n=W.filter(w=>w.lv==='A2').length,B1n=W.filter(w=>w.lv==='B1').length,QCn=W.filter(w=>w.lv==='QC').length;
+const shuf=(a,r=Math.random)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function rng(s){return()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const R0=rng(2026);
+const OLDN=278;/* first 278 words keep their original order so earlier progress stays put; later words follow in authored order */
+const ORDER=[...shuf(W.filter(w=>w.lv==='A2'&&w.id<OLDN),R0),...W.filter(w=>w.lv==='A2'&&w.id>=OLDN),...shuf(W.filter(w=>w.lv==='B1'&&w.id<OLDN),R0),...W.filter(w=>w.lv==='B1'&&w.id>=OLDN),...W.filter(w=>w.lv==='QC')].map(w=>w.id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=s=>document.querySelector(s);
+const SPK='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+
+/* ---------- state ---------- */
+let REF=null,busy=false,again=false;
+const KEY='tocfl-harian-v1',DAY=864e5,IV=[1,3,7,14,30,60];
+const fresh=()=>({v:5,rate:.85,py:true,tr:true,plays:2,font:'hei',vf:'',mp:.92,clv:'A2',cv:0,gs:{},gr:[],sp:{},slv:1,quiet:false,vm:'',seen:{},lr:[],lh:[],mocks:[],w:{},lvd:{},act:{},t:0});
+const DRE=/^\d{4}-\d\d-\d\d$/;
+const LV=[];{const chunk=a=>{const out=[];for(let i=0;i<a.length;i+=6)out.push(a.slice(i,i+6));if(out.length>1&&out[out.length-1].length<4){const l=out.pop();out[out.length-1].push(...l)}return out};
+  ['A2','B1','QC'].forEach(lv=>chunk(ORDER.filter(i=>W[i].lv===lv)).forEach(ids=>LV.push({lv,ids})))}
+function norm(o){if(!o||typeof o!=='object'||(!o.w&&!o.days))return null;const s=fresh(),now=Date.now();
+  if([.7,.85,1].includes(+o.rate))s.rate=+o.rate;s.t=+o.t||0;s.py=o.py!==false;s.tr=o.tr!==false;s.plays=+o.plays===1?1:2;if(['ming','kai','hei'].includes(o.font)&&(+o.v||0)>=4)s.font=o.font;if([1,.92,.85].includes(+o.mp))s.mp=+o.mp;if(o.clv==='B1')s.clv='B1';if(o.gs&&typeof o.gs==='object')for(const k in o.gs){const x=o.gs[k];if(GRM.some(g=>g.id===k)&&x)s.gs[k]={n:Math.max(0,+x.n||0),ok:Math.max(0,Math.min(+x.n||0,+x.ok||0))}}if([1,2,3,4].includes(+o.slv))s.slv=+o.slv;s.quiet=o.quiet===true;if(o.sp&&typeof o.sp==='object')for(const k in o.sp){const n=+k;if(n>=0&&n<STO.length)s.sp[n]=Math.max(0,Math.min(5,+o.sp[k]||0))}if(Array.isArray(o.gr))s.gr=o.gr.map(x=>x?1:0).slice(-60);s.cv=+o.cv||0;if(typeof o.vf==='string')s.vf=o.vf.slice(0,200);if(typeof o.vm==='string')s.vm=o.vm.slice(0,200);if(o.seen&&typeof o.seen==='object')for(const k of ['L','P','R','LP','PP'])if(Array.isArray(o.seen[k]))s.seen[k]=o.seen[k].map(Number).filter(n=>n>=0&&n<500);if(Array.isArray(o.lr))s.lr=o.lr.map(x=>x?1:0).slice(-60);if(Array.isArray(o.lh))s.lh=o.lh.filter(x=>x&&DRE.test(x.d)).map(x=>({d:x.d,m:['mix','L','P','S','K','T'].includes(x.m)?x.m:'mix',n:Math.min(10,+x.n||0),ok:Math.min(10,+x.ok||0)})).slice(-20);
+  if(Array.isArray(o.mocks))s.mocks=o.mocks.filter(m=>m&&DRE.test(m.d)).map(m=>({d:m.d,l:Math.max(0,Math.min(6,+m.l||0)),r:Math.max(0,Math.min(6,+m.r||0)),q:m.q===true})).slice(-20);
+  for(const k in (o.w||{})){const i=+k,x=o.w[k];if(W[i]&&x&&typeof x==='object')s.w[i]={p:Math.max(0,Math.min(3,+x.p||0)),m:!!x.m,b:Math.max(0,Math.min(5,+x.b||0)),due:+x.due||now,k:!!x.k}}
+  for(const k in (o.act||{}))if(DRE.test(k))s.act[k]=+o.act[k]||1;
+  for(const k in (o.done||{}))if(DRE.test(k))s.act[k]=s.act[k]||1;
+  if((+o.v||0)>=5)for(const k in (o.lvd||{}))if(LV[+k])s.lvd[+k]=true;
+  LV.forEach((L,n)=>{if(L.ids.every(i=>s.w[i]&&s.w[i].m))s.lvd[n]=true});return s}
+let S=(()=>{try{return norm(JSON.parse(localStorage.getItem(KEY)))}catch(e){return null}})()||fresh();
+function save(){S.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}cloudSave()}
+const dk=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+let TODAY=dk(new Date());
+const ws=i=>S.w[i]||{p:0,m:false,b:0,due:0,k:false};
+const lvDone=n=>!!S.lvd[n];
+const curLv=()=>{let last=0;for(let n=0;n<LV.length;n++){if(LV[n].lv==='QC')continue;last=n;if(!S.lvd[n])return n}return last};
+const QC0=LV.findIndex(L=>L.lv==='QC');const qcOpen=n=>n===QC0||lvDone(n)||lvDone(n-1);const qcNext=()=>{for(let n=QC0;n<LV.length;n++)if(!lvDone(n))return n;return QC0};
+let SEL=curLv();
+function markAct(){S.act[TODAY]=(S.act[TODAY]||0)+1;const ks=Object.keys(S.act).sort();while(ks.length>90)delete S.act[ks.shift()]}
+function streak(){const d=new Date();let n=0;if(!S.act[dk(d)])d.setDate(d.getDate()-1);while(S.act[dk(d)]){n++;d.setDate(d.getDate()-1)}return n}
+const learned=()=>Object.keys(S.w).map(Number).filter(i=>W[i]&&S.w[i].m);
+const due=()=>learned().filter(i=>(S.w[i].due||0)<=Date.now()).sort((a,b)=>S.w[a].due-S.w[b].due);
+const weak=()=>learned().filter(i=>S.w[i].k);
+const seenAll=()=>new Set(LV.slice(0,curLv()+1).flatMap(L=>L.ids));
+
+/* ---------- speech ---------- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;let VOICE=null,VF=null,VM=null;
+let ZV=[];const vid=v=>v?(v.voiceURI||v.name):'';
+function pickVoice(){try{const all=synth.getVoices();ZV=all.filter(v=>/^(zh|cmn)/i.test(v.lang)&&!/HK|MO|yue/i.test(v.lang));const tw=ZV.filter(v=>/TW|Hant/i.test(v.lang)),base=tw.length?tw:ZV;
+  const isM=v=>/(^|[^e])male|男|zhiwei|yunjhe|yunxi|yunyang|kangkang|li-mu|limu|danny/i.test(v.name),isF=v=>/female|女|mei-?jia|yating|hanhan|hsiao|ting-?ting|xiaoxiao|huihui|yaoyao|meijia/i.test(v.name);
+  const byId=id=>id?ZV.find(v=>vid(v)===id):null;
+  VF=byId(S.vf)||base.find(v=>isF(v)&&!isM(v))||base.find(v=>!isM(v))||base[0]||null;
+  VM=byId(S.vm)||tw.find(v=>isM(v)&&v!==VF)||ZV.find(v=>isM(v)&&v!==VF)||base.find(v=>v!==VF)||null;if(VM===VF)VM=null;VOICE=VF||VM}catch(e){VOICE=null}}
+let TTS=null,SNDCHK=false;const canSynth=()=>!!synth&&!!VOICE,canSay=()=>canSynth()||!!TTS;
+const ttsSay=(t,o)=>TTS.speak(t,Object.assign({language:'zh-TW',rate:Math.max(.7,S.rate)},o||{}));
+let PT=0;const wait=ms=>new Promise(r=>setTimeout(r,ms));
+function speakP(t,role,mul){mul=mul||1;return new Promise(res=>{if(!canSynth()&&TTS){ttsSay(t,{voice:role==='M'?'rounded':'airy',rate:Math.max(.7,S.rate*mul)}).catch(()=>{}).then(()=>res());return}if(!synth)return res();let done=false,to=0;const fin=()=>{if(!done){done=true;clearTimeout(to);res()}};
+  try{const u=new SpeechSynthesisUtterance(t);u.lang='zh-TW';
+  if(role==='M'){if(VM){u.voice=VM;u.pitch=1}else{if(VOICE)u.voice=VOICE;u.pitch=S.mp;u.rate=S.rate*(S.mp<1?.96:1)}}else{if(VF||VOICE)u.voice=VF||VOICE;u.pitch=1}
+  if(role!=='M'||VM)u.rate=role==='N'?Math.min(S.rate,.9):S.rate;u.rate*=mul;u.onend=fin;u.onerror=fin;to=setTimeout(fin,[...t].length*340/u.rate+2500);synth.speak(u)}catch(e){fin()}})}
+async function playSeq(seq,tok){for(const x of seq){if(tok!==PT)return false;if(x.p)await wait(x.p);else await speakP(x.t,x.r,x.m)}return tok===PT}
+function stopAudio(){PT++;try{synth&&synth.cancel()}catch(e){}try{TTS&&TTS.stop()}catch(e){}}
+const lisSeq=(d,num)=>{const q=[];if(num)q.push({r:'N',t:'第'+num+'題'},{p:600});d.l.forEach(([w,z])=>q.push({r:w,t:z},{p:500}));q.push({p:300},{r:'N',t:'請問：'+d.q});return q};
+if(synth){pickVoice();try{synth.addEventListener('voiceschanged',pickVoice)}catch(e){}}
+function say(t,force){if(S.quiet&&!force)return;PT++;if(!canSynth()&&TTS){try{TTS.stop()}catch(e){}ttsSay(t).catch(()=>{});return}if(!synth)return;try{if(synth.speaking||synth.pending)synth.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='zh-TW';if(VOICE)u.voice=VOICE;u.rate=S.rate;synth.speak(u)}catch(e){}}
+const spk=(t,c='')=>(synth||TTS)?`<button class="say ${c}" data-speak="${esc(t)}" aria-label="Dengarkan">${SPK}</button>`:'';
+/* look-up for every hanzi: text is split into words (precomputed for app text, greedy for chat text) */
+const LKW=W.filter(w=>[...w.h].length>=2).sort((a,b)=>b.h.length-a.h.length);
+const VIDX={};W.forEach(w=>{VIDX[w.h]=w.id});
+const ENC='123456789abcdefghijklmnopqrstuvwxyz',HANR=/[一-鿿]/;
+function segT(t){const c=SEG[t];if(c){let n=0;for(const ch of c)n+=ENC.indexOf(ch)+1;if(n===t.length){const out=[];let i=0;for(const ch of c){const k=ENC.indexOf(ch)+1;out.push(t.substr(i,k));i+=k}return out}}
+  const out=[];let i=0;while(i<t.length){if(!HANR.test(t[i])){let j=i;while(j<t.length&&!HANR.test(t[j]))j++;out.push(t.slice(i,j));i=j;continue}
+    let L=Math.min(6,t.length-i);for(;L>1;L--){const w=t.substr(i,L);if(GL[w]||VIDX[w]!=null)break}out.push(t.substr(i,L));i+=L}return out}
+function lk(text,hw){return segT(String(text)).map(tk=>{if(!HANR.test(tk))return esc(tk);const tag=hw&&tk===hw?'mark':'span';return `<${tag} class="lk" data-g="${esc(tk)}">${esc(tk)}</${tag}>`}).join('')}
+const hl=(w,x=w)=>segT(x.e).includes(w.h)?lk(x.e,w.h):x.e.split(w.h).map(p=>lk(p)).join(`<mark class="lk" data-g="${w.h}">${w.h}</mark>`);
+const gInfo=tk=>{if(VIDX[tk]!=null){const w=W[VIDX[tk]];return{zh:w.h,py:w.p,m:w.m,id:w.id}}const g=GL[tk];return g?{zh:tk,py:g[0],m:g[1]}:null};
+
+/* ---------- main views ---------- */
+let TAB='home',F={q:'',f:'mine'};
+function header(){const L=LV[SEL],m=L.ids.filter(i=>ws(i).m).length,dn=Object.keys(S.lvd).length;
+  $('#hDate').textContent=L.lv==='QC'?`Kosakata kerja · QC baja ${SEL-QC0+1} dari ${LV.length-QC0}`:`Level ${SEL+1} dari ${QC0} · ${L.lv==='A2'?'A2 (Band A)':'B1 (Band B)'}`;
+  const ln=L.lv==='QC'?`品管 ${SEL-QC0+1}`:`第 ${SEL+1} 關`;$('#hTitle').textContent=lvDone(SEL)?`${ln} · 過關！`:ln;
+  $('#hBar').style.width=m/L.ids.length*100+'%';
+  $('#hMeta').innerHTML=`<span><b>${m}/${L.ids.length}</b> khatam</span><span>Level selesai <b>${dn}</b>/${LV.length}</span><span>Waktunya diulang <b>${due().length}</b></span><span>Beruntun <b>${streak()}</b> hari</span>`}
+const dots=i=>{const s=ws(i);return `<span class="dots" aria-label="${s.m?'khatam':s.p+' dari 3 benar'}">${[0,1,2].map(k=>`<i class="${s.m||k<s.p?'on':''}"></i>`).join('')}</span>`};
+const row=i=>{const w=W[i],s=ws(i);return `<li class="wrow${s.m?' m':''}${s.k?' wk':''}" data-say="${i}" tabindex="0"><span class="hz zh">${w.h}</span><span class="py">${w.p}<small>${w.lv}</small></span><span class="mn">${w.m}</span>${dots(i)}</li>`};
+const APPURL='https://claude.ai/artifact/9Fg9W9p8zwhuSdTmdUpp5d';
+function sndBox(force){if(!force&&(!SNDCHK||canSay()))return '';
+  return `<div class="sndbox"><b>Suara tidak keluar?</b><p>Tampilan artifact di dalam aplikasi Claude sering tidak bisa memutar suara. Buka halaman ini di browser HP (Chrome atau Safari), progresmu ikut karena tersimpan di akun Claude.</p><a class="btn primary" href="${APPURL}" target="_blank" rel="noopener">Buka di browser</a><button class="btn ghost" data-act="test">Tes suara</button><p class="hint" style="margin:8px 0 0">iPhone: matikan mode senyap dan naikkan volume. Android: Setelan → Text-to-speech, pasang bahasa “Chinese (Taiwan)”.</p><p class="hint" style="margin:4px 0 0">Alamat: ${APPURL}</p></div>`}
+function levelMap(){const cur=curLv(),qn=qcNext(),g=lv=>LV.map((L,n)=>{if(L.lv!==lv)return '';const q=lv==='QC',open=q?qcOpen(n):!(n>cur&&!lvDone(n));return `<button class="lvb${lvDone(n)?' d':''}${(q?n===qn:n===cur)?' c':''}${n===SEL?' s':''}" data-lv="${n}" ${open?'':'disabled'} aria-label="Level ${q?'QC '+(n-QC0+1):n+1}">${q?n-QC0+1:n+1}</button>`}).join('');
+  return `<p class="lvh">A2 · Band A</p><div class="lvg">${g('A2')}</div><p class="lvh">B1 · Band B</p><div class="lvg">${g('B1')}</div><p class="lvh">品管 · Kosakata kerja QC baja & teknik sipil (jalur terpisah)</p><div class="lvg">${g('QC')}</div>`}
+const quietNote=()=>S.quiet?`<div class="qnote"><b>Mode tanpa suara aktif.</b> Soal dengar diganti teks, dan suara tidak diputar otomatis. Ketuk ikon speaker di atas untuk mematikan.</div>`:'';
+function vHome(){const ids=LV[SEL].ids,done=lvDone(SEL),started=ids.some(i=>ws(i).p||ws(i).m),d=due().length,nx=SEL+1<LV.length?SEL+1:-1;
+  let top='';
+  if(done)top=`<div class="done"><div class="zs big">過關了！</div><p>Level ${SEL+1} selesai.${nx>=0?'':' Semua level sudah kamu selesaikan!'}</p>${nx>=0&&!(lvDone(nx))?`<button class="btn dark wide" data-lvgo="${nx}">Lanjut ke level ${nx+1}</button>`:nx>=0?`<button class="btn dark wide" data-lvgo="${curLv()}">Ke level ${curLv()+1}</button>`:''}</div>`;
+  if(d>=5)top+=`<div class="duebox"><span><b>${d}</b> kata yang sudah dilewati waktunya diulang.</span><button class="btn ghost" data-act="rdue">Ulang</button></div>`;
+  return `${quietNote()}${S.quiet?'':sndBox()}${top}${abilityCard()}<div class="actions"><button class="btn ghost" data-act="study">Kenalan dulu</button><button class="btn primary" data-act="practice">${done?'Ulang level ini':started?'Lanjut latihan':'Mulai latihan'}</button></div>
+  <p class="hint">Satu kata khatam setelah dijawab benar 3 kali (salah = mundur 1 titik). Semua kata khatam = level berikutnya terbuka. Main sebanyak apa pun dalam sehari.</p>
+  <ol class="wlist">${ids.map(row).join('')}</ol>
+  ${SEL<QC0?`<button class="qccard" data-lv="${qcNext()}"><span class="zh">品管</span><span><b>Kosakata kerja: QC baja & teknik sipil</b><span>${QCn} kata untuk magang QC: keselamatan kerja, material baja, proses produksi, inspeksi & pengujian, cacat, laporan, konstruksi. Jalur terpisah, bisa dimulai kapan saja.</span><span class="abm"><i style="width:${LV.slice(QC0).filter((L,k)=>lvDone(QC0+k)).length/(LV.length-QC0)*100}%"></i></span></span></button>`:`<button class="btn ghost wide" data-lv="${curLv()}">Kembali ke level TOCFL</button>`}
+  <p class="sec">Peta level · ketuk untuk membuka</p>${levelMap()}`}
+function vReview(){const P=learned(),D=due(),K=weak(),doneL=LV.map((_,n)=>n).filter(lvDone);
+  const d=new Date();d.setDate(d.getDate()-13);let cal='';for(let k=0;k<14;k++){const key=dk(d);cal+=`<i class="${S.act[key]?'on':''}${key===TODAY?' td':''}" title="${key}"></i>`;d.setDate(d.getDate()+1)}
+  return `<h2 class="h2 zh">複習<span>Ulang kata yang sudah dilewati</span></h2>
+  <p class="lead"><b>${P.length}</b> kata dilewati · <b>${D.length}</b> waktunya diulang · <b>${K.length}</b> kata lemah</p>
+  <button class="btn primary wide" data-act="rdue" ${D.length?'':'disabled'}>Ulang yang waktunya${D.length?` (${Math.min(D.length,20)} kata)`:': belum ada'}</button>
+  <button class="btn ghost wide" data-act="rweak" ${K.length?'':'disabled'}>Latih kata lemah${K.length?` (${Math.min(K.length,20)})`:''}</button>
+  <button class="btn ghost wide" data-act="rall" ${P.length>=4?'':'disabled'}>Acak ${Math.min(15,Math.max(P.length,4))} kata yang sudah dilewati</button>
+  <p class="hint">${P.length<4?'Selesaikan level pertama dulu untuk membuka pengulangan. ':''}Pengulangan berjarak: kata yang dijawab benar baru muncul lagi setelah 1 → 3 → 7 → 14 → 30 → 60 hari. Yang salah jadi kata lemah, ditanyakan lagi di akhir sesi sampai benar, lalu dijadwalkan besok.</p>
+  ${doneL.length?`<p class="sec">Ulang per level</p><div class="lvg">${doneL.map(n=>`<button class="lvb d" data-rlv="${n}" aria-label="Ulang level ${n+1}">${n+1}</button>`).join('')}</div>`:''}
+  ${K.length?`<p class="sec">Kata lemah</p><ol class="wlist">${K.slice(0,30).map(row).join('')}</ol>`:''}
+  <p class="sec">Aktivitas 14 hari terakhir</p><div class="cal">${cal}</div>
+  <p class="sec">Tentang daftar kata</p>
+  <p class="hint">${W.length} kata dalam ${LV.length} level (${A2n} kata A2, lalu ${B1n} kata B1), dipilih dari tema yang sering muncul di TOCFL Band A–B: transportasi, sekolah, kerja, kesehatan, belanja, sewa rumah, urusan visa/ARC, dan kata sambung yang sering diuji di soal membaca. Ini daftar kurasi, bukan daftar resmi SC-TOP.</p>`}
+function vWords(){return `<input class="search" id="q" type="search" placeholder="Cari hanzi, pinyin, atau arti" value="${esc(F.q)}" autocomplete="off"><div class="chips">${[['mine','Sudah dibuka'],['A2','Semua A2'],['B1','Semua B1'],['QC','QC baja']].map(([k,l])=>`<button data-f="${k}" aria-pressed="${F.f===k}">${l}</button>`).join('')}</div><ol class="wlist" id="wl"></ol>`}
+function fillWords(){const strip=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s/g,'').toLowerCase();const q=F.q.trim(),sq=strip(q),seen=seenAll();
+  let list=F.f==='mine'?ORDER.filter(i=>seen.has(i)):ORDER.filter(i=>W[i].lv===F.f);
+  if(q)list=list.filter(i=>{const w=W[i];return w.h.includes(q)||strip(w.p).includes(sq)||w.m.toLowerCase().includes(q.toLowerCase())});
+  $('#wl').innerHTML=list.length?list.map(row).join(''):`<li class="empty">Tidak ditemukan.</li>`}
+function render(){if(!LV[SEL])SEL=curLv();header();$('#view').innerHTML=TAB==='home'?vHome():TAB==='review'?vReview():TAB==='mock'?vMock():TAB==='listen'?vListen():TAB==='gram'?vGrammar():vWords();if(TAB==='words')fillWords();
+  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.tab===TAB)))}
+
+/* ---------- overlay ---------- */
+const ov=$('#ov'),ovin=$('#ovin'),pb=$('#pb'),pt=$('#pt');let Q=null;
+function applyFont(){document.documentElement.dataset.zf=S.font}
+function applyQuiet(){document.documentElement.classList.toggle('quiet',!!S.quiet);document.querySelectorAll('[data-act=quiet]').forEach(b=>b.setAttribute('aria-pressed',String(!!S.quiet)))}
+function applyTog(){applyFont();applyQuiet();const r=document.documentElement;r.classList.toggle('nopy',!S.py);r.classList.toggle('notr',!S.tr);document.querySelectorAll('.tg[data-tog]').forEach(b=>b.setAttribute('aria-pressed',String(!!S[b.dataset.tog])))}
+function openOv(){applyTog();ov.hidden=false;document.body.style.overflow='hidden';ov.scrollTop=0}
+function closeOv(){hidePop();GS=null;SP=null;if(DT.on&&DICT)DICT.stop().catch(()=>{});C=null;ov.hidden=true;document.body.style.overflow='';Q=null;MK=null;LP=null;clearInterval(MT);stopAudio();render()}
+function openStudy(){const ids=LV[SEL].ids;Q=null;const n=ids.length+1;pt.textContent='Kenalan';pb.style.width=(1/n*100)+'%';
+  ovin.innerHTML=`<p class="qlab">Kenalan dengan kata ${LV[SEL].lv==='QC'?'QC baja '+(SEL-QC0+1):'level '+(SEL+1)} · geser kartu</p><div class="deck" id="deck">${ids.map(card).join('')}<article class="card endc"><div class="zs big2">準備好了嗎？</div><p>Sekarang latihan sampai semua kata khatam.</p><button class="btn primary wide" data-act="practice">Mulai latihan</button></article></div>
+  <div class="nav2"><button class="btn ghost" data-act="prev">‹ Sebelumnya</button><span class="count" id="cnt">1/${n}</span><button class="btn ghost" data-act="nxt">Berikutnya ›</button></div>`;
+  openOv();const deck=$('#deck');deck.addEventListener('scroll',()=>{const k=Math.round(deck.scrollLeft/(deck.clientWidth+16));$('#cnt').textContent=(k+1)+'/'+n;pb.style.width=((k+1)/n*100)+'%'},{passive:true});
+  say(W[ids[0]].h)}
+function card(i){const w=W[i],ch=[...w.h];return `<article class="card" data-w="${i}"><span class="tag">${w.lv}</span><div class="tzw" style="--n:${ch.length}">${ch.map(c=>`<span class="tz">${c}</span>`).join('')}</div><div class="cpy">${w.p} ${spk(w.h)}</div>${stkBtn(w.h)}<div class="cmn">${w.m}</div>${w.xs.map(x=>`<div class="cex"><p class="ex zh">${hl(w,x)} ${spk(x.e,'sm')}</p><p class="pyl pyx">${x.ep}</p><p class="ext trx">${x.et}</p></div>`).join('')}</article>`}
+function deckGo(dir){const d=$('#deck');if(!d)return;d.scrollBy({left:dir*(d.clientWidth+16),behavior:'smooth'});const k=Math.round(d.scrollLeft/(d.clientWidth+16))+dir,c=d.children[k];if(c&&c.dataset.w)setTimeout(()=>say(W[+c.dataset.w].h),300)}
+
+/* learn = master a level; rev = spaced review session (wrong answers come back until right) */
+function openPractice(mode,ids,label){MK=null;LP=null;
+  if(mode==='learn'){const L=LV[SEL].ids;if(L.some(i=>!ws(i).m)){Q={mode,lv:SEL,pool:L,last:-1};openOv();return next()}mode='rev';ids=shuf(L);label=`Ulang level ${SEL+1}`}
+  if(!ids||!ids.length)return;Q={mode:'rev',queue:ids.slice(),total:ids.length,asked:new Set(),wr:new Set(),clear:new Set(),ok:0,last:-1,label:label||'Pengulangan'};openOv();next()}
+function prog(){if(!Q)return;if(Q.mode==='rev'){pb.style.width=Q.clear.size/Q.total*100+'%';pt.textContent=`${Q.clear.size}/${Q.total}`}
+  else{const got=Q.pool.reduce((a,x)=>a+(ws(x).m?3:ws(x).p),0);pb.style.width=got/(Q.pool.length*3)*100+'%';pt.textContent=`${Q.pool.filter(x=>ws(x).m).length}/${Q.pool.length} khatam`}}
+function next(){let i;
+  if(Q.mode==='rev'){if(!Q.queue.length)return finish();if(Q.queue.length>1&&Q.queue[0]===Q.last)Q.queue.push(Q.queue.shift());i=Q.queue.shift()}
+  else{const left=Q.pool.filter(x=>!ws(x).m);if(!left.length)return finish();const c=left.length>1?left.filter(x=>x!==Q.last):left;const mn=Math.min(...c.map(x=>ws(x).p));const low=c.filter(x=>ws(x).p<=mn+1);i=low[Math.floor(Math.random()*low.length)]}
+  Q.last=i;Q.cur=mkQ(i);drawQ();prog()}
+function mkQ(i){const w=W[i],p=ws(i).p,t=['h2m','m2h'],x=rx(w);if(p>=1||Q.mode==='rev'){t.push('p2h');if(x.e.includes(w.h))t.push('cl','cl');if(canSay()&&!S.quiet)t.push('a2h')}
+  const type=t[Math.floor(Math.random()*t.length)],len=[...w.h].length;
+  const grp=x=>(x.lv==='QC')===(w.lv==='QC');let pool=W.filter(x=>x.id!==i&&x.m!==w.m&&x.h!==w.h&&grp(x)&&(type==='h2m'||[...x.h].length===len));if(pool.length<3)pool=W.filter(x=>x.id!==i&&x.m!==w.m&&grp(x));if(pool.length<3)pool=W.filter(x=>x.id!==i&&x.m!==w.m);
+  return{i,type,x,ch:shuf([w,...shuf(pool).slice(0,3)]),done:false}}
+const LAB={h2m:'Apa arti kata ini?',m2h:'Mana hanzi yang tepat?',p2h:'Pinyin ini kata yang mana?',a2h:'Dengarkan, lalu pilih kata yang tepat',cl:'Isi bagian yang kosong'};
+function drawQ(){const q=Q.cur,w=W[q.i];let big;
+  if(q.type==='h2m')big=`<span class="w zh">${w.h}</span>`;
+  else if(q.type==='m2h')big=`<span class="m">${w.m}</span>`;
+  else if(q.type==='p2h')big=`<span class="p">${w.p}</span>`;
+  else if(q.type==='a2h')big=`<button class="say lg" data-speak="${esc(w.h)}" aria-label="Putar lagi">${SPK}</button>`;
+  else big=`<span class="s zh">${q.x.e.split(w.h).join('<span class="blank"></span>')}<span class="t trx">${q.x.et}</span></span>`;
+  const isM=q.type==='h2m',again=Q.mode==='rev'&&Q.wr.has(q.i);
+  ovin.innerHTML=`<p class="qlab">${Q.mode==='rev'?esc(Q.label)+' · ':''}${LAB[q.type]}${again?' <span class="tagw">ulang</span>':''}</p><div class="qbig">${big}</div><div class="opts">${q.ch.map((c,k)=>`<button class="opt${isM?'':' zh'}" data-c="${k}">${isM?c.m:c.h}</button>`).join('')}</div><div id="fb"></div>`;
+  ov.scrollTop=0;if(q.type==='a2h')setTimeout(()=>say(w.h),250)}
+function answer(k){const q=Q&&Q.cur;if(!q||q.done)return;q.done=true;const w=W[q.i],ok=q.ch[k].id===q.i,s={...ws(q.i)},now=Date.now();let title;
+  if(Q.mode==='rev'){const first=!Q.asked.has(q.i);Q.asked.add(q.i);
+    if(ok){Q.clear.add(q.i);if(first)Q.ok++;
+      if(Q.wr.has(q.i)){s.b=0;s.due=now+DAY}else{s.b=Math.min(5,(s.b||0)+(s.m?1:0));s.due=now+IV[s.b]*DAY;s.k=false}
+      s.m=true;s.p=3;title=Q.wr.has(q.i)?'Benar! Besok kata ini diulang lagi.':`Benar! Muncul lagi ${IV[s.b]} hari lagi.`}
+    else{Q.wr.add(q.i);Q.queue.push(q.i);if(s.m){s.b=0;s.k=true;s.due=now+DAY}title='Belum tepat. Nanti ditanyakan lagi di sesi ini.'}}
+  else{if(ok){s.p=Math.min(3,s.p+1);if(s.p>=3&&!s.m){s.m=true;s.b=0;s.due=now+DAY;s.k=false}}else s.p=Math.max(0,s.p-1);
+    title=ok?(s.m?'Benar! Kata ini sudah khatam ✓':`Benar! (${s.p}/3)`):`Belum tepat (${s.p}/3)`}
+  S.w[q.i]=s;markAct();save();
+  document.querySelectorAll('.opt').forEach((b,j)=>{b.classList.add('dn');b.dataset.wd=q.ch[j].id;if(q.ch[j].id===q.i)b.classList.add('ok');else if(j===k)b.classList.add('no')});
+  $('#fb').innerHTML=`<div class="fb ${ok?'good':'bad'}"><h4>${title}</h4><div class="line"><span class="zh">${w.h}</span><span class="py">${w.p}</span>${spk(w.h)}${stkBtn(w.h,'sm')}</div><div>${w.m}</div><p class="ex zh">${hl(w,q.x)} ${spk(q.x.e,'sm')}</p><p class="pyl pyx">${q.x.ep}</p><p class="ext trx">${q.x.et}</p><p class="taph">Ketuk (atau arahkan kursor ke) hanzi mana pun untuk melihat arti dan mendengar suaranya.</p><button class="btn primary next" data-act="next">Lanjut</button></div>`;
+  say(w.h);prog();setTimeout(()=>{const n=document.querySelector('.next');if(n){n.scrollIntoView({block:'nearest',behavior:'smooth'});n.focus({preventScroll:true})}},80)}
+function finish(){pb.style.width='100%';
+  if(Q.mode==='rev'){pt.textContent='Selesai';const wr=[...Q.wr],more=due().length;
+    ovin.innerHTML=`<div class="end"><div class="zs big2">${Q.ok}/${Q.total}</div><p>benar di percobaan pertama.</p><p>${wr.length?`Kata lemah: <span class="zh">${wr.map(i=>W[i].h).join('、')}</span>. Semuanya sudah dijawab benar dan dijadwalkan diulang besok.`:'Sempurna, semua kata masih kamu ingat!'}</p>${more?`<button class="btn primary wide" data-act="rdue">Ulang lagi (${Math.min(more,20)} kata waktunya)</button>`:''}<button class="btn ${more?'ghost':'primary'} wide" data-act="close">Selesai</button></div>`;return}
+  const n=Q.lv,first=!S.lvd[n];S.lvd[n]=true;save();const nx=n+1<LV.length?n+1:-1;pt.textContent='過關';
+  ovin.innerHTML=`<div class="end"><div class="zs big2">過關了！</div><p>Level ${n+1} selesai${first?`, ${LV[n].ids.length} kata baru masuk ke jadwal pengulangan`:''}.</p>${nx>=0?`<button class="btn primary wide" data-lvgo="${nx}">Lanjut ke level ${nx+1}</button>`:'<p>Semua level sudah selesai. Lanjutkan dengan pengulangan dan mock test!</p>'}<button class="btn ghost wide" data-act="close">Kembali</button></div>`}
+
+/* ---------- mock test + listening ---------- */
+let MK=null,MT=null,LP=null;
+const WHO={M:'男',F:'女'};
+const optZ=(z,p,attr)=>`<button class="opt zh mk" ${attr}>${z}<span class="pyl pyx">${p}</span></button>`;
+const trans=d=>d.l.map(([w,z,p,i])=>`<p class="tl"><span class="who">${WHO[w]}：</span><span class="zh">${lk(z)}</span><span class="pyl pyx">${p}</span><span class="ext trx">${i}</span></p>`).join('')+`<p class="tl"><span class="who">問：</span><span class="zh">${lk(d.q)}</span><span class="pyl pyx">${d.qp}</span><span class="ext trx">${d.qi}</span></p>`;
+const transP=d=>`<p class="tl"><span class="who">${WHO[d.s[0]]}：</span><span class="zh">${lk(d.s[1])}</span><span class="pyl pyx">${d.s[3]}</span><span class="ext trx">${d.s[2]}</span></p>`;
+const exBox=t=>`<div class="exb"><b>Penjelasan</b><p>${t}</p></div>`;
+const wordEx=w=>`<b class="zh">${w.h}</b> (${w.p}) = ${w.m}.`;
+const rspSeq=(d,num)=>{const q=[];if(num)q.push({r:'N',t:'第'+num+'題'},{p:600});q.push({r:d.s[0],t:d.s[1]});return q};
+function setAud(on,txt){const a=$('#aud');if(!a)return;a.classList.toggle('on',on);$('#audT').textContent=txt}
+/* pick questions not seen recently, so every session is different */
+function pickFresh(key,len,n){const seen=new Set(S.seen[key]||[]);let fr=shuf([...Array(len).keys()].filter(i=>!seen.has(i)));
+  if(fr.length<n){S.seen[key]=[];fr=fr.concat(shuf([...Array(len).keys()].filter(i=>!fr.includes(i))))}
+  const out=fr.slice(0,n);S.seen[key]=(S.seen[key]||[]).concat(out);return out}
+
+/* ---------- ability toward B1 ---------- */
+function ability(){const L=learned(),a2=L.filter(i=>W[i].lv==='A2').length,b1=L.filter(i=>W[i].lv==='B1').length,ms=S.mocks.slice(-5);
+  const msl=ms.filter(m=>!m.q),lisM=msl.length?msl.reduce((a,m)=>a+m.l,0)/(msl.length*6):null,read=ms.length?ms.reduce((a,m)=>a+m.r,0)/(ms.length*6):null;
+  const lr=S.lr.slice(-40),lisP=lr.length>=5?lr.reduce((a,b)=>a+b,0)/lr.length:null;
+  const lis=lisM!=null&&lisP!=null?lisM*.6+lisP*.4:(lisM!=null?lisM:lisP),voc=(a2+b1)/(A2n+B1n),gram=gAll();
+  const score=Math.round(100*(voc*.35+(lis||0)*.25+(read||0)*.25+(gram||0)*.15));
+  const lab=score>=75?'Siap mencoba TOCFL B1':score>=50?'Menuju B1':score>=25?'Level A2':'Membangun dasar A2';
+  return{a2,b1,lis,read,gram,score,lab,nomock:!ms.length}}
+function abilityCard(){const A=ability(),bar=(lab,v,txt)=>`<div class="ab"><span>${lab}</span><div class="abm"><i style="width:${v==null?0:Math.round(v*100)}%"></i></div><b>${txt}</b></div>`;
+  return `<div class="abil"><div class="abh"><div><p class="sect" style="margin:0">Progres menuju B1</p><div class="abs">${A.score}<small>%</small></div><p class="abl">${A.lab}</p></div><div class="abr" style="--p:${A.score}"><span class="zh">B1</span></div></div>
+  ${bar('Kosakata A2',A.a2/A2n,`${A.a2}/${A2n}`)}${bar('Kosakata B1',A.b1/B1n,`${A.b1}/${B1n}`)}${bar('Listening',A.lis,A.lis==null?'belum ada':Math.round(A.lis*100)+'%')}${bar('Membaca',A.read,A.read==null?'belum ada':Math.round(A.read*100)+'%')}${bar('Grammar',A.gram,A.gram==null?'belum ada':Math.round(A.gram*100)+'%')}
+  <p class="hint" style="margin:8px 0 0">Perkiraan dari kosakata yang khatam (35%), listening (25%), membaca di 5 mock test terakhir (25%), dan grammar (15%). Bukan skor resmi TOCFL.${A.nomock?' Ikuti mock test supaya nilai listening dan membaca terisi.':''}</p></div>`}
+
+/* ---------- mock test ---------- */
+function vMock(){const h=S.mocks.slice(-5).reverse();
+  return `${quietNote()}${S.quiet?'':sndBox()}<h2 class="h2 zh">模擬考<span>Mock test TOCFL</span></h2>
+  <p class="lead">12 soal · 15 menit: 6 soal <b class="zh">聽力</b> (listening) + 6 soal <b class="zh">閱讀</b> (membaca), level A2–B1. Soalnya diambil dari bank ${LIS.length} percakapan, ${RSP.length} soal respons, ${REA.length} bacaan, dan kosakata, dan yang sudah keluar tidak diulang sampai semua habis.</p>
+  <button class="btn primary wide" data-act="mock">Mulai mock test</button>
+  <p class="sec">Audio di mock test diputar</p><div class="seg s2">${[1,2].map(n=>`<button data-plays="${n}" aria-pressed="${S.plays===n}">${n}×</button>`).join('')}</div>
+  <p class="hint">Seperti saat ujian: audio langsung diputar dan tidak bisa diulang. Urutannya: nomor soal (第1題) → percakapan → pertanyaan “請問…”, lalu kamu pilih jawaban yang tertulis. Setelah selesai ada pembahasan dan penjelasan untuk setiap soal. Mau latihan listening dengan audio yang bisa diulang? Buka tab <b class="zh">聽力</b>.</p>
+  ${h.length?`<p class="sec">Hasil terakhir</p><ul class="hist">${h.map(m=>`<li><span>${esc(m.d)}</span><span><span class="zh">聽</span> ${m.l}/6 · <span class="zh">讀</span> ${m.r}/6 · <b>${m.l+m.r}/12</b></span></li>`).join('')}</ul>`:''}
+  <p class="sec">Kemampuanmu</p>${abilityCard()}`}
+function startMock(){stopAudio();clearInterval(MT);Q=null;LP=null;
+  const P=pickFresh('P',RSP.length,2).map(i=>({k:'P',d:RSP[i],o:shuf([0,1,2,3])}));
+  const L=pickFresh('L',LIS.length,4).map(i=>({k:'L',d:LIS[i],o:shuf([0,1,2,3])}));
+  const R=pickFresh('R',REA.length,3).map(i=>({k:'R',d:REA[i],o:shuf([0,1,2,3])}));
+  const lw=learned().filter(i=>W[i].lv!=='QC'),src=(lw.length>=6?lw:ORDER.slice(0,Math.max(60,seenAll().size))).filter(i=>W[i].lv!=='QC'&&W[i].xs.some(x=>x.e.includes(W[i].h)));
+  const C=shuf(src).slice(0,3).map(i=>{const w=W[i],len=[...w.h].length;let ds=W.filter(x=>x.id!==i&&x.m!==w.m&&[...x.h].length===len);if(ds.length<3)ds=W.filter(x=>x.id!==i);return{k:'C',w:i,x:rx(w),ch:shuf([w,...shuf(ds).slice(0,3)]).map(x=>x.id)}});
+  save();MK={items:[...P,...L,...C,...R],i:-1,ans:[],sel:null,end:0,fin:false};
+  pb.style.width='0';pt.textContent='15:00';openOv();mIntro('L');MT=setInterval(tick,1000)}
+const isLis=it=>it.k==='L'||it.k==='P';
+function mIntro(p){ovin.innerHTML=p==='L'
+  ?`<div class="end"><p class="sect">第一部分</p><div class="zs big2">聽力</div><p>6 soal: 2 soal pilih respons, lalu 4 soal percakapan. Audio diputar ${S.plays}× lalu berhenti, jadi dengarkan baik-baik. Pastikan HP tidak dalam mode senyap.</p><button class="btn primary wide" data-act="mgo">Mulai</button></div>`
+  :`<div class="end"><p class="sect">第二部分</p><div class="zs big2">閱讀</div><p>6 soal: pilih kata yang tepat untuk kalimat, lalu baca pengumuman atau pesan pendek dan jawab pertanyaannya.</p><button class="btn primary wide" data-act="mgo">Lanjut</button></div>`;ov.scrollTop=0}
+function tick(){if(!MK||MK.fin)return;const n=MK.items.length;pb.style.width=Math.max(0,MK.i+1)/n*100+'%';
+  const s=MK.end?Math.max(0,Math.round((MK.end-Date.now())/1000)):900;pt.textContent=`${Math.max(1,MK.i+1)}/${n} · ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+  if(MK.end&&s<=0)finishMock()}
+const AUDBOX=(t2)=>`<div class="aud on" id="aud"><span class="say lg" aria-hidden="true">${SPK}</span><div><b id="audT">Mendengarkan…</b><span class="s2">${t2}</span></div></div><button class="linkb" data-act="m-read">Tidak bisa mendengar sekarang? Ganti jadi teks</button>`;
+function mShow(i){MK.i=i;MK.sel=null;const it=MK.items[i],last=i===MK.items.length-1;let top,opts;
+  const sec=isLis(it)?'第一部分 聽力':'第二部分 閱讀';
+  const rd=isLis(it)&&(S.quiet||it.read);if(rd){it.read=true;MK.readUsed=true}
+  if(it.k==='L'){top=rd?`<p class="hint" style="margin:0 0 6px">Mode baca (tanpa suara)</p>`+readBox(it):AUDBOX('Audio tidak bisa diulang, seperti ujian.');opts=it.o.map((o,k)=>optZ(it.d.o[o],it.d.op[o],`data-m="${k}"`))}
+  else if(it.k==='P'){top=`<p class="q2"><span class="zh">請選出最適當的回答</span> <span class="hint">· Pilih respons yang paling tepat</span></p>${rd?readBox(it):AUDBOX('Dengarkan kalimatnya, lalu pilih jawaban yang cocok.')}`;opts=it.o.map((o,k)=>optZ(it.d.o[o],it.d.op[o],`data-m="${k}"`))}
+  else if(it.k==='R'){const d=it.d;top=`<div class="psg zh">${d.t}<p class="pyl pyx">${d.tp}</p></div><p class="q2 zh">${d.q}<span class="pyl pyx">${d.qp}</span></p>`;opts=it.o.map((o,k)=>optZ(d.o[o],d.op[o],`data-m="${k}"`))}
+  else{const w=W[it.w];top=`<p class="q2"><span class="zh">選出最適合的詞</span> <span class="hint">· Pilih kata yang paling tepat</span></p><div class="psg zh">${it.x.e.split(w.h).join('<span class="blank"></span>')}</div>`;opts=it.ch.map((id,k)=>optZ(W[id].h,W[id].p,`data-m="${k}"`))}
+  ovin.innerHTML=`<p class="sect">${sec} · 第 ${i+1} 題</p>${top}<div class="opts">${opts.join('')}</div><button class="btn primary next" data-act="mnext" id="mn" disabled>${last?'Selesai & lihat hasil':'Berikutnya'}</button>`;
+  ov.scrollTop=0;tick();if(isLis(it)&&!rd)playMock()}
+async function playMock(){const tok=++PT,it=MK.items[MK.i],seq=it.k==='P'?rspSeq(it.d,MK.i+1):lisSeq(it.d,MK.i+1);try{synth&&synth.cancel()}catch(e){}
+  if(!synth&&!TTS){setAud(false,'Suara tidak tersedia di tampilan ini.');return}
+  for(let r=0;r<S.plays;r++){setAud(true,r?`Diputar sekali lagi (${r+1}/${S.plays})`:`Mendengarkan… (${r+1}/${S.plays})`);if(r)await wait(1500);if(!(await playSeq(seq,tok)))return}
+  if(tok===PT)setAud(false,'Audio selesai. Pilih jawabanmu.')}
+function mSel(k){if(!MK||MK.fin)return;MK.sel=k;document.querySelectorAll('[data-m]').forEach(b=>b.classList.toggle('sel',+b.dataset.m===k));const n=$('#mn');if(n)n.disabled=false}
+function mNext(){if(!MK)return;MK.ans[MK.i]=MK.sel;stopAudio();const n=MK.i+1;
+  if(n>=MK.items.length)return finishMock();
+  if(!isLis(MK.items[n])&&isLis(MK.items[MK.i])){MK.i=n-1;mIntro('R');tick();return}
+  mShow(n)}
+function finishMock(){if(!MK||MK.fin)return;clearInterval(MT);stopAudio();if(MK.i>=0&&MK.ans[MK.i]==null&&MK.sel!=null)MK.ans[MK.i]=MK.sel;MK.fin=true;
+  const res=MK.items.map((it,k)=>{const a=MK.ans[k];return{it,a,ok:a!=null&&(it.k==='C'?it.ch[a]===it.w:it.o[a]===0)}});
+  const l=res.filter(x=>isLis(x.it)&&x.ok).length,r=res.filter(x=>!isLis(x.it)&&x.ok).length,t=l+r,wrong=res.filter(x=>!x.ok).length;
+  S.mocks.push({d:TODAY,l,r,q:!!MK.readUsed});S.mocks=S.mocks.slice(-20);save();
+  pt.textContent='Hasil';pb.style.width='100%';
+  ovin.innerHTML=`<div class="end" style="padding:14px 0 4px"><div class="zs big2">${t}/12</div><p>${t>=10?'Bagus sekali, pertahankan!':t>=7?'Lumayan! Pelajari penjelasan soal yang salah di bawah.':'Terus latihan. Baca penjelasan di bawah, lalu coba lagi.'}</p></div>
+  <div class="score"><div><span class="zh">聽力</span> Listening<b>${l}/6</b></div><div><span class="zh">閱讀</span> Membaca<b>${r}/6</b></div></div>
+  <div class="chips" style="margin:4px 0 10px"><button data-rvf="all" aria-pressed="true">Semua soal</button><button data-rvf="no" aria-pressed="false">Hanya yang salah (${wrong})</button></div>
+  ${MK.readUsed?'<p class="hint">Sebagian soal listening dikerjakan dalam mode baca, jadi nilai listening tes ini tidak dihitung ke progres B1.</p>':''}<p class="hint">Setiap soal punya penjelasan, transkrip audio, pinyin, dan terjemahan. Tombol 拼音 dan ID di atas untuk tampil/sembunyi.</p>
+  <div id="rvl">${res.map(rv).join('')}</div>${abilityCard()}<button class="btn primary wide" data-act="mock">Mock test baru (soal berbeda)</button><button class="btn ghost wide" data-act="close">Selesai</button>`;ov.scrollTop=0}
+function rv({it,a,ok},k){let body,your,right;
+  if(it.k==='C'){const w=W[it.w];your=a!=null?W[it.ch[a]].h:'—';right=w.h;
+    body=`<p class="ex zh">${hl(w,it.x)}</p><p class="pyl pyx">${it.x.ep}</p><p class="ext trx">${it.x.et}</p>${exBox(`${wordEx(w)}${a!=null&&!ok?` Pilihanmu <b class="zh">${W[it.ch[a]].h}</b> = ${W[it.ch[a]].m}, tidak cocok di kalimat ini.`:''}`)}`}
+  else{const d=it.d;your=a!=null?d.o[it.o[a]]:'—';right=d.o[0];
+    const play=spk('')?`<button class="btn ghost" style="min-height:40px;margin:4px 0" data-speakl="${it.k}:${(it.k==='L'?LIS:RSP).indexOf(d)}">Putar audio</button>`:'';
+    if(it.k==='L')body=play+trans(d);
+    else if(it.k==='P')body=play+transP(d)+`<p class="tl"><span class="who">答：</span><span class="zh">${lk(d.o[0])}</span><span class="pyl pyx">${d.op[0]}</span></p>`;
+    else body=`<p class="tl zh">${lk(d.t)}<span class="pyl pyx">${d.tp}</span><span class="ext trx">${d.ti}</span></p><p class="tl"><span class="who">問：</span><span class="zh">${lk(d.q)}</span><span class="pyl pyx">${d.qp}</span></p>`;
+    body+=exBox(d.ex)}
+  const lab={L:'聽力 · 對話',P:'聽力 · 回應',C:'閱讀 · 選詞',R:'閱讀 · 短文'}[it.k];
+  return `<div class="rv${ok?'':' bad'}"><h4><span class="${ok?'ok':'no'}">${ok?'✓':'✗'}</span> ${k+1}. <span class="zh">${lab}</span></h4><p class="hint" style="margin:0 0 4px">Jawabanmu: <span class="zh lk" ${pa(it,a)}>${your}</span>${ok?'':` · Benar: <b class="zh lk" ${pa(it,it.k==='C'?it.ch.indexOf(it.w):it.o.indexOf(0))}>${right}</b>`}</p>${body}</div>`}
+
+function pa(it,a){if(a==null||a<0)return '';if(it.k==='C')return `data-wd="${it.ch[a]}"`;const o=it.o[a];return `data-pz="${esc(it.d.o[o])}" data-pp="${esc(it.d.op[o])}"`}
+/* ---------- listening practice ---------- */
+const LMODES=[['mix','綜合 Campuran','Semua jenis soal diacak'],['L','對話 Percakapan','Dialog pria–wanita, lalu jawab pertanyaannya'],['P','回應 Pilih respons','Dengar satu kalimat, pilih jawaban yang pas'],['S','句子 Kalimat','Dengar kalimat contoh, pilih artinya'],['K','生字 Dengar kata','Dengar satu kata, pilih hanzinya']];
+function vListen(){const lr=S.lr.slice(-40),acc=lr.length?Math.round(lr.reduce((a,b)=>a+b,0)/lr.length*100):null,h=S.lh.slice(-5).reverse();
+  return `${quietNote()}${S.quiet?'':sndBox()}<h2 class="h2 zh">聽說<span>Listening & ngobrol</span></h2>${convSection()}<p class="sec">聽力 · Latihan listening</p>
+  <p class="lead">${acc==null?'Belum ada latihan. Pilih jenis latihan di bawah.':`Akurasi ${lr.length} soal terakhir: <b>${acc}%</b>`}</p>
+  ${spSection()}
+  <p class="sec" style="margin-top:20px">Latihan soal listening</p><div class="lmodes" style="margin-top:0">${LMODES.map(([k,t,d])=>`<button class="lmode" data-lm="${k}"><b class="zh">${t}</b><span>${d}</span></button>`).join('')}</div>
+  <p class="sec">Kecepatan suara</p><div class="seg s3">${[[.7,'Pelan'],[.85,'Sedang'],[1,'Normal']].map(([r,l])=>`<button data-rate="${r}" aria-pressed="${S.rate===r}">${l}</button>`).join('')}</div>
+  <p class="hint">Satu sesi 10 soal. Audio boleh diulang. Setelah menjawab muncul transkrip, pinyin, terjemahan, dan penjelasan. Soal kalimat dan kata diambil dari level yang sudah kamu buka. Tips: sembunyikan pinyin dulu (tombol 拼音), baru buka setelah menjawab.</p>
+  ${h.length?`<p class="sec">Sesi terakhir</p><ul class="hist">${h.map(x=>`<li><span>${esc(x.d)} · ${esc(x.m==='T'?'段落 Cerita':(LMODES.find(m=>m[0]===x.m)||LMODES[0])[1])}</span><b>${x.ok}/${x.n}</b></li>`).join('')}</ul>`:''}`}
+function startLis(mode){stopAudio();clearInterval(MT);Q=null;MK=null;LP={mode:mode||'mix',n:0,ok:0,total:10,wrong:[]};pb.style.width='0';openOv();lpNext()}
+function lpType(){if(LP.mode!=='mix')return LP.mode;const r=Math.random();return r<.35?'L':r<.6?'P':r<.8?'S':'K'}
+const lpPool=()=>{const s=[...seenAll()];return s.length>=4?s:ORDER.slice(0,24)};
+function lpNext(){stopAudio();if(LP.n>=LP.total)return lpEnd();const t=lpType();let it;
+  if(t==='L'){const i=pickFresh('LP',LIS.length,1)[0];it={k:'L',d:LIS[i],o:shuf([0,1,2,3])}}
+  else if(t==='P'){const i=pickFresh('PP',RSP.length,1)[0];it={k:'P',d:RSP[i],o:shuf([0,1,2,3])}}
+  else{const pool=lpPool(),i=pool[Math.floor(Math.random()*pool.length)],w=W[i];
+    if(t==='S'){const xx=rx(w),ch=shuf([w,...shuf(W.filter(x=>x.id!==i)).slice(0,3)]).map(x=>x.id);it={k:'S',w:i,x:xx,ch,ct:ch.map(id=>id===i?xx.et:rx(W[id]).et)}}
+    else{const len=[...w.h].length;let ds=W.filter(x=>x.id!==i&&x.h!==w.h&&[...x.h].length===len);if(ds.length<3)ds=W.filter(x=>x.id!==i);it={k:'K',w:i,ch:shuf([w,...shuf(ds).slice(0,3)]).map(x=>x.id)}}}
+  LP.cur=it;LP.done=false;it.read=!!S.quiet;lpDraw()}
+function lpDraw(){const it=LP.cur;pt.textContent=`${LP.n+1}/${LP.total} · benar ${LP.ok}`;pb.style.width=LP.n/LP.total*100+'%';
+  const opts=it.k==='L'||it.k==='P'?it.o.map((o,k)=>optZ(it.d.o[o],it.d.op[o],`data-lc="${k}"`)):it.k==='S'?it.ct.map((t,k)=>`<button class="opt" data-lc="${k}">${t}</button>`):it.ch.map((id,k)=>`<button class="opt zh" data-lc="${k}">${W[id].h}</button>`);
+  const lab=it.read?{L:'對話 · Mode baca: baca percakapan, lalu jawab pertanyaannya',P:'回應 · Mode baca: pilih respons yang tepat',S:'句子 · Mode baca: apa arti kalimat ini?',K:'生字 · Mode baca: pinyin ini hanzinya yang mana?'}[it.k]:{L:'對話 · Dengarkan percakapan, lalu jawab pertanyaannya',P:'回應 · 請選出最適當的回答 (pilih respons yang tepat)',S:'句子 · Dengarkan kalimat, apa artinya?',K:'生字 · Dengarkan kata, mana hanzinya?'}[it.k];
+  const top=it.read?readBox(it):`<div class="aud" id="aud"><button class="say lg" data-act="lplay" aria-label="Putar lagi">${SPK}</button><div><b id="audT">Ketuk untuk memutar</b><span class="s2">Boleh diulang sesukamu.</span></div></div><button class="linkb" data-act="lp-read">Tidak bisa mendengar sekarang? Ganti jadi teks</button>`;
+  ovin.innerHTML=`<p class="sect zh">${lab}</p>${top}<div class="opts">${opts.join('')}</div><div id="fb"></div>`;ov.scrollTop=0;if(!it.read)lpPlay()}
+function readBox(it){const d=it.d;
+  if(it.k==='L')return `<div class="psg">${d.l.map(([w,z])=>`<p class="tl"><span class="who">${WHO[w]}：</span><span class="zh">${esc(z)}</span></p>`).join('')}<p class="tl"><span class="who">問：</span><span class="zh">${esc(d.q)}</span></p></div>`;
+  if(it.k==='P')return `<div class="psg"><p class="tl"><span class="who">${WHO[d.s[0]]}：</span><span class="zh">${esc(d.s[1])}</span></p></div>`;
+  if(it.k==='S')return `<div class="psg zh">${esc(it.x.e)}</div>`;
+  return `<div class="qbig"><span class="p">${W[it.w].p}</span></div>`}
+async function lpPlay(){if(!LP||!LP.cur)return;const it=LP.cur,tok=++PT;try{synth&&synth.cancel()}catch(e){}
+  if(!synth&&!TTS){setAud(false,'Suara tidak tersedia di tampilan ini.');return}
+  const seq=it.k==='L'?lisSeq(it.d,0):it.k==='P'?rspSeq(it.d,0):it.k==='S'?[{r:'F',t:it.x.e}]:[{r:'F',t:W[it.w].h},{p:700},{r:'F',t:W[it.w].h}];
+  setAud(true,'Mendengarkan…');const ok=await playSeq(seq,tok);if(ok)setAud(false,'Ketuk untuk putar lagi')}
+function lpAns(k){if(!LP||LP.done)return;LP.done=true;const it=LP.cur,isO=it.k==='L'||it.k==='P',good=isO?it.o[k]===0:it.ch[k]===it.w;LP.n++;if(good)LP.ok++;else LP.wrong.push(it);
+  if(!it.read){S.lr.push(good?1:0);S.lr=S.lr.slice(-60)}markAct();save();
+  document.querySelectorAll('[data-lc]').forEach((b,j)=>{b.classList.add('dn');if(isO){b.dataset.pz=it.d.o[it.o[j]];b.dataset.pp=it.d.op[it.o[j]]}else b.dataset.wd=it.ch[j];const c=isO?it.o[j]===0:it.ch[j]===it.w;if(c)b.classList.add('ok');else if(j===k)b.classList.add('no')});
+  let body;
+  if(it.k==='L')body=trans(it.d)+exBox(it.d.ex);
+  else if(it.k==='P')body=transP(it.d)+`<p class="tl"><span class="who">答：</span><span class="zh">${it.d.o[0]}</span><span class="pyl pyx">${it.d.op[0]}</span></p>`+exBox(it.d.ex);
+  else if(it.k==='S'){const w=W[it.w];body=`<p class="ex zh">${hl(w,it.x)}</p><p class="pyl pyx">${it.x.ep}</p><p class="ext trx">${it.x.et}</p>`+exBox(`Kata kunci: ${wordEx(w)}`)}
+  else{const w=W[it.w],x=rx(w);body=`<div class="line"><span class="zh">${w.h}</span><span class="py">${w.p}</span>${spk(w.h)}</div><div>${w.m}</div><p class="ex zh">${hl(w,x)}</p><p class="pyl pyx">${x.ep}</p><p class="ext trx">${x.et}</p>${!good?exBox(`Pilihanmu <b class="zh">${W[it.ch[k]].h}</b> (${W[it.ch[k]].p}) = ${W[it.ch[k]].m}. Bandingkan bunyinya dengan <b class="zh">${w.h}</b> (${w.p}).`):''}`}
+  $('#fb').innerHTML=`<div class="fb ${good?'good':'bad'}"><h4>${good?'Benar!':'Belum tepat'}</h4>${it.read?'<p class="hint" style="margin:0 0 6px">Mode baca: tidak dihitung ke akurasi listening.</p>':''}${body}<p class="taph">Ketuk (atau arahkan kursor ke) hanzi mana pun untuk melihat arti dan mendengar suaranya.</p><button class="btn primary next" data-act="lnext">${LP.n>=LP.total?'Lihat hasil':'Soal berikutnya'}</button></div>`;
+  pt.textContent=`${LP.n}/${LP.total} · benar ${LP.ok}`;setTimeout(()=>{const n=document.querySelector('.next');if(n)n.scrollIntoView({block:'nearest',behavior:'smooth'})},80)}
+function lpEnd(){stopAudio();S.lh.push({d:TODAY,m:LP.mode,n:LP.n,ok:LP.ok});S.lh=S.lh.slice(-20);save();pb.style.width='100%';pt.textContent='Selesai';
+  const wr=LP.wrong.map(it=>it.k==='L'?`<li class="zh">${it.d.q} → ${it.d.o[0]}</li>`:it.k==='P'?`<li class="zh">${it.d.s[1]} → ${it.d.o[0]}</li>`:`<li><span class="zh">${W[it.w].h}</span> ${W[it.w].p} · ${W[it.w].m}</li>`).join('');
+  ovin.innerHTML=`<div class="end"><div class="zs big2">${LP.ok}/${LP.n}</div><p>${LP.ok>=9?'Telingamu tajam!':LP.ok>=6?'Bagus, terus latihan.':'Ulangi sesi ini dengan kecepatan Pelan dulu.'}</p></div>${wr?`<p class="sec">Yang perlu diulang</p><ul class="wrl">${wr}</ul>`:''}<button class="btn primary wide" data-lm="${LP.mode}">Sesi baru</button><button class="btn ghost wide" data-act="close">Selesai</button>`;ov.scrollTop=0}
+
+/* ---------- conversation practice (Claude plays the partner) ---------- */
+let SAMPLE=null,DICT=null,C=null;
+const SCN=[
+ ['intro','自我介紹','Perkenalan diri','你是一個台灣大學生，跟對方第一次見面做語言交換。'],
+ ['food','點餐','Pesan makanan','你是台灣小吃店的店員，對方是客人，要點餐（內用或外帶、辣不辣、多少錢）。'],
+ ['road','問路','Tanya jalan','你是捷運站附近的路人，對方要問路。'],
+ ['shop','買東西','Belanja & tukar baju','你是服飾店店員，對方想買衣服、試穿、換尺寸、問打折。'],
+ ['doc','看醫生','Ke klinik','你是診所的醫生，對方是病人，來看病。'],
+ ['rent','租房子','Sewa kamar','你是房東，對方想租你的套房（房租、押金、水電費、合約）。'],
+ ['leave','請假','Izin ke bos','你是對方的老闆，對方打電話來跟你請假。'],
+ ['job','面試','Wawancara kerja (B1)','你是公司的面試官，正在面試對方（經驗、能力、為什麼想來這家公司）。'],
+ ['free','自由聊天','Ngobrol bebas','你是友善的台灣朋友，隨意聊天：週末、興趣、在台灣的生活。'],
+ ['qc','品管實習','QC magang di pabrik baja','你是台灣一家鋼鐵廠品管部的主管，對方是新來的印尼籍品管實習生。用工作上的情境跟對方說話：工安規定、現場檢查、量鋼板的厚度和尺寸、發現缺陷或不合格品時怎麼處理、填檢驗報表、跟主管回報。用品管和鋼鐵業常用的詞（例如：檢驗、抽樣、規格、公差、合格、不合格、隔離、鋼捲、鋼板、爐號），但句子要簡單清楚。'],
+];
+const MIC='<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/></svg>';
+function convSection(){
+  if(!SAMPLE)return `<div class="sndbox"><b class="zh">會話 · Ngobrol pakai suara</b><p>Latihan ngobrol dengan lawan bicara (Claude) belum tersedia di tampilan ini. Buka halaman ini di browser Chrome supaya bisa dipakai.</p><a class="btn primary" href="${APPURL}" target="_blank" rel="noopener">Buka di browser</a></div>`;
+  return `<p class="sec" style="margin-top:4px">會話 · Ngobrol pakai suara</p>
+  <p class="hint" style="margin-top:0">Pilih situasi. Lawan bicaramu berbicara dengan suara, kamu menjawab dengan mic atau ketik. Setiap kalimatmu dikoreksi.</p>
+  <div class="seg s2" style="margin-bottom:10px">${['A2','B1'].map(l=>`<button data-clv="${l}" aria-pressed="${(S.clv||'A2')===l}">Level ${l}</button>`).join('')}</div>
+  <div class="scn">${SCN.map((s,i)=>`<button class="lmode" data-scn="${i}"><b class="zh">${s[1]}</b><span>${s[2]}</span></button>`).join('')}</div>`}
+const cBase=()=>{const sc=SCN[C.sc];return `You are a friendly conversation partner helping an Indonesian learner practise Taiwanese Mandarin for the TOCFL ${C.lv} exam.
+Role-play: ${sc[3]}
+Rules: always use Traditional Chinese characters and Taiwan vocabulary (捷運, 計程車, 便當, 垃圾 lèsè, 腳踏車). Keep each of your lines short (1–2 sentences), natural spoken Mandarin at TOCFL ${C.lv} level, and usually end with a question so the conversation continues. Pinyin uses tone marks and Taiwan pronunciation. Translations are natural Indonesian. Output JSON only, no other text.`};
+const cHist=()=>C.msgs.map(m=>(m.r==='a'?'你':'學生')+'：'+m.zh).join('\n');
+async function cAsk(prompt){const o={modelTier:'default',cache:false};let v;
+  try{if(typeof SAMPLE.json==='function')v=await SAMPLE.json(prompt,o)}catch(e){if(e&&(e.code==='not_granted'||e.code==='rate_limited'))throw e}
+  if(!v||typeof v!=='object'){const r=await SAMPLE(prompt,o),m=String(r&&r.text||'').match(/\{[\s\S]*\}/);if(!m)throw{code:'bad'};v=JSON.parse(m[0])}
+  return v}
+const str=x=>typeof x==='string'?x.slice(0,600):'';
+const hints=v=>Array.isArray(v&&v.hints)?v.hints.slice(0,3).map(h=>({zh:str(h&&h.zh),py:str(h&&h.py),id:str(h&&h.id)})).filter(h=>h.zh):[];
+function startConv(i){stopAudio();clearInterval(MT);Q=null;MK=null;LP=null;C={sc:i,lv:S.clv||'A2',msgs:[],hints:[],busy:false,showH:false,done:null};
+  pt.textContent=SCN[i][1];pb.style.width='0';openOv();drawConv();cTurn(null)}
+function bubA(m,k){return `<div class="bub a"><div class="bh"><span class="zh">${lk(m.zh)}</span>${spk(m.zh)}</div><p class="pyl pyx">${esc(m.py)}</p><p class="ext trx">${esc(m.id)}</p></div>`}
+function bubU(m){return `<div class="bub u"><span class="zh">${esc(m.zh)}</span>${m.fix?`<div class="fix"><b>Lebih tepat:</b> <span class="zh">${esc(m.fix)}</span>${m.fixpy?`<span class="pyl pyx">${esc(m.fixpy)}</span>`:''}${m.note?`<p>${esc(m.note)}</p>`:''}</div>`:m.note?`<p class="okn">✓ ${esc(m.note)}</p>`:''}</div>`}
+function drawConv(){const sc=SCN[C.sc],ci=$('#cmsg');if(ci)C.draft=ci.value;
+  ovin.innerHTML=`<p class="sect"><span class="zh">會話 · ${sc[1]}</span> · ${esc(sc[2])} · ${C.lv}</p>
+  <div class="chat" id="chat">${C.msgs.map(m=>m.r==='a'?bubA(m):bubU(m)).join('')}${C.busy?'<div class="bub a typing"><i></i><i></i><i></i></div>':''}${C.err?`<p class="hint" style="color:var(--bad)">${esc(C.err)}</p>`:''}${C.done?endCard(C.done):''}</div>
+  ${C.done?`<button class="btn primary wide" data-scn="${C.sc}">Ngobrol lagi</button><button class="btn ghost wide" data-act="close">Selesai</button>`:`
+  <div id="hintbox">${C.showH&&C.hints.length?`<div class="hints">${C.hints.map((h,k)=>`<button class="hintc" data-hi="${k}"><span class="zh">${esc(h.zh)}</span><span class="pyl pyx">${esc(h.py)}</span><span class="ext trx">${esc(h.id)}</span></button>`).join('')}</div>`:''}</div>
+  <div class="cin"><button class="mic${DT.on?' on':''}" id="mic" data-act="mic" aria-label="Bicara">${MIC}</button><input id="cmsg" lang="zh-TW" placeholder="說中文… (bicara atau ketik)" autocomplete="off" value="${esc(C.draft||'')}"><button class="btn primary" data-act="csend" ${C.busy?'disabled':''}>Kirim</button></div>
+  <div class="crow"><button class="btn ghost" data-act="chint" ${C.hints.length?'':'disabled'}>${C.showH?'Sembunyikan contoh':'Contoh jawaban'}</button><button class="btn ghost" data-act="cend" ${C.msgs.filter(m=>m.r==='u').length&&!C.busy?'':'disabled'}>Selesai & nilai</button></div>
+  <p class="hint">${DICT?'Ketuk mic, bicara dalam bahasa Mandarin, lalu Kirim. Kalau teksnya salah tangkap, perbaiki dulu sebelum dikirim.':'Mic langsung tidak tersedia di tampilan ini. Ketuk kotak teks, lalu pakai tombol mikrofon di keyboard HP dengan bahasa 中文 (台灣) / 國語.'}</p>`}`;
+  const ch=$('#chat');if(ch)setTimeout(()=>{const l=ch.lastElementChild;if(l)l.scrollIntoView({block:'end',behavior:'smooth'})},50)}
+function endCard(d){return `<div class="abil" style="margin-top:12px"><p class="sect" style="margin:0">Penilaian</p><div class="abs">${d.score}<small>/10</small></div>${d.good?`<p><b>Sudah bagus:</b> ${esc(d.good)}</p>`:''}${d.improve?`<p><b>Perlu ditingkatkan:</b> ${esc(d.improve)}</p>`:''}${d.words.length?`<p class="sec">Kata & frasa berguna</p><ul class="wrl">${d.words.map(w=>`<li><span class="zh">${esc(w.zh)}</span> <span class="pyl pyx" style="display:inline">${esc(w.py)}</span> · ${esc(w.id)}</li>`).join('')}</ul>`:''}<p class="hint">Penilaian dari Claude sebagai latihan, bukan skor resmi.</p></div>`}
+function sayLine(t){if(S.quiet)return;const tok=++PT;try{synth&&synth.cancel()}catch(e){}playSeq([{r:'F',t}],tok)}
+async function cTurn(text){if(!C||C.busy)return;C.busy=true;C.err='';C.showH=false;
+  if(text){C.msgs.push({r:'u',zh:text});C.draft=''}
+  drawConv();
+  try{const last=text;
+    const prompt=cBase()+'\n\n'+(last==null?`Start the conversation with your first line.\nJSON shape: {"zh":"your line","py":"pinyin","id":"Indonesian translation","hints":[{"zh":"","py":"","id":""},{"zh":"","py":"","id":""}]} where hints are two short replies the student could say next.`
+      :`Conversation so far:\n${cHist()}\n\nThe student's latest line is the last 學生 line above. First check it: if it has a grammar or word-choice mistake, or is unnatural, put a corrected natural version in "fix"; if it is fine, leave "fix" empty. "note" is one short Indonesian sentence explaining the correction, or brief praise if it was correct. Then continue the role-play.\nJSON shape: {"fix":"","fixpy":"","note":"","zh":"your reply","py":"","id":"","hints":[{"zh":"","py":"","id":""},{"zh":"","py":"","id":""}]}`);
+    const v=await cAsk(prompt);if(!C)return;
+    if(last!=null){const u=C.msgs[C.msgs.length-1];u.fix=str(v.fix);u.fixpy=str(v.fixpy);u.note=str(v.note);if(u.fix&&u.fix.replace(/[，。？！\s]/g,'')===u.zh.replace(/[，。？！,.?!\s]/g,''))u.fix=''}
+    const a={r:'a',zh:str(v.zh),py:str(v.py),id:str(v.id)};if(a.zh){C.msgs.push(a);sayLine(a.zh)}
+    C.hints=hints(v);markAct();save();
+  }catch(e){if(C)C.err=e&&e.code==='rate_limited'?'Terlalu banyak permintaan, tunggu sebentar lalu kirim lagi.':e&&e.code==='not_granted'?'Izin untuk memakai Claude ditolak, jadi fitur ngobrol tidak bisa jalan.':'Gagal mendapat jawaban. Coba kirim lagi.';if(C&&text){C.msgs.pop();const ci=$('#cmsg');if(ci)ci.value=text}}
+  if(C){C.busy=false;pt.textContent=`${SCN[C.sc][1]} · ${C.msgs.filter(m=>m.r==='u').length} kalimat`;drawConv()}}
+async function cEnd(){if(!C||C.busy)return;C.busy=true;drawConv();
+  try{const v=await cAsk(cBase()+`\n\nConversation:\n${cHist()}\n\nNow stop the role-play and give the student feedback in Indonesian on their Mandarin in this conversation (grammar, word choice, how natural it sounds for TOCFL ${C.lv}).\nJSON shape: {"score":7,"good":"what they did well","improve":"the most important things to improve, with a corrected example in Chinese","words":[{"zh":"","py":"","id":""}]} with score an integer 1–10 and up to 5 useful words or phrases for this situation.`);
+    if(!C)return;C.done={score:Math.max(1,Math.min(10,Math.round(+v.score)||5)),good:str(v.good),improve:str(v.improve),words:Array.isArray(v.words)?v.words.slice(0,5).map(w=>({zh:str(w&&w.zh),py:str(w&&w.py),id:str(w&&w.id)})).filter(w=>w.zh):[]};
+    S.cv=(S.cv||0)+1;save()}
+  catch(e){if(C)C.err='Gagal membuat penilaian. Coba lagi.'}
+  if(C){C.busy=false;drawConv()}}
+const DT={sel:'#cmsg',btn:'#mic',base:'',on:false};
+function micTap(sel,btn){sel=sel||'#cmsg';btn=btn||'#mic';if(!DICT){const i=$(sel);if(i)i.focus();return}
+  if(DT.on){DICT.stop().catch(()=>{});return}
+  DT.sel=sel;DT.btn=btn;DT.base=($(sel)||{}).value||'';
+  DICT.start().catch(e=>{const m=e&&e.code==='not_granted'?'Izin mikrofon ditolak. Pakai tombol mic di keyboard HP saja.':'Mic tidak bisa dimulai. Coba lagi.';if(C){C.err=m;drawConv()}else if(SP){SP.err=m;spDraw()}})}
+function wireDict(){try{DICT.onPartial(({text})=>{const i=$(DT.sel);if(i)i.value=(DT.base||'')+text});
+  DICT.onFinal(({text})=>{DT.base=(DT.base||'')+text;const i=$(DT.sel);if(i)i.value=DT.base});
+  DICT.onState(({state})=>{DT.on=state==='listening';const m=$(DT.btn);if(m)m.classList.toggle('on',DT.on)})}catch(e){}}
+
+/* ---------- grammar practice (word order first) ---------- */
+let GS=null;
+const gAcc=id=>{const x=S.gs[id];return x&&x.n?x.ok/x.n:null};
+const gAll=()=>{const r=S.gr.slice(-40);return r.length>=5?r.reduce((a,b)=>a+b,0)/r.length:null};
+function vGrammar(){const acc=gAll(),row=g=>{const a=gAcc(g.id),x=S.gs[g.id];return `<button class="grow" data-gpt="${g.id}"><span class="gt"><b class="zh">${g.t}</b><span>${g.ti}</span></span><span class="gm"><span class="abm"><i style="width:${a==null?0:Math.round(a*100)}%"></i></span><small>${x&&x.n?Math.round(a*100)+'% · '+x.n+' soal':'belum'}</small></span></button>`};
+  return `<h2 class="h2 zh">語法<span>Grammar & urutan kata</span></h2>
+  <p class="lead">${acc==null?'Latih urutan kata supaya kalimatmu tidak terbalik-balik.':`Akurasi grammar 40 soal terakhir: <b>${Math.round(acc*100)}%</b>`}</p>
+  <button class="btn primary wide" data-ga="order">Susun kalimat (10 soal)</button>
+  <button class="btn ghost wide" data-ga="mix">Latihan campuran (10 soal)</button>
+  <p class="hint">Susun kalimat: ketuk potongan kata sesuai urutan yang benar. Latihan campuran juga berisi soal pilih kalimat yang benar dan isi partikel (了、過、得、把、被…). Poin yang masih lemah lebih sering muncul. Ketuk sebuah poin di bawah untuk membaca penjelasannya.</p>
+  <p class="lvh">A2 · Band A</p><div class="glist">${GRM.filter(g=>g.lv==='A2').map(row).join('')}</div>
+  <p class="lvh">B1 · Band B</p><div class="glist">${GRM.filter(g=>g.lv==='B1').map(row).join('')}</div>`}
+function gPoint(id){const g=GRM.find(x=>x.id===id);if(!g)return;stopAudio();Q=null;MK=null;LP=null;C=null;GS=null;
+  const exs=g.q.filter(q=>q.k==='o').slice(0,3);
+  pt.textContent=g.lv;pb.style.width='0';
+  ovin.innerHTML=`<p class="sect">${g.lv} · Grammar</p><h2 class="h2 zh" style="margin-top:0">${g.t}</h2><p class="lead" style="margin-bottom:10px">${g.ti}</p>
+  <div class="fbox">${esc(g.f)}</div><p>${esc(g.ex)}</p>
+  <div class="okng"><div class="okx"><b>✓ Benar</b><p class="zh">${lk(g.ok)} ${spk(g.ok,'sm')}</p><p class="pyl pyx">${g.okp}</p></div><div class="ngx"><b>✗ Sering salah</b><p class="zh"><s>${esc(g.ng)}</s></p></div></div>
+  <p class="sec">Contoh</p>${exs.map(q=>`<div class="cex"><p class="ex zh">${lk(q.s)} ${spk(q.s,'sm')}</p><p class="pyl pyx">${q.sp}</p><p class="ext trx">${q.tr}</p></div>`).join('<div style="height:8px"></div>')}
+  <button class="btn primary wide" data-gstart="${g.id}">Latihan poin ini (${g.q.length} soal)</button>`;
+  openOv()}
+function gPick(mode,n){const pts=GRM.map(g=>{const a=gAcc(g.id),x=S.gs[g.id];return{g,w:(a==null?1.6:1.2-a)+(x&&x.n>15?0:.3)+Math.random()*.6}}).sort((a,b)=>b.w-a.w);
+  const out=[];let i=0;while(out.length<n&&i<200){const g=pts[i%pts.length].g;i++;const qs=g.q.filter(q=>mode!=='order'||q.k==='o');if(!qs.length)continue;const q=qs[Math.floor(Math.random()*qs.length)];if(out.some(o=>o.q===q))continue;out.push({g,q})}
+  return out}
+function startGram(mode,pid){stopAudio();Q=null;MK=null;LP=null;C=null;
+  let items;if(pid){const g=GRM.find(x=>x.id===pid);items=shuf(g.q).map(q=>({g,q}))}else items=gPick(mode,10);
+  GS={mode:pid?'pt':mode,pid,items,n:0,ok:0,wrong:[]};openOv();gNext()}
+function gNext(){stopAudio();if(GS.n>=GS.items.length)return gEnd();GS.i=GS.n;const it=GS.items[GS.i],q=it.q;
+  it.type=q.k==='f'?'f':GS.mode==='order'?'o':(Math.random()<.65?'o':'c');it.done=false;it.placed=[];
+  if(it.type==='o'){let o;do{o=shuf(q.c.map((_,i)=>i))}while(q.c.length>2&&o.every((v,i)=>v===i));it.pool=o}
+  if(it.type==='c')it.opts=shuf([q.s,...q.bad]);
+  if(it.type==='f')it.opts=shuf(q.o.slice());
+  pt.textContent=`${GS.n+1}/${GS.items.length} · benar ${GS.ok}`;pb.style.width=GS.n/GS.items.length*100+'%';gDraw()}
+function gDraw(){const it=GS.items[GS.i],q=it.q,g=it.g;let body;
+  if(it.type==='o'){const used=new Set(it.placed);
+    body=`<p class="qlab">Susun kalimat · <span class="zh">${g.t}</span></p><div class="qbig" style="min-height:0;padding:16px"><span class="m" style="font-size:20px">${esc(q.tr)}</span></div>
+    <div class="sb${it.done?(it.ok?' good':' bad'):''}" id="sb">${it.placed.length?it.placed.map((ci,k)=>`<button class="chip on zh" data-gpl="${k}" ${it.done?'disabled':''}>${q.c[ci]}</button>`).join(''):'<span class="hint" style="margin:0">Ketuk potongan di bawah sesuai urutan</span>'}<span class="zh endp">${q.p}</span></div>
+    <div class="pool">${it.pool.map(ci=>`<button class="chip zh" data-gch="${ci}" ${used.has(ci)||it.done?'disabled':''}>${q.c[ci]}</button>`).join('')}</div>
+    ${it.done?'':`<div class="crow"><button class="btn ghost" data-act="gclr" ${it.placed.length?'':'disabled'}>Ulang susun</button><button class="btn primary" data-act="gchk" ${it.placed.length===q.c.length?'':'disabled'}>Cek</button></div>`}`}
+  else if(it.type==='c')body=`<p class="qlab">Pilih kalimat yang benar · <span class="zh">${g.t}</span></p><div class="qbig" style="min-height:0;padding:16px"><span class="m" style="font-size:20px">${esc(q.tr)}</span></div><div class="opts">${it.opts.map((s,k)=>`<button class="opt zh mk" data-gc="${k}" ${it.done?'disabled':''}>${s}</button>`).join('')}</div>`;
+  else body=`<p class="qlab">Isi bagian yang kosong · <span class="zh">${g.t}</span></p><div class="qbig"><span class="s zh">${q.s.replace('＿','<span class="blank"></span>')}<span class="t trx">${esc(q.tr)}</span></span></div><div class="opts">${it.opts.map((o,k)=>`<button class="opt zh" data-gc="${k}" ${it.done?'disabled':''}>${o}</button>`).join('')}</div>`;
+  ovin.innerHTML=body+'<div id="fb"></div>';if(it.done)gFb()}
+function gChip(ci){const it=GS.items[GS.i];if(it.done||it.placed.includes(ci))return;it.placed.push(ci);gDraw()}
+function gUnplace(k){const it=GS.items[GS.i];if(it.done)return;it.placed.splice(k,1);gDraw()}
+function gResult(ok){const it=GS.items[GS.i],g=it.g;it.done=true;it.ok=ok;GS.n++;if(ok)GS.ok++;else GS.wrong.push(it);
+  const x=S.gs[g.id]||{n:0,ok:0};x.n++;if(ok)x.ok++;S.gs[g.id]=x;S.gr.push(ok?1:0);S.gr=S.gr.slice(-60);markAct();save();
+  pt.textContent=`${GS.n}/${GS.items.length} · benar ${GS.ok}`;gDraw();say(it.q.k==='f'?it.q.full:it.q.s)}
+function gCheck(){const it=GS.items[GS.i],q=it.q,ans=it.placed.map(i=>q.c[i]).join('');gResult(ans===q.c.join('')||q.alt.includes(ans))}
+function gChoose(k){const it=GS.items[GS.i];if(it.done)return;it.pick=k;const q=it.q;gResult(it.type==='c'?it.opts[k]===q.s:it.opts[k]===q.o[0])}
+function gFb(){const it=GS.items[GS.i],q=it.q,g=it.g,full=q.k==='f'?q.full:q.s;
+  if(it.type!=='o')document.querySelectorAll('[data-gc]').forEach((b,k)=>{const right=it.type==='c'?it.opts[k]===q.s:it.opts[k]===q.o[0];if(right)b.classList.add('ok');else if(k===it.pick)b.classList.add('no')});
+  const mine=it.type==='o'&&!it.ok?`<p class="hint" style="margin:0 0 6px">Susunanmu: <span class="zh">${it.placed.map(i=>q.c[i]).join(' ')}</span></p>`:'';
+  $('#fb').innerHTML=`<div class="fb ${it.ok?'good':'bad'}"><h4>${it.ok?'Benar!':'Belum tepat'}</h4>${mine}<p class="ex zh">${lk(full)} ${spk(full,'sm')}</p><p class="pyl pyx">${q.sp}</p><p class="ext trx">${esc(q.tr)}</p>
+  ${q.k==='o'&&q.alt.length?`<p class="hint" style="margin:6px 0 0">Juga benar: <span class="zh">${q.alt.map(a=>a+q.p).join('　')}</span></p>`:''}
+  <div class="exb"><b class="zh">${g.t} · ${esc(g.ti)}</b><p><b>${esc(g.f)}</b></p><p>${esc(g.ex)}</p></div>
+  <p class="taph">Ketuk (atau arahkan kursor ke) hanzi mana pun untuk melihat artinya.</p><button class="btn primary next" data-act="gnext">${GS.n>=GS.items.length?'Lihat hasil':'Soal berikutnya'}</button></div>`;
+  setTimeout(()=>{const n=document.querySelector('.next');if(n)n.scrollIntoView({block:'nearest',behavior:'smooth'})},80)}
+function gEnd(){stopAudio();pb.style.width='100%';pt.textContent='Selesai';const pts=[...new Map(GS.wrong.map(w=>[w.g.id,w.g])).values()];
+  ovin.innerHTML=`<div class="end"><div class="zs big2">${GS.ok}/${GS.items.length}</div><p>${GS.ok>=9?'Urutan katamu sudah rapi!':GS.ok>=6?'Bagus, tinggal sedikit lagi.':'Baca lagi penjelasan poin di bawah, lalu coba lagi.'}</p></div>
+  ${pts.length?`<p class="sec">Poin yang perlu diulang</p><div class="glist">${pts.map(g=>`<button class="grow" data-gpt="${g.id}"><span class="gt"><b class="zh">${g.t}</b><span>${g.ti}</span></span></button>`).join('')}</div>`:''}
+  <button class="btn primary wide" ${GS.pid?`data-gstart="${GS.pid}"`:`data-ga="${GS.mode}"`}>Latihan lagi</button><button class="btn ghost wide" data-act="close">Selesai</button>`;ov.scrollTop=0}
+
+/* ---------- story listening (段落): listen to a paragraph, retell it, answer questions ---------- */
+let SP=null;
+const sents=t=>t.match(/[^。！？]+[。！？]?/g)||[t];
+const SLV=[[1,'Sangat mudah','Kalimat pendek & sederhana, suara lebih pelan'],[2,'Mudah','A2 dasar, 4–5 kalimat'],[3,'Menengah','A2, cerita sehari-hari'],[4,'Lanjut','B1, cerita lebih panjang']];
+const spMul=s=>s.lv===1?.8:s.lv===2?.9:1,spGap=s=>s.lv===1?900:s.lv===2?700:450;
+const spSeq=s=>{const q=[];sents(s.t).forEach(x=>q.push({r:s.v,t:x,m:spMul(s)},{p:spGap(s)}));return q};
+const spPass=i=>(S.sp[i]||0)>=Math.ceil(STO[i].qs.length*2/3);
+const spIdx=lv=>STO.map((s,i)=>i).filter(i=>STO[i].lv===lv);
+const spDone=lv=>spIdx(lv).filter(spPass).length;
+const spOpen=lv=>lv===1||spDone(lv-1)>=Math.min(6,spIdx(lv-1).length);
+function spSection(){return `<p class="sec" style="margin-top:20px"><span class="zh">段落</span> · Dengar cerita</p>
+  <p class="hint" style="margin-top:0">Dengar satu paragraf utuh, ceritakan kembali isinya, lalu jawab pertanyaan. Mulai dari level 1. Level berikutnya terbuka setelah 6 cerita di level sebelumnya lulus (jawaban benar minimal 2/3).</p>
+  <div class="slv">${SLV.map(([lv,t,d])=>{const n=spIdx(lv).length,dn=spDone(lv),op=spOpen(lv);return `<button class="slvb${op?'':' lock'}" data-slv="${lv}" ${op?'':'disabled'}><span class="sln">${lv}</span><span class="slt"><b>Level ${lv} · ${t}</b><span>${op?d:`Terkunci: lulus 6 cerita di level ${lv-1} dulu`}</span><span class="abm"><i style="width:${dn/n*100}%"></i></span></span><small>${dn}/${n}</small></button>`}).join('')}</div>`}
+function startStory(lv){stopAudio();clearInterval(MT);Q=null;MK=null;LP=null;C=null;GS=null;
+  lv=lv||S.slv||1;if(!spOpen(lv))lv=1;S.slv=lv;const ids=spIdx(lv),last=SP&&SP.s.lv===lv?SP.i:-1;
+  let i=ids.find(x=>!spPass(x)&&x!==last);if(i==null)i=ids.find(x=>!spPass(x));if(i==null){const o=ids.filter(x=>x!==last);i=o[Math.floor(Math.random()*o.length)]}
+  save();SP={i,s:STO[i],read:!!S.quiet,step:'listen',plays:0,retell:'',fb:null,ans:[],busy:false,err:''};
+  pt.textContent='段落';pb.style.width='0';openOv();spDraw();spPlay()}
+async function spPlay(){if(!SP||SP.read)return;const tok=++PT;try{synth&&synth.cancel()}catch(e){}
+  if(!synth&&!TTS){setAud(false,'Suara tidak tersedia di tampilan ini.');return}
+  SP.plays++;if(SP.step==='listen'&&SP.plays===1&&SP.s.lv<=2)spDraw();setAud(true,'Mendengarkan cerita…');const ok=await playSeq(spSeq(SP.s),tok);if(ok&&SP)setAud(false,`Sudah diputar ${SP.plays}×. Ketuk untuk putar lagi.`)}
+function spSent(k){if(!SP)return;const s=SP.s,x=sents(s.t)[k];if(!x)return;const tok=++PT;try{synth&&synth.cancel()}catch(e){}playSeq([{r:s.v,t:x,m:spMul(s)}],tok)}
+const spAud=()=>SP.read?`<div class="psg"><span class="zh">${esc(SP.s.t)}</span></div>`:`<button class="linkb" data-act="sp-read" style="float:right;margin-top:-6px">Tanpa suara? Baca teks</button><div class="aud" id="aud" style="clear:both"><button class="say lg" data-act="sp-play" aria-label="Putar cerita">${SPK}</button><div><b id="audT">${SP.plays?`Sudah diputar ${SP.plays}×. Ketuk untuk putar lagi.`:'Ketuk untuk memutar'}</b><span class="s2">Pembicara: ${SP.s.v==='M'?'pria':'wanita'} · boleh diulang</span></div></div>`;
+function spDraw(){if(!SP)return;const s=SP.s,rtEl=$('#rt');if(rtEl)SP.retell=rtEl.value;let h='';
+  if(SP.step==='listen'){pb.style.width='15%';
+    h=`<p class="sect"><span class="zh">段落</span> · Level ${s.lv} · cerita ${spIdx(s.lv).indexOf(SP.i)+1}/${spIdx(s.lv).length}</p>${spAud()}${s.lv<=2&&SP.plays&&!SP.read?`<p class="hint" style="margin:0 0 6px">Putar per kalimat:</p><div class="sents">${sents(s.t).map((x,k)=>`<button class="chip" data-sps="${k}">Kalimat ${k+1}</button>`).join('')}</div>`:''}<p>${SP.read?'Mode baca: baca ceritanya.':'Dengarkan ceritanya sampai selesai.'} Coba tangkap: <b>siapa</b>, <b>di mana</b>, <b>apa yang terjadi</b>, dan <b>bagaimana akhirnya</b>.</p><p class="hint">${SP.read?'Di mode baca, hasil cerita ini tidak dihitung untuk naik level listening.':'Teks cerita baru ditampilkan di akhir. Boleh diputar berulang kali.'}</p><button class="btn primary wide" data-act="sp-next">${SP.read?'Sudah baca, lanjut':'Sudah dengar, lanjut'}</button>`}
+  else if(SP.step==='retell'){pb.style.width='40%';
+    h=`<p class="sect zh">段落 · Ceritakan kembali</p>${spAud()}
+    <p><b>Cerita tadi tentang apa?</b> Tulis atau ucapkan isinya dengan kalimatmu sendiri. Boleh dalam bahasa Mandarin (lebih bagus untuk latihan) atau bahasa Indonesia.</p>
+    <textarea id="rt" class="rt" lang="zh-TW" placeholder="這個故事是說… / Ceritanya tentang…">${esc(SP.retell)}</textarea>
+    <div class="crow" style="margin-top:8px">${DICT?`<button class="btn ghost" data-act="sp-mic" id="spmic">${MIC} Bicara</button>`:'<span></span>'}<button class="btn primary" data-act="sp-send" ${SP.busy?'disabled':''}>${SAMPLE?(SP.busy?'Menilai…':'Kirim & nilai'):'Simpan & lanjut'}</button></div>
+    ${SP.err?`<p class="hint" style="color:var(--bad)">${esc(SP.err)}</p>`:''}
+    ${SP.fb?spFb():''}
+    <button class="btn ${SP.fb?'primary':'ghost'} wide" data-act="sp-q">${SP.fb?'Lanjut ke soal':'Lewati, langsung ke soal'}</button>
+    <p class="hint">${SAMPLE?'Claude akan menilai poin cerita yang sudah kamu tangkap dan yang terlewat.':'Penilaian otomatis tidak tersedia di tampilan ini. Ceritamu akan ditampilkan di samping transkrip supaya bisa kamu bandingkan sendiri.'}${DICT?'':' Untuk bicara, pakai tombol mikrofon di keyboard HP.'}</p>`}
+  else if(SP.step==='q'){const done=SP.ans.filter(a=>a!=null).length;pb.style.width=(55+done*12)+'%';
+    h=`<p class="sect zh">段落 · Jawab pertanyaan</p>${spAud()}${s.qs.map((q,qi)=>{const a=SP.ans[qi],ans=a!=null;
+      return `<div class="spq"><p class="q2"><span class="zh">${qi+1}. ${ans?lk(q.q):esc(q.q)}</span> ${spk(q.q,'sm')}${ans?`<span class="pyl pyx">${q.qp}</span><span class="ext trx" style="display:block">${esc(q.qi)}</span>`:''}</p>
+      <div class="opts">${q.o.map((o,k)=>({o,k})).sort((x,y)=>spOrd(qi,x.k)-spOrd(qi,y.k)).map(({o,k})=>`<button class="opt zh mk${ans?' dn'+(k===0?' ok':k===a?' no':''):''}" ${ans?`data-pz="${esc(o)}" data-pp="${esc(q.op[k])}"`:`data-sq="${qi}:${k}"`}>${esc(o)}<span class="pyl pyx">${q.op[k]}</span></button>`).join('')}</div>
+      ${ans?exBox(esc(q.ex)):''}</div>`}).join('')}
+    ${done===s.qs.length?`<button class="btn primary wide" data-act="sp-rev">Lihat teks cerita & hasil</button>`:'<p class="hint">Jawab ketiga pertanyaan. Ketuk ikon speaker kecil untuk mendengar pertanyaannya.</p>'}`}
+  else{const ok=SP.ans.filter((a,i)=>a===0).length;pb.style.width='100%';pt.textContent=`${ok}/${s.qs.length}`;
+    h=`<div class="end" style="padding:16px 0 6px"><div class="zs big2">${ok}/${s.qs.length}</div><p class="zh" style="font-size:20px">${esc(s.title)}</p></div>
+    <p class="sec">Teks cerita</p><div class="psg"><span class="zh">${lk(s.t)}</span> ${spk(s.t,'sm')}<p class="pyl pyx">${s.tp}</p><p class="ext trx">${esc(s.ti)}</p></div>
+    ${SP.retell.trim()?`<p class="sec">Ceritamu</p><div class="psg" style="font-size:17px">${esc(SP.retell)}</div>${SP.fb?spFb():''}`:''}
+    <p class="taph">Ketuk (atau arahkan kursor ke) hanzi mana pun untuk melihat artinya.</p>
+    <div class="abil"><p class="sect" style="margin:0">Level ${s.lv} · ${SLV[s.lv-1][1]}</p><p style="margin:4px 0 6px">${SP.read?'Mode baca: tidak dihitung untuk naik level. ':''}${SP.read?'':ok>=Math.ceil(s.qs.length*2/3)?'✓ Cerita ini lulus.':'Belum lulus: perlu benar minimal '+Math.ceil(s.qs.length*2/3)+' soal. Coba dengarkan lagi nanti.'} Lulus ${spDone(s.lv)}/${spIdx(s.lv).length} cerita.</p><span class="abm"><i style="width:${spDone(s.lv)/spIdx(s.lv).length*100}%"></i></span>${SP.unlock?`<p style="margin:8px 0 0"><b>Level ${s.lv+1} terbuka!</b></p>`:''}</div>
+    <button class="btn primary wide" data-slv="${s.lv}">Cerita berikutnya (level ${s.lv})</button>${SP.unlock?`<button class="btn ghost wide" data-slv="${s.lv+1}">Coba level ${s.lv+1}</button>`:''}<button class="btn ghost wide" data-act="close">Selesai</button>`}
+  ovin.innerHTML=h;if(SP.step!=='retell')ov.scrollTop=SP.step==='listen'?0:ov.scrollTop}
+function spOrd(qi,k){SP.ord=SP.ord||{};if(!SP.ord[qi]){const o=shuf([0,1,2,3]);SP.ord[qi]=o}return SP.ord[qi].indexOf(k)}
+function spFb(){const f=SP.fb;return `<div class="abil" style="margin-top:10px"><p class="sect" style="margin:0">Penilaian ceritamu</p><div class="abs">${f.score}<small>/5</small></div>
+  ${f.got.length?`<p><b>✓ Sudah tertangkap:</b></p><ul class="wrl">${f.got.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+  ${f.missed.length?`<p><b>✗ Terlewat:</b></p><ul class="wrl">${f.missed.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+  ${f.fix?`<p><b>Kalimat Mandarinmu, versi yang lebih tepat:</b><br><span class="zh" style="font-size:18px">${lk(f.fix)}</span></p>`:''}${f.note?`<p class="hint" style="margin:6px 0 0">${esc(f.note)}</p>`:''}</div>`}
+async function spSend(){if(!SP||SP.busy)return;const el=$('#rt');SP.retell=el?el.value:SP.retell;if(DICT&&DT.on)DICT.stop().catch(()=>{});
+  if(!SP.retell.trim()){SP.err='Tulis dulu isi ceritanya, atau pilih "Lewati".';spDraw();return}
+  if(!SAMPLE){SP.step='q';spDraw();return}
+  SP.busy=true;SP.err='';spDraw();
+  try{const v=await cAsk(`You are a Mandarin listening teacher for an Indonesian learner preparing for TOCFL A2–B1.
+The learner listened to this Taiwanese Mandarin story (Traditional Chinese):
+${SP.s.t}
+Indonesian meaning: ${SP.s.ti}
+
+The learner retold it (in Chinese or Indonesian):
+"""${SP.retell.slice(0,1500)}"""
+
+Judge how well the retelling captures the story's main points (who, where, what happened, how it ended). Ignore small grammar issues when scoring comprehension. Write all feedback in Indonesian. If the learner wrote in Chinese, also give a corrected natural version of their retelling in Traditional Chinese in "fix"; otherwise leave "fix" empty.
+Output JSON only: {"score":4,"got":["main point captured"],"missed":["main point missed"],"fix":"","note":"one short encouraging sentence"} with score an integer 1–5.`);
+    if(!SP)return;SP.fb={score:Math.max(1,Math.min(5,Math.round(+v.score)||3)),got:(Array.isArray(v.got)?v.got:[]).slice(0,6).map(str).filter(Boolean),missed:(Array.isArray(v.missed)?v.missed:[]).slice(0,6).map(str).filter(Boolean),fix:str(v.fix),note:str(v.note)}}
+  catch(e){if(SP)SP.err=e&&e.code==='rate_limited'?'Terlalu banyak permintaan, tunggu sebentar lalu coba lagi.':e&&e.code==='not_granted'?'Izin memakai Claude ditolak; lanjut saja ke soal.':'Gagal menilai. Coba lagi atau lanjut ke soal.'}
+  if(SP){SP.busy=false;spDraw();const f=document.querySelector('.abil');if(f)f.scrollIntoView({block:'nearest',behavior:'smooth'})}}
+function spAnswer(qi,k){if(!SP||SP.ans[qi]!=null)return;SP.ans[qi]=k;const good=k===0;if(!SP.read){S.lr.push(good?1:0);S.lr=S.lr.slice(-60)}markAct();
+  if(SP.ans.filter(a=>a!=null).length===SP.s.qs.length){const okn=SP.ans.filter(a=>a===0).length,lv=SP.s.lv,was=spOpen(lv+1);if(!SP.read)S.sp[SP.i]=Math.max(S.sp[SP.i]||0,okn);SP.unlock=lv<4&&!was&&spOpen(lv+1);S.lh.push({d:TODAY,m:'T',n:SP.s.qs.length,ok:SP.ans.filter(a=>a===0).length});S.lh=S.lh.slice(-20)}
+  save();const y=ov.scrollTop;spDraw();ov.scrollTop=y;say(SP.s.qs[qi].o[0])}
+
+/* ---------- stroke order (筆順) with Hanzi Writer; stroke data is loaded from strokes/sN.json on demand ---------- */
+const HWD={};
+const hwChunk=c=>{const k=c.codePointAt(0)%16;return HWD[k]||(HWD[k]=fetch('strokes/s'+k+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete HWD[k];throw e}))};
+const hwLoader=(c,ok,bad)=>{hwChunk(c).then(d=>d[c]?ok(d[c]):bad('none')).catch(()=>bad('net'))};
+let STK=null;
+const stkBtn=(w,cls='')=>typeof HanziWriter!=='undefined'?`<button class="stkbtn ${cls}" data-stk="${esc(w)}"><span class="zh">筆順</span> Urutan goresan</button>`:'';
+function strokePop(word){const chars=[...word].filter(c=>HANR.test(c));if(!chars.length||typeof HanziWriter==='undefined')return;
+  const n=chars.length,size=n===1?220:n===2?150:n===3?108:84;
+  showPop(`<p class="sect" style="margin:0 0 8px"><span class="zh">筆順</span> · Urutan goresan</p><div class="stk">${chars.map((c,i)=>`<div class="stkc"><div class="stkw" id="stk${i}" style="width:${size}px;height:${size}px"></div><small id="stkn${i}" class="hint">memuat…</small></div>`).join('')}</div>
+  <div class="crow" style="margin-top:12px"><button class="btn primary" data-act="stk-play">Putar animasi</button><button class="btn ghost" data-act="stk-quiz">Latihan menulis</button></div>
+  <p class="hint" id="stkh" style="margin:10px 0 0">Goresan berwarna merah adalah bagian radikal. Latihan menulis: tulis goresan dengan jari sesuai urutan; kalau salah dua kali, petunjuknya muncul.</p>`);
+  const cs=getComputedStyle(document.body),ink=cs.color;
+  STK={chars,w:chars.map((c,i)=>HanziWriter.create('stk'+i,c,{width:size,height:size,padding:6,showOutline:true,showCharacter:true,strokeAnimationSpeed:1,delayBetweenStrokes:220,
+    strokeColor:ink,radicalColor:'#c8102e',outlineColor:'rgba(140,120,120,.22)',drawingColor:'#c8102e',highlightColor:'#ffc72c',drawingWidth:Math.max(14,size/9),
+    charDataLoader:hwLoader,onLoadCharDataSuccess:d=>{const e=$('#stkn'+i);if(e)e.textContent=d.strokes.length+' goresan'},
+    onLoadCharDataError:r=>{const e=$('#stkn'+i);if(e)e.textContent=r==='net'?'gagal memuat':'data tidak ada'}}))};
+  setTimeout(stkPlay,300)}
+async function stkPlay(){if(!STK)return;const my=STK,tok=my.tok=(my.tok||0)+1;my.w.forEach(x=>{try{x.cancelQuiz()}catch(e){}});say(my.chars.join(''));
+  for(let i=0;i<my.w.length;i++){if(STK!==my||my.tok!==tok)return;try{await my.w[i].animateCharacter()}catch(e){}}}
+function stkQuiz(i){if(!STK)return;i=i||0;const my=STK,w=my.w[i],h=$('#stkh');if(!w)return;
+  if(i===0){my.tok=(my.tok||0)+1;my.w.forEach(x=>{try{x.pauseAnimation();x.cancelQuiz()}catch(e){}})}my.w.forEach((x,k)=>{if(k>i)x.hideCharacter()});
+  if(h)h.textContent=`Tulis huruf ke-${i+1}: ${my.chars[i]}. Ikuti urutan goresan.`;
+  w.quiz({showHintAfterMisses:2,highlightOnComplete:true,onComplete:s=>{if(STK!==my)return;
+    if(i+1<my.w.length){my.w[i+1].showOutline();stkQuiz(i+1)}else{const hh=$('#stkh');if(hh)hh.textContent=`Selesai! ${s.totalMistakes?`Kesalahan di huruf terakhir: ${s.totalMistakes}. `:''}Ketuk "Latihan menulis" untuk mengulang.`;say(my.chars.join(''))}}})}
+
+/* ---------- settings ---------- */
+let SYNC=false;
+function setHTML(){const vopt=(sel)=>ZV.map(v=>`<option value="${esc(vid(v))}" ${vid(v)===vid(sel)?'selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('');
+  return `<p class="sec" style="margin-top:4px">Font hanzi</p><div class="seg s3">${[['hei','黑體','Semula'],['ming','明體','Cetak'],['kai','楷體','Kaishu']].map(([k,z,l])=>`<button data-zf="${k}" aria-pressed="${S.font===k}"><span class="zs" style="font-family:${k==='ming'?"'Noto Serif TC',serif":k==='kai'?"'LXGW WenKai TC',serif":"'Noto Sans TC',sans-serif"}">${z}</span>${l}</button>`).join('')}</div>
+  <p class="hint">黑體 adalah tampilan semula. 明體 = gaya huruf cetak di buku dan lembar soal Taiwan. 楷體 = gaya tulisan tangan.</p>
+  ${ZV.length?`<p class="sec">Suara wanita</p><select class="vs" id="selF">${vopt(VF)}</select><p class="sec">Suara pria</p><select class="vs" id="selM"><option value="" ${VM?'':'selected'}>Sama dengan suara wanita, nada sedikit lebih rendah</option>${vopt(VM)}</select>
+  ${VM?'':`<p class="sec">Nada suara pria</p><div class="seg s3">${[[1,'Sama'],[.92,'Sedikit rendah'],[.85,'Rendah']].map(([v,l])=>`<button data-mp="${v}" aria-pressed="${S.mp===v}">${l}</button>`).join('')}</div>`}<button class="btn ghost wide" data-act="tdlg">Tes percakapan pria–wanita</button>
+  <p class="hint">${VM?(/TW|Hant/i.test(VM.lang)?'Suara pria memakai suara Mandarin Taiwan.':'Suara pria memakai suara Mandarin daratan (logatnya sedikit berbeda dari Taiwan), karena HP ini tidak punya suara pria Taiwan.'):'HP ini hanya punya satu suara Mandarin, jadi pria dan wanita memakai suara yang sama dengan nada sedikit berbeda.'} Suara yang tersedia tergantung HP. Di Android kamu bisa menambah suara lewat Setelan → Text-to-speech → Google → Chinese (Taiwan).</p>`:''}
+  <p class="sec">Kecepatan suara</p><div class="seg s3">${[[.7,'Pelan'],[.85,'Sedang'],[1,'Normal']].map(([r,l])=>`<button data-rate="${r}" aria-pressed="${S.rate===r}">${l}</button>`).join('')}</div>
+  ${canSay()?'':sndBox(true)}<p class="hint">${TTS&&!canSynth()?'Suara memakai suara Claude.':''}${synth?(VOICE?'Suara wanita: '+esc((VF||VOICE).name)+' · suara pria: '+(VM?esc(VM.name):'nada diturunkan (HP tidak punya suara pria Mandarin Taiwan)'):'Belum ada suara Mandarin di HP ini. Pasang suara “Chinese (Taiwan)” di pengaturan Text-to-Speech HP, lalu buka ulang halaman ini.'):'Browser ini tidak mendukung suara.'}</p>
+  ${synth||TTS?'<button class="btn ghost wide" data-act="test">Tes suara: 你好，歡迎來台灣</button>':''}
+  ${window.AndroidApp?`<p class="sec">Aplikasi Android</p><p class="hint">Versi ${esc(String(AndroidApp.version()))}. Aplikasi mengecek versi baru setiap kali dibuka.</p><button class="btn ghost wide" data-act="appupd">Cek update sekarang</button>`:''}
+  <p class="sec">Data</p><p class="hint">${SYNC?'Progres tersimpan di akun Claude kamu, jadi ikut di perangkat lain.':'Progres tersimpan di perangkat ini.'}</p>
+  <button class="btn ghost wide danger" data-act="reset">Hapus semua progres</button>`}
+function openSet(){Q=null;pt.textContent='Pengaturan';pb.style.width='0';ovin.innerHTML=setHTML();openOv()}
+
+/* ---------- word lookup sheet ---------- */
+function lookupW(i){const w=W[i];if(!w)return;const x=rx(w),s=ws(i);
+  showPop(`<div class="line"><span class="zh pz">${w.h}</span>${spk(w.h)}<span class="tag">${w.lv}</span></div><p class="pyl" style="font-size:18px">${w.p}</p><p class="pm">${w.m}</p>${stkBtn(w.h)}<div class="cex" style="text-align:left"><p class="ex zh">${hl(w,x)} ${spk(x.e,'sm')}</p><p class="pyl pyx">${x.ep}</p><p class="ext trx">${x.et}</p></div><p class="hint" style="margin:8px 0 0">${s.m?'Sudah khatam ✓':`Ada di level ${LV.findIndex(L=>L.ids.includes(i))+1}`}</p>${charBreak(w.h)}`);say(w.h)}
+function lookupP(zh,py){const found=[...new Set(segT(zh).filter(t=>HANR.test(t)))].map(gInfo).filter(Boolean);
+  showPop(`<div class="line"><span class="zh pz">${esc(zh)}</span>${spk(zh)}</div>${py?`<p class="pyl" style="font-size:17px">${esc(py)}</p>`:''}${found.length?`<p class="sec" style="margin:12px 0 6px">Arti per kata</p>${found.map(w=>`<button class="pw" data-g="${esc(w.zh)}"><span class="zh">${esc(w.zh)}</span> <span class="pyl" style="display:inline">${esc(w.py)}</span> · ${esc(w.m)}</button>`).join('')}`:''}`);say(zh)}
+/* per-character meaning + other words that use the same character */
+function sylOf(word){const g=GL[word],p=g?g[0]:(WPY[word]||''),a=p.trim().split(/\s+/);return a.length===[...word].length?a:null}
+function relWords(c,ex){const v=W.filter(w=>w.h!==ex&&w.h.includes(c)).map(w=>w.h),g=Object.keys(GL).filter(k=>[...k].length>1&&k!==ex&&k.includes(c)&&VIDX[k]==null&&!/^[一二三四五六七八九十百千兩半幾每這那第]/.test(k));return [...v,...g].slice(0,10)}
+function charBreak(word){const ch=[...word].filter(c=>HANR.test(c));if(!ch.length)return '';const sy=sylOf(word),one=ch.length===1;
+  return `<p class="sec chsec">${one?'Huruf ini juga ada di kata':'Arti per huruf'}</p>${ch.map((c,k)=>{const e=CH[c],rel=relWords(c,word);
+    return `<div class="chb">${one?'':`<div class="chh"><span class="zh chc">${c}</span><span class="chm"><span class="pyl">${esc(sy&&sy[k]||e&&e[0]||'')}</span><b>${esc(e&&e[1]||'—')}</b></span>${spk(c,'sm')}</div>`}
+    ${rel.length?`<p class="chr">${one?'':`<span>${c} juga ada di:</span>`}${rel.map(r=>{const id=VIDX[r],kn=id!=null&&ws(id).m;return `<button class="relw zh${kn?' kn':''}" data-g="${esc(r)}">${esc(r).split(c).join(`<em>${c}</em>`)}</button>`}).join('')}</p>`:`<p class="chr"><span>Belum ada kata lain dengan huruf ini di aplikasi.</span></p>`}</div>`}).join('')}`}
+function lookupG(tk){if(VIDX[tk]!=null)return lookupW(VIDX[tk]);const g=gInfo(tk);
+  showPop(`<div class="line"><span class="zh pz">${esc(tk)}</span>${spk(tk)}</div>${stkBtn(tk)}${g?`<p class="pyl" style="font-size:18px">${esc(g.py)}</p><p class="pm">${esc(g.m)}</p>`:'<p class="hint">Arti kata ini belum ada di kamus aplikasi.</p>'}${charBreak(tk)}`);say(tk)}
+/* hover tooltip (mouse) */
+const HOVER=window.matchMedia&&matchMedia('(hover: hover) and (pointer: fine)').matches;
+function tipFor(el){const d=el.dataset;if(el.classList.contains('opt')&&!el.classList.contains('dn'))return null;
+  if(d.g!=null)return gInfo(d.g)||{zh:d.g,py:'',m:'(arti belum tersedia)'};
+  if(d.wd!=null){const w=W[+d.wd];return w&&{zh:w.h,py:w.p,m:w.m}}
+  if(d.pz!=null){const t=[...new Set(segT(d.pz).filter(x=>HANR.test(x)))].map(gInfo).filter(Boolean);return{zh:d.pz,py:d.pp||'',m:t.map(x=>x.zh+' = '+x.m).join(' · ')}}return null}
+if(HOVER){const tip=document.createElement('div');tip.className='tip';tip.hidden=true;document.body.appendChild(tip);
+  document.addEventListener('mouseover',e=>{const el=e.target.closest&&e.target.closest('[data-g],[data-wd],[data-pz]');if(!el){tip.hidden=true;return}const i=tipFor(el);if(!i){tip.hidden=true;return}
+    tip.innerHTML=`<b class="zh">${esc(i.zh)}</b> <span class="pyl" style="display:inline">${esc(i.py)}</span><br>${esc(i.m)}`;tip.hidden=false;
+    const r=el.getBoundingClientRect(),tw=tip.offsetWidth,th=tip.offsetHeight;let x=Math.min(Math.max(8,r.left+r.width/2-tw/2),innerWidth-tw-8),y=r.top-th-8;if(y<8)y=r.bottom+8;tip.style.left=x+'px';tip.style.top=y+'px'});
+  document.addEventListener('scroll',()=>{tip.hidden=true},true)}
+function showPop(html){const p=$('#pop');p.innerHTML=`<div class="popc" role="dialog" aria-label="Arti kata">${html}<button class="btn ghost wide" data-act="popx">Tutup</button></div>`;p.hidden=false}
+function hidePop(){const p=$('#pop');if(p)p.hidden=true;STK=null}
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{const pop=$('#pop');if(!pop.hidden&&e.target===pop){hidePop();return}
+  const t=e.target.closest('button,[data-say],[data-wd],[data-pz],[data-g]');if(!t||t.disabled)return;const d=t.dataset;
+  if(d.act==='popx'){hidePop();return}
+  if(d.stk!=null){strokePop(d.stk);return}
+  if(d.act==='stk-play'){stkPlay();return}
+  if(d.act==='stk-quiz'){stkQuiz(0);return}
+  if(d.speak!=null){say(d.speak,true);return}
+  const answered=(d.c!=null&&Q&&Q.cur&&Q.cur.done)||(d.lc!=null&&LP&&LP.done)||(d.c==null&&d.lc==null&&d.m==null);
+  if(answered&&d.g!=null){lookupG(d.g);return}
+  if(answered&&d.wd!=null){lookupW(+d.wd);return}
+  if(answered&&d.pz!=null){lookupP(d.pz,d.pp||'');return}
+  if(d.speak!=null){say(d.speak,true);return}
+  if(d.c!=null){answer(+d.c);return}
+  if(d.tab){TAB=d.tab;render();window.scrollTo(0,0);return}
+  if(d.f){F.f=d.f;render();return}
+  if(d.lv!=null){SEL=+d.lv;render();window.scrollTo({top:0,behavior:'smooth'});return}
+  if(d.lvgo!=null){SEL=+d.lvgo;closeOv();openStudy();return}
+  if(d.rlv!=null){openPractice('rev',shuf(LV[+d.rlv].ids),`Ulang level ${+d.rlv+1}`);return}
+  if(d.rate){S.rate=+d.rate;save();if(ov.hidden)render();else ovin.innerHTML=setHTML();say('你好');return}
+  if(d.speakl!=null){const [k,ix]=d.speakl.split(':'),tok=++PT;try{synth&&synth.cancel()}catch(e){}playSeq(k==='P'?rspSeq(RSP[+ix],0):lisSeq(LIS[+ix],0),tok);return}
+  if(d.lm){startLis(d.lm);return}
+  if(d.slv){startStory(+d.slv);return}
+  if(d.sps!=null&&SP){spSent(+d.sps);return}
+  if(d.sq!=null&&SP){const [a,b]=d.sq.split(':');spAnswer(+a,+b);return}
+  if(d.gpt){gPoint(d.gpt);return}
+  if(d.ga){startGram(d.ga);return}
+  if(d.gstart){startGram(null,d.gstart);return}
+  if(d.gch!=null&&GS){gChip(+d.gch);return}
+  if(d.gpl!=null&&GS){gUnplace(+d.gpl);return}
+  if(d.gc!=null&&GS){gChoose(+d.gc);return}
+  if(d.scn!=null){startConv(+d.scn);return}
+  if(d.clv){S.clv=d.clv;save();render();return}
+  if(d.mp){S.mp=+d.mp;save();ovin.innerHTML=setHTML();const tok=++PT;try{synth&&synth.cancel()}catch(e){}playSeq([{r:'M',t:'你好，我是男生。'}],tok);return}
+  if(d.hi!=null&&C){const h=C.hints[+d.hi],i=$('#cmsg');if(h&&i){i.value=h.zh;i.focus()}return}
+  if(d.zf){S.font=d.zf;applyFont();save();ovin.innerHTML=setHTML();return}
+  if(d.rvf){document.querySelectorAll('[data-rvf]').forEach(b=>b.setAttribute('aria-pressed',String(b===t)));const l=$('#rvl');if(l)l.classList.toggle('onlybad',d.rvf==='no');return}
+  if(d.tog){S[d.tog]=!S[d.tog];save();applyTog();return}
+  if(d.plays){S.plays=+d.plays;save();render();return}
+  if(d.m!=null){mSel(+d.m);return}
+  if(d.lc!=null){lpAns(+d.lc);return}
+  if(d.say!=null){say(W[+d.say].h);t.classList.add('pulse');setTimeout(()=>t.classList.remove('pulse'),200);return}
+  switch(d.act){
+    case 'study':openStudy();break;
+    case 'practice':openPractice('learn');break;
+    case 'rdue':openPractice('rev',due().slice(0,20),'Waktunya diulang');break;
+    case 'rweak':openPractice('rev',shuf(weak()).slice(0,20),'Kata lemah');break;
+    case 'rall':openPractice('rev',shuf(learned()).slice(0,15),'Acak');break;
+    case 'next':next();break;
+    case 'prev':deckGo(-1);break;
+    case 'nxt':deckGo(1);break;
+    case 'close':closeOv();break;
+    case 'set':openSet();break;
+    case 'mock':startMock();break;
+    case 'mgo':if(!MK.end)MK.end=Date.now()+15*60000;mShow(MK.i+1);break;
+    case 'mnext':mNext();break;
+    case 'lis':startLis();break;
+    case 'lplay':lpPlay();break;
+    case 'lnext':lpNext();break;
+    case 'test':say('你好，歡迎來台灣');break;
+    case 'appupd':try{AndroidApp.checkUpdate()}catch(e){}break;
+    case 'csend':{const i=$('#cmsg'),v=i?i.value.trim():'';if(v&&C&&!C.busy){if(DT.on&&DICT)DICT.stop().catch(()=>{});i.value='';cTurn(v)}break}
+    case 'mic':micTap();break;
+    case 'quiet':S.quiet=!S.quiet;save();applyQuiet();stopAudio();
+      if(ov.hidden)render();
+      else if(LP&&!LP.done&&LP.cur){LP.cur.read=S.quiet;lpDraw()}
+      else if(MK&&!MK.fin&&MK.i>=0&&isLis(MK.items[MK.i])&&document.querySelector('[data-m]')){if(S.quiet)MK.items[MK.i].read=true;mShow(MK.i)}
+      else if(SP&&SP.step!=='rev'){if(S.quiet)SP.read=true;spDraw()}
+      break;
+    case 'lp-read':if(LP&&!LP.done){stopAudio();LP.cur.read=true;lpDraw()}break;
+    case 'm-read':if(MK&&!MK.fin){stopAudio();MK.items[MK.i].read=true;mShow(MK.i)}break;
+    case 'sp-read':if(SP){stopAudio();SP.read=true;spDraw()}break;
+    case 'sp-new':startStory(SP?SP.s.lv:null);break;
+    case 'sp-play':spPlay();break;
+    case 'sp-next':if(SP){SP.step='retell';spDraw()}break;
+    case 'sp-mic':micTap('#rt','#spmic');break;
+    case 'sp-send':spSend();break;
+    case 'sp-q':if(SP){const el=$('#rt');if(el)SP.retell=el.value;if(DT.on&&DICT)DICT.stop().catch(()=>{});SP.step='q';spDraw();ov.scrollTop=0}break;
+    case 'sp-rev':if(SP){SP.step='rev';spDraw();ov.scrollTop=0}break;
+    case 'gclr':if(GS){GS.items[GS.i].placed=[];gDraw()}break;
+    case 'gchk':if(GS)gCheck();break;
+    case 'gnext':if(GS)gNext();break;
+    case 'chint':if(C){C.showH=!C.showH;drawConv()}break;
+    case 'cend':cEnd();break;
+    case 'tdlg':{const tok=++PT;try{synth&&synth.cancel()}catch(e){}playSeq([{r:'F',t:'你好，請問你叫什麼名字？'},{p:400},{r:'M',t:'我姓王，叫王大明。很高興認識你。'}],tok);break}
+    case 'reset':t.textContent='Ketuk sekali lagi untuk menghapus';t.dataset.act='reset2';break;
+    case 'reset2':S=fresh();SEL=0;save();closeOv();break;
+  }});
+document.addEventListener('change',e=>{const id=e.target.id;if(id==='selF'||id==='selM'){if(id==='selF')S.vf=e.target.value;else S.vm=e.target.value;save();pickVoice();ovin.innerHTML=setHTML();const tok=++PT;try{synth.cancel()}catch(x){}playSeq([{r:id==='selF'?'F':'M',t:id==='selF'?'你好，我是女生。':'你好，我是男生。'}],tok)}});
+document.addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;fillWords()}});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&e.target.id==='cmsg'){e.preventDefault();const b=document.querySelector('[data-act=csend]');if(b&&!b.disabled)b.click();return}
+  if(e.target.id==='cmsg')return;
+  if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.say!=null){say(W[+e.target.dataset.say].h);return}
+  if(ov.hidden)return;
+  if(e.key==='Escape'){if(!$('#pop').hidden){hidePop();return}closeOv();return}
+  if($('#deck')&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){deckGo(e.key==='ArrowRight'?1:-1);return}
+  if(Q&&Q.cur&&!Q.cur.done&&/^[1-4]$/.test(e.key)){answer(+e.key-1);return}
+  if(MK&&MK.i>=0&&!MK.fin&&/^[1-4]$/.test(e.key)&&document.querySelector('[data-m]')){mSel(+e.key-1);return}
+  if(LP&&!LP.done&&/^[1-4]$/.test(e.key)){lpAns(+e.key-1);return}
+  if(Q&&Q.cur&&Q.cur.done&&e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();next()}});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible')return;const k=dk(new Date());if(k!==TODAY){TODAY=k;if(ov.hidden)render()}});
+
+applyFont();applyQuiet();render();
+setTimeout(()=>{SNDCHK=true;pickVoice&&synth&&pickVoice();if(ov.hidden)render()},1800);
+(async()=>{try{if(typeof claude==='undefined'||!claude||typeof claude.use!=='function')return;const [t,sm,dc]=await Promise.all([claude.use('tts'),claude.use('sample'),claude.use('dictation')]);if(t)TTS=t;if(sm)SAMPLE=sm;if(dc){DICT=dc;wireDict()}if(ov.hidden)render()}catch(e){}})();
+
+/* ---------- sync to the viewer's private Claude storage, when available ---------- */
+function cloudSave(){if(!REF)return;if(busy){again=true;return}busy=true;
+  Promise.resolve().then(()=>REF.set({json:JSON.stringify(S),t:S.t})).catch(()=>{}).finally(()=>{busy=false;if(again){again=false;cloudSave()}})}
+(async()=>{try{
+  if(typeof claude==='undefined'||!claude||typeof claude.use!=='function')return;
+  const [db,u]=await Promise.all([claude.use('db'),claude.use('user')]);if(!db||!u)return;
+  const id=await u.id();if(!id)return;
+  const ref=db.collection('data/users/'+id).doc('progress');
+  const r=await Promise.race([ref.get(),new Promise((_,j)=>setTimeout(()=>j(new Error('timeout')),10000))]);
+  let d=r&&typeof r.data==='function'?r.data():r;if(d&&!d.json&&d.data&&typeof d.data==='object')d=d.data;
+  let c=null;try{c=d&&typeof d.json==='string'?norm(JSON.parse(d.json)):null}catch(e){}
+  REF=ref;SYNC=true;
+  if(c&&(c.t>S.t||Object.keys(c.w).length>Object.keys(S.w).length)){S=c;SEL=curLv();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(ov.hidden)render()}
+  else cloudSave();
+}catch(e){}})();
+}
+</script>
+</body>
+</html>

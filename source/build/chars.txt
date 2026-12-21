@@ -1,0 +1,813 @@
+丁|orang; potongan dadu; nama Ding
+且|lagi pula; dan
+中|tengah; Tiongkok
+丸|bulatan, bola kecil
+主|pemilik; utama
+乎|partikel (似乎, 幾乎)
+乘|naik (kendaraan); mengalikan
+乾|kering
+些|beberapa
+亮|terang
+什|apa (什麼)
+今|sekarang, kini
+介|perantara; memperkenalkan
+仔|anak; teliti (仔細)
+代|menggantikan; generasi
+以|dengan; untuk
+任|tugas; jabatan
+但|tetapi
+何|apa (sastra)
+作|membuat; bekerja
+使|memakai; menyebabkan
+供|menyediakan
+便|praktis; (便宜 = murah)
+係|hubungan (關係)
+保|menjaga, melindungi
+修|memperbaiki
+候|menunggu; waktu
+借|meminjam
+值|bernilai
+健|sehat, kuat
+傘|payung
+備|menyiapkan
+傷|luka
+價|harga
+優|unggul; baik
+允|mengizinkan
+充|mengisi
+光|cahaya
+免|bebas dari
+入|masuk
+公|umum, publik
+共|bersama
+其|itu, nya
+冒|menerobos; (感冒 = flu)
+冬|musim dingin
+出|keluar
+分|bagi; menit; poin
+列|deretan, barisan
+利|keuntungan; tajam
+制|sistem; membuat
+剩|sisa
+力|tenaga, kekuatan
+功|jasa; usaha (功課)
+助|membantu
+努|berusaha
+動|bergerak
+務|urusan, tugas
+勿|jangan (formal)
+包|membungkus; tas
+化|berubah; budaya (文化)
+北|utara
+匙|sendok; (鑰匙 = kunci)
+午|siang
+博|luas; (博物館 = museum)
+卡|kartu
+印|cetak; (印尼 = Indonesia)
+危|bahaya
+即|segera
+原|asli, semula
+參|ikut serta
+及|dan; sempat (來得及)
+友|teman
+反|berlawanan
+受|menerima; menderita
+另|lain
+史|sejarah
+司|mengurus; (公司 = perusahaan)
+各|masing-masing
+合|cocok; bergabung
+吊|menggantung; (拖吊 = menderek)
+同|sama; bersama
+名|nama; terkenal
+告|memberi tahu
+味|rasa
+咖|(咖啡 = kopi)
+咳|batuk
+品|barang, produk
+員|anggota; pegawai
+哥|kakak laki-laki
+唯|hanya
+商|dagang
+啡|(咖啡 = kopi)
+善|baik hati
+喜|senang, suka
+單|tunggal; daftar
+嗽|batuk (咳嗽)
+器|alat
+嚴|ketat, serius
+因|sebab
+困|sulit; mengantuk
+國|negara
+園|taman
+圖|gambar, peta
+團|kelompok
+圾|(垃圾 = sampah)
+垃|(垃圾 = sampah)
+城|kota
+報|laporan; mendaftar
+塑|membentuk; (塑膠 = plastik)
+填|mengisi
+境|batas; keadaan (環境)
+增|bertambah
+墾|membuka lahan; (墾丁 = Kenting)
+壓|menekan; tekanan
+士|orang terpelajar; (士林 = Shilin)
+夏|musim panas
+外|luar
+夠|cukup
+夫|suami; pria
+失|kehilangan
+奇|aneh
+套|set; sarung
+奶|susu; nenek
+如|seperti; jika
+妹|adik perempuan
+妻|istri
+始|mulai
+姐|kakak perempuan
+娜|(dipakai untuk nama, 安娜)
+婆|nenek; istri (老婆)
+子|anak; akhiran kata benda
+季|musim
+孩|anak
+安|aman, tenang
+官|pejabat
+定|tetap; memutuskan
+宜|cocok; (便宜 = murah)
+客|tamu
+室|ruangan
+宮|istana
+害|merugikan; (害怕 = takut)
+容|isi; (容易 = mudah)
+宿|menginap
+寄|mengirim (pos)
+密|rapat; rahasia
+寓|tempat tinggal (公寓)
+察|memeriksa
+實|nyata, sungguh
+寵|memanjakan; (寵物 = peliharaan)
+寶|harta; (寶寶 = bayi)
+寸|inci
+將|akan
+尤|terutama
+尺|penggaris; ukuran
+尼|biksuni; (印尼 = Indonesia)
+局|kantor (郵局)
+居|tinggal
+展|memamerkan
+履|(履歷 = CV)
+峇|(峇里島 = Bali)
+工|kerja
+差|selisih; kurang
+己|diri (自己)
+已|sudah
+巾|kain (毛巾 = handuk)
+市|kota; pasar
+布|kain; mengumumkan
+師|guru
+帳|rekening; kelambu
+帶|membawa; sabuk
+常|sering
+帽|topi
+平|datar; biasa
+幽|tenang; (幽默 = humor)
+底|dasar, bawah
+康|sehat (健康)
+廚|dapur
+廠|pabrik
+廣|luas
+廳|ruang besar (客廳)
+建|membangun
+弄|mengerjakan, membuat
+式|gaya; upacara
+弟|adik laki-laki
+形|bentuk
+彩|warna-warni
+影|bayangan; film
+微|kecil
+心|hati
+怎|bagaimana
+思|berpikir
+性|sifat
+怪|aneh
+恭|hormat
+息|napas; istirahat
+悉|mengetahui (熟悉)
+悔|menyesal
+悠|santai; (悠遊卡 = EasyCard)
+情|perasaan
+惠|kebaikan, keuntungan
+意|maksud
+感|merasa
+慕|mengagumi (羨慕)
+慣|terbiasa
+懂|mengerti
+應|seharusnya; menanggapi
+懷|memeluk; (懷疑 = curiga)
+戲|drama; permainan
+戶|rumah tangga; pintu
+房|rumah; kamar
+技|keterampilan
+抱|memeluk; (抱歉 = maaf)
+抵|tiba (抵達)
+押|jaminan
+抽|menarik; mengisap
+拖|menyeret
+招|melambai; menjamu
+括|mencakup (包括)
+拾|memungut; (收拾 = membereskan)
+按|menekan; menurut
+捷|cepat; (捷運 = MRT)
+掃|menyapu
+排|baris; mengatur
+掛|menggantung; mendaftar
+推|mendorong
+換|menukar
+擇|memilih
+擔|memikul; (擔心 = khawatir)
+據|berdasarkan
+攤|lapak, kios
+故|kejadian; sebab; (故事 = cerita)
+敗|kalah, gagal
+敬|hormat
+整|utuh; merapikan
+數|angka; menghitung
+文|tulisan; bahasa
+料|bahan
+方|arah; persegi
+於|di; pada
+旁|samping
+旅|bepergian
+既|sudah; karena
+易|mudah
+星|bintang
+春|musim semi
+昨|kemarin
+時|waktu
+普|umum
+景|pemandangan
+晴|cerah
+暑|panas (musim panas)
+暫|sementara
+曬|berjemur
+朋|teman
+服|pakaian; melayani
+望|memandang; berharap
+末|akhir
+東|timur
+板|papan
+林|hutan; Lin (marga)
+果|buah; hasil
+架|rak; kerangka
+染|mencemari; mewarnai
+校|sekolah
+根|akar
+格|kotak; standar
+桌|meja
+梨|pir; (鳳梨 = nanas)
+梯|tangga
+椒|cabai, lada
+楚|jelas (清楚)
+業|usaha; pekerjaan
+概|garis besar (大概)
+榴|(榴槤 = durian)
+槤|(榴槤 = durian)
+樂|senang; musik
+樓|lantai, gedung
+標|tanda; target
+樣|bentuk, cara
+機|mesin; kesempatan
+款|uang (付款)
+歉|maaf (抱歉)
+歡|gembira
+止|berhenti
+正|benar; tepat; sedang
+步|langkah
+歷|mengalami; sejarah
+毛|bulu
+民|rakyat
+氣|udara; marah
+求|meminta
+池|kolam
+污|kotor
+決|memutuskan
+法|cara; hukum
+泡|gelembung; menyeduh
+波|gelombang
+注|memperhatikan
+泳|berenang
+洞|lubang, gua
+活|hidup
+流|mengalir
+浪|ombak; (浪費 = boros)
+海|laut
+消|menghilang; (消息 = kabar)
+淡|tawar; (淡水 = Tamsui)
+淨|bersih
+清|jernih, jelas
+減|mengurangi
+游|berenang
+源|sumber
+準|tepat; standar
+溝|selokan; (溝通 = komunikasi)
+溫|hangat
+滷|direbus dengan kecap
+漂|mengapung; (漂亮 = cantik)
+演|tampil, memerankan
+漢|Han (bangsa Tionghoa)
+潔|bersih
+潭|danau, kolam dalam
+濟|membantu; (經濟 = ekonomi)
+灣|teluk; (台灣 = Taiwan)
+火|api
+為|untuk; menjadi
+烤|memanggang
+無|tidak ada
+然|demikian; (突然, 當然)
+煎|menggoreng (sedikit minyak)
+照|memotret; menurut; menyinari
+煩|repot, kesal
+熟|matang; akrab
+燒|membakar; panas (demam)
+營|perkemahan; usaha
+爐|tungku
+爬|memanjat
+父|ayah
+爸|ayah
+爺|kakek
+片|lembar; potongan
+牙|gigi
+牛|sapi
+物|benda
+特|khusus
+獎|hadiah, penghargaan
+珍|berharga
+珠|mutiara
+現|sekarang; muncul
+球|bola
+理|alasan; mengatur
+環|cincin; lingkungan
+甚|sangat; (甚至 = bahkan)
+甜|manis
+生|lahir; hidup; mentah
+產|menghasilkan
+申|menyatakan; (申請 = melamar)
+畢|selesai; (畢業 = lulus)
+畫|menggambar; lukisan
+疑|ragu
+白|putih
+皮|kulit
+目|mata; tujuan
+直|lurus; terus
+相|saling
+省|menghemat; provinsi
+眠|tidur
+眾|banyak orang
+知|tahu
+研|meneliti
+碼|nomor, kode
+社|perkumpulan; masyarakat
+神|dewa; semangat
+禁|melarang
+禍|bencana
+禮|hadiah; sopan santun
+秋|musim gugur
+科|bidang ilmu
+移|memindahkan
+程|perjalanan; prosedur
+究|meneliti
+空|kosong; udara; waktu luang
+突|tiba-tiba
+窗|jendela
+端|ujung; (端午節)
+符|tanda; cocok (符合)
+箱|kotak, peti
+節|hari raya; ruas; menghemat
+簡|sederhana
+籃|keranjang
+籠|kurungan, kukusan
+粽|bacang
+精|halus; semangat
+糕|kue
+約|janji
+級|tingkat
+紹|memperkenalkan (介紹)
+終|akhir
+組|kelompok
+結|mengikat; hasil
+統|sistem; (傳統 = tradisi)
+經|melalui; sudah
+綠|hijau
+維|menjaga (維修)
+網|jaring; internet
+緊|ketat
+練|berlatih
+績|prestasi (成績)
+繼|melanjutkan
+續|lanjutan
+缺|kurang
+罰|menghukum, denda
+羨|iri (羨慕)
+習|berlatih; kebiasaan
+翻|membalik; menerjemahkan
+者|orang (yang …)
+而|dan, tetapi
+聞|mendengar; berita (新聞)
+聰|cerdas
+職|jabatan, pekerjaan
+肉|daging
+背|punggung; menghafal
+腐|busuk; (豆腐 = tahu)
+腦|otak
+腳|kaki
+腿|kaki, paha
+膚|kulit
+膠|lem; plastik
+自|sendiri; dari
+臭|bau busuk
+至|sampai
+興|semangat; senang
+舍|asrama
+舒|nyaman
+般|jenis, macam
+色|warna
+芒|(芒果 = mangga)
+苦|pahit; susah
+英|unggul; Inggris
+茶|teh
+華|megah; Tionghoa
+菸|rokok
+著|partikel (sedang/dalam keadaan)
+蓮|teratai
+蕉|pisang (香蕉)
+薦|merekomendasikan
+薪|gaji
+藥|obat
+蘋|(蘋果 = apel)
+處|tempat
+蚵|tiram
+蛋|telur
+行|berjalan; baik/boleh
+街|jalan, gang
+衣|baju
+袋|kantong
+補|menambal; melengkapi
+裝|memasang; pakaian
+裹|membungkus (包裹)
+複|ulang; rumit
+西|barat
+覆|membalas (回覆)
+規|aturan
+視|melihat (電視)
+親|kerabat; sendiri
+覺|merasa
+覽|melihat (展覽)
+觀|melihat, mengamati
+解|menguraikan; memecahkan
+言|kata, ucapan
+訂|memesan
+計|menghitung; rencana
+訊|pesan, kabar
+討|membahas
+許|mengizinkan
+訴|memberi tahu
+診|memeriksa (pasien)
+評|menilai
+該|seharusnya
+認|mengenali
+語|bahasa
+誤|salah
+諒|memaafkan
+論|membahas
+謊|bohong
+謝|berterima kasih
+證|bukti; kartu (identitas)
+識|mengenal
+警|polisi; waspada
+譯|menerjemahkan
+議|berdiskusi
+護|melindungi
+讀|membaca
+豆|kacang
+象|gajah; bentuk
+負|menanggung
+貨|barang
+責|tanggung jawab
+資|modal; data
+購|membeli
+賽|pertandingan
+超|melampaui; super
+趕|mengejar, buru-buru
+趣|minat, menarik
+跳|melompat
+踏|menginjak
+身|badan
+較|membandingkan
+輩|generasi (一輩子)
+輪|roda; giliran
+輸|kalah; memasukkan
+轉|berbelok; berpindah
+辛|pedas; susah
+辣|pedas
+辭|berhenti (dari kerja)
+迎|menyambut
+迪|(nama: 阿迪)
+迷|tersesat; bingung
+送|mengantar; memberi
+透|tembus
+通|lewat; terhubung
+造|membuat
+週|minggu (pekan)
+進|masuk; maju
+遇|bertemu
+遊|bermain, berwisata
+運|mengangkut; nasib
+達|mencapai
+違|melanggar
+適|cocok
+遲|terlambat
+選|memilih
+還|masih; mengembalikan
+邊|sisi, tepi
+郵|pos
+鄰|tetangga
+酒|minuman beralkohol
+酥|renyah, kue kering
+醫|mengobati; dokter
+釋|menjelaskan
+里|kampung; (峇里島 = Bali)
+金|emas; uang
+銀|perak; (銀行 = bank)
+鑰|kunci
+閱|membaca
+闆|bos (老闆)
+防|mencegah
+阿|awalan panggilan (阿迪)
+附|dekat; melampirkan
+陌|asing (陌生)
+院|halaman; institusi (醫院)
+除|kecuali
+陽|matahari
+隊|regu, barisan
+隨|mengikuti; sesuka
+險|bahaya
+雄|perkasa; (高雄 = Kaohsiung)
+集|berkumpul
+雖|walaupun
+雜|campur; rumit
+雞|ayam
+雪|salju
+零|nol; receh
+需|perlu
+震|gempa; bergetar
+青|hijau, biru
+靜|tenang
+非|bukan; sangat (非常)
+鞋|sepatu
+音|suara
+順|lancar; searah
+顏|wajah; warna
+願|bersedia
+類|jenis
+顧|menjaga
+風|angin
+颱|topan
+飛|terbang
+食|makanan
+飲|minum
+飽|kenyang
+餅|kue (pipih)
+餘|sisa
+香|harum
+馬|kuda
+驗|menguji
+體|tubuh
+鬆|longgar, santai
+鬧|ramai, ribut
+魚|ikan
+鳳|burung phoenix
+麻|mati rasa; wijen
+麼|partikel (什麼, 怎麼)
+黃|kuning
+黑|hitam
+默|diam
+墓|makam
+派|kelompok; mengirim
+構|menyusun, struktur
+雅|elegan; (雅加達 = Jakarta)
+救|menolong
+寬|lebar
+鋼|baja
+筋|otot; tulangan (鋼筋)
+均|rata
+勻|merata
+址|lokasi (地址)
+毫|seribu bagian (毫米)
+米|nasi; meter
+鍍|melapisi (logam)
+鋅|seng
+築|membangun
+策|rencana, siasat
+陰|mendung; teduh
+權|hak; kuasa
+刀|pisau
+熬|merebus lama; begadang (熬夜)
+燥|kering
+割|memotong
+良|baik
+曾|pernah
+寂|sepi
+寞|sunyi (寂寞)
+享|menikmati
+升|naik
+遷|pindah
+廢|bekas, tak terpakai
+判|menilai, memutuskan
+製|membuat (pabrik)
+案|kasus; (答案 = jawaban)
+柱|tiang
+質|mutu, sifat
+檢|memeriksa
+眼|mata
+鏡|cermin; lensa
+渴|haus
+軋|menggiling, mengerol (baja)
+延|memperpanjang, menunda
+管|pipa; mengurus
+異|berbeda, aneh
+胖|gemuk
+預|sebelumnya, pra-
+桃|persik
+確|pasti, benar
+材|bahan
+訓|melatih
+划|mendayung; (划算 = untung)
+堅|keras, teguh
+持|memegang, mempertahankan
+抗|melawan, tahan
+耳|telinga
+鼻|hidung
+倉|gudang
+庫|gudang, simpanan
+廁|toilet
+鮮|segar
+激|memacu, sengit
+烈|keras, hebat
+宗|leluhur; (宗教 = agama)
+裙|rok
+混|campur
+凝|membeku, mengental
+土|tanah
+刮|menggores
+核|inti; memeriksa (稽核)
+螺|siput; ulir (螺栓)
+栓|pasak, sumbat
+量|mengukur; jumlah
+遺|meninggalkan, hilang
+測|mengukur
+羞|malu
+效|efek
+率|tingkat, rasio
+夢|mimpi
+暈|pusing
+凹|cekung
+陷|terperosok, cekung
+漿|cairan kental (豆漿)
+潑|menyiram; (活潑 = lincah)
+耐|tahan
+植|menanam
+汁|jus, sari
+固|kokoh
+針|jarum
+棄|membuang
+煉|melebur (logam)
+況|keadaan
+跨|melangkahi
+設|mendirikan, merancang
+鏽|karat
+疼|sakit, nyeri
+登|naik; mendaftar (登入)
+查|memeriksa
+截|memotong
+漲|naik (harga, air)
+基|dasar
+隆|makmur; (基隆 = Keelung)
+育|mendidik
+宅|rumah
+配|mengantar; mencocokkan
+熔|melebur
+宵|malam
+鄉|desa, kampung
+闖|menerobos
+域|wilayah
+希|berharap
+彎|bengkok
+曲|lengkung; lagu
+喉|tenggorokan
+嚨|tenggorokan (喉嚨)
+詞|kata
+宣|mengumumkan
+挑|memilih; memikul
+戰|perang
+紀|catatan; (紀念 = kenangan)
+梁|balok
+拉|menarik
+章|bab; cap (蓋章)
+淬|mencelup (淬火)
+盡|sepenuhnya, sedapat mungkin
+施|melaksanakan
+承|menanggung
+錄|mencatat
+析|menganalisis
+降|turun
+伏|tunduk; (降伏 = luluh)
+橋|jembatan
+酸|asam
+婚|nikah
+匯|mengirim uang; berkumpul
+木|kayu
+儀|alat, instrumen
+捲|menggulung
+貿|dagang
+碳|karbon
+型|tipe, bentuk
+齒|gigi
+鹹|asin
+廟|kuil
+領|mengambil; memimpin
+泗|(泗水 = Surabaya)
+導|memandu
+範|contoh, norma
+厭|bosan, benci
+競|bersaing
+爭|berebut
+偶|kebetulan; sesekali
+爾|(偶爾 = sesekali)
+裂|retak
+縫|celah, jahitan
+紙|kertas
+永|selamanya
+素|polos; vegetarian
+卻|tetapi, malah
+拜|menyembah; mengunjungi
+泉|mata air
+邀|mengundang
+堆|tumpukan
+載|memuat
+恢|memulihkan
+復|kembali, ulang
+礦|tambang, bijih
+槽|bak, palung
+鑄|mengecor
+隔|memisahkan
+褲|celana
+律|hukum, aturan
+椅|kursi
+肥|gemuk; pupuk
+櫃|lemari
+檯|meja, konter
+伸|meregang
+搭|naik (kendaraan); memasang
+俗|adat; biasa
+胚|embrio; bakal (鋼胚 = billet)
+娘|ibu; wanita
+瑕|cacat
+疵|cela
+炒|menumis
+典|aturan; buku (字典)
+例|contoh
+誠|tulus
+敏|tanggap, peka
+暖|hangat
+示|menunjukkan
+奮|bersemangat
+稽|memeriksa (稽核)
+仍|masih
+細|halus, teliti
+散|bubar; (散步 = jalan santai)
+噸|ton
+避|menghindari
+誌|catatan; (雜誌 = majalah)
+肚|perut
+政|politik, pemerintahan
+府|kantor pemerintah
+驚|kaget
+訝|heran
+聯|menyambung
+絡|jaringan; (聯絡 = menghubungi)
+批|kumpulan (batch); mengkritik
+監|mengawasi
+拒|menolak
+絕|memutus; mutlak
+泥|lumpur
+蔬|sayur
+衝|menerjang
+擊|memukul
+勇|berani
+睛|bola mata
+焊|mengelas
+追|mengejar
+蹤|jejak
+吸|menghisap
+貌|rupa

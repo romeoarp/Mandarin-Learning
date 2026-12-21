@@ -1,0 +1,164 @@
+#QC
+品管|pǐnguǎn|QC, kendali mutu|我在鋼鐵公司做品管。|Saya bekerja di bagian QC perusahaan baja.
+品質管制|pǐnzhí guǎnzhì|pengendalian mutu|品質管制是工廠很重要的工作。|Pengendalian mutu adalah pekerjaan yang sangat penting di pabrik.
+品保|pǐnbǎo|QA, jaminan mutu|品保部門負責處理客戶的品質問題。|Departemen QA menangani masalah kualitas dari pelanggan.
+實習|shíxí|magang|我下個月開始在鋼鐵廠實習。|Bulan depan saya mulai magang di pabrik baja.
+實習生|shíxíshēng|peserta magang|實習生要先參加安全訓練。|Peserta magang harus ikut pelatihan keselamatan dulu.
+主管|zhǔguǎn|atasan, supervisor|有問題先問你的主管。|Kalau ada masalah tanya atasanmu dulu.
+組長|zǔzhǎng|ketua tim|組長每天早上分配工作。|Ketua tim membagi pekerjaan setiap pagi.
+部門|bùmén|departemen|你在哪個部門工作？|Kamu bekerja di departemen mana?
+生產線|shēngchǎnxiàn|lini produksi|這條生產線二十四小時運作。|Lini produksi ini beroperasi 24 jam.
+現場|xiànchǎng|lapangan, area produksi|品管人員要常常去現場檢查。|Petugas QC harus sering mengecek ke area produksi.
+輪班|lúnbān|kerja bergiliran (shift)|工廠的工人要輪班。|Pekerja pabrik bekerja bergiliran.
+早班|zǎobān|shift pagi|我這個星期上早班。|Minggu ini saya masuk shift pagi.
+夜班|yèbān|shift malam|下個月我要上夜班。|Bulan depan saya masuk shift malam.
+交接|jiāojiē|serah terima (shift)|換班的時候要做好交接。|Saat ganti shift harus melakukan serah terima dengan baik.
+訓練|xùnliàn|pelatihan|新人要先接受三天的訓練。|Karyawan baru harus ikut pelatihan tiga hari dulu.
+安全帽|ānquánmào|helm pengaman|進工廠一定要戴安全帽。|Masuk pabrik wajib memakai helm.
+安全鞋|ānquánxié|sepatu safety|在現場要穿安全鞋。|Di area produksi harus memakai sepatu safety.
+護目鏡|hùmùjìng|kacamata pelindung|切割鋼板的時候要戴護目鏡。|Saat memotong pelat baja harus memakai kacamata pelindung.
+手套|shǒutào|sarung tangan|搬鋼材的時候要戴手套。|Saat mengangkat material baja harus memakai sarung tangan.
+耳塞|ěrsāi|penyumbat telinga|機器很吵，要戴耳塞。|Mesinnya bising, harus memakai penyumbat telinga.
+工安|gōng'ān|keselamatan kerja|工安是工廠最重要的事。|Keselamatan kerja adalah hal terpenting di pabrik.
+意外|yìwài|kecelakaan; di luar dugaan|注意安全，避免發生意外。|Perhatikan keselamatan, hindari terjadinya kecelakaan.
+危險區域|wéixiǎn qūyù|area berbahaya|危險區域禁止進入。|Area berbahaya dilarang dimasuki.
+標示|biāoshì|tanda, label|每一批材料都要清楚標示。|Setiap batch material harus diberi label yang jelas.
+天車|tiānchē|overhead crane|天車在吊鋼捲的時候不要站在下面。|Saat crane mengangkat coil baja jangan berdiri di bawahnya.
+吊|diào|mengangkat (dengan crane)|這個鋼捲要用天車吊起來。|Coil baja ini harus diangkat dengan crane.
+堆高機|duīgāojī|forklift|倉庫裡有很多堆高機在工作。|Di gudang banyak forklift yang bekerja.
+倉庫|cāngkù|gudang|成品放在倉庫裡。|Produk jadi disimpan di gudang.
+鋼鐵|gāngtiě|besi baja|台灣的鋼鐵業很發達。|Industri baja Taiwan sangat maju.
+鋼|gāng|baja|這種鋼很硬。|Baja jenis ini sangat keras.
+鐵|tiě|besi|鐵放久了會生鏽。|Besi kalau disimpan lama akan berkarat.
+鋼材|gāngcái|material baja|這批鋼材要出口到日本。|Batch material baja ini akan diekspor ke Jepang.
+鋼板|gāngbǎn|pelat baja|這塊鋼板的厚度是十毫米。|Ketebalan pelat baja ini sepuluh milimeter.
+鋼捲|gāngjuǎn|coil baja|一個鋼捲大約有二十公噸。|Satu coil baja sekitar dua puluh ton.
+鋼筋|gāngjīn|besi beton (rebar)|蓋房子需要很多鋼筋。|Membangun rumah butuh banyak besi beton.
+型鋼|xínggāng|baja profil|H型鋼常用在大樓的結構。|Baja profil H sering dipakai untuk struktur gedung.
+鋼管|gāngguǎn|pipa baja|這批鋼管要做壓力測試。|Batch pipa baja ini harus diuji tekanan.
+不鏽鋼|búxiùgāng|baja tahan karat (stainless)|廚房的水槽是不鏽鋼做的。|Bak cuci dapur terbuat dari stainless steel.
+碳鋼|tàngāng|baja karbon|碳鋼比不鏽鋼便宜。|Baja karbon lebih murah dari stainless steel.
+合金|héjīn|paduan (alloy)|這種合金很耐高溫。|Paduan ini sangat tahan suhu tinggi.
+廢鋼|fèigāng|besi tua (scrap)|電爐用廢鋼來煉鋼。|Tanur listrik memakai besi tua untuk membuat baja.
+鋼胚|gāngpī|billet/slab baja|鋼胚加熱以後才能軋延。|Billet baja baru bisa dirol setelah dipanaskan.
+原料|yuánliào|bahan baku|原料進廠以前要先檢驗。|Bahan baku harus diinspeksi sebelum masuk pabrik.
+成品|chéngpǐn|produk jadi|成品出貨以前要檢查。|Produk jadi harus diperiksa sebelum dikirim.
+半成品|bànchéngpǐn|barang setengah jadi|半成品放在這一區。|Barang setengah jadi ditaruh di area ini.
+批|pī|batch, lot|這一批產品有問題。|Batch produk ini bermasalah.
+爐號|lúhào|nomor heat (nomor peleburan)|每個鋼捲都有自己的爐號。|Setiap coil baja punya nomor heat sendiri.
+規格|guīgé|spesifikasi|這批鋼板的規格是什麼？|Apa spesifikasi batch pelat baja ini?
+等級|děngjí|grade, tingkatan mutu|這種鋼的等級比較高。|Grade baja ini lebih tinggi.
+材質|cáizhí|jenis material|請確認材質是不是正確的。|Tolong pastikan jenis materialnya benar.
+煉鋼|liàngāng|peleburan baja|煉鋼的溫度超過一千五百度。|Suhu peleburan baja lebih dari 1.500 derajat.
+電爐|diànlú|tanur listrik (EAF)|這家工廠用電爐煉鋼。|Pabrik ini membuat baja dengan tanur listrik.
+高爐|gāolú|tanur tinggi (blast furnace)|高爐用鐵礦砂來煉鐵。|Tanur tinggi melebur bijih besi.
+熔化|rónghuà|melebur, mencair|廢鋼在電爐裡熔化。|Besi tua mencair di dalam tanur listrik.
+連續鑄造|liánxù zhùzào|pengecoran kontinu (continuous casting)|鋼水經過連續鑄造變成鋼胚。|Baja cair melalui pengecoran kontinu menjadi billet.
+軋延|yàyán|pengerolan (rolling)|鋼胚經過軋延變成鋼板。|Billet melalui pengerolan menjadi pelat baja.
+熱軋|rèyà|canai panas (hot rolled)|熱軋鋼捲的表面比較粗。|Permukaan coil canai panas lebih kasar.
+冷軋|lěngyà|canai dingin (cold rolled)|冷軋鋼板的表面很平滑。|Permukaan pelat canai dingin sangat halus.
+酸洗|suānxǐ|pickling (pencucian asam)|鋼板酸洗以後才能冷軋。|Pelat baja baru bisa dicanai dingin setelah pickling.
+鍍鋅|dùxīn|galvanis (lapis seng)|鍍鋅鋼板不容易生鏽。|Pelat galvanis tidak mudah berkarat.
+熱處理|rèchǔlǐ|perlakuan panas (heat treatment)|熱處理可以改變鋼的硬度。|Perlakuan panas bisa mengubah kekerasan baja.
+退火|tuìhuǒ|annealing|冷軋以後要退火。|Setelah canai dingin harus di-annealing.
+淬火|cuìhuǒ|quenching (pengerasan cepat)|淬火可以讓鋼變硬。|Quenching bisa membuat baja menjadi keras.
+切割|qiēgē|memotong|這塊鋼板要切割成兩半。|Pelat baja ini harus dipotong menjadi dua.
+焊接|hànjiē|pengelasan|焊接的地方要特別檢查。|Bagian yang dilas harus diperiksa khusus.
+加工|jiāgōng|pengolahan, proses lanjut|這批鋼材要再加工。|Batch material baja ini harus diproses lagi.
+冷卻|lěngquè|pendinginan|鋼板冷卻以後再量尺寸。|Ukur dimensi setelah pelat baja dingin.
+表面處理|biǎomiàn chǔlǐ|perlakuan permukaan|表面處理做得不好會生鏽。|Kalau perlakuan permukaan kurang baik akan berkarat.
+包裝|bāozhuāng|pengemasan|出貨以前要檢查包裝。|Sebelum dikirim kemasan harus diperiksa.
+出貨|chūhuò|pengiriman barang|這批貨明天出貨。|Barang batch ini dikirim besok.
+進料|jìnliào|material masuk (incoming)|進料檢驗不合格就要退回。|Material masuk yang gagal inspeksi harus dikembalikan.
+交期|jiāoqí|jadwal pengiriman (lead time)|客戶很在意交期。|Pelanggan sangat memperhatikan jadwal pengiriman.
+產量|chǎnliàng|volume produksi|這個月的產量比上個月高。|Volume produksi bulan ini lebih tinggi dari bulan lalu.
+良率|liánglǜ|yield (persentase produk baik)|我們要提高良率。|Kita harus meningkatkan yield.
+製程|zhìchéng|proses produksi|品管要了解每一個製程。|QC harus memahami setiap proses produksi.
+檢驗|jiǎnyàn|inspeksi, pengujian|每一批產品都要檢驗。|Setiap batch produk harus diinspeksi.
+抽樣|chōuyàng|pengambilan sampel|我們用抽樣的方式檢查。|Kami memeriksa dengan cara pengambilan sampel.
+樣品|yàngpǐn|sampel|請把樣品送到實驗室。|Tolong kirim sampelnya ke laboratorium.
+試片|shìpiàn|spesimen uji|從鋼板上切一塊試片。|Potong satu spesimen uji dari pelat baja.
+實驗室|shíyànshì|laboratorium|實驗室在品管大樓二樓。|Laboratorium ada di lantai dua gedung QC.
+測試|cèshì|tes, uji|這個測試要做三次。|Tes ini harus dilakukan tiga kali.
+拉伸試驗|lāshēn shìyàn|uji tarik|拉伸試驗可以知道鋼的強度。|Uji tarik bisa mengetahui kekuatan baja.
+強度|qiángdù|kekuatan|這種鋼的強度很高。|Kekuatan baja ini sangat tinggi.
+抗拉強度|kànglā qiángdù|kuat tarik (tensile strength)|抗拉強度要符合規格。|Kuat tarik harus memenuhi spesifikasi.
+降伏強度|xiángfú qiángdù|kuat luluh (yield strength)|降伏強度太低就不合格。|Kalau kuat luluh terlalu rendah berarti tidak lolos.
+伸長率|shēnchánglǜ|elongasi|伸長率要大於百分之二十。|Elongasi harus lebih dari 20%.
+硬度|yìngdù|kekerasan (hardness)|請量一下這塊鋼板的硬度。|Tolong ukur kekerasan pelat baja ini.
+衝擊試驗|chōngjí shìyàn|uji impak|衝擊試驗要在低溫下做。|Uji impak harus dilakukan pada suhu rendah.
+彎曲試驗|wānqū shìyàn|uji tekuk (bending test)|鋼筋要做彎曲試驗。|Besi beton harus menjalani uji tekuk.
+化學成分|huàxué chéngfèn|komposisi kimia|請檢查化學成分是不是合格。|Tolong periksa apakah komposisi kimianya memenuhi syarat.
+成分|chéngfèn|komposisi, kandungan|碳的成分不能太高。|Kandungan karbon tidak boleh terlalu tinggi.
+碳|tàn|karbon|碳越多，鋼越硬。|Semakin banyak karbon, baja semakin keras.
+厚度|hòudù|ketebalan|厚度的誤差不能超過零點一毫米。|Galat ketebalan tidak boleh lebih dari 0,1 mm.
+寬度|kuāndù|lebar|請量一下鋼捲的寬度。|Tolong ukur lebar coil baja.
+長度|chángdù|panjang|長度不夠就要重新切。|Kalau panjangnya kurang harus dipotong ulang.
+重量|zhòngliàng|berat|每個鋼捲都要秤重量。|Setiap coil baja harus ditimbang beratnya.
+誤差|wùchā|galat, selisih ukur|這個尺寸的誤差太大了。|Galat dimensi ini terlalu besar.
+公差|gōngchā|toleransi (teknik)|厚度的公差是正負零點零五毫米。|Toleransi ketebalan ±0,05 mm.
+標準|biāozhǔn|standar|這批產品符合國家標準。|Batch produk ini memenuhi standar nasional.
+規範|guīfàn|standar teknis, norma|檢驗要按照公司的規範。|Inspeksi harus sesuai standar perusahaan.
+合格|hégé|lolos, memenuhi syarat|這批鋼板檢驗合格。|Batch pelat baja ini lolos inspeksi.
+不合格|bù hégé|tidak lolos (NG)|不合格的產品要隔離。|Produk yang tidak lolos harus diisolasi.
+不良品|bùliángpǐn|produk cacat (NG)|不良品要放在紅色的區域。|Produk cacat harus ditaruh di area merah.
+隔離|gélí|memisahkan, mengisolasi|有問題的鋼捲先隔離起來。|Coil bermasalah dipisahkan dulu.
+判定|pàndìng|menetapkan (hasil uji)|品管人員負責判定產品合不合格。|Petugas QC bertugas menetapkan produk lolos atau tidak.
+重工|chónggōng|rework, dikerjakan ulang|這批產品需要重工。|Batch produk ini perlu di-rework.
+報廢|bàofèi|di-scrap, dibuang|缺陷太嚴重只能報廢。|Cacatnya terlalu parah, hanya bisa di-scrap.
+量|liáng|mengukur|請用卡尺量厚度。|Tolong ukur ketebalan dengan jangka sorong.
+測量|cèliáng|pengukuran|測量以前要先校正儀器。|Sebelum mengukur, alat harus dikalibrasi dulu.
+卡尺|kǎchǐ|jangka sorong|卡尺可以量很小的尺寸。|Jangka sorong bisa mengukur dimensi yang sangat kecil.
+分厘卡|fēnlíkǎ|mikrometer|分厘卡比卡尺更精準。|Mikrometer lebih presisi daripada jangka sorong.
+捲尺|juǎnchǐ|meteran gulung|用捲尺量鋼板的長度。|Ukur panjang pelat baja dengan meteran gulung.
+儀器|yíqì|instrumen, alat ukur|這台儀器很貴，要小心使用。|Instrumen ini mahal, harus hati-hati memakainya.
+校正|jiàozhèng|kalibrasi|儀器每年都要校正。|Instrumen harus dikalibrasi setiap tahun.
+精準|jīngzhǔn|presisi, akurat|測量的數字一定要精準。|Angka pengukuran harus akurat.
+數據|shùjù|data|請把測試的數據記錄下來。|Tolong catat data hasil tes.
+記錄|jìlù|mencatat; catatan|每次檢查都要記錄。|Setiap pemeriksaan harus dicatat.
+單位|dānwèi|satuan|厚度的單位是毫米。|Satuan ketebalan adalah milimeter.
+毫米|háomǐ|milimeter|這塊鋼板厚十二毫米。|Pelat baja ini tebalnya dua belas milimeter.
+公噸|gōngdūn|ton (metrik)|這個鋼捲重二十公噸。|Coil baja ini beratnya dua puluh ton.
+缺陷|quēxiàn|cacat|檢查鋼板表面有沒有缺陷。|Periksa apakah ada cacat di permukaan pelat baja.
+瑕疵|xiácī|cacat kecil|這塊鋼板有一點瑕疵。|Pelat baja ini ada sedikit cacat.
+刮傷|guāshāng|goresan|搬運的時候要小心，不要刮傷。|Hati-hati saat memindahkan, jangan sampai tergores.
+裂縫|lièfèng|retakan|焊接的地方有裂縫。|Ada retakan di bagian las.
+生鏽|shēngxiù|berkarat|鋼材放在外面容易生鏽。|Material baja yang ditaruh di luar mudah berkarat.
+變形|biànxíng|deformasi, berubah bentuk|鋼板冷卻不均勻會變形。|Pendinginan pelat yang tidak merata menyebabkan deformasi.
+凹陷|āoxiàn|penyok|這個地方有一個凹陷。|Di bagian ini ada penyok.
+氣泡|qìpào|gelembung, porositas|鍍層表面有小氣泡。|Ada gelembung kecil di permukaan lapisan.
+異常|yìcháng|abnormal, anomali|發現異常要馬上報告主管。|Kalau menemukan anomali harus segera lapor atasan.
+原因分析|yuányīn fēnxī|analisis penyebab|我們要做原因分析，找出問題。|Kita harus melakukan analisis penyebab untuk menemukan masalahnya.
+改善|gǎishàn|perbaikan; memperbaiki|這個問題需要改善。|Masalah ini perlu diperbaiki.
+對策|duìcè|tindakan penanggulangan|請提出改善對策。|Tolong ajukan tindakan perbaikan.
+追蹤|zhuīzōng|menelusuri, follow-up|問題改善以後還要追蹤。|Setelah masalah diperbaiki masih harus di-follow-up.
+客訴|kèsù|keluhan pelanggan|這個月有兩件客訴。|Bulan ini ada dua keluhan pelanggan.
+稽核|jīhé|audit|下個月有ISO稽核。|Bulan depan ada audit ISO.
+認證|rènzhèng|sertifikasi|這家工廠有ISO認證。|Pabrik ini punya sertifikasi ISO.
+報表|bàobiǎo|laporan (tabel)|每天下班以前要交報表。|Setiap hari sebelum pulang harus menyerahkan laporan.
+檢驗報告|jiǎnyàn bàogào|laporan inspeksi|客戶要求看檢驗報告。|Pelanggan meminta melihat laporan inspeksi.
+材質證明|cáizhí zhèngmíng|sertifikat material (mill certificate)|出貨的時候要附材質證明。|Saat pengiriman harus dilampirkan sertifikat material.
+簽核|qiānhé|persetujuan bertanda tangan|這份報告要主管簽核。|Laporan ini harus disetujui atasan.
+確認|quèrèn|memastikan, konfirmasi|請確認數字有沒有錯。|Tolong pastikan angkanya tidak salah.
+回報|huíbào|melapor balik|檢查完請回報結果。|Setelah selesai memeriksa, laporkan hasilnya.
+作業|zuòyè|pekerjaan, prosedur kerja|請按照標準作業流程做。|Silakan kerjakan sesuai prosedur kerja standar (SOP).
+流程|liúchéng|alur proses|你要先熟悉檢驗流程。|Kamu harus mengenal alur inspeksi dulu.
+土木工程|tǔmù gōngchéng|teknik sipil|我大學念的是土木工程。|Di kuliah saya belajar teknik sipil.
+工程|gōngchéng|proyek; rekayasa|這個工程明年完工。|Proyek ini selesai tahun depan.
+工地|gōngdì|lokasi proyek|在工地一定要戴安全帽。|Di lokasi proyek wajib memakai helm.
+結構|jiégòu|struktur|鋼結構的大樓比較抗震。|Gedung berstruktur baja lebih tahan gempa.
+建築|jiànzhú|bangunan; arsitektur|台北101是很有名的建築。|Taipei 101 adalah bangunan yang sangat terkenal.
+橋|qiáo|jembatan|這座橋是用鋼做的。|Jembatan ini terbuat dari baja.
+混凝土|hùnníngtǔ|beton|混凝土裡面要放鋼筋。|Di dalam beton harus dipasang besi beton.
+水泥|shuǐní|semen|水泥要放在乾燥的地方。|Semen harus disimpan di tempat kering.
+地基|dìjī|fondasi|地基要做得很穩。|Fondasi harus dibuat sangat kokoh.
+柱子|zhùzi|tiang, kolom|這棟樓的柱子很粗。|Kolom gedung ini sangat tebal.
+梁|liáng|balok|鋼梁要用螺栓固定。|Balok baja harus dikunci dengan baut.
+螺栓|luóshuān|baut|螺栓要鎖緊。|Baut harus dikencangkan.
+承受|chéngshòu|menahan (beban)|這根柱子可以承受很大的重量。|Kolom ini bisa menahan beban yang sangat berat.
+載重|zàizhòng|kapasitas beban|這座橋的載重是四十公噸。|Kapasitas beban jembatan ini empat puluh ton.
+抗震|kàngzhèn|tahan gempa|台灣的建築要抗震。|Bangunan di Taiwan harus tahan gempa.
+設計圖|shèjìtú|gambar desain|請照設計圖施工。|Silakan bangun sesuai gambar desain.
+施工|shīgōng|pelaksanaan konstruksi|這裡正在施工，請小心。|Di sini sedang ada pekerjaan konstruksi, harap hati-hati.
+完工|wángōng|selesai dibangun|這座橋明年完工。|Jembatan ini selesai dibangun tahun depan.
+監工|jiāngōng|pengawas lapangan|監工每天都會來工地檢查。|Pengawas lapangan datang mengecek lokasi proyek setiap hari.

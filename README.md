@@ -1,4 +1,6 @@
-# TOCFL Harian · 生字
+# 字路 Zìlù · Jalan Hanzi menuju TOCFL
+
+Nama aplikasi: **字路 Zìlù** ("jalan huruf"): belajar hanzi selangkah demi selangkah sampai TOCFL A2–B1.
 
 Aplikasi belajar bahasa Mandarin tradisional (Taiwan) untuk persiapan **TOCFL A2–B1**, plus jalur kosakata kerja **QC baja & teknik sipil**.
 

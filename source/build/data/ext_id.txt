@@ -1,0 +1,990 @@
+我喜歡喝茶。|Saya suka minum teh.
+我是醫生。|Saya dokter.
+你今天午餐想吃什麼？|Hari ini kamu mau makan siang apa?
+他很喜歡你。|Dia sangat menyukaimu.
+他唱歌很好聽。|Nyanyiannya sangat enak didengar.
+老師問他一個問題。|Guru menanyakan satu pertanyaan kepadanya.
+我們這裡有三十個人。|Di sini kami ada tiga puluh orang.
+老師教我們寫中文字。|Guru mengajari kami menulis huruf Mandarin.
+你們今天想去哪裡玩？|Hari ini kalian mau jalan-jalan ke mana?
+我想請你們來我家喝咖啡。|Saya ingin mengundang kalian ke rumah saya minum kopi.
+他們晚上要去公園。|Malam ini mereka mau ke taman.
+我想請他們來我家吃飯。|Saya ingin mengundang mereka makan di rumah saya.
+您好，我是王小明。|Halo, saya Wang Xiaoming.
+請問您姓什麼？|Boleh tahu marga Anda?
+請告訴我你的姓名。|Tolong beri tahu saya nama lengkapmu.
+教室裡有十五個人。|Di kelas ada lima belas orang.
+人都要吃飯、喝水。|Semua orang perlu makan dan minum air.
+你是哪國人？|Kamu orang negara mana?
+我家在台中。|Rumah saya di Taichung.
+我下課以後就回家吃飯。|Setelah kelas selesai saya langsung pulang makan.
+我現在沒時間，等一下再說。|Sekarang saya tidak sempat, nanti saja dibicarakan.
+現在是下午三點。|Sekarang jam tiga sore.
+我今年五十歲。|Tahun ini umur saya lima puluh tahun.
+我今天要去學校上課。|Hari ini saya mau ke sekolah untuk kuliah.
+明天是星期一。|Besok hari Senin.
+明天會下雨。|Besok akan hujan.
+昨天老師說，今天要考試。|Kemarin guru bilang hari ini ada ujian.
+他昨天沒來上課。|Kemarin dia tidak masuk kelas.
+我們明天上午不上課。|Besok pagi kami tidak ada kelas.
+他吃了一個包子。|Dia makan satu bakpao.
+我的生日是二月二十日。|Ulang tahun saya tanggal 20 Februari.
+桌上有三個碗。|Di meja ada tiga mangkuk.
+昨天我上了四個鐘頭的課。|Kemarin saya ikut kelas selama empat jam.
+餐廳裡只有五個人。|Di restoran hanya ada lima orang.
+我買了六個雞蛋。|Saya membeli enam butir telur.
+一個星期有七天。|Satu minggu ada tujuh hari.
+他買了八個包子。|Dia membeli delapan bakpao.
+我家有九個人。|Keluarga saya ada sembilan orang.
+我住在這裡十年了。|Saya sudah tinggal di sini sepuluh tahun.
+桌上有兩杯牛奶。|Di meja ada dua gelas susu.
+一年有三百六十五天。|Satu tahun ada tiga ratus enam puluh lima hari.
+我吃了半個麵包。|Saya makan setengah roti.
+我喝了半杯咖啡。|Saya minum setengah cangkir kopi.
+桌上有一千元。|Di meja ada seribu dolar.
+我爸爸喜歡看電影。|Ayah saya suka menonton film.
+爸爸，生日快樂。|Ayah, selamat ulang tahun.
+我媽媽喜歡看電影。|Ibu saya suka menonton film.
+媽媽，生日快樂。|Ibu, selamat ulang tahun.
+我有兩個哥哥。|Saya punya dua kakak laki-laki.
+我有兩個弟弟。|Saya punya dua adik laki-laki.
+他是我弟弟。|Dia adik laki-laki saya.
+她的妹妹是我的同學。|Adik perempuannya teman sekelas saya.
+你的書在桌子上。|Bukumu ada di atas meja.
+這個是媽媽的杯子。|Ini gelas ibu.
+我每天六點十分起床。|Setiap hari saya bangun jam enam lewat sepuluh.
+你明天幾點到學校？|Besok jam berapa kamu sampai di sekolah?
+我們點三個菜、一個湯。|Kami pesan tiga lauk dan satu sup.
+這個麵包很好吃。|Roti ini enak sekali.
+我家有五個人。|Keluarga saya ada lima orang.
+你今年幾歲？|Tahun ini umurmu berapa?
+我今年十七歲。|Tahun ini umur saya tujuh belas tahun.
+我在台灣住了三年。|Saya sudah tinggal di Taiwan tiga tahun.
+他來台灣學中文。|Dia datang ke Taiwan untuk belajar bahasa Mandarin.
+公車來了。|Busnya datang.
+他是老師，不是醫生。|Dia guru, bukan dokter.
+那是我的車。|Itu mobil saya.
+你好，我姓王，叫小明。|Halo, marga saya Wang, nama saya Xiaoming.
+我們學校很漂亮。|Sekolah kami sangat indah.
+他很漂亮。|Dia sangat cantik.
+台灣最高的山是玉山。|Gunung tertinggi di Taiwan adalah Gunung Yu (Yushan).
+你知道台北101有多高嗎？|Kamu tahu seberapa tinggi Taipei 101?
+我奶奶很老了，她今年已經九十歲了。|Nenek saya sudah sangat tua, tahun ini sudah sembilan puluh tahun.
+我住在一間老房子裡。|Saya tinggal di sebuah rumah tua.
+今天天氣很好。|Cuaca hari ini sangat bagus.
+今天是好天氣。|Hari ini cuacanya bagus.
+他很高。|Dia sangat tinggi.
+這個水果很甜。|Buah ini sangat manis.
+今天天氣真好，我們一起出去走走吧！|Cuaca hari ini bagus sekali, ayo kita jalan-jalan keluar bersama!
+我好累，真想休息。|Saya capek sekali, ingin sekali istirahat.
+他是我的中文老師。|Dia guru bahasa Mandarin saya.
+張老師早。|Selamat pagi, Guru Zhang.
+他買了一輛新車。|Dia membeli sebuah mobil baru.
+媽媽買了一件新衣服給我。|Ibu membelikan saya sebuah baju baru.
+我最近很忙，常常很晚回家。|Akhir-akhir ini saya sangat sibuk, sering pulang larut malam.
+他在大學學中文。|Dia belajar bahasa Mandarin di universitas.
+我星期一會去學校上課。|Hari Senin saya akan ke sekolah untuk kuliah.
+會說中文的人很多。|Banyak orang yang bisa berbahasa Mandarin.
+我覺得中文字很難寫。|Menurut saya huruf Mandarin sulit ditulis.
+我學過三百個中文字。|Saya sudah pernah belajar tiga ratus huruf Mandarin.
+這枝筆多少錢？|Pena ini berapa harganya?
+你說什麼，我聽不懂。|Kamu bilang apa? Saya tidak mengerti.
+他跟我說他明天不會來。|Dia bilang ke saya bahwa besok dia tidak akan datang.
+上課的時候可以吃東西嗎？|Waktu kelas boleh makan?
+你可以給我介紹台灣好玩的地方嗎？|Bisakah kamu merekomendasikan tempat seru di Taiwan?
+我喝了一杯水。|Saya minum segelas air.
+水裡面有魚。|Di dalam air ada ikan.
+他們在台灣住了很久。|Mereka sudah lama tinggal di Taiwan.
+老師早。|Selamat pagi, Guru.
+王先生早。|Selamat pagi, Pak Wang.
+那部電影很好看。|Film itu sangat bagus.
+我喜歡看法國電影。|Saya suka menonton film Prancis.
+我每天早上去公園走半個鐘頭。|Setiap pagi saya berjalan di taman selama setengah jam.
+我們走吧！|Ayo kita pergi!
+請你再等十分鐘，我快到了。|Tolong tunggu sepuluh menit lagi, saya hampir sampai.
+我在學校門口等你。|Saya tunggu kamu di depan gerbang sekolah.
+你在看什麼？|Kamu sedang melihat apa?
+你看，這些花好漂亮。|Lihat, bunga-bunga ini cantik sekali.
+你今天在學校學了什麼？|Hari ini kamu belajar apa di sekolah?
+你晚餐想吃什麼東西？|Untuk makan malam kamu mau makan apa?
+我有很多外國朋友。|Saya punya banyak teman orang asing.
+我餓了，想吃點東西。|Saya lapar, ingin makan sesuatu.
+我今天買了很多東西。|Hari ini saya membeli banyak barang.
+你是從英國來的吧？|Kamu dari Inggris, ya?
+我們一起去運動吧！|Ayo kita olahraga bersama!
+我想喝咖啡，你想喝什麼呢？|Saya mau minum kopi, kamu mau minum apa?
+我是台灣人，你呢？|Saya orang Taiwan, kamu?
+你是老師嗎？|Apakah kamu guru?
+你吃飯了嗎？|Kamu sudah makan?
+我在做功課。|Saya sedang mengerjakan PR.
+你在做什麼？|Kamu sedang apa?
+你叫什麼名字？|Siapa namamu?
+我叫王小明。|Nama saya Wang Xiaoming.
+對不起，我昨天沒來上課。|Maaf, kemarin saya tidak masuk kelas.
+請問車站怎麼去？|Permisi, bagaimana cara ke stasiun?
+請問這個字怎麼唸？|Permisi, huruf ini dibaca bagaimana?
+這裡是我的學校。|Ini sekolah saya.
+我在這兒等他，等了三十分鐘。|Saya menunggu dia di sini, sudah tiga puluh menit.
+我每天坐三十分鐘的公共汽車去學校。|Setiap hari saya naik bus tiga puluh menit ke sekolah.
+十分鐘以後我就到家了。|Sepuluh menit lagi saya sampai di rumah.
+我要到學校去上課。|Saya mau pergi ke sekolah untuk kuliah.
+我去朋友家吃飯。|Saya pergi makan ke rumah teman.
+他打算下個月回國。|Dia berencana pulang ke negaranya bulan depan.
+這個東西多少錢？|Barang ini berapa harganya?
+這本書，兩百五十塊錢。|Buku ini dua ratus lima puluh dolar.
+我們學校很大。|Sekolah kami sangat besar.
+他買了一輛很大的車。|Dia membeli mobil yang sangat besar.
+這件衣服太小了，我穿不下。|Baju ini terlalu kecil, tidak muat saya pakai.
+我早上喝了一小杯牛奶。|Tadi pagi saya minum segelas kecil susu.
+我覺得中文很難。|Menurut saya bahasa Mandarin sangat sulit.
+這個字很難寫。|Huruf ini sangat sulit ditulis.
+我有很多台灣朋友。|Saya punya banyak teman orang Taiwan.
+我沒有錢買新的手機。|Saya tidak punya uang untuk membeli HP baru.
+我中午吃了一塊蛋糕，喝了一杯咖啡。|Siang tadi saya makan sepotong kue dan minum secangkir kopi.
+一杯咖啡四十五塊。|Secangkir kopi empat puluh lima dolar.
+請問教室裡有幾位同學？|Permisi, di kelas ada berapa siswa?
+今天晚上我吃了兩碗飯。|Malam ini saya makan dua mangkuk nasi.
+今天晚餐要吃什麼？|Makan malam hari ini apa?
+我吃飽了！|Saya sudah kenyang!
+請給我一杯牛奶。|Tolong beri saya segelas susu.
+上中文課的時候，請說中文。|Waktu kelas bahasa Mandarin, tolong berbicara bahasa Mandarin.
+他不是學生。|Dia bukan murid.
+我不會說英文。|Saya tidak bisa berbahasa Inggris.
+我沒錢了，今天不能跟你們去看電影。|Uang saya habis, hari ini tidak bisa ikut kalian nonton film.
+教室裡沒人。|Di kelas tidak ada orang.
+外面的雨下得好大。|Hujan di luar deras sekali.
+那位老師教得很好。|Guru itu mengajar dengan sangat baik.
+過馬路的時候要看兩邊的車子。|Waktu menyeberang jalan harus melihat mobil dari kedua arah.
+過了麵包店就到學校了。|Lewat toko roti langsung sampai di sekolah.
+我們學校有很多男老師。|Sekolah kami punya banyak guru laki-laki.
+我們學校有很多女老師。|Sekolah kami punya banyak guru perempuan.
+王小姐，早。|Selamat pagi, Nona Wang.
+小姐，您請坐。|Nona, silakan duduk.
+我有兩個女兒。|Saya punya dua anak perempuan.
+他有一個十歲的兒子。|Dia punya seorang anak laki-laki berumur sepuluh tahun.
+大家好！|Halo, semuanya!
+我給大家介紹台灣的小吃。|Saya akan memperkenalkan jajanan Taiwan kepada kalian semua.
+這條路上有很多車。|Di jalan ini ada banyak mobil.
+我住在一心路。|Saya tinggal di Jalan Yixin.
+明年我就二十歲了。|Tahun depan saya berumur dua puluh tahun.
+這件衣服是去年買的。|Baju ini dibeli tahun lalu.
+我來台灣四個月了。|Saya sudah empat bulan di Taiwan.
+一年有三百六十五日。|Satu tahun ada tiga ratus enam puluh lima hari.
+下星期要考試。|Minggu depan ada ujian.
+他每個星期天都去公園走走。|Setiap hari Minggu dia jalan-jalan ke taman.
+我這個星期天要去看電影。|Hari Minggu ini saya mau nonton film.
+我住在163號房。|Saya tinggal di kamar nomor 163.
+我住在中山路179號。|Saya tinggal di Jalan Zhongshan nomor 179.
+我每天六點起床。|Setiap hari saya bangun jam enam.
+我每個星期上三天的課。|Setiap minggu saya kuliah tiga hari.
+從我家到學校要走十分鐘。|Dari rumah saya ke sekolah perlu jalan kaki sepuluh menit.
+從昨天晚上到現在都在下雨。|Dari tadi malam sampai sekarang terus hujan.
+她在房間。|Dia ada di kamar.
+他不在家。|Dia tidak ada di rumah.
+我愛你。|Aku cinta kamu.
+他很愛吃水果。|Dia sangat suka makan buah.
+學中文是一件很快樂的事。|Belajar bahasa Mandarin adalah hal yang menyenangkan.
+我小的時候很矮。|Waktu kecil saya pendek.
+我比哥哥矮一點。|Saya sedikit lebih pendek daripada kakak laki-laki saya.
+我們學校有一萬多個人。|Sekolah kami punya lebih dari sepuluh ribu orang.
+我昨天晚上睡了八個鐘頭。|Tadi malam saya tidur delapan jam.
+再過半個鐘頭就下課了。|Setengah jam lagi kelas selesai.
+我今天起得太晚。|Hari ini saya bangun terlalu siang.
+前天我跟朋友一起去玩。|Kemarin lusa saya pergi main bersama teman.
+他後天就要回日本了。|Lusa dia sudah harus pulang ke Jepang.
+我前年在台灣工作。|Dua tahun lalu saya bekerja di Taiwan.
+我後年就十八歲，可以學開車了。|Dua tahun lagi saya berumur delapan belas tahun, boleh belajar menyetir.
+今天你要自己坐車去學校。|Hari ini kamu harus naik kendaraan sendiri ke sekolah.
+你不去沒關係，我自己去。|Kalau kamu tidak pergi tidak apa-apa, saya pergi sendiri.
+我很喜歡這家餐廳，它的東西都很好吃。|Saya sangat suka restoran ini, semua makanannya enak.
+我怕胖，不能吃太多。|Saya takut gemuk, tidak boleh makan terlalu banyak.
+弟弟很怕吃藥，所以不喜歡去看病。|Adik laki-laki sangat takut minum obat, jadi tidak suka berobat.
+山上的風景很美。|Pemandangan di gunung sangat indah.
+我真的很喜歡台灣。|Saya benar-benar suka Taiwan.
+這裡真的很漂亮。|Tempat ini benar-benar indah.
+他想在大學找一個工作。|Dia ingin mencari pekerjaan di universitas.
+他買了一些水果。|Dia membeli beberapa buah.
+桌上有一些錢。|Di meja ada sejumlah uang.
+老師送給我三本書。|Guru memberi saya tiga buku.
+上課的時候老師給我們幾張紙畫畫。|Waktu kelas, guru memberi kami beberapa lembar kertas untuk menggambar.
+我的房間裡面有一張桌子、兩張椅子，還有一張床。|Di kamar saya ada satu meja, dua kursi, dan satu ranjang.
+我會說英文，也會說中文。|Saya bisa berbahasa Inggris, juga bisa berbahasa Mandarin.
+請你在這張紙上寫你的名字。|Tolong tulis namamu di kertas ini.
+他在紙上畫了一間房子。|Dia menggambar sebuah rumah di kertas.
+他送我一張畫。|Dia memberi saya sebuah lukisan.
+你在讀什麼書？|Kamu sedang membaca buku apa?
+請你讀這個句子。|Tolong baca kalimat ini.
+考試的時候不能跟別人說話。|Waktu ujian tidak boleh berbicara dengan orang lain.
+我今天沒課。|Hari ini saya tidak ada kelas.
+我下午要上中文課。|Sore ini saya ada kelas bahasa Mandarin.
+這個句子是對的，沒錯。|Kalimat ini benar, tidak salah.
+這個字，你寫錯了。|Huruf ini salah kamu tulis.
+請你在學校門口等我。|Tolong tunggu saya di depan gerbang sekolah.
+餐廳門口有很多人。|Di depan pintu restoran banyak orang.
+我有三枝筆。|Saya punya tiga pena.
+他喜歡吃牛肉。|Dia suka makan daging sapi.
+他喜歡吃豬肉，不喜歡吃牛肉。|Dia suka makan daging babi, tidak suka daging sapi.
+外面的雨好大。|Hujan di luar deras sekali.
+明天會下大雨。|Besok akan hujan deras.
+他買了一個很大的房子。|Dia membeli rumah yang sangat besar.
+我的教室在五樓。|Kelas saya di lantai lima.
+這椅子太低了，坐的時候不舒服。|Kursi ini terlalu rendah, tidak nyaman diduduki.
+這裡的小吃很貴，最低要一百元。|Jajanan di sini mahal, paling murah seratus dolar.
+你的中文說得不錯。|Bahasa Mandarinmu cukup bagus.
+今天天氣不錯。|Cuaca hari ini cukup bagus.
+明天的天氣怎麼樣？|Cuaca besok bagaimana?
+外面的風很大。|Angin di luar kencang sekali.
+我們學校在山下。|Sekolah kami ada di kaki gunung.
+公園裡有很多花。|Di taman ada banyak bunga.
+水裡有很多魚。|Di air ada banyak ikan.
+今天晚餐吃魚。|Makan malam hari ini ikan.
+他們家有二十幾隻雞。|Keluarga mereka punya dua puluh lebih ekor ayam.
+你喜歡吃雞肉嗎？|Kamu suka makan daging ayam?
+我喜歡喝咖啡。|Saya suka minum kopi.
+你有時間坐下來喝杯茶嗎？|Kamu ada waktu duduk minum teh?
+九點了，快起來！|Sudah jam sembilan, cepat bangun!
+我今天早上起來的時候，外面在下雨。|Tadi pagi waktu saya bangun, di luar sedang hujan.
+每年我都會來台灣。|Setiap tahun saya datang ke Taiwan.
+每個孩子都喜歡玩。|Setiap anak suka bermain.
+我們明天要去打球。|Besok kami mau main bola.
+我晚上打電話給你。|Malam nanti saya telepon kamu.
+明天要不要出去玩？|Besok mau jalan-jalan keluar?
+他很喜歡玩電腦。|Dia sangat suka main komputer.
+小孩子喜歡在床上跳來跳去。|Anak kecil suka melompat-lompat di atas ranjang.
+我從圖書館借的書，今天得還。|Buku yang saya pinjam dari perpustakaan harus dikembalikan hari ini.
+今天上課的時候，老師教我們唱英文歌。|Di kelas tadi guru mengajari kami menyanyikan lagu bahasa Inggris.
+明天要不要一起去公園打球？|Besok mau main bola bersama di taman?
+教室是上課的地方。|Kelas adalah tempat untuk belajar.
+你在什麼地方學中文？|Kamu belajar bahasa Mandarin di mana?
+他說話說得很快，我常常聽不懂。|Dia bicaranya cepat sekali, saya sering tidak mengerti.
+我寫字寫得很慢。|Saya menulis dengan lambat.
+今天下午我要坐火車去台南。|Sore ini saya mau naik kereta ke Tainan.
+那輛公車會到台北101。|Bus itu akan sampai di Taipei 101.
+星期天要不要出去玩？|Hari Minggu mau jalan-jalan keluar?
+從學校出去，右邊就是公車站。|Keluar dari sekolah, di sebelah kanan ada halte bus.
+我們十點進教室。|Kami masuk kelas jam sepuluh.
+我看到老師走進學校。|Saya melihat guru berjalan masuk ke sekolah.
+我們班上有很多外國學生。|Di kelas kami ada banyak murid asing.
+他手裡拿著很多東西。|Dia memegang banyak barang di tangannya.
+走了一天，我的腳很痛。|Setelah berjalan seharian, kaki saya sakit sekali.
+我可能感冒了，身體不太舒服。|Mungkin saya flu, badan kurang enak.
+他身體不舒服。|Dia sedang tidak enak badan.
+我感冒了，鼻子不舒服。|Saya flu, hidung tidak nyaman.
+上了一天的課，好累啊！|Seharian ikut kelas, capek sekali!
+他的耳朵很大。|Telinganya besar.
+我昨天生病了，所以沒有來上課。|Kemarin saya sakit, jadi tidak masuk kelas.
+我感冒了，頭很痛。|Saya flu, kepala sakit sekali.
+他的眼睛大大的，嘴巴小小的。|Matanya besar, mulutnya kecil.
+他病好了，可以來上課了。|Dia sudah sembuh, sudah bisa masuk kelas.
+他昨天病了，所以沒來上課。|Kemarin dia sakit, jadi tidak masuk kelas.
+他昨天去醫院看病，所以沒來上課。|Kemarin dia berobat ke rumah sakit, jadi tidak masuk kelas.
+王醫師在看病，沒時間吃飯。|Dokter Wang sedang memeriksa pasien, tidak sempat makan.
+這個包子二十元。|Bakpao ini dua puluh dolar.
+我比他高。|Saya lebih tinggi daripada dia.
+他比我會說中文。|Dia lebih pandai berbahasa Mandarin daripada saya.
+這條路很長。|Jalan ini sangat panjang.
+他在台北住了很長的時間。|Dia sudah tinggal lama sekali di Taipei.
+我買了新電腦。|Saya membeli komputer baru.
+他是今年來的新同學。|Dia teman sekelas baru yang datang tahun ini.
+我們明天見。|Sampai jumpa besok.
+昨天我在公園裡看見他。|Kemarin saya melihat dia di taman.
+我常常來這家店。|Saya sering datang ke toko ini.
+我常常在咖啡店裡看書、喝咖啡。|Saya sering membaca buku dan minum kopi di kafe.
+下課時間很短，只有十分鐘。|Waktu istirahat sangat singkat, hanya sepuluh menit.
+我的電腦太舊了，我想買新的。|Komputer saya sudah terlalu tua, saya ingin membeli yang baru.
+他長得和他爸爸很像。|Dia sangat mirip ayahnya.
+一個麵包二十五元，一個包子二十元，一共四十五元。|Satu roti 25 dolar, satu bakpao 20 dolar, totalnya 45 dolar.
+你晚餐只吃一個包子，夠嗎？|Makan malam kamu cuma makan satu bakpao, cukup?
+那個孩子還小，不會用筷子。|Anak itu masih kecil, belum bisa memakai sumpit.
+他昨天告訴我一件事。|Kemarin dia memberi tahu saya satu hal.
+我買了一件新衣服。|Saya membeli sebuah baju baru.
+桌上有一個杯子。|Di meja ada sebuah gelas.
+這個杯子很貴。|Gelas ini sangat mahal.
+他只吃菜，不吃肉。|Dia hanya makan sayur, tidak makan daging.
+今天晚餐有四個菜一個湯。|Makan malam hari ini ada empat lauk dan satu sup.
+你應該少吃肉，多吃菜。|Kamu sebaiknya kurangi makan daging dan perbanyak sayur.
+他還小，不能喝酒。|Dia masih kecil, tidak boleh minum alkohol.
+你要喝茶嗎？|Kamu mau minum teh?
+我喜歡在睡覺以前喝一杯牛奶。|Saya suka minum segelas susu sebelum tidur.
+我會寫的中文字很少。|Huruf Mandarin yang bisa saya tulis sangat sedikit.
+少一個人，就不能打球。|Kurang satu orang, tidak bisa main bola.
+我今天吃了很多東西。|Hari ini saya makan banyak sekali.
+我的中文書比你的多。|Buku bahasa Mandarin saya lebih banyak daripada punyamu.
+雞蛋很好吃。|Telur ayam sangat enak.
+我每天吃一個蛋。|Setiap hari saya makan satu butir telur.
+不只台灣人愛吃餃子，日本人也愛吃餃子。|Bukan hanya orang Taiwan yang suka makan pangsit, orang Jepang juga suka.
+我喜歡吃牛肉麵。|Saya suka makan mi daging sapi.
+我今天中午吃麵，晚上想吃飯。|Siang ini saya makan mi, malam nanti ingin makan nasi.
+今天好冷，喝點熱湯吧！|Hari ini dingin sekali, minum sup panas, yuk!
+這家店的包子很好吃。|Bakpao di toko ini enak sekali.
+我們買了一個蛋糕，祝他生日快樂。|Kami membeli sebuah kue untuk mengucapkan selamat ulang tahun kepadanya.
+香蕉是我最喜歡的水果。|Pisang adalah buah kesukaan saya.
+颱風快來了，家裡要多準備一些食物。|Topan sebentar lagi datang, di rumah perlu menyiapkan lebih banyak makanan.
+我喜歡吃巧克力蛋糕。|Saya suka makan kue cokelat.
+我的碗裡有飯也有菜。|Di mangkuk saya ada nasi dan sayur.
+桌上有三個碗、三雙筷子。|Di meja ada tiga mangkuk dan tiga pasang sumpit.
+今天很熱，要不要去吃冰？|Hari ini panas sekali, mau makan es?
+冰過的水果很好吃。|Buah yang sudah didinginkan enak sekali.
+我的房間裡有兩張桌子和一張椅子。|Di kamar saya ada dua meja dan satu kursi.
+我和他一起學中文。|Saya dan dia belajar bahasa Mandarin bersama.
+哥哥坐在我的左邊，姊姊坐在我的右邊。|Kakak laki-laki duduk di kiri saya, kakak perempuan duduk di kanan saya.
+我站在路邊等公車。|Saya berdiri di pinggir jalan menunggu bus.
+起床了，別再睡了。|Sudah waktunya bangun, jangan tidur lagi.
+一萬有四個零。|Sepuluh ribu punya empat angka nol.
+他的爺爺從前是一位小學老師。|Kakeknya dulu seorang guru SD.
+那位老爺爺每天都會到學校運動。|Kakek tua itu setiap hari datang ke sekolah untuk berolahraga.
+我奶奶以前是這家醫院的醫生。|Nenek saya dulu dokter di rumah sakit ini.
+我家對面的老奶奶每天早上都會去運動。|Nenek di seberang rumah saya setiap pagi berolahraga.
+每個家庭的生活習慣都不太一樣。|Kebiasaan hidup setiap keluarga tidak sama.
+這件事情你不可以告訴別人。|Hal ini tidak boleh kamu ceritakan kepada orang lain.
+大人跟小孩的想法常常不一樣。|Pikiran orang dewasa dan anak-anak sering berbeda.
+我們班的男生比女生多三個。|Di kelas kami, siswa laki-laki tiga orang lebih banyak daripada siswa perempuan.
+我們班有五個女生，三個男生。|Kelas kami punya lima siswa perempuan dan tiga siswa laki-laki.
+我的學校在台北市，我住的地方在新北市。|Sekolah saya di Kota Taipei, tempat tinggal saya di Kota New Taipei.
+這條街沒有便利商店，下一條街有。|Di jalan ini tidak ada minimarket, di jalan berikutnya ada.
+我禮拜三的早上沒有課。|Hari Rabu pagi saya tidak ada kelas.
+我要到日本玩一個禮拜。|Saya akan liburan ke Jepang selama seminggu.
+從前的人騎馬，現在的人開車。|Orang dulu menunggang kuda, orang sekarang menyetir mobil.
+台灣春天的天氣，一會兒冷，一會兒熱。|Cuaca musim semi di Taiwan sebentar dingin, sebentar panas.
+孩子沒看見媽媽，所以哭了。|Anak itu tidak melihat ibunya, jadi menangis.
+我們家有三隻可愛的貓。|Keluarga kami punya tiga ekor kucing yang lucu.
+他很聰明，學東西學得很快。|Dia sangat pintar, cepat sekali belajar.
+當醫生是很辛苦的。|Menjadi dokter itu sangat berat.
+我下個禮拜搬家，你願意幫我的忙嗎？|Minggu depan saya pindah rumah, maukah kamu membantu saya?
+他是我們學校的學生，當然可以借圖書館的書。|Dia murid sekolah kami, tentu saja boleh meminjam buku perpustakaan.
+我父親是工人，每天一大早就出門工作，很晚才回家。|Ayah saya buruh, setiap hari berangkat kerja pagi-pagi sekali dan baru pulang larut malam.
+我家附近有一所小學。|Di dekat rumah saya ada sebuah sekolah dasar.
+我姊姊是小學老師，她教一年級。|Kakak perempuan saya guru SD, dia mengajar kelas satu.
+台灣的學校九月開學，所以我八月就要去台灣了。|Sekolah di Taiwan mulai bulan September, jadi bulan Agustus saya sudah harus ke Taiwan.
+他這次的考試是全班第一。|Ujian kali ini dia peringkat pertama di kelas.
+往山上的公車每天只有三班。|Bus ke gunung setiap hari hanya ada tiga kali.
+我的弟弟是大學二年級的學生。|Adik laki-laki saya mahasiswa tahun kedua.
+學華語的人越來越多。|Orang yang belajar bahasa Mandarin makin lama makin banyak.
+老師請同學把名字寫在黑板上。|Guru meminta siswa menulis nama di papan tulis.
+這本課本教的東西很有用。|Isi yang diajarkan buku pelajaran ini sangat berguna.
+他很喜歡讀書，尤其是歷史的書。|Dia sangat suka membaca, terutama buku sejarah.
+媽媽希望我用功讀書。|Ibu berharap saya rajin belajar.
+大部分的外國學生都喜歡台灣小吃。|Sebagian besar murid asing suka jajanan Taiwan.
+這次的考試有兩個部分，一個部分是寫字，一個部份是說話。|Ujian kali ini ada dua bagian: satu bagian menulis, satu bagian berbicara.
+每個人都有不一樣的想法。|Setiap orang punya pikiran yang berbeda.
+年輕的時候學習語言比較快。|Saat muda, belajar bahasa lebih cepat.
+大家都認為那位老師教得很好。|Semua orang berpendapat guru itu mengajar dengan sangat baik.
+他的這個想法真棒。|Idenya ini bagus sekali.
+睡覺以前，媽媽會講故事給小孩聽。|Sebelum tidur, ibu mendongeng untuk anaknya.
+二加三是五。|Dua tambah tiga sama dengan lima.
+那位先生喝咖啡不加糖。|Bapak itu minum kopi tanpa gula.
+老闆，請算一下這些一共多少錢。|Bos, tolong hitung semua ini berapa totalnya.
+來台灣學中文讓我交到很多好朋友。|Datang ke Taiwan belajar bahasa Mandarin membuat saya mendapat banyak teman baik.
+我們明天要交作業。|Besok kami harus mengumpulkan PR.
+學中文的時候，這本字典很有用。|Saat belajar bahasa Mandarin, kamus ini sangat berguna.
+我在學校旁邊租了一間房子。|Saya menyewa sebuah kamar di samping sekolah.
+這間教室很大，可以坐50個學生。|Kelas ini sangat besar, muat 50 murid.
+我家沒有電梯，每天都要走樓梯。|Rumah saya tidak punya lift, setiap hari harus naik tangga.
+過年快到了，我們家換了許多新家具。|Tahun baru Imlek sudah dekat, keluarga kami mengganti banyak perabot baru.
+週末的時候我們全家人常常坐在沙發上看電視。|Saat akhir pekan, seluruh keluarga kami sering duduk di sofa menonton TV.
+那個盒子裡面有麵包跟蛋糕。|Di dalam kotak itu ada roti dan kue.
+最後離開教室的同學記得要關燈。|Siswa yang terakhir meninggalkan kelas jangan lupa mematikan lampu.
+每年都會有很多人從世界各地來台學中文。|Setiap tahun banyak orang dari seluruh dunia datang ke Taiwan belajar bahasa Mandarin.
+我的房間裡有一台電視和一台電腦。|Di kamar saya ada sebuah TV dan sebuah komputer.
+我的手機沒電了，所以沒辦法打電話。|Baterai HP saya habis, jadi tidak bisa menelepon.
+我們租了一輛車，打算自己開車去玩。|Kami menyewa mobil, berencana menyetir sendiri untuk jalan-jalan.
+這個房子已經租給別人了。|Rumah ini sudah disewakan kepada orang lain.
+教室裡掛了一張世界地圖。|Di kelas tergantung sebuah peta dunia.
+做中國菜常常要用大火炒。|Memasak masakan Tionghoa sering perlu menumis dengan api besar.
+雪這麼大，開車要小心一點。|Saljunya lebat sekali, menyetir harus lebih hati-hati.
+美國最長的河在中部。|Sungai terpanjang di Amerika ada di bagian tengah.
+現在的人開車，以前的人騎馬。|Orang sekarang menyetir mobil, orang dulu menunggang kuda.
+如果我是一隻鳥，我就能在天上飛了。|Kalau saya seekor burung, saya bisa terbang di langit.
+那隻貓站在窗戶旁邊，看著外面的小鳥。|Kucing itu berdiri di samping jendela, memandangi burung kecil di luar.
+我喜歡跟小狗玩。|Saya suka bermain dengan anak anjing.
+我們周末的時候一起去海邊游泳吧！|Akhir pekan nanti kita berenang di pantai bersama, yuk!
+牛在吃草。|Sapi sedang makan rumput.
+公園裡有很多樹。|Di taman ada banyak pohon.
+我家裡有一隻狗、兩隻貓。|Di rumah saya ada seekor anjing dan dua ekor kucing.
+他一隻手拿著袋子，一隻手拿著書包。|Satu tangannya memegang kantong, satu tangan lagi memegang tas sekolah.
+今天太陽很大，出門最好戴帽子。|Hari ini matahari terik, keluar rumah sebaiknya pakai topi.
+我不吃早餐，一天只吃兩餐飯。|Saya tidak sarapan, sehari hanya makan dua kali.
+請你跟我一起搬這張桌子。|Tolong bantu saya mengangkat meja ini.
+他的房間裡掛著一件大衣。|Di kamarnya tergantung sebuah mantel.
+我一進教室就脫外套。|Begitu masuk kelas saya langsung melepas jaket.
+我跟外國朋友介紹過年的時候台灣人都會做什麼。|Saya bercerita kepada teman asing apa yang dilakukan orang Taiwan saat tahun baru Imlek.
+新年快到了，大家都準備回家跟家人吃飯。|Tahun baru sudah dekat, semua orang bersiap pulang makan bersama keluarga.
+快上課了，他從宿舍跑到教室。|Kelas hampir mulai, dia berlari dari asrama ke kelas.
+他一生氣就會踢門。|Begitu marah, dia akan menendang pintu.
+足球是全世界最多人喜歡的運動。|Sepak bola adalah olahraga yang paling banyak disukai di seluruh dunia.
+他參加了學校的網球比賽。|Dia ikut pertandingan tenis sekolah.
+很多學生喜歡在下課以後打棒球。|Banyak siswa suka main bisbol sepulang sekolah.
+足球比賽快開始了。|Pertandingan sepak bola sebentar lagi mulai.
+他十六歲開始學中文，現在已經可以跟台灣人聊天了。|Dia mulai belajar bahasa Mandarin umur enam belas, sekarang sudah bisa mengobrol dengan orang Taiwan.
+我常常騎腳踏車去學校上課。|Saya sering naik sepeda ke sekolah.
+這是我第三次到英國旅行。|Ini ketiga kalinya saya jalan-jalan ke Inggris.
+上個周末，我看了兩部電影。|Akhir pekan lalu saya menonton dua film.
+每一間教室裡都有一部電腦。|Di setiap kelas ada satu komputer.
+這一場棒球比賽打了三個小時了。|Pertandingan bisbol ini sudah berlangsung tiga jam.
+我還沒買回國的機票。|Saya belum membeli tiket pesawat pulang ke negara saya.
+老師上課時會說故事給小朋友聽。|Saat kelas guru mendongeng untuk anak-anak.
+他總是第一個到學校。|Dia selalu orang pertama yang tiba di sekolah.
+我們班上有從各國來的人。|Di kelas kami ada orang dari berbagai negara.
+我來台灣才一個月，就變胖了。|Baru sebulan di Taiwan, saya sudah jadi gemuk.
+因為這家店的菜很好吃，所以每天都有很多客人去吃飯。|Karena masakan di toko ini enak, setiap hari banyak tamu datang makan.
+昨天家裡來了三位客人。|Kemarin ada tiga tamu datang ke rumah.
+這位老闆非常客氣，大家都很喜歡他。|Bos ini sangat sopan, semua orang menyukainya.
+我在班上介紹我自己的時候說得不好，真不好意思。|Waktu memperkenalkan diri di kelas, saya kurang lancar, malu sekali.
+不好意思！|Maaf!
+喂，請問您找誰？|Halo, Anda mencari siapa?
+自己包餃子有一點麻煩。|Membuat pangsit sendiri agak merepotkan.
+我習慣自己做事，不喜歡麻煩別人。|Saya terbiasa mengerjakan sendiri, tidak suka merepotkan orang lain.
+歡迎大家來看網球比賽。|Selamat datang menonton pertandingan tenis.
+他常常幫助別人。|Dia sering membantu orang lain.
+我剛到這裡的時候，室友給我很大的幫助。|Waktu saya baru tiba di sini, teman sekamar sangat membantu saya.
+公園裡有很多小朋友在玩。|Di taman banyak anak-anak sedang bermain.
+今天，老師要我們練習用中文寫信。|Hari ini guru menyuruh kami berlatih menulis surat dalam bahasa Mandarin.
+我忘記把信放進信封裡就寄出去了。|Saya lupa memasukkan surat ke amplop lalu langsung mengirimkannya.
+聽說那個地方秋天的風景很漂亮。|Katanya pemandangan musim gugur di tempat itu sangat indah.
+我今天做了很多事情，所以現在很累。|Hari ini saya mengerjakan banyak hal, jadi sekarang sangat capek.
+請你幫我買一杯咖啡。|Tolong belikan saya secangkir kopi.
+他拉著那條狗，不讓狗往前跑。|Dia menarik anjing itu, tidak membiarkannya lari ke depan.
+你的想法不錯啊！|Idemu bagus juga!
+我的皮包不見了，怎麼辦？|Dompet saya hilang, bagaimana ini?
+車站裡面有很多等車的人。|Di dalam stasiun banyak orang menunggu kereta.
+下班的時候，路上的汽車很多。|Saat jam pulang kerja, di jalan banyak mobil.
+過馬路的時候要注意車子。|Saat menyeberang jalan, perhatikan kendaraan.
+十字路口的車子很多。|Di perempatan banyak sekali kendaraan.
+旅行以前，記得先找旅館。|Sebelum bepergian, ingat cari hotel dulu.
+這個袋子裡面有麵包跟牛奶。|Di dalam kantong ini ada roti dan susu.
+老師帶我們去參觀學校的圖書館。|Guru membawa kami mengunjungi perpustakaan sekolah.
+我的手機能上網，也能照相。|HP saya bisa internetan dan bisa memotret.
+這幾天從南到北天氣都不錯。|Beberapa hari ini cuaca dari selatan sampai utara bagus.
+美國從東到西的風景都不一樣。|Pemandangan Amerika dari timur ke barat berbeda-beda.
+法國從北到南的風景都不一樣。|Pemandangan Prancis dari utara ke selatan berbeda-beda.
+德國在法國的東邊。|Jerman ada di sebelah timur Prancis.
+我的宿舍離學校很近。|Asrama saya dekat dengan sekolah.
+現在離過年還有三個月。|Sekarang masih tiga bulan lagi sebelum tahun baru Imlek.
+他離開這裡，到別的地方找工作。|Dia meninggalkan tempat ini untuk mencari kerja di tempat lain.
+從學校門口往前一直走，妳會看到一家書店。|Dari gerbang sekolah jalan terus ke depan, kamu akan melihat sebuah toko buku.
+學校離車站很近，走路就可以到。|Sekolah dekat dengan stasiun, bisa jalan kaki.
+因為我家離學校太遠了，所以我想在學校附近租房子。|Karena rumah saya terlalu jauh dari sekolah, saya ingin menyewa rumah dekat sekolah.
+一直向前走，你就可以看到一間學校。|Jalan terus ke depan, kamu akan melihat sebuah sekolah.
+我的手機掉了，請幫我找一找。|HP saya jatuh hilang, tolong bantu saya mencarinya.
+沒有公車了，他最後坐計程車回家。|Sudah tidak ada bus, akhirnya dia naik taksi pulang.
+最近比較冷，感冒的病人很多。|Akhir-akhir ini agak dingin, banyak pasien flu.
+我覺得長頭髮、短頭髮都很好看。|Menurut saya rambut panjang maupun pendek sama-sama bagus.
+弟弟的臉圓圓的，看起來很可愛。|Wajah adik laki-laki bulat, kelihatan lucu sekali.
+他的媽媽生病了，所以他心裡很難過。|Ibunya sakit, jadi hatinya sangat sedih.
+我今天沒戴眼鏡，所以看不清楚。|Hari ini saya tidak pakai kacamata, jadi tidak bisa melihat jelas.
+他在網路上買東西，付了兩千塊錢。|Dia belanja online, membayar dua ribu dolar.
+台灣有24小時都開著的書店，有空可以去看看。|Di Taiwan ada toko buku yang buka 24 jam, kalau sempat bisa ke sana.
+我戴著黑色的手錶。|Saya memakai jam tangan hitam.
+我的襪子破了，必須再買一雙新的。|Kaus kaki saya robek, harus beli sepasang yang baru.
+飯廳的桌上有六雙筷子。|Di meja ruang makan ada enam pasang sumpit.
+我有三雙鞋子。|Saya punya tiga pasang sepatu.
+今天天氣很冷，所以我穿大衣去學校。|Hari ini cuaca dingin sekali, jadi saya memakai mantel ke sekolah.
+我的皮包裡有錢包跟車票。|Di tas saya ada dompet dan tiket.
+買鞋子以前應該先試穿。|Sebelum membeli sepatu sebaiknya dicoba dulu.
+這個水果蛋糕很好吃，你試一試。|Kue buah ini enak sekali, coba deh.
+這袋水果比較輕，你拿吧。|Kantong buah ini lebih ringan, kamu yang bawa ya.
+這張桌子很重，要兩個人一起搬。|Meja ini sangat berat, harus diangkat dua orang.
+他走路的樣子像他爸爸。|Cara jalannya mirip ayahnya.
+我只去過台中，其他地方都沒去過。|Saya hanya pernah ke Taichung, tempat lain belum pernah.
+你說話的聲音很小，請大聲一點。|Suaramu kecil sekali, tolong lebih keras.
+這個電腦好像有問題，不能上網了。|Komputer ini sepertinya bermasalah, tidak bisa internetan.
+他現在還沒來學校，有點奇怪。|Sampai sekarang dia belum datang ke sekolah, agak aneh.
+早上我常常自己做三明治。|Pagi hari saya sering membuat roti lapis sendiri.
+我今天早餐吃了一個漢堡跟一杯咖啡。|Sarapan hari ini saya makan satu hamburger dan secangkir kopi.
+在台灣可以吃到很多水果，像香蕉、蘋果，還有西瓜。|Di Taiwan bisa makan banyak buah, seperti pisang, apel, dan semangka.
+夏天的時候吃西瓜很舒服。|Makan semangka di musim panas rasanya segar sekali.
+他喜歡在洗澡以後喝一杯啤酒。|Dia suka minum segelas bir setelah mandi.
+他每天下午都會喝一杯紅茶。|Setiap sore dia minum secangkir teh hitam.
+媽媽準備了點心，讓孩子下課回家吃。|Ibu menyiapkan kudapan untuk dimakan anak sepulang sekolah.
+小朋友都很喜歡吃冰淇淋。|Anak-anak sangat suka makan es krim.
+多吃青菜身體會比較健康。|Banyak makan sayur membuat badan lebih sehat.
+他喝咖啡的時候不會加糖。|Dia minum kopi tanpa gula.
+小孩子都很愛吃糖。|Anak kecil sangat suka makan permen.
+我不會用筷子，請給我叉子。|Saya tidak bisa pakai sumpit, tolong beri saya garpu.
+拿刀子的時候要小心。|Hati-hati saat memegang pisau.
+小孩子用湯匙吃飯。|Anak kecil makan nasi dengan sendok.
+我的盤子裡面有青菜跟肉。|Di piring saya ada sayur dan daging.
+桌子上有一盤烤肉、一盤炸雞、一盤青菜。|Di meja ada sepiring daging panggang, sepiring ayam goreng, dan sepiring sayur.
+這個瓶子很漂亮。|Botol ini sangat cantik.
+他上星期買了一支新的手機。|Minggu lalu dia membeli HP baru.
+我們班有一半的同學是第一次來台灣念書的。|Setengah teman sekelas kami baru pertama kali datang ke Taiwan untuk belajar.
+那家麵包店的麵包很香。|Roti di toko roti itu harum sekali.
+從這條路往前走可以到車站跟市場。|Dari jalan ini terus ke depan bisa sampai ke stasiun dan pasar.
+我家附近有一條小河。|Di dekat rumah saya ada sebuah sungai kecil.
+這裡有三種不一樣的麵包。|Di sini ada tiga jenis roti yang berbeda.
+媽媽包的餃子很好吃。|Pangsit buatan ibu enak sekali.
+他把全部的錢都花光了。|Dia menghabiskan semua uangnya.
+這些東西全部加起來一共三百元。|Semua barang ini kalau dijumlahkan totalnya tiga ratus dolar.
+今天是上課的最後一天，所有的學生都很高興。|Hari ini hari terakhir kuliah, semua murid sangat senang.
+台灣的中秋節，大家都會到外面烤肉。|Saat Festival Pertengahan Musim Gugur di Taiwan, semua orang barbekyu di luar.
+要是下雨，我就不去騎腳踏車了。|Kalau hujan, saya tidak jadi bersepeda.
+教室裡有一張桌子，四把椅子。|Di kelas ada satu meja dan empat kursi.
+我的蛋糕被誰吃了？|Kue saya dimakan siapa?
+美國那麼遠，我不想去。|Amerika begitu jauh, saya tidak mau pergi.
+這麼簡單的問題，大家應該都會吧？|Pertanyaan semudah ini, semua orang pasti bisa, kan?
+我以為今天的天氣很好，可是下雨了。|Saya kira cuaca hari ini bagus, ternyata hujan.
+周末有的人喜歡出去玩，有的人喜歡在家裡看書。|Akhir pekan ada orang yang suka jalan-jalan, ada yang suka membaca di rumah.
+王老師生病了，林老師替他上課。|Guru Wang sakit, Guru Lin menggantikannya mengajar.
+在火車站外面一般會有很大的時鐘。|Di luar stasiun kereta biasanya ada jam besar.
+秋天到了，白天越來越短。|Musim gugur tiba, siang hari makin lama makin pendek.
+我們這次在台北玩了兩天一夜。|Kali ini kami jalan-jalan di Taipei dua hari satu malam.
+我昨天喝了太多咖啡，整夜沒睡。|Kemarin saya minum kopi terlalu banyak, semalaman tidak tidur.
+上課時間是八時十分到十時。|Jam kuliah dari jam 8.10 sampai jam 10.00.
+上課時不能用手機。|Saat kelas tidak boleh memakai HP.
+我的母親是一位醫生，父親是一位老師。|Ibu saya seorang dokter, ayah saya seorang guru.
+他們兩個人關係很好，常常一起出去。|Hubungan mereka berdua sangat baik, sering pergi bersama.
+我跟這件事情沒有關係，不要問我。|Saya tidak ada hubungannya dengan masalah ini, jangan tanya saya.
+淡水河的風景非常美麗，有機會一定要去看看。|Pemandangan Sungai Tamsui sangat indah, kalau ada kesempatan harus melihatnya.
+我很笨，所以要更努力學習。|Saya bodoh, jadi harus belajar lebih giat.
+我不敢一個人住。|Saya tidak berani tinggal sendirian.
+今天早上我急著出門，忘記帶錢包了。|Tadi pagi saya buru-buru keluar rumah, lupa membawa dompet.
+別急，妳的錢包一定可以找得回來。|Jangan panik, dompetmu pasti bisa ditemukan kembali.
+他今天考得很好，所以心情很好。|Hari ini nilai ujiannya bagus, jadi suasana hatinya baik.
+天氣會影響人的心情嗎？|Apakah cuaca memengaruhi suasana hati orang?
+我的姊姊在一所高中教書，學生們都很喜歡她。|Kakak perempuan saya mengajar di sebuah SMA, murid-muridnya sangat menyukainya.
+這個蛋糕的做法很容易。|Cara membuat kue ini sangat mudah.
+每年12月的時候，我的國家都會辦活動，讓大家一起開心地唱歌、跳舞。|Setiap bulan Desember, negara saya mengadakan acara agar semua orang bernyanyi dan menari dengan gembira.
+我以前在學校旁邊的咖啡廳打工。|Dulu saya kerja paruh waktu di kafe samping sekolah.
+她看了半天，最後選了一條紅色的裙子。|Dia melihat-lihat lama sekali, akhirnya memilih rok merah.
+明天的考試我一定可以考100分。|Ujian besok saya pasti bisa dapat 100.
+這次的考試題目一共有二十題。|Soal ujian kali ini totalnya dua puluh soal.
+明天要考試了，我今天晚上要好好念書。|Besok ada ujian, malam ini saya harus belajar sungguh-sungguh.
+我希望以後可以去法國念書。|Saya berharap nanti bisa kuliah di Prancis.
+妹妹很喜歡聽爺爺說的歷史故事。|Adik perempuan sangat suka mendengar cerita sejarah dari kakek.
+他對書法有興趣，很想學。|Dia tertarik pada kaligrafi, ingin sekali belajar.
+我們的功課是寫一篇作文。|PR kami adalah menulis satu karangan.
+今天作文的題目是〈我最喜歡的運動〉。|Judul karangan hari ini adalah "Olahraga Favoritku".
+很多外國學生覺得漢字很難。|Banyak murid asing merasa hanzi sangat sulit.
+我覺得中文文法不太難。|Menurut saya tata bahasa Mandarin tidak terlalu sulit.
+一杯咖啡加上一塊蛋糕，一共是九十五元。|Secangkir kopi ditambah sepotong kue, totalnya 95 dolar.
+女字加上子字是什麼字？|Huruf 女 ditambah huruf 子 jadi huruf apa?
+五減二是三。|Lima kurang dua sama dengan tiga.
+我爸爸在中學教書。|Ayah saya mengajar di sekolah menengah.
+他是我中學的同學。|Dia teman sekelas saya waktu sekolah menengah.
+從今年九月開始，我們就是大學生了。|Mulai September tahun ini, kami sudah jadi mahasiswa.
+我的母親是一位大學教授，她很喜歡這份工作。|Ibu saya seorang profesor universitas, dia sangat menyukai pekerjaan ini.
+春假的時候我們去日本旅行。|Waktu libur musim semi kami jalan-jalan ke Jepang.
+放暑假的時候，有些人會出國旅行，認識不同國家的文化。|Saat libur musim panas, sebagian orang bepergian ke luar negeri dan mengenal budaya negara lain.
+今年放寒假的時候，我要回日本看家人。|Libur musim dingin tahun ini saya akan pulang ke Jepang menengok keluarga.
+我的室友是德國人。|Teman sekamar saya orang Jerman.
+這個學校的校園很大，所以大部分的學生都騎腳踏車上課。|Kampus sekolah ini sangat luas, jadi sebagian besar siswa naik sepeda ke kelas.
+我的房間裡有一張很大的書桌。|Di kamar saya ada meja belajar yang sangat besar.
+我非常喜歡看書，房間裡的書架上放了很多書。|Saya sangat suka membaca, rak buku di kamar penuh dengan buku.
+我不了解老師的意思。|Saya tidak memahami maksud guru.
+我不了解他這個人。|Saya tidak memahami orang seperti dia.
+我昨天看了一部很有意思的電影。|Kemarin saya menonton film yang sangat menarik.
+不好意思，我沒聽清楚，請你再說一遍。|Maaf, saya tidak dengar jelas, tolong ulangi sekali lagi.
+開會的時間改到下午兩點。|Waktu rapat diubah menjadi jam dua siang.
+老師把作業改完了。|Guru sudah selesai memeriksa PR.
+今天流了很多汗，我想趕快回家洗澡。|Hari ini berkeringat banyak sekali, saya ingin cepat pulang mandi.
+他是一個用功的學生，所以成績很好。|Dia murid yang rajin, jadi nilainya bagus.
+他常常和同學一起研究東方文化。|Dia sering meneliti budaya Timur bersama teman sekelas.
+這一年來他做了許多漢字的研究。|Setahun ini dia melakukan banyak penelitian tentang hanzi.
+教育學生是老師的工作。|Mendidik murid adalah pekerjaan guru.
+我們可以在學校學到很多新知識。|Di sekolah kita bisa mempelajari banyak pengetahuan baru.
+我家附近有一座小山。|Di dekat rumah saya ada sebuah bukit kecil.
+他的臥室又大又乾淨。|Kamar tidurnya besar dan bersih.
+今天流了很多汗，我一回家就進浴室洗澡。|Hari ini berkeringat banyak, begitu pulang saya langsung masuk kamar mandi.
+爸爸每天晚上都會在書房看書。|Setiap malam ayah membaca di ruang belajar.
+我的教室在三樓，每天爬兩層樓梯。|Kelas saya di lantai tiga, setiap hari naik tangga dua lantai.
+他結婚的時候，準備了一個五層大蛋糕。|Waktu menikah dia menyiapkan kue besar lima tingkat.
+我剛剛看見他從學校大門走出去。|Tadi saya melihat dia keluar dari gerbang utama sekolah.
+我家在大馬路旁邊，很多車子，所以很吵。|Rumah saya di samping jalan raya, banyak mobil, jadi berisik.
+市場人很多，很吵。|Pasar banyak orang, berisik sekali.
+他房間裡東西相當多，所以看起來很亂。|Barang di kamarnya cukup banyak, jadi kelihatan berantakan.
+上、下班時間，路上的車子很多，交通很亂。|Saat jam berangkat dan pulang kerja, di jalan banyak mobil, lalu lintas kacau.
+女朋友生日的時候，他送了九十九朵花。|Saat pacarnya ulang tahun, dia memberi sembilan puluh sembilan tangkai bunga.
+中秋節的時候，我們一邊烤肉，一邊看著又圓又大的月亮。|Saat Festival Pertengahan Musim Gugur, kami barbekyu sambil memandang bulan yang bulat dan besar.
+晚上天氣很好，天空中有好多星星，非常漂亮。|Malam itu cuaca cerah, di langit banyak bintang, indah sekali.
+今天早上洗的衣服，下午就乾了。|Baju yang dicuci tadi pagi sore ini sudah kering.
+最近的天氣很乾，都沒有下雨。|Akhir-akhir ini cuaca sangat kering, sama sekali tidak hujan.
+今天好熱，大概有三十七度吧！|Hari ini panas sekali, mungkin sekitar 37 derajat!
+他的手機掉到水底，找不到了。|HP-nya jatuh ke dasar air, tidak bisa ditemukan.
+還沒到月底，我的錢就花光了。|Belum akhir bulan, uang saya sudah habis.
+他用刷子，把浴室刷得很乾淨。|Dia memakai sikat, menyikat kamar mandi sampai bersih sekali.
+10月10日是台灣的假日。|10 Oktober adalah hari libur di Taiwan.
+我假日都會回家看爸爸媽媽。|Saat hari libur saya selalu pulang menengok ayah dan ibu.
+這學期的課結束了，明天開始放暑假。|Kuliah semester ini sudah selesai, besok mulai libur musim panas.
+籃球比賽已經結束了，大家都走了。|Pertandingan basket sudah selesai, semua orang sudah pulang.
+我一個禮拜就可以看完這本書。|Dalam seminggu saya bisa selesai membaca buku ini.
+我的室友每天早上都會去河邊慢跑。|Teman sekamar saya setiap pagi jogging di tepi sungai.
+今天天氣很好，我們決定去公園野餐。|Hari ini cuaca bagus, kami memutuskan piknik di taman.
+我家住在五樓，每天都要爬好多樓梯。|Rumah saya di lantai lima, setiap hari harus naik banyak tangga.
+還不會走路的孩子在地上爬來爬去。|Anak yang belum bisa berjalan merangkak ke sana kemari di lantai.
+他拍的電影都很好看。|Film-film yang dia buat semuanya bagus.
+你坐錯位子了，這是我的座位。|Kamu salah duduk, ini tempat duduk saya.
+離開座位時，請把垃圾帶走。|Saat meninggalkan tempat duduk, tolong bawa sampahnya.
+我今天收到父母的信。|Hari ini saya menerima surat dari orang tua.
+一般小吃店都不收信用卡。|Umumnya warung makan tidak menerima kartu kredit.
+我想跟你談一談這個計畫。|Saya ingin membicarakan rencana ini denganmu.
+我常跟室友聊天。|Saya sering mengobrol dengan teman sekamar.
+我昨天跟朋友聊了很久。|Kemarin saya mengobrol lama dengan teman.
+這次的颱風，風雨很大，很可怕。|Topan kali ini angin dan hujannya besar, menakutkan sekali.
+他看起來很累。|Dia kelihatan capek sekali.
+這個蛋糕看起來很好吃。|Kue ini kelihatan enak sekali.
+游泳池裡人很多。|Di kolam renang banyak orang.
+小學開學第一天，父母陪著孩子去學校。|Hari pertama masuk SD, orang tua menemani anaknya ke sekolah.
+他雖然很忙，但常常利用時間讀書。|Meskipun sibuk, dia sering memanfaatkan waktu untuk membaca.
+他利用來台灣讀書的機會，到各處旅行。|Dia memanfaatkan kesempatan kuliah di Taiwan untuk bepergian ke berbagai tempat.
+我來台灣的目的就是要學中文。|Tujuan saya datang ke Taiwan adalah belajar bahasa Mandarin.
+老闆要求我們上班不能遲到。|Bos menuntut kami tidak boleh terlambat masuk kerja.
+老闆提出的這個要求，我做不到。|Permintaan yang diajukan bos ini tidak bisa saya penuhi.
+今天我請客。|Hari ini saya yang traktir.
+明天要跟喜歡的人約會，我決定穿上最漂亮的衣服。|Besok mau kencan dengan orang yang disukai, saya memutuskan memakai baju paling cantik.
+放學以後，我們常常留在教室聊天。|Sepulang sekolah, kami sering tinggal di kelas untuk mengobrol.
+我要回國了，就把腳踏車留給室友。|Saya mau pulang ke negara saya, jadi sepeda saya tinggalkan untuk teman sekamar.
+昨天我收到美國朋友寄來的一封信。|Kemarin saya menerima surat yang dikirim teman dari Amerika.
+我每天都收到好幾封垃圾郵件。|Setiap hari saya menerima banyak email sampah.
+我收到一封從日本朋友那裡寄給我的郵件。|Saya menerima sebuah surat yang dikirim teman dari Jepang.
+我把衣服弄髒了。|Saya membuat bajunya kotor.
+我都弄好了，我們可以離開了。|Semuanya sudah beres, kita bisa pergi.
+我的錢包被偷了。|Dompet saya dicuri.
+除夕夜的時候，桌上放滿各種好吃的菜。|Pada malam tahun baru Imlek, meja penuh dengan berbagai masakan enak.
+他工作已經滿一年了。|Dia sudah bekerja genap satu tahun.
+我的手機丟了，不知道掉在哪裡。|HP saya hilang, tidak tahu jatuh di mana.
+請你把垃圾丟到垃圾桶裡。|Tolong buang sampah ke tempat sampah.
+他整個周末都在家，沒出門。|Sepanjang akhir pekan dia di rumah, tidak keluar.
+你今天早上是幾點出門的？|Tadi pagi jam berapa kamu keluar rumah?
+每年除夕，我全家都一起吃晚餐。|Setiap malam tahun baru Imlek, seluruh keluarga saya makan malam bersama.
+在台灣，春節會放很多天的假。|Di Taiwan, saat Imlek libur banyak hari.
+春節是華人最重要的傳統節日。|Imlek adalah hari raya tradisional terpenting bagi orang Tionghoa.
+在這些語言課當中，我最想上德文課。|Di antara kelas-kelas bahasa ini, yang paling ingin saya ikuti adalah kelas bahasa Jerman.
+他很喜歡開玩笑。|Dia sangat suka bercanda.
+這次來台灣，沒有時間去台北101，我覺得很可惜。|Kali ini ke Taiwan tidak sempat ke Taipei 101, sayang sekali.
+那位老太太每天早上都會去公園運動，所以現在身體還是很健康。|Nenek itu setiap pagi berolahraga di taman, jadi sekarang masih sangat sehat.
+這幾天爸爸媽媽不在家，我很自由。|Beberapa hari ini ayah dan ibu tidak di rumah, saya bebas sekali.
+住在哪裡是每個人的自由。|Tinggal di mana adalah kebebasan setiap orang.
+海邊的公路風景很美。|Pemandangan jalan raya di tepi pantai sangat indah.
+在台灣，到處都有便利商店。|Di Taiwan di mana-mana ada minimarket.
+吃完飯後，我們在這附近到處逛逛，再回去。|Setelah makan, kami jalan-jalan di sekitar sini dulu, baru pulang.
+請告訴我上課的時間和地點。|Tolong beri tahu saya jam dan tempat kuliah.
+我們這禮拜旅行的地點是淡水。|Tempat tujuan perjalanan kami minggu ini adalah Tamsui.
+我們下星期要坐巴士去台南。|Minggu depan kami akan naik bus ke Tainan.
+明天的比賽，我們會去幫你加油！|Pertandingan besok, kami akan datang menyemangatimu!
+從台灣去日本，可以搭飛機，也可以搭船。|Dari Taiwan ke Jepang bisa naik pesawat, bisa juga naik kapal.
+我每天搭地鐵去學校上課。|Setiap hari saya naik kereta bawah tanah ke sekolah.
+我把車子停在附近的停車場。|Saya memarkir mobil di tempat parkir terdekat.
+那隻鳥飛得很高。|Burung itu terbang sangat tinggi.
+我的狗在桌子下睡覺。|Anjing saya tidur di bawah meja.
+我坐在樹下看書。|Saya duduk di bawah pohon membaca buku.
+桌上有一杯咖啡。|Di meja ada secangkir kopi.
+他在床上睡覺。|Dia tidur di atas ranjang.
+早上五點多的時候，太陽從東方慢慢上來。|Sekitar jam lima pagi, matahari perlahan terbit dari timur.
+他因為喜歡東方文化，所以到亞洲來旅行。|Karena menyukai budaya Timur, dia datang ke Asia untuk berwisata.
+我要幫你們照相，站好，別動。|Saya mau memotret kalian, berdiri yang benar, jangan bergerak.
+我坐太久了，要起來動一動。|Saya sudah duduk terlalu lama, harus berdiri dan bergerak sebentar.
+百貨公司從今天起，所有的衣服都打八折。|Mulai hari ini semua pakaian di mal diskon 20%.
+雨停了。|Hujannya sudah berhenti.
+媽媽把車停在停車場。|Ibu memarkir mobil di tempat parkir.
+圖書館在我們學校的中心。|Perpustakaan ada di pusat sekolah kami.
+台北車站是台北交通的中心。|Stasiun Taipei adalah pusat transportasi Taipei.
+炒菜的時候少放一點油才健康。|Saat menumis sayur, pakai minyak sedikit saja supaya sehat.
+我的車沒油了，要去加一點油。|Mobil saya kehabisan bensin, harus isi sedikit.
+這個颱風往日本的方向去，不會影響台灣。|Topan ini bergerak ke arah Jepang, tidak akan memengaruhi Taiwan.
+腿長的人走路一定比較快嗎？|Apakah orang berkaki panjang pasti berjalan lebih cepat?
+他昨天搬了很重的東西，所以今天背很痛。|Kemarin dia mengangkat barang yang sangat berat, jadi hari ini punggungnya sakit sekali.
+明天要考試了，我今天晚上要把這一課的詞背好。|Besok ujian, malam ini saya harus menghafal kosakata pelajaran ini.
+辦簽證很麻煩，讓人很頭痛。|Mengurus visa sangat merepotkan, bikin pusing.
+醫生建議最好每三個月換一支牙刷。|Dokter menyarankan sebaiknya ganti sikat gigi setiap tiga bulan.
+我去藥房買藥。|Saya pergi ke apotek membeli obat.
+到一個新的國家，心裡會有不安全的感覺。|Pergi ke negara baru, hati bisa merasa tidak aman.
+考完試，我感覺很輕鬆。|Setelah ujian, saya merasa sangat lega.
+運動以後，我的精神特別好。|Setelah olahraga, saya merasa sangat bersemangat.
+我的手機不太正常，開了一會兒，就自己關了。|HP saya kurang normal, menyala sebentar lalu mati sendiri.
+他得到一個可以出國讀書的機會。|Dia mendapat kesempatan kuliah di luar negeri.
+在傳統社會，結婚要得到父母的同意。|Dalam masyarakat tradisional, menikah harus mendapat persetujuan orang tua.
+我喜歡逛書店，因為在書店裡可以找到很多有趣的書。|Saya suka melihat-lihat di toko buku karena di sana bisa menemukan banyak buku menarik.
+這家旅館已經客滿了，我們訂別家吧！|Hotel ini sudah penuh, kita pesan di tempat lain saja!
+冬天到了，我買了一件新的毛衣。|Musim dingin tiba, saya membeli sweter baru.
+外面下雨了，先穿上雨衣再去騎摩托車。|Di luar hujan, pakai jas hujan dulu baru naik motor.
+爸爸媽媽一天給我100塊的零用錢。|Ayah dan ibu memberi saya uang saku 100 dolar sehari.
+我把錢存在銀行。|Saya menyimpan uang di bank.
+我把資料存在電腦裡。|Saya menyimpan data di komputer.
+我家有三隻貓，所以每天地上都有很多毛。|Rumah saya punya tiga ekor kucing, jadi setiap hari di lantai banyak bulu.
+一般人都喜歡又便宜又好用的東西。|Umumnya orang suka barang yang murah dan berguna.
+在台灣，一般的餐廳都十一點開門。|Di Taiwan, umumnya restoran buka jam sebelas.
+他在紙上畫了一個圓。|Dia menggambar sebuah lingkaran di kertas.
+今天的月亮很圓。|Bulan hari ini sangat bulat.
+他一個禮拜就把一個月的生活費花光了。|Dalam seminggu dia sudah menghabiskan biaya hidup sebulan.
+人都會死。|Semua orang pasti mati.
+最近的工作很多，我忙死了，回家還要做家事。|Akhir-akhir ini pekerjaan banyak sekali, saya sibuk setengah mati, pulang ke rumah masih harus mengerjakan pekerjaan rumah.
+這件衣服髒了，換一件乾淨的。|Baju ini kotor, ganti dengan yang bersih.
+今年生日的時候我和家人一起去餐廳吃牛排。|Ulang tahun tahun ini saya makan steik di restoran bersama keluarga.
+用這種米做飯特別香、特別好吃。|Nasi dari beras jenis ini sangat harum dan enak.
+這個冰淇淋是用豆腐做的，很健康。|Es krim ini dibuat dari tahu, sangat sehat.
+我喜歡吃橘子，每次都買一大袋。|Saya suka makan jeruk, setiap kali beli satu kantong besar.
+冰箱裡有一些葡萄，吃了飯以後再吃。|Di kulkas ada anggur, dimakan setelah makan nasi.
+台灣的芒果冰非常好吃，而且很有名。|Es serut mangga Taiwan sangat enak dan terkenal.
+我喜歡在看電影的時候吃熱狗、喝可樂。|Saya suka makan hot dog dan minum cola saat menonton film.
+紅茶加了牛奶就是奶茶。|Teh hitam ditambah susu jadi teh susu.
+喝果汁的時候，我喜歡放很多冰塊。|Saat minum jus, saya suka menambahkan banyak es batu.
+這家店的甜點都很好吃。|Makanan penutup di toko ini enak semua.
+媽媽把巧克力餅乾放在餐桌上。|Ibu menaruh biskuit cokelat di meja makan.
+有人覺得吃西瓜的時候加一點鹽，會讓西瓜吃起來更甜。|Ada yang merasa makan semangka ditambah sedikit garam membuat semangka terasa lebih manis.
+這碗牛肉湯聞起來好香。|Sup daging sapi ini harum sekali baunya.
+這件衣服很久沒洗，所以很臭。|Baju ini sudah lama tidak dicuci, jadi bau sekali.
+他們一家三口住在台北市。|Keluarga mereka bertiga tinggal di Kota Taipei.
+他不太餓，吃了幾口飯就不吃了。|Dia tidak terlalu lapar, makan beberapa suap nasi lalu berhenti.
+一個國家人太多會帶來許多問題，比方說食物不夠。|Negara yang penduduknya terlalu banyak akan menimbulkan banyak masalah, misalnya kekurangan makanan.
+沒有熟的是米，熟了的是飯。|Yang belum matang itu beras, yang sudah matang itu nasi.
+這顆木瓜還沒熟，過兩天再吃。|Pepaya ini belum matang, dua hari lagi baru dimakan.
+請給我一碗白飯，再炒一盤青菜。|Tolong beri saya semangkuk nasi putih, dan tumis sepiring sayur.
+奶奶說炸的東西不要吃太多。|Nenek bilang jangan terlalu banyak makan gorengan.
+為了搬家方便，我把書都裝進箱子裡。|Supaya pindahan mudah, saya memasukkan semua buku ke dalam kardus.
+我今天買了很多水果，多吃一點，不用客氣。|Hari ini saya membeli banyak buah, makan yang banyak, jangan sungkan.
+現在可以上網買東西，不必出門。|Sekarang bisa belanja online, tidak perlu keluar rumah.
+我都準備好了，你不必擔心。|Semua sudah saya siapkan, kamu tidak perlu khawatir.
+這家餐廳好吃得不得了！|Restoran ini enaknya luar biasa!
+不得了！|Gawat!
+不管下不下雨，我都去運動。|Hujan atau tidak, saya tetap pergi olahraga.
+不管做什麼事，他都很認真。|Apa pun yang dikerjakan, dia selalu sungguh-sungguh.
+太晚了，沒有捷運了，我只好坐計程車回家。|Sudah terlalu malam, MRT sudah tidak ada, saya terpaksa naik taksi pulang.
+你想要在家裡吃飯或者去餐廳吃飯？|Kamu mau makan di rumah atau di restoran?
+這裡原來是咖啡店，現在是便利商店。|Tempat ini dulunya kafe, sekarang minimarket.
+都已經十二點了，他也許不會來了。|Sudah jam dua belas, mungkin dia tidak datang.
+也許這件事情沒有你想的那麼難。|Mungkin hal ini tidak sesulit yang kamu bayangkan.
+我必須找一份工作才能付房租。|Saya harus mencari pekerjaan baru bisa membayar sewa rumah.
+我們必須努力運動，才能讓身體更健康。|Kita harus rajin berolahraga supaya tubuh lebih sehat.
+像他這樣的人，很適合當老師。|Orang seperti dia sangat cocok menjadi guru.
+這樣做可以讓事情更簡單。|Melakukannya begini bisa membuat urusan lebih sederhana.
+住在學校附近很方便，但是那樣的房子，房租應該不便宜吧。|Tinggal dekat sekolah sangat praktis, tapi rumah seperti itu sewanya pasti tidak murah.
+我覺得他那樣說，不太客氣。|Menurut saya dia berbicara begitu kurang sopan.
+我喜歡到別的國家旅行，學習不一樣的文化。|Saya suka bepergian ke negara lain untuk mempelajari budaya yang berbeda.
+下午大概會下雨，你最好帶把傘。|Sore nanti mungkin hujan, sebaiknya kamu bawa payung.
+這麼晚了，他大概不來了。|Sudah semalam ini, mungkin dia tidak datang.
+下雨了，還好我帶了雨傘。|Hujan, untung saya membawa payung.
+好極了，我買到回家的飛機票了！|Bagus sekali, saya dapat tiket pesawat pulang!
+我上完中文課，接著上歷史課。|Selesai kelas bahasa Mandarin, saya lanjut kelas sejarah.
+他常常一爬上床就立刻睡著。|Dia sering langsung tertidur begitu naik ke ranjang.
+看到老師走進教室，我立刻把手機收起來。|Melihat guru masuk ke kelas, saya segera menyimpan HP.
+我們打算今天去野餐，沒想到下雨了。|Kami berencana piknik hari ini, tak disangka hujan.
+我以為他不會說日文，沒想到他說得很好。|Saya kira dia tidak bisa berbahasa Jepang, ternyata dia lancar sekali.
+台灣的水果很多，其中我最喜歡的是芒果。|Buah di Taiwan banyak, di antaranya yang paling saya suka adalah mangga.
+這次有二十個人參加比賽，我是其中一個。|Kali ini ada dua puluh orang ikut lomba, saya salah satunya.
+有些學生覺得寫漢字相當困難。|Ada murid yang merasa menulis hanzi cukup sulit.
+天氣越來越熱了。|Cuaca makin lama makin panas.
+來這裡旅行的人越多，餐廳的生意越好。|Makin banyak orang yang berwisata ke sini, makin laris restorannya.
+法國和德國連在一起。|Prancis dan Jerman berbatasan.
+老師要我們把漢字和拼音連起來。|Guru menyuruh kami menghubungkan hanzi dengan pinyinnya.
+這件衣服的大小剛好，很合適。|Ukuran baju ini pas sekali, sangat cocok.
+你來得剛好，我有事情要找你。|Kamu datang pas sekali, ada yang mau saya bicarakan denganmu.
+我想當老師，教小朋友畫畫。|Saya ingin menjadi guru, mengajari anak-anak menggambar.
+我喜歡吃西瓜、芒果、香蕉這一類甜甜的水果。|Saya suka makan buah-buahan manis seperti semangka, mangga, dan pisang.
+他喜歡穿白色的衣服。|Dia suka memakai baju putih.
+他今天穿黑色的衣服來上課。|Hari ini dia memakai baju hitam ke kelas.
+他有一輛黑色的車。|Dia punya mobil hitam.
+我的杯子是紅色的。|Gelas saya warnanya merah.
+他喝了酒以後，臉很紅。|Setelah minum alkohol, wajahnya merah sekali.
+我後面坐著一個法國人。|Di belakang saya duduk seorang Prancis.
+他站在門後玩手機。|Dia berdiri di balik pintu main HP.
+台灣的計程車是黃色的。|Taksi di Taiwan berwarna kuning.
+他總是穿藍色的衣服。|Dia selalu memakai baju biru.
+他今天穿著一件綠色的外套。|Hari ini dia memakai jaket hijau.
+公園裡有很多綠樹跟紅花。|Di taman ada banyak pohon hijau dan bunga merah.
+他站在桌子前跟我說話。|Dia berdiri di depan meja berbicara dengan saya.
+我一年前來台灣學中文。|Setahun yang lalu saya datang ke Taiwan belajar bahasa Mandarin.
+這所學校有很多外國學生。|Sekolah ini punya banyak murid asing.
+我在睡覺前會跟爸爸媽媽說晚安。|Sebelum tidur saya mengucapkan selamat malam kepada ayah dan ibu.
+每天早上我都跟同學說早安。|Setiap pagi saya mengucapkan selamat pagi kepada teman sekelas.
+王小姐，早安。|Selamat pagi, Nona Wang.
+他覺得日文比英文容易。|Menurutnya bahasa Jepang lebih mudah daripada bahasa Inggris.
+你看到我的筆了嗎？|Kamu lihat pena saya?
+我昨天在車站看到王老師。|Kemarin saya melihat Guru Wang di stasiun.
+你看了多久的書？|Sudah berapa lama kamu membaca?
+有很多小孩在公園玩。|Ada banyak anak bermain di taman.
+我有兩個小孩。|Saya punya dua anak.
+請等一下，他快到了。|Tunggu sebentar, dia hampir sampai.
+我們小時候常去那家冰淇淋店。|Waktu kecil kami sering pergi ke toko es krim itu.
+他什麼時候回來？|Kapan dia kembali?
+上課的時候不可以睡覺。|Saat kelas tidak boleh tidur.
+他現在沒有時間出去玩。|Sekarang dia tidak sempat jalan-jalan.
+我家附近沒有好吃的餐廳。|Di dekat rumah saya tidak ada restoran yang enak.
+每個禮拜天，我都會去公園運動。|Setiap hari Minggu saya berolahraga di taman.
+他唱得很好聽。|Dia menyanyi dengan sangat merdu.
+這件事不要跟他說。|Jangan ceritakan hal ini kepadanya.
+你找我有什麼事？|Kamu mencari saya ada perlu apa?
+外頭很冷，多穿一點！|Di luar dingin sekali, pakai baju lebih tebal!
+他在房間裡看書。|Dia membaca buku di kamar.
+教室裡有很多學生。|Di kelas ada banyak murid.
+我的班上有二十名學生。|Di kelas saya ada dua puluh murid.
+這次考試我考全班第三名。|Ujian kali ini saya peringkat ketiga di kelas.
+我跟高中同學一起去旅行。|Saya jalan-jalan bersama teman SMA.
+這個問題太難，我沒辦法回答。|Pertanyaan ini terlalu sulit, saya tidak bisa menjawab.
+上課的時候，老師說的每一句話都很重要。|Saat kelas, setiap kalimat yang guru ucapkan sangat penting.
+弟弟很喜歡畫圖。|Adik laki-laki sangat suka menggambar.
+我忘了帶手機。|Saya lupa membawa HP.
+別忘了明天要付房租。|Jangan lupa besok harus bayar sewa rumah.
+第一行的第三個字是什麼字？|Huruf ketiga di baris pertama huruf apa?
+叔叔的屋子裡面有很多書。|Di dalam rumah paman ada banyak buku.
+我昨天到台灣，朋友們來機場接我。|Kemarin saya tiba di Taiwan, teman-teman menjemput saya di bandara.
+我去麵包店買了一片水果蛋糕。|Saya ke toko roti membeli sepotong kue buah.
+我們點了三道菜。|Kami memesan tiga hidangan.
+請在這裡寫您的姓名、電話和住址。|Tolong tulis nama, nomor telepon, dan alamat Anda di sini.
+他的母語是英語。|Bahasa ibunya bahasa Inggris.
+台北市到了夜晚還是一樣熱鬧。|Kota Taipei saat malam hari tetap ramai.
+今天是我離開台灣的日子。|Hari ini hari saya meninggalkan Taiwan.
+今天是個適合出去玩的日子。|Hari ini hari yang cocok untuk jalan-jalan.
+一年四季當中，我最喜歡春季。|Dari empat musim dalam setahun, saya paling suka musim semi.
+我喜歡吃饅頭當早點。|Saya suka makan mantou sebagai sarapan.
+我想去找我朋友的時候，他正好來了。|Saat saya ingin mencari teman saya, kebetulan dia datang.
+我的外公是小學老師。|Kakek saya (dari ibu) guru SD.
+我小時候常去外婆家玩。|Waktu kecil saya sering main ke rumah nenek (dari ibu).
+伯伯，好久不見！|Paman, lama tidak bertemu!
+王伯伯，請喝茶。|Paman Wang, silakan minum teh.
+大伯父下午都會去河邊散步。|Paman tertua setiap sore jalan-jalan di tepi sungai.
+伯父好，我來看您了！|Halo, Paman, saya datang menjenguk Anda!
+我伯母早上都會去市場買菜。|Bibi saya setiap pagi belanja sayur ke pasar.
+伯母好，好久不見！|Halo, Bibi, lama tidak bertemu!
+我有伯伯，也有叔叔。|Saya punya paman dari kakak ayah, juga paman dari adik ayah.
+我有兩個姑姑，一個叔叔。|Saya punya dua bibi dan satu paman.
+今天早上，我在公園看見一位奶奶在教他的孫女騎腳踏車。|Tadi pagi di taman saya melihat seorang nenek mengajari cucu perempuannya naik sepeda.
+爺爺每天晚上給孫子說故事。|Setiap malam kakek mendongeng untuk cucunya.
+他長得又高又帥。|Dia tinggi dan ganteng.
+你有幾個兄弟姊妹？|Kamu punya berapa saudara?
+這家店是他們兩兄弟一起開的。|Toko ini dibuka oleh dua bersaudara itu bersama-sama.
+我的阿姨是音樂老師。|Bibi saya guru musik.
+每次我心情不好的時候，他總是陪在我身邊。|Setiap kali suasana hati saya buruk, dia selalu menemani saya.
+他的身高不高，但是籃球打得很好。|Badannya tidak tinggi, tapi main basketnya hebat.
+他們對這件事情有不同的看法。|Mereka punya pandangan berbeda tentang hal ini.
+我很喜歡吃甜點，例如：蛋糕、餅乾和巧克力。|Saya sangat suka makanan manis, misalnya kue, biskuit, dan cokelat.
+這次考試的題目很多，我沒寫完。|Soal ujian kali ini banyak sekali, saya tidak selesai mengerjakannya.
+他在小學教英語。|Dia mengajar bahasa Inggris di SD.
+這個詞的意思我不懂。|Saya tidak mengerti arti kata ini.
+五乘二是十。|Lima kali dua sama dengan sepuluh.
+十除以二是五。|Sepuluh dibagi dua sama dengan lima.
+我妹妹現在是國小四年級的學生。|Adik perempuan saya sekarang murid kelas empat SD.
+我們過年放六天的假。|Saat tahun baru Imlek kami libur enam hari.
+媽媽買了一個新書包給妹妹。|Ibu membelikan tas sekolah baru untuk adik perempuan.
+他的地址，我寫在本子上。|Alamatnya saya tulis di buku catatan.
+在台灣，六十五歲以上的人，搭公車可以買半票。|Di Taiwan, orang berumur 65 tahun ke atas bisa membeli tiket bus setengah harga.
+有一些地方，屋子裡要28度以上才能開冷氣。|Di beberapa tempat, AC baru boleh dinyalakan kalau suhu ruangan di atas 28 derajat.
+在台灣，18歲以下不能喝酒。|Di Taiwan, di bawah 18 tahun tidak boleh minum alkohol.
+搭捷運的時候，115公分以下的小孩不用買票。|Naik MRT, anak dengan tinggi di bawah 115 cm tidak perlu beli tiket.
+他的臥房在二樓。|Kamar tidurnya di lantai dua.
+夏天的時候，我們常常在院子裡烤肉。|Saat musim panas, kami sering barbekyu di halaman.
+除夕夜的時後，餐桌上放滿了各種好吃的菜。|Pada malam tahun baru Imlek, meja makan penuh dengan berbagai masakan enak.
+我把書裝進箱子裡。|Saya memasukkan buku ke dalam kotak.
+我們買了一箱橘子。|Kami membeli satu peti jeruk.
+弟弟把玩具放進櫃子裡。|Adik laki-laki memasukkan mainan ke dalam lemari.
+鄉下的房屋一般會有院子。|Rumah di desa biasanya punya halaman.
+我不喜歡夏天，因為夏天蚊子很多。|Saya tidak suka musim panas karena banyak nyamuk.
+十一月的時候，天氣涼了，出門要穿外套。|Bulan November cuaca mulai sejuk, keluar rumah perlu pakai jaket.
+現代人都很關心環境汙染的問題。|Orang modern sangat peduli masalah pencemaran lingkungan.
+他把行李箱放在床底下。|Dia menaruh koper di bawah ranjang.
+太陽底下沒有新鮮事，什麼事都可能發生。|Tidak ada yang baru di bawah matahari; apa pun bisa terjadi.
+電腦教室內不可以吃東西。|Di ruang komputer tidak boleh makan.
+你一定要在一個小時內寫完。|Kamu harus selesai menulis dalam satu jam.
+這個游泳池太深了，不適合小孩子游。|Kolam renang ini terlalu dalam, tidak cocok untuk anak kecil.
+我買了一件深色的毛衣，穿了看起來比較瘦。|Saya membeli sweter berwarna gelap, kalau dipakai terlihat lebih kurus.
+這條河的水很淺，比較安全。|Air sungai ini dangkal, lebih aman.
+夏天我喜歡穿淺藍色的衣服，看起來比較涼快。|Musim panas saya suka memakai baju biru muda, kelihatan lebih sejuk.
+我從十五歲開始寫日記，到現在已經寫了十年了。|Saya mulai menulis buku harian sejak umur lima belas, sampai sekarang sudah sepuluh tahun.
+這條河最後會流到大海。|Sungai ini akhirnya mengalir ke laut.
+晚安，祝你有個好夢。|Selamat malam, semoga mimpi indah.
+他夢見他的外婆。|Dia memimpikan neneknya.
+我喜歡睡高一點的枕頭。|Saya suka tidur dengan bantal yang agak tinggi.
+鬧鐘每天早上六點都會叫我起床。|Jam weker membangunkan saya setiap pagi jam enam.
+爬山不適合穿拖鞋。|Mendaki gunung tidak cocok memakai sandal.
+進屋請把鞋子脫掉，換拖鞋。|Masuk rumah tolong lepas sepatu, ganti sandal.
+洗完臉以後，我拿了一條毛巾把臉弄乾。|Selesai mencuci muka, saya mengeringkan wajah dengan handuk.
+我平常都用肥皂洗澡。|Biasanya saya mandi memakai sabun.
+你等一下去超市的時候，請幫我買一條牙膏和一塊肥皂。|Nanti waktu kamu ke supermarket, tolong belikan satu pasta gigi dan satu sabun.
+廁所裡面沒有衛生紙了！|Di toilet tidak ada tisu lagi!
+明天要去野餐，所以我把準備好的食物放進籃子裡。|Besok mau piknik, jadi saya memasukkan makanan yang sudah disiapkan ke keranjang.
+我的手可以抓住一顆籃球。|Tangan saya bisa menggenggam sebuah bola basket.
+妹妹說她長大以後想當畫家。|Adik perempuan bilang setelah besar dia ingin menjadi pelukis.
+他把在台灣生活的情形告訴父母。|Dia menceritakan keadaan hidupnya di Taiwan kepada orang tuanya.
+你跳的那種舞我沒學過。|Tarian yang kamu tarikan itu belum pernah saya pelajari.
+很多魚在水裡面游著。|Banyak ikan berenang di dalam air.
+我和朋友們在茶館聊了一個下午。|Saya dan teman-teman mengobrol sepanjang sore di kedai teh.
+他們合作開了一間公司。|Mereka bekerja sama membuka sebuah perusahaan.
+我和同學合作，寫完一個研究報告。|Saya bekerja sama dengan teman sekelas menyelesaikan sebuah laporan penelitian.
+你知道這隻狗的主人是誰嗎？|Kamu tahu siapa pemilik anjing ini?
+一般中式請客的座位，主人坐在門的旁邊。|Dalam jamuan ala Tionghoa, biasanya tuan rumah duduk di dekat pintu.
+祝你生日快樂。|Selamat ulang tahun.
+我今天打開信箱，裡面一封信都沒有。|Hari ini saya membuka kotak surat, tidak ada satu surat pun.
+寄信以前要先買郵票。|Sebelum mengirim surat harus membeli perangko dulu.
+我已經把資料寄出去了，現在等學校的回信。|Saya sudah mengirimkan berkasnya, sekarang menunggu balasan dari sekolah.
+每天早上我都和弟弟一塊兒去上學。|Setiap pagi saya berangkat sekolah bersama adik laki-laki.
+網路讓現代生活越來越方便。|Internet membuat kehidupan modern makin lama makin praktis.
+這個颱風帶來了很大的影響。|Topan ini membawa dampak yang sangat besar.
+這個消息給我們帶來很大的希望。|Kabar ini memberi kami harapan yang sangat besar.
+他常問老師文法方面的問題。|Dia sering bertanya kepada guru soal tata bahasa.
+他剛剛從美國到台灣，因為時差的關係需要休息。|Dia baru tiba di Taiwan dari Amerika, perlu istirahat karena perbedaan waktu.
+他剛從鄉下搬到市區，還不太習慣。|Dia baru pindah dari desa ke kota, belum terlalu terbiasa.
+人跑步的速度一定比汽車慢。|Kecepatan orang berlari pasti lebih lambat daripada mobil.
+今天上課，我介紹歐洲大陸的國家。|Di kelas hari ini, saya memperkenalkan negara-negara di daratan Eropa.
+他下個月要去大陸工作。|Bulan depan dia akan bekerja di Tiongkok daratan.
+我把鑰匙弄丟了，沒辦法把這個鎖打開。|Kunci saya hilang, gembok ini tidak bisa dibuka.
+最後一個離開教室的人要鎖門。|Orang terakhir yang meninggalkan kelas harus mengunci pintu.
+這座停車場的入口在另一邊。|Pintu masuk tempat parkir ini ada di sisi lain.
+第一次跟女朋友的父親母親見面，他很緊張，汗一直流。|Pertama kali bertemu ayah dan ibu pacarnya, dia sangat tegang, keringat terus mengalir.
+因為他感冒了，所以臉色看起來不太好。|Karena dia flu, wajahnya kelihatan kurang sehat.
+老闆今天臉色不好，我們說話要小心一點。|Hari ini raut wajah bos tidak enak, kita harus hati-hati bicara.
+如果我很有錢，我要去全世界旅行。|Kalau saya kaya, saya akan keliling dunia.
+他今天提著新買的包包逛街。|Hari ini dia jalan-jalan sambil menenteng tas yang baru dibeli.
+我去銀行提錢。|Saya ke bank mengambil uang.
+昨天我買了一件紅色上衣。|Kemarin saya membeli atasan merah.
+我明天要穿白上衣、黑裙子。|Besok saya akan memakai atasan putih dan rok hitam.
+你昨天買的那雙黑色皮鞋非常好看。|Sepatu kulit hitam yang kamu beli kemarin bagus sekali.
+他喜歡把手機放在褲子的口袋裡。|Dia suka menaruh HP di saku celana.
+他在口袋裡放了一些零錢。|Dia menaruh sedikit uang receh di sakunya.
+如果餐廳服務生服務得好，我都會給他小費。|Kalau pelayan restoran melayani dengan baik, saya selalu memberinya tip.
+他住的旅館很高級，一個晚上要15,000元。|Hotel tempat dia menginap sangat mewah, satu malam 15.000 dolar.
+我的手套破了，所以要買新的了。|Sarung tangan saya robek, jadi harus beli yang baru.
+弟弟不小心把杯子打破了。|Adik laki-laki tidak sengaja memecahkan gelas.
+我在市場買了一袋蘋果。|Saya membeli sekantong apel di pasar.
+我買了一套新衣服。|Saya membeli satu setel baju baru.
+因為剛剛搬家，所以他買了一整套新的家具。|Karena baru pindah rumah, dia membeli satu set perabot baru lengkap.
+今天我不太餓，所以晚餐只吃了一盤沙拉。|Hari ini saya tidak terlalu lapar, jadi makan malam hanya sepiring salad.
+我今天的早餐是火腿三明治和咖啡。|Sarapan saya hari ini roti lapis ham dan kopi.
+我午餐只吃了熱狗，所以現在餓了。|Makan siang saya hanya hot dog, jadi sekarang lapar.
+我買了一些饅頭回家當早餐。|Saya membeli beberapa mantou untuk sarapan di rumah.
+爺爺很喜歡喝烏龍茶。|Kakek sangat suka minum teh oolong.
+台灣的烏龍茶很有名。|Teh oolong Taiwan sangat terkenal.
+很多人看電影的時候喜歡喝汽水。|Banyak orang suka minum minuman bersoda saat menonton film.
+這家餐廳的菜，味道不錯。|Masakan di restoran ini rasanya enak.
+做這個蛋糕我用了六顆蛋。|Untuk membuat kue ini saya memakai enam butir telur.
+今天天氣多麼好，我們出們走走吧！|Cuaca hari ini betapa bagusnya, ayo kita jalan-jalan!
+不管雨下得多麼大，我都會去上課。|Sederas apa pun hujannya, saya tetap pergi kuliah.
+我完全不知道這件事！|Saya sama sekali tidak tahu hal ini!
+知道爸爸媽媽一切都好，我就放心了。|Tahu ayah dan ibu baik-baik saja, saya pun tenang.
+這次旅行，我們做好了一切的準備。|Untuk perjalanan kali ini, kami sudah menyiapkan segalanya.
+我已在台灣學了兩個月的中文。|Saya sudah belajar bahasa Mandarin dua bulan di Taiwan.
+這整個月都在下雨。|Sepanjang bulan ini terus hujan.
+他整年都在國外工作。|Sepanjang tahun dia bekerja di luar negeri.
+我正要出門，就下大雨了。|Saya baru mau keluar, tiba-tiba hujan deras.
+同樣的事情，但是每個人有不同的做法。|Urusannya sama, tapi setiap orang punya cara berbeda.
+我和他同樣都學中文，但是學的時間不一樣長。|Saya dan dia sama-sama belajar bahasa Mandarin, tapi lama belajarnya tidak sama.
+我星期天有空，可以一起出去玩。|Hari Minggu saya senggang, bisa jalan-jalan bersama.
+週末的時候，這家餐廳常常沒有空位。|Saat akhir pekan, restoran ini sering tidak ada kursi kosong.
+他的房間比我的大一倍，所以房租也比我多一倍。|Kamarnya dua kali lebih besar dari kamar saya, jadi sewanya juga dua kali lipat.
+你只要多走幾步路就會看到更大的超級市場。|Kamu cukup berjalan beberapa langkah lagi, akan melihat supermarket yang lebih besar.
+等到大家都來了，活動就可以開始了。|Setelah semua orang datang, acara bisa dimulai.
+等到放暑假，我們就可以出國旅行了。|Setelah libur musim panas, kita bisa jalan-jalan ke luar negeri.
+最近又要考試，又要找房子搬家，讓我很煩。|Akhir-akhir ini ada ujian, juga harus cari rumah dan pindahan, saya kesal sekali.
+他最近工作很多，別去煩他。|Akhir-akhir ini pekerjaannya banyak, jangan ganggu dia.
+弟弟聽到可怕的事情，哇的一聲哭了出來。|Adik laki-laki mendengar hal yang menakutkan, langsung menangis "wah".
+去美國念書需要很多錢。|Kuliah di Amerika butuh banyak uang.
+這次的活動需要大家幫忙。|Acara kali ini butuh bantuan semua orang.
+開會的時候，他總是直接說出自己的看法。|Saat rapat, dia selalu langsung menyampaikan pendapatnya.
+我的老師不但會說英文，而且日語也說得非常好。|Guru saya tidak hanya bisa berbahasa Inggris, bahasa Jepangnya juga sangat bagus.
+現在的手機可以做很多事，比方說照相、聽音樂、上網。|HP sekarang bisa melakukan banyak hal, misalnya memotret, mendengarkan musik, dan internetan.
+房租包括網路費，水費、電費另外算。|Sewa rumah sudah termasuk biaya internet, biaya air dan listrik dihitung terpisah.
+我昨天買了三本書，另外還買了幾枝筆。|Kemarin saya membeli tiga buku, selain itu juga membeli beberapa pena.
+我在台南住了十年左右。|Saya tinggal di Tainan kira-kira sepuluh tahun.
+他大概三十歲左右。|Umurnya kira-kira tiga puluh tahun.
+今天晚上我做了好幾樣菜，打算請朋友來家裡吃飯。|Malam ini saya memasak beberapa macam lauk, berencana mengundang teman makan di rumah.
+我們全家都喜歡旅行。|Seluruh keluarga kami suka bepergian.
+三聲跟二聲的字在一起的時候我總是說得不好。|Saat huruf nada ketiga dan nada kedua berdampingan, saya selalu kurang tepat mengucapkannya.
+他看見很久沒見的朋友，大叫了一聲。|Dia melihat teman yang sudah lama tidak dijumpai, lalu berteriak keras.
+你數一數，這裡有幾個人？|Coba hitung, di sini ada berapa orang?
+下公車的時候，要注意後方來的車。|Saat turun dari bus, perhatikan kendaraan dari belakang.
+開車的時候要注意前方。|Saat menyetir harus memperhatikan bagian depan.
+在法國，喜歡足球的人比較多，喜歡棒球的人比較少。|Di Prancis, yang suka sepak bola lebih banyak, yang suka bisbol lebih sedikit.
+我先比較兩個地方，再決定去哪裡旅行。|Saya membandingkan dua tempat dulu, baru memutuskan mau jalan-jalan ke mana.
+開學第一週跟第二週是選課的時間。|Minggu pertama dan kedua semester adalah waktu memilih mata kuliah.
+桌上有一本書。|Di meja ada sebuah buku.
+我的房間有一張桌子。|Di kamar saya ada sebuah meja.
+雖然今天下雨，但是我還是會去跑步。|Meskipun hari ini hujan, saya tetap pergi lari.
+我不知道這個字怎麼用，請老師說個例子。|Saya tidak tahu cara memakai kata ini, tolong Guru beri contoh.

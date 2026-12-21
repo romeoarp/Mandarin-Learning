@@ -1322,7 +1322,7 @@ const W=[];{let lv='A2';for(let l of RAW.split('\n')){l=l.trim();if(!l)continue;
 const NRAW=W.length;
 W2RAW.split('\n').forEach(l=>{const a=l.split('|');W.push({id:W.length,h:a[0],p:a[1],m:a[2],lv:a[3],pos:a[4]||'',e:'',et:''})});
 W.forEach((w,i)=>{w.lv0=w.lv;if(i<NRAW){if(w.lv==='QC')w.qc=true;if(TLV[i])w.lv=TLV[i]}
-  w.xs=i<NRAW?(EXX[i]||[[w.e,w.et,'']]).map(a=>({e:a[0],et:a[1],ep:a[2]})):(EXT[i-NRAW]||[]).map(a=>({e:a[0],et:'',ep:a[1]}));w.ep=w.xs.length?w.xs[0].ep:''});
+  w.xs=i<NRAW?(EXX[i]||[[w.e,w.et,'']]).map(a=>({e:a[0],et:a[1],ep:a[2]})):(EXT[i-NRAW]||[]).map(a=>({e:a[0],et:a[2]||'',ep:a[1]}));w.ep=w.xs.length?w.xs[0].ep:''});
 const NOX={e:'',et:'',ep:''};
 const rx=w=>{const c=w.xs.filter(x=>x.e.includes(w.h));return c.length?c[Math.floor(Math.random()*c.length)]:(w.xs[0]||NOX)};
 const hasEx=w=>w.xs.some(x=>x.e.includes(w.h));

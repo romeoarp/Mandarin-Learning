@@ -133,15 +133,19 @@ for h,p,m,lv in RAWW:
 TBX={}
 for l in open(D+'tbcl_ex.tsv',encoding='utf-8'):
   k,ex=l.rstrip('\n').split('\t',1)
-  sents=[s.strip() for s in re.split(r'(?<=[。！？])|\s/\s',ex) if s and s.strip()]
+  sents=[s.strip().lstrip('.;；。 ') for s in re.split(r'(?<=[。！？])|\s/\s',ex) if s and s.strip().lstrip('.;；。 ')]
   for f in k.split('/'):
     TBX.setdefault(expand(f),sents)
+EXID={}
+for l in open(D+'ext_id.txt',encoding='utf-8'):
+  if '|' in l:
+    a,b=l.rstrip('\n').split('|',1);EXID[a]=b
 EXT={}
 for k,w in enumerate(W2):
   h=w[0];cand=TBX.get(h) or next((TBX[f] for f,v in FORMS.items() if v==h and f in TBX),None)
   if not cand: continue
   good=[s for s in cand if h in s and 4<=len(s)<=40 and not re.search(r'[A-Za-z「」]',s) and s[-1] in '。！？']
-  if good: EXT[k]=[[s,py_word(s,h,w[1].lower() if not w[1][:1].isupper() else w[1])] for s in good[:2]]
+  if good: EXT[k]=[[s,py_word(s,h,w[1].lower() if not w[1][:1].isupper() else w[1]),EXID.get(s,'')] for s in good[:2]]
 print('examples for new words',len(EXT))
 
 # ---------- listening / reading banks ----------

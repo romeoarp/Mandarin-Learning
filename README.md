@@ -1,6 +1,6 @@
-# 字路 Zìlù · Jalan Hanzi menuju TOCFL
+# Hanzi Path · TOCFL A2–B1
 
-Nama aplikasi: **字路 Zìlù** ("jalan huruf"): belajar hanzi selangkah demi selangkah sampai TOCFL A2–B1.
+Belajar hanzi selangkah demi selangkah sampai TOCFL A2–B1.
 
 Aplikasi belajar bahasa Mandarin tradisional (Taiwan) untuk persiapan **TOCFL A2–B1**, plus jalur kosakata kerja **QC baja & teknik sipil**.
 

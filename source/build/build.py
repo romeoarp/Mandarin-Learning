@@ -84,8 +84,13 @@ for r in TROWS:
   W2I[h]=len(W2);W2.append([h,r['py'],m,r['lv'],r['pos']])
   for f in r['forms']: FORMS.setdefault(f,h)
 # 時代華語 1 (Modern Chinese 1) lessons
-BOOK=json.load(open(D+'book1.json',encoding='utf-8'))
+BOOKS=[('時代華語 1','Modern Chinese 1',json.load(open(D+'book1.json',encoding='utf-8'))),('時代華語 2','Modern Chinese 2',json.load(open(D+'book2.json',encoding='utf-8')))]
 def wid(h):
+  if ':' in h:  # 還:hai -> the entry with that reading
+    h,want=h.split(':')
+    for k,w in enumerate(W2):
+      if w[0]==h and pl(w[1])==want: return len(RAWW)+k
+    if h in RAWI and pl(RAWW[RAWI[h]][1])==want: return RAWI[h]
   if h in RAWI: return RAWI[h]
   k=FORMS.get(h)
   if k is not None: return RAWI[k] if k in RAWI else len(RAWW)+W2I[k]
@@ -98,17 +103,19 @@ for r in TROWS:
     if len(r['forms'])==1: add_tw(f,pp)
   for v in r['var']:
     add_tw(expand(v.get('Traditional','')),v.get('Pinyin',''))
-for b in BOOK:
+for _,_,BOOK in BOOKS:
+ for b in BOOK:
   for h in b['w']:
     if wid(h) is None:
       W2I[h]=len(W2);W2.append([h,'',IDG.get(h,''),'X',''])
+      FORMS.setdefault(h,h)
 segm.init([h for h,_,_,_ in RAWW]+[w[0] for w in W2])
 for w in W2:
   if not w[1]: w[1]=py(w[0]).replace(' ','')
-BK=[dict(n=b['n'],t=b['t'],ti=b['ti'],w=[wid(h) for h in b['w']]) for b in BOOK]
-assert all(i is not None for b in BK for i in b['w'])
+BK=[dict(t=t,en=en,ls=[dict(n=b['n'],t=b['t'],ti=b['ti'],w=list(dict.fromkeys(wid(h) for h in b['w']))) for b in BOOK]) for t,en,BOOK in BOOKS]
+assert all(i is not None for B in BK for b in B['ls'] for i in b['w'])
 print('words: raw',len(RAWW),'new',len(W2),'levels',collections.Counter(w[3] for w in W2),'raw-official',collections.Counter(TLV.values()))
-print('no meaning',[w[0] for w in W2 if not w[2]][:20])
+print('no meaning',len([w for w in W2 if not w[2]]),'|'.join(w[0] for w in W2 if not w[2]))
 
 # ---------- example sentences ----------
 ex2={}
@@ -241,7 +248,7 @@ print('radical chars',sum(len(v) for v in byr.values()))
 W2S='\n'.join('|'.join(w) for w in W2)
 data='const EXX='+json.dumps(expy,ensure_ascii=False)+';\nconst LIS='+json.dumps(L,ensure_ascii=False)+';\nconst REA='+json.dumps(R,ensure_ascii=False)+';\nconst RSP='+json.dumps(P,ensure_ascii=False)+';'
 data+='\nconst W2RAW='+json.dumps(W2S,ensure_ascii=False)+';\nconst TLV='+json.dumps(TLV)+';\nconst EXT='+json.dumps(EXT,ensure_ascii=False)+';'
-data+='\nconst BOOK='+json.dumps(BK,ensure_ascii=False)+';\nconst RAD='+json.dumps(RAD,ensure_ascii=False)+';'
+data+='\nconst BOOKS='+json.dumps(BK,ensure_ascii=False)+';\nconst RAD='+json.dumps(RAD,ensure_ascii=False)+';'
 data+='\nconst PSG='+json.dumps(PS,ensure_ascii=False)+';\nconst DLG='+json.dumps(DL,ensure_ascii=False)+';'
 data+='\nconst CH='+json.dumps(CH,ensure_ascii=False)+';\nconst WPY='+json.dumps(WPY,ensure_ascii=False)+';'
 data+='\nconst STO='+json.dumps(ST,ensure_ascii=False)+';'

@@ -301,7 +301,7 @@ main{padding-top:14px}
 @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
 .tin{display:flex;gap:8px;margin:6px 0 4px}.tin input{flex:1;min-height:54px;font-size:22px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px;font-family:var(--zhf)}.tin .btn{min-height:54px}
 .bkhead{display:flex;gap:14px;align-items:center;padding:14px;border-radius:18px;background:var(--soft);margin-bottom:12px}.bkhead>div:last-child{flex:1}
-.bkc{flex:none;width:64px;height:84px;border-radius:8px;background:linear-gradient(160deg,#1d6fa5,#2aa2c7);color:#fff;display:grid;place-items:center;text-align:center;font-weight:900;font-size:17px;line-height:1.15;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.bkc.b2{background:linear-gradient(160deg,#e8742a,#f2a03d)}.bkc{flex:none;width:64px;height:84px;border-radius:8px;background:linear-gradient(160deg,#1d6fa5,#2aa2c7);color:#fff;display:grid;place-items:center;text-align:center;font-weight:900;font-size:15px;line-height:1.15;box-shadow:0 4px 10px rgba(0,0,0,.18)}
 .bklist{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:6px}
 .bkrow{width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--card)}
 .bkn{width:36px;height:36px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-weight:800;color:var(--rtx)}
@@ -1374,7 +1374,7 @@ function ntEnsure(c){const b=hIdx(c.h);if(b!=null)return b;let k=S.nt.cw.findInd
 /* ---------- state ---------- */
 let REF=null,busy=false,again=false;
 const KEY='tocfl-harian-v1',DAY=864e5,IV=[1,3,7,14,30,60];
-const fresh=()=>({v:6,track:'tocfl',band:'A1',theme:'auto',min:{},ptab:'rev',dtab:'dict',bk:-1,mk:{},rate:.85,py:true,tr:true,plays:2,font:'hei',vf:'',mp:.92,clv:'A2',cv:0,gs:{},gr:[],sp:{},slv:1,quiet:false,vm:'',seen:{},lr:[],lh:[],mocks:[],w:{},lvd:{},act:{},t:0,nt:{l:[],it:[],cw:[],cur:''},nb:NBASE,wc:{}});
+const fresh=()=>({v:6,track:'tocfl',band:'A1',theme:'auto',min:{},ptab:'rev',dtab:'dict',bk:-1,bkb:0,mk:{},rate:.85,py:true,tr:true,plays:2,font:'hei',vf:'',mp:.92,clv:'A2',cv:0,gs:{},gr:[],sp:{},slv:1,quiet:false,vm:'',seen:{},lr:[],lh:[],mocks:[],w:{},lvd:{},act:{},t:0,nt:{l:[],it:[],cw:[],cur:''},nb:NBASE,wc:{}});
 const DRE=/^\d{4}-\d\d-\d\d$/;
 
 function norm(o){if(!o||typeof o!=='object'||(!o.w&&!o.days))return null;const s=fresh(),now=Date.now();
@@ -1382,7 +1382,7 @@ function norm(o){if(!o||typeof o!=='object'||(!o.w&&!o.days))return null;const s
   if(Array.isArray(o.mocks))s.mocks=o.mocks.filter(m=>m&&DRE.test(m.d)).map(m=>m.t?{d:m.d,t:String(m.t).slice(0,4),s:String(m.s||'').slice(0,2),l:m.l==null?null:+m.l,r:m.r==null?null:+m.r,n:+m.n||0,ok:+m.ok||0,q:!!m.q}:{d:m.d,old:1,l:Math.max(0,Math.min(6,+m.l||0)),r:Math.max(0,Math.min(6,+m.r||0))}).slice(-30);
   if(o.track==='qc')s.track='qc';s.band=BIDX[o.band]!=null?o.band:((+o.v||0)<6?'A2':'A1');if(['auto','light','dark'].includes(o.theme))s.theme=o.theme;
   if(o.min&&typeof o.min==='object')for(const k in o.min)if(DRE.test(k))s.min[k]=Math.max(0,+o.min[k]||0);
-  if(['rev','mode','gram','lis'].includes(o.ptab))s.ptab=o.ptab;if(['dict','rad','list','note'].includes(o.dtab))s.dtab=o.dtab;if(+o.bk>=-1&&+o.bk<BOOK.length)s.bk=+o.bk;
+  if(['rev','mode','gram','lis'].includes(o.ptab))s.ptab=o.ptab;if(['dict','rad','list','note'].includes(o.dtab))s.dtab=o.dtab;if(+o.bkb>=0&&+o.bkb<BOOKS.length)s.bkb=+o.bkb;if(+o.bk>=-1&&+o.bk<BOOKS[s.bkb].ls.length)s.bk=+o.bk;
   if(o.mk&&typeof o.mk==='object'&&['A','B','C','CAT'].includes(o.mk.type))s.mk={type:o.mk.type,secs:['L','R','LR'].includes(o.mk.secs)?o.mk.secs:'LR',len:o.mk.len==='short'?'short':'full'};
   for(const k in (o.w||{})){const i=+k,x=o.w[k];if(ntCK(o,i,x,s))continue;if(W[i]&&i<NBASE&&x&&typeof x==='object')s.w[i]={p:Math.max(0,Math.min(3,+x.p||0)),m:!!x.m,b:Math.max(0,Math.min(5,+x.b||0)),due:+x.due||now,k:!!x.k}}
   for(const k in (o.act||{}))if(DRE.test(k))s.act[k]=+o.act[k]||1;
@@ -1460,10 +1460,10 @@ function vReview(){const P=learned(),D=due(),K=weak(),doneL=LV.map((_,n)=>n).fil
   ${K.length?`<p class="sec">Kata lemah</p><ol class="wlist">${K.slice(0,30).map(row).join('')}</ol>`:''}
   <p class="sec">Aktivitas 14 hari terakhir</p><div class="cal">${cal}</div>
   <p class="sec">Menit belajar</p>${minChart()}
-  <p class="hint">${NBASE} kata: daftar resmi TOCFL 2023 (Novice sampai C1–C2), kosakata buku 時代華語 1, dan kosakata kerja QC baja.</p>`}
-function vWords(){return `<input class="search" id="q" type="search" placeholder="Cari hanzi, pinyin, atau arti" value="${esc(F.q)}" autocomplete="off"><div class="chips">${[['mine','Sudah dipelajari'],...BANDS.map(b=>[b[0],b[1]]),['QC','QC baja'],['BK','Buku 1']].map(([k,l])=>`<button data-f="${k}" aria-pressed="${F.f===k}">${l}</button>`).join('')}</div><ol class="wlist" id="wl"></ol>`}
+  <p class="hint">${NBASE} kata: daftar resmi TOCFL 2023 (Novice sampai C1–C2), kosakata buku 時代華語 1–2, dan kosakata kerja QC baja.</p>`}
+function vWords(){return `<input class="search" id="q" type="search" placeholder="Cari hanzi, pinyin, atau arti" value="${esc(F.q)}" autocomplete="off"><div class="chips">${[['mine','Sudah dipelajari'],...BANDS.map(b=>[b[0],b[1]]),['QC','QC baja'],['BK','Buku']].map(([k,l])=>`<button data-f="${k}" aria-pressed="${F.f===k}">${l}</button>`).join('')}</div><ol class="wlist" id="wl"></ol>`}
 function fillWords(){const strip=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s/g,'').toLowerCase();const q=F.q.trim(),sq=strip(q),seen=seenAll();
-  let list=F.f==='mine'?ORDER.filter(i=>seen.has(i)):F.f==='QC'?ORDER.filter(i=>W[i].qc):F.f==='BK'?[...new Set(BOOK.flatMap(b=>b.w))]:ORDER.filter(i=>W[i].lv===F.f);
+  let list=F.f==='mine'?ORDER.filter(i=>seen.has(i)):F.f==='QC'?ORDER.filter(i=>W[i].qc):F.f==='BK'?[...new Set(BOOKS.flatMap(B=>B.ls.flatMap(b=>b.w)))]:ORDER.filter(i=>W[i].lv===F.f);
   if(q)list=list.filter(i=>{const w=W[i];return w.h.includes(q)||strip(w.p).includes(sq)||w.m.toLowerCase().includes(q.toLowerCase())});
   if(list.length>400){$('#wl').innerHTML=list.slice(0,400).map(row).join('')+`<li class="empty">${list.length-400} kata lagi. Ketik di kotak pencarian untuk menyaring.</li>`;return}
   $('#wl').innerHTML=list.length?list.map(row).join(''):`<li class="empty">Tidak ditemukan.</li>`}
@@ -2034,7 +2034,7 @@ function openSet(){Q=null;pt.textContent='Pengaturan';pb.style.width='0';ovin.in
 
 /* ---------- word lookup sheet ---------- */
 function lookupW(i){const w=W[i];if(!w)return;const x=rx(w),s=ws(i);
-  showPop(`<div class="line"><span class="zh pz">${w.h}</span>${spk(w.h)}<span class="tag">${lvTag(w)}</span></div><p class="pyl" style="font-size:18px">${w.p}</p><p class="pm">${w.m}</p>${stkBtn(w.h)}<div style="text-align:left">${exLine(w,x)}</div><p class="hint" style="margin:8px 0 0">${s.m?'Sudah khatam ✓':(()=>{const n=LV.findIndex(L=>L.ids.includes(i));const b=BOOK.find(b=>b.w.includes(i));return (n>=0?'Ada di '+lvName(n):'')+(b?(n>=0?' · ':'')+'Buku 1 pelajaran '+b.n:'')})()}</p>${charBreak(w.h)}`);say(w.h)}
+  showPop(`<div class="line"><span class="zh pz">${w.h}</span>${spk(w.h)}<span class="tag">${lvTag(w)}</span></div><p class="pyl" style="font-size:18px">${w.p}</p><p class="pm">${w.m}</p>${stkBtn(w.h)}<div style="text-align:left">${exLine(w,x)}</div><p class="hint" style="margin:8px 0 0">${s.m?'Sudah khatam ✓':(()=>{const n=LV.findIndex(L=>L.ids.includes(i));const bs=BOOKS.map((B,k)=>{const l=B.ls.find(b=>b.w.includes(i));return l?`Buku ${k+1} pelajaran ${l.n}`:''}).filter(Boolean).join(', ');return (n>=0?'Ada di '+lvName(n):'')+(bs?(n>=0?' · ':'')+bs:'')})()}</p>${charBreak(w.h)}`);say(w.h)}
 function lookupP(zh,py){const found=[...new Set(segT(zh).filter(t=>HANR.test(t)))].map(gInfo).filter(Boolean);
   showPop(`<div class="line"><span class="zh pz">${esc(zh)}</span>${spk(zh)}</div>${py?`<p class="pyl" style="font-size:17px">${esc(py)}</p>`:''}${found.length?`<p class="sec" style="margin:12px 0 6px">Arti per kata</p>${found.map(w=>`<button class="pw" data-g="${esc(w.zh)}"><span class="zh">${esc(w.zh)}</span> <span class="pyl" style="display:inline">${esc(w.py)}</span> · ${esc(w.m)}</button>`).join('')}`:''}`);say(zh)}
 /* per-character meaning + other words that use the same character */
@@ -2204,18 +2204,21 @@ function writeAct(a){const P=PS2;if(!P||!P.wr)return;if(a==='show'){P.wr.ws.forE
 
 /* ---------- book: 時代華語 1 ---------- */
 function bkPct(b){const m=b.w.filter(i=>ws(i).m).length;return [m,b.w.length]}
-function vBook(){if(S.bk>=0&&BOOK[S.bk])return vLesson(BOOK[S.bk]);
-  const all=[...new Set(BOOK.flatMap(b=>b.w))],m=all.filter(i=>ws(i).m).length;
-  return `<div class="bkhead"><div class="bkc zs">時代<br>華語</div><div><p class="sect" style="margin:0">Buku 1 · Modern Chinese 1</p><h2 class="zh" style="margin:2px 0">時代華語 1</h2><p class="hint" style="margin:0">${all.length} kata dari 17 pelajaran · ${m} khatam</p><div class="pbar" style="margin-top:8px"><i style="width:${m/all.length*100}%"></i></div></div></div>
-  <ol class="bklist">${BOOK.map((b,k)=>{const [mm,n]=bkPct(b);return `<li><button class="bkrow" data-bk="${k}"><span class="bkn">${b.n?b.n:'0'}</span><span class="bkt"><b class="zh">${b.n?`第${b.n}課 `:''}${esc(b.t)}</b><span>${esc(b.ti)} · ${n} kata</span></span><span class="bkp${mm===n?' full':''}">${mm}/${n}</span></button></li>`}).join('')}</ol>
-  <p class="hint">Daftar kata per pelajaran disusun dari indeks kosakata buku 時代華語 1. Arti dan contoh kalimat dibuat ulang untuk aplikasi ini; pakai bukumu untuk teks dialog dan grammar.</p>`}
-function vLesson(b){const [m,n]=bkPct(b);
-  return `<button class="linkb" data-bk="-1" style="margin:0 0 6px">‹ Semua pelajaran</button>
-  <section class="lvcard"><p class="sect" style="margin:0">時代華語 1 · ${b.n?`Pelajaran ${b.n}`:'Dasar'}</p><h2 class="zh" style="margin:2px 0 2px">${b.n?`第${b.n}課 `:''}${esc(b.t)}</h2><p class="hint" style="margin:0 0 8px">${esc(b.ti)} · ${m}/${n} khatam</p><div class="pbar"><i style="width:${m/n*100}%"></i></div>
+const BKS=()=>BOOKS[S.bkb]||BOOKS[0],BOOK=new Proxy([],{get:(t,k)=>BKS().ls[k]});
+const bkLab=b=>`${BKS().en.replace('Modern Chinese','Buku')} · ${b.n?'Pelajaran '+b.n:'Dasar'}`;
+function vBook(){const B=BKS();if(S.bk>=0&&B.ls[S.bk])return vLesson(B.ls[S.bk]);
+  const all=[...new Set(B.ls.flatMap(b=>b.w))],m=all.filter(i=>ws(i).m).length;
+  return `<div class="sw" role="group">${BOOKS.map((x,k)=>`<button data-bkb="${k}" aria-pressed="${S.bkb===k}"><span class="zh">${x.t}</span></button>`).join('')}</div>
+  <div class="bkhead"><div class="bkc zs${S.bkb?' b2':''}">時代<br>華語<br>${S.bkb+1}</div><div><p class="sect" style="margin:0">${B.en}</p><h2 class="zh" style="margin:2px 0">${B.t}</h2><p class="hint" style="margin:0">${all.length} kata dari ${B.ls.length} pelajaran · ${m} khatam</p><div class="pbar" style="margin-top:8px"><i style="width:${m/all.length*100}%"></i></div></div></div>
+  <ol class="bklist">${B.ls.map((b,k)=>{const [mm,n]=bkPct(b);return `<li><button class="bkrow" data-bk="${k}"><span class="bkn">${b.n}</span><span class="bkt"><b class="zh">${b.n?`第${b.n}課 `:''}${esc(b.t)}</b><span>${esc(b.ti)} · ${n} kata</span></span><span class="bkp${mm===n?' full':''}">${mm}/${n}</span></button></li>`}).join('')}</ol>
+  <p class="hint">Daftar kata per pelajaran disusun dari indeks kosakata buku 時代華語. Arti dan contoh kalimat dibuat ulang untuk aplikasi ini; pakai bukumu untuk teks dialog dan grammar.</p>`}
+function vLesson(b){const [m,n]=bkPct(b),B=BKS(),k=S.bk;
+  return `<button class="linkb" data-bk="-1" style="margin:0 0 6px">‹ ${B.t} · semua pelajaran</button>
+  <section class="lvcard"><p class="sect" style="margin:0">${B.t} · ${b.n?`Pelajaran ${b.n}`:'Dasar'}</p><h2 class="zh" style="margin:2px 0 2px">${b.n?`第${b.n}課 `:''}${esc(b.t)}</h2><p class="hint" style="margin:0 0 8px">${esc(b.ti)} · ${m}/${n} khatam</p><div class="pbar"><i style="width:${m/n*100}%"></i></div>
   <div class="actions"><button class="btn ghost" data-bks="study">Kenalan</button><button class="btn primary" data-bks="quiz">${m===n?'Ulang':'Latihan sampai khatam'}</button></div>
-  <div class="mgrid sm">${MODES.slice(1).map(([k,z,t])=>`<button class="mbtn" data-bkm="${k}"><span class="zh">${z}</span><b>${t}</b></button>`).join('')}</div></section>
+  <div class="mgrid sm">${MODES.slice(1).map(([k2,z,t])=>`<button class="mbtn" data-bkm="${k2}"><span class="zh">${z}</span><b>${t}</b></button>`).join('')}</div></section>
   <ol class="wlist">${b.w.map(row).join('')}</ol>
-  <div class="nav2" style="margin-top:14px">${S.bk>0?`<button class="btn ghost" data-bk="${S.bk-1}">‹ Pelajaran ${S.bk-1}</button>`:'<span></span>'}${S.bk<BOOK.length-1?`<button class="btn ghost" data-bk="${S.bk+1}">Pelajaran ${S.bk+1} ›</button>`:''}</div>`}
+  <div class="nav2" style="margin-top:14px">${k>0?`<button class="btn ghost" data-bk="${k-1}">‹ Pelajaran ${B.ls[k-1].n}</button>`:'<span></span>'}${k<B.ls.length-1?`<button class="btn ghost" data-bk="${k+1}">Pelajaran ${B.ls[k+1].n} ›</button>`:''}</div>`}
 function studyIds(ids,label){Q=null;const n=ids.length+1;pt.textContent='Kenalan';pb.style.width=(1/n*100)+'%';
   ovin.innerHTML=`<p class="qlab">${esc(label)} · geser kartu</p><div class="deck" id="deck">${ids.map(card).join('')}<article class="card endc"><div class="zs big2">準備好了嗎？</div><p>Sekarang latihan sampai semua kata khatam.</p><button class="btn primary wide" data-modes="go-quiz">Mulai latihan</button></article></div>
   <div class="nav2"><button class="btn ghost" data-act="prev">‹ Sebelumnya</button><span class="count" id="cnt">1/${n}</span><button class="btn ghost" data-act="nxt">Berikutnya ›</button></div>`;
@@ -2379,8 +2382,9 @@ function click6(t,d){if(ntClick(t,d))return true;
   if(d.ptab){S.ptab=d.ptab;save();render();return true}
   if(d.dtab){S.dtab=d.dtab;save();render();if(d.dtab==='dict')setTimeout(()=>{const q=$('#dq');if(q)q.focus()},50);return true}
   if(d.bk!=null){S.bk=+d.bk;save();render();window.scrollTo(0,0);return true}
-  if(d.bks){const b=BOOK[S.bk];if(!b)return true;const lab=`Buku 1 · ${b.n?'Pelajaran '+b.n:'Dasar'}`;MSET={ids:b.w,label:lab};if(d.bks==='study')studyIds(b.w,lab);else startMode('quiz',b.w,lab);return true}
-  if(d.bkm){const b=BOOK[S.bk];if(!b)return true;startMode(d.bkm,b.w,`Buku 1 · ${b.n?'Pelajaran '+b.n:'Dasar'}`);return true}
+  if(d.bkb!=null){S.bkb=+d.bkb;S.bk=-1;save();render();return true}
+  if(d.bks){const b=BOOK[S.bk];if(!b)return true;const lab=bkLab(b);MSET={ids:b.w,label:lab};if(d.bks==='study')studyIds(b.w,lab);else startMode('quiz',b.w,lab);return true}
+  if(d.bkm){const b=BOOK[S.bk];if(!b)return true;startMode(d.bkm,b.w,bkLab(b));return true}
   if(d.modes){if(d.modes==='lv')modeSheet(LV[SEL].ids,lvName(SEL));else if(d.modes==='go-quiz'){const m=MSET;closeOv();if(m)startMode('quiz',m.ids,m.label)}else if(MSET){closeOv();modeSheet(MSET.ids,MSET.label)}return true}
   if(d.mode){const m=MSET;if(PS2&&PS2.done)closeOv();if(m)startMode(d.mode,m.ids,m.label);return true}
   if(d.msrc){const src={learned:shuf(learned()).slice(0,20),weak:shuf(weak()).slice(0,20),due:due().slice(0,20),level:LV[SEL]?LV[SEL].ids:[]}[d.msrc]||[];

@@ -3236,3 +3236,124 @@
 飛機場|bandara
 飯館|rumah makan
 點鐘|jam (pukul)
+舞會|pesta dansa
+小學生|murid SD
+一個人|sendirian
+怎麼了|ada apa?
+擦乾|mengelap sampai kering
+刀叉|pisau dan garpu
+哈哈哈|hahaha
+垃圾桶|tempat sampah
+沒辦法|tidak ada cara, tidak bisa
+牆上|di dinding
+掃地|menyapu lantai
+碗筷|mangkuk dan sumpit
+電費|biaya listrik
+過來|datang ke sini
+好幾|beberapa
+那邊|di sana
+上去|naik (ke atas)
+水費|biaya air
+這邊|di sini
+租屋網站|situs sewa rumah
+豆花|puding tahu (douhua)
+華西街|Jalan Huaxi
+加起來|dijumlahkan
+極了|sekali, amat
+龍山寺|Kuil Longshan
+芒果冰|es serut mangga
+特別是|terutama
+鹹酥雞|ayam goreng popcorn
+魷魚|cumi-cumi
+花香|harum bunga
+台北市|Kota Taipei
+吃到飽|makan sepuasnya (all you can eat)
+打分數|memberi nilai
+卡拉OK|karaoke
+平日|hari biasa (hari kerja)
+阿里山|Alishan
+阿里山小火車|Kereta Hutan Alishan
+趁著|selagi, memanfaatkan (kesempatan)
+掉下來|jatuh (ke bawah)
+國家公園|taman nasional
+嘉義|Chiayi
+記下來|mencatat
+明信片|kartu pos
+民宿|penginapan rumahan (B&B)
+內衣褲|pakaian dalam
+蘇花公路|Jalan Raya Suhua
+太魯閣號|Kereta Taroko Express
+台灣鐵路局|Perusahaan Kereta Api Taiwan
+台鐵|kereta TRA (Taiwan Railway)
+網頁|halaman web
+無線網路|Wi-Fi
+遊樂區|area rekreasi
+愛上|jatuh cinta pada
+打瞌睡|terkantuk-kantuk
+跟上|mengikuti, mengejar (ketinggalan)
+韓劇|drama Korea
+韓流|gelombang Korea (Hallyu)
+韓式|gaya Korea
+卡通人物|tokoh kartun
+日劇|drama Jepang
+史努比|Snoopy
+貼紙|stiker
+想出來|terpikir, menemukan (ide)
+吸引力|daya tarik
+一開始|awalnya
+影集|serial TV
+遊學|studi wisata
+華語文中心|pusat bahasa Mandarin
+期末|akhir semester
+期末考|ujian akhir semester
+義大利|Italia
+開夜車|begadang (belajar/kerja)
+三餐|tiga kali makan
+薯條|kentang goreng
+脫下|melepas (pakaian)
+運動服|pakaian olahraga
+安養院|panti jompo
+看出來|bisa melihat, menyadari
+社員|anggota klub
+談戀愛|berpacaran
+育幼院|panti asuhan
+中華文化|budaya Tionghoa
+服務員|pramusaji, petugas layanan
+敬上|hormat saya (penutup surat)
+說真的|sejujurnya
+自我推薦|promosi diri, memperkenalkan diri
+3C產品|produk elektronik
+保證書|kartu garansi
+筆電|laptop
+傳真機|mesin faks
+光華商場|Guanghua Digital Plaza
+好用|enak dipakai, berguna
+平板|tablet
+上班族|pekerja kantoran
+有道理|masuk akal
+春聯|bait Imlek (tempel di pintu)
+大吉大利|semoga beruntung besar
+發糕|kue mangkok (fa gao)
+怪獸|monster
+蘿蔔|lobak
+蘿蔔糕|kue lobak
+年糕|kue keranjang
+年年高升|naik jabatan tiap tahun
+年年有餘|berlimpah tiap tahun
+平平安安|selamat sentosa
+教師節|Hari Guru
+君王|raja, kaisar
+孔廟|Kuil Konfusius
+孔子|Konfusius
+有禮貌|sopan
+子路|Zilu (murid Konfusius)
+做人做事|cara bersikap dan bekerja
+得很|sekali (sangat)
+笛子|seruling
+納豆|natto
+拍手叫好|bertepuk tangan dan bersorak
+披薩|pizza
+世界文化日|Hari Apresiasi Budaya Dunia
+鬆餅|pancake, wafel
+五大洲|lima benua
+中美洲|Amerika Tengah

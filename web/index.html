@@ -273,7 +273,7 @@ mark.lk{text-decoration:none}
 .brand{gap:6px}.bt{font-weight:800;font-size:17px;letter-spacing:-.01em}.icons{margin-left:auto;display:flex;gap:6px}.icons .icon{margin:0;width:40px;height:40px}
 .hstat{margin:6px 0 0;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;opacity:.95}.hstat b{font-weight:800}
 main{padding-top:14px}
-.tabs{grid-template-columns:repeat(6,minmax(0,1fr))}.tabs button{min-height:58px;font-size:11px}
+.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}.tabs button{min-height:58px;font-size:11px}
 .sw{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:14px;background:var(--soft);margin:0 0 12px}
 .sw.sw3{grid-template-columns:repeat(3,minmax(0,1fr))}.sw.sw4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .sw button{min-height:42px;border:0;border-radius:11px;background:none;font-weight:800;font-size:14px;color:var(--mute);padding:0 4px}
@@ -350,7 +350,6 @@ main{padding-top:14px}
 <nav class="tabs">
   <button data-tab="learn"><b>學習</b>Belajar</button>
   <button data-tab="book"><b>課本</b>Buku</button>
-  <button data-tab="note"><b>筆記</b>Catatan</button>
   <button data-tab="prac"><b>練習</b>Latihan</button>
   <button data-tab="test"><b>考試</b>Tes</button>
   <button data-tab="dict"><b>字典</b>Kamus</button>
@@ -1405,7 +1404,7 @@ function norm(o){if(!o||typeof o!=='object'||(!o.w&&!o.days))return null;const s
   if(Array.isArray(o.mocks))s.mocks=o.mocks.filter(m=>m&&DRE.test(m.d)).map(m=>m.t?{d:m.d,t:String(m.t).slice(0,4),s:String(m.s||'').slice(0,2),l:m.l==null?null:+m.l,r:m.r==null?null:+m.r,n:+m.n||0,ok:+m.ok||0,q:!!m.q}:{d:m.d,old:1,l:Math.max(0,Math.min(6,+m.l||0)),r:Math.max(0,Math.min(6,+m.r||0))}).slice(-30);
   if(o.track==='qc')s.track='qc';s.band=BIDX[o.band]!=null?o.band:((+o.v||0)<6?'A2':'A1');if(['auto','light','dark'].includes(o.theme))s.theme=o.theme;
   if(o.min&&typeof o.min==='object')for(const k in o.min)if(DRE.test(k))s.min[k]=Math.max(0,+o.min[k]||0);
-  if(['rev','mode','gram','lis'].includes(o.ptab))s.ptab=o.ptab;if(['dict','rad','list'].includes(o.dtab))s.dtab=o.dtab;if(+o.bk>=-1&&+o.bk<BOOK.length)s.bk=+o.bk;
+  if(['rev','mode','gram','lis'].includes(o.ptab))s.ptab=o.ptab;if(['dict','rad','list','note'].includes(o.dtab))s.dtab=o.dtab;if(+o.bk>=-1&&+o.bk<BOOK.length)s.bk=+o.bk;
   if(o.mk&&typeof o.mk==='object'&&['A','B','C','CAT'].includes(o.mk.type))s.mk={type:o.mk.type,secs:['L','R','LR'].includes(o.mk.secs)?o.mk.secs:'LR',len:o.mk.len==='short'?'short':'full'};
   for(const k in (o.w||{})){const i=+k,x=o.w[k];if(ntCK(o,i,x,s))continue;if(W[i]&&i<NBASE&&x&&typeof x==='object')s.w[i]={p:Math.max(0,Math.min(3,+x.p||0)),m:!!x.m,b:Math.max(0,Math.min(5,+x.b||0)),due:+x.due||now,k:!!x.k}}
   for(const k in (o.act||{}))if(DRE.test(k))s.act[k]=+o.act[k]||1;
@@ -1490,7 +1489,7 @@ function fillWords(){const strip=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').re
   if(q)list=list.filter(i=>{const w=W[i];return w.h.includes(q)||strip(w.p).includes(sq)||w.m.toLowerCase().includes(q.toLowerCase())});
   if(list.length>400){$('#wl').innerHTML=list.slice(0,400).map(row).join('')+`<li class="empty">${list.length-400} kata lagi. Ketik di kotak pencarian untuk menyaring.</li>`;return}
   $('#wl').innerHTML=list.length?list.map(row).join(''):`<li class="empty">Tidak ditemukan.</li>`}
-function render(){header();const v=$('#view');v.innerHTML=TAB==='learn'?vLearn():TAB==='book'?vBook():TAB==='note'?vNote():TAB==='prac'?vPrac():TAB==='test'?vTest():vDict();if(TAB==='dict'&&(S.dtab||'dict')==='list')fillWords();if(TAB==='dict'&&(S.dtab||'dict')==='dict'&&DQ)dictSearch();if(TAB==='note'&&NQ)ntSearch();
+function render(){header();const v=$('#view');v.innerHTML=TAB==='learn'?vLearn():TAB==='book'?vBook():TAB==='prac'?vPrac():TAB==='test'?vTest():vDict();if(TAB==='dict'&&(S.dtab||'dict')==='list')fillWords();if(TAB==='dict'&&(S.dtab||'dict')==='dict'&&DQ)dictSearch();if(TAB==='dict'&&S.dtab==='note'&&NQ)ntSearch();
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.tab===TAB)))}
 
 /* ---------- overlay ---------- */
@@ -2365,9 +2364,10 @@ const dChunk=c=>{const k=c.codePointAt(0)%32;return DCH[k]||(DCH[k]=fetch('dict/
 let DQ='',DSEQ=0;
 const stripT=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s'’]/g,'').toLowerCase().replace(/ü/g,'v');
 function vDict(){const t=S.dtab||'dict';
-  const seg=`<div class="sw sw3" role="group">${[['dict','字典','Kamus'],['rad','部首','Radikal'],['list','生字','Daftar kata']].map(([k,z,l])=>`<button data-dtab="${k}" aria-pressed="${t===k}"><span class="zh">${z}</span> ${l}</button>`).join('')}</div>`;
+  const seg=`<div class="sw sw4" role="group">${[['dict','字典','Kamus'],['rad','部首','Radikal'],['list','生字','Daftar'],['note','筆記','Catatan']].map(([k,z,l])=>`<button data-dtab="${k}" aria-pressed="${t===k}"><span class="zh">${z}</span> ${l}</button>`).join('')}</div>`;
   if(t==='rad')return seg+vRad();
   if(t==='list')return seg+vWords();
+  if(t==='note')return seg+vNote();
   return seg+`<input class="search" id="dq" type="search" placeholder="Ketik hanzi, pinyin, atau arti" value="${esc(DQ)}" autocomplete="off" lang="zh-TW"><div id="dres"><p class="hint">Bisa mencari dengan hanzi (我們), pinyin tanpa nada (women), atau arti dalam bahasa Indonesia (kami). Kamus lengkap berisi ${'±120.000'} entri CC-CEDICT (bahasa Inggris) dan tersedia offline.</p></div>`}
 function dictRow(w){return `<li class="wrow${ws(w.id).m?' m':''}" data-say="${w.id}" tabindex="0"><span class="hz zh">${w.h}</span><span class="py">${w.p}<small>${lvTag(w)}</small></span><span class="mn">${esc(w.m)}</span><button class="dinfo" data-wd="${w.id}" aria-label="Detail">›</button></li>`}
 async function dictSearch(){const q=DQ.trim(),box=$('#dres');if(!box)return;const my=++DSEQ;

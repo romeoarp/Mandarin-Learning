@@ -11,7 +11,7 @@ https://github.com/romeoarp/Mandarin-Learning/releases/latest/download/TOCFL-Har
 
 - **Belajar**: 7.400+ kata dari daftar resmi TOCFL 2023, dibagi per level (Novice, A1, A2, B1, B2, C1–C2), plus jalur kosakata kerja QC baja (tombol switch TOCFL ⇄ Kerja). Latihan sampai khatam dan pengulangan berjarak.
 - **Buku**: 時代華語 1 (Modern Chinese 1), kata per pelajaran 0–16.
-- **Catatan**: catatan kelas per pertemuan. Kata dari dosen dicari dengan hanzi, pinyin (tanpa nada pun bisa), atau arti, lalu dicatat beserta artinya dalam Bahasa Indonesia dan contoh kalimat. Kata yang belum ada di aplikasi bisa ditulis sendiri. Semua kata catatan bisa dilatih dengan mode latihan yang sama dan ikut pengulangan berjarak.
+- **Catatan** (di tab Kamus): catatan kelas per pertemuan. Kata dari dosen dicari dengan hanzi, pinyin (tanpa nada pun bisa), atau arti, lalu dicatat beserta artinya dalam Bahasa Indonesia dan contoh kalimat. Kata yang belum ada di aplikasi bisa ditulis sendiri. Semua kata catatan bisa dilatih dengan mode latihan yang sama dan ikut pengulangan berjarak.
 - **Latihan**: kuis, kartu (flashcard), cocokkan, isi kata, ketik pinyin, dikte hanzi, menulis dengan urutan goresan; grammar; listening, cerita, dan ngobrol.
 - **Tes**: mock test TOCFL Band A, B, C, dan CAT (adaptif). Listening, membaca, atau keduanya; 35 soal dan 60 menit per bagian (atau versi singkat); skor dengan skala TOCFL dan perkiraan level.
 - **Kamus**: cari dengan hanzi, pinyin, atau arti; kamus lengkap CC-CEDICT offline; 214 radikal dengan arti dan daftar huruf; daftar semua kata.

@@ -273,7 +273,7 @@ mark.lk{text-decoration:none}
 .brand{gap:6px}.bt{font-weight:800;font-size:17px;letter-spacing:-.01em}.icons{margin-left:auto;display:flex;gap:6px}.icons .icon{margin:0;width:40px;height:40px}
 .hstat{margin:6px 0 0;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;opacity:.95}.hstat b{font-weight:800}
 main{padding-top:14px}
-.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}.tabs button{min-height:58px;font-size:11px}
+.tabs{grid-template-columns:repeat(6,minmax(0,1fr))}.tabs button{min-height:58px;font-size:11px}
 .sw{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:14px;background:var(--soft);margin:0 0 12px}
 .sw.sw3{grid-template-columns:repeat(3,minmax(0,1fr))}.sw.sw4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .sw button{min-height:42px;border:0;border-radius:11px;background:none;font-weight:800;font-size:14px;color:var(--mute);padding:0 4px}
@@ -323,6 +323,22 @@ main{padding-top:14px}
 .sscale{position:relative;height:8px;border-radius:8px;background:linear-gradient(90deg,var(--line),var(--gold));margin:6px 0 2px}.sscale i{position:absolute;top:-3px;width:2px;height:14px;background:var(--mute)}.sscale b{position:absolute;top:-6px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--red);border:3px solid var(--card)}
 .sscl{position:relative;height:26px;font-size:10px;color:var(--mute)}.sscl span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}.sscl span.lo{top:12px}
 @media (max-width:380px){.bands{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* catatan kelas */
+.ntrow .ntb,.ntres .ntb{grid-column:3;grid-row:1/span 2;display:flex;align-items:center;gap:6px}
+.ntrow .mn b,.ntres .mn b{color:var(--ink);font-weight:700}
+.ntx{display:block;margin-top:2px;white-space:pre-wrap}
+.nten{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ntres{cursor:default}
+.ntb .btn{min-height:38px;margin:0;padding:0 12px;font-size:14px;flex:none}
+.icon2{width:36px;height:36px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--mute);font-size:16px;font-weight:800;display:grid;place-items:center;padding:0}
+.ntok{font-size:13px;font-weight:800;color:var(--ok);white-space:nowrap}
+.ntact{display:flex;gap:18px;margin-top:10px}.ntact .linkb{margin:0}
+.ntform{text-align:left;display:grid;gap:10px;margin:6px 0 10px}
+.ntform label{display:grid;gap:4px;font-size:14px;font-weight:700;color:var(--mute)}
+.ntform input,.ntform textarea,.ntform select{width:100%;min-height:46px;font:16px inherit;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:8px 12px;color:var(--ink)}
+.ntform textarea{min-height:64px;resize:vertical}
+.ntmsg{margin:0;color:var(--bad);font-weight:700;font-size:14px;min-height:0}
 </style>
 </head>
 <body>
@@ -334,6 +350,7 @@ main{padding-top:14px}
 <nav class="tabs">
   <button data-tab="learn"><b>學習</b>Belajar</button>
   <button data-tab="book"><b>課本</b>Buku</button>
+  <button data-tab="note"><b>筆記</b>Catatan</button>
   <button data-tab="prac"><b>練習</b>Latihan</button>
   <button data-tab="test"><b>考試</b>Tes</button>
   <button data-tab="dict"><b>字典</b>Kamus</button>
@@ -1335,7 +1352,7 @@ const hasEx=w=>w.xs.some(x=>x.e.includes(w.h));
 const hasTr=w=>w.xs.some(x=>x.et&&x.e.includes(w.h));
 const BANDS=[['N','Novice','準備級'],['A1','A1','入門級'],['A2','A2','基礎級'],['B1','B1','進階級'],['B2','B2','高階級'],['C','C1–C2','流利級']];
 const BIDX={};BANDS.forEach((b,k)=>BIDX[b[0]]=k);
-const LVNUM={N:.5,A1:1,A2:2,B1:3,B2:4,C:5,X:1,QC:3};
+const LVNUM={N:.5,A1:1,A2:2,B1:3,B2:4,C:5,X:1,QC:3,NT:1.5};
 const QCn=W.filter(w=>w.qc).length;
 const shuf=(a,r=Math.random)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function rng(s){return()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
@@ -1354,10 +1371,33 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const $=s=>document.querySelector(s);
 const SPK='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 
+/* ---------- catatan kelas: kata dari dosen, per pertemuan ----------
+   Kata yang belum ada di aplikasi ditambahkan ke W setelah kata bawaan (id NBASE+k, urutan S.nt.cw yang hanya bertambah).
+   Progresnya disimpan bersama S.nb (jumlah kata bawaan saat disimpan), jadi tetap benar walau aplikasi menambah kata bawaan. */
+const NBASE=W.length;
+let HIX=null;
+function hIdx(h){if(!HIX){HIX={};for(let i=0;i<NBASE;i++){const k=W[i].h;if(HIX[k]==null)HIX[k]=i}}return HIX[h]}
+const ntS=v=>String(v==null?'':v);
+const ntW=x=>({p:Math.max(0,Math.min(3,+x.p||0)),m:!!x.m,b:Math.max(0,Math.min(5,+x.b||0)),due:+x.due||Date.now(),k:!!x.k});
+function ntWord(c,k){const xs=c.x&&c.x.includes(c.h)?[{e:c.x,et:'',ep:''}]:[];return{id:NBASE+k,h:c.h||'?',p:c.p,m:c.m||'(belum ada arti)',lv:'NT',lv0:'NT',pos:'',e:'',et:'',xs,ep:'',nt:true}}
+function ntCK(o,i,x,s){const nb=+o.nb,cw=o.nt&&Array.isArray(o.nt.cw)?o.nt.cw:null;if(!(nb>0)||i<nb)return false;if(cw&&i-nb<cw.length&&x&&typeof x==='object')s.wc[i-nb]=ntW(x);return true}
+function ntNorm(o,s){const n=o.nt;if(!n||typeof n!=='object')return;
+  const L=Array.isArray(n.l)?n.l.filter(l=>l&&l.id).slice(0,500).map(l=>({id:ntS(l.id).slice(0,40),n:ntS(l.n).slice(0,80)||'Pertemuan',t:+l.t||0})):[];
+  const ids=new Set(L.map(l=>l.id));
+  const cw=Array.isArray(n.cw)?n.cw.slice(0,5000).map(c=>({h:ntS(c&&c.h).slice(0,30),p:ntS(c&&c.p).slice(0,80),m:ntS(c&&c.m).slice(0,200),x:ntS(c&&c.x).slice(0,300)})):[];
+  const it=Array.isArray(n.it)?n.it.filter(x=>x&&x.h&&ids.has(ntS(x.l))).slice(0,10000).map(x=>({id:ntS(x.id).slice(0,40),l:ntS(x.l),h:ntS(x.h).slice(0,30),p:ntS(x.p).slice(0,80),m:ntS(x.m).slice(0,200),x:ntS(x.x).slice(0,300),t:+x.t||0})):[];
+  s.nt={l:L,it,cw,cur:ids.has(n.cur)?n.cur:''}}
+function ntApply(){W.length=NBASE;S.nb=NBASE;S.nt.cw.forEach((c,k)=>W.push(ntWord(c,k)));
+  for(const k in (S.wc||{})){const i=NBASE+(+k);if(W[i])S.w[i]=S.wc[k]}S.wc={};
+  for(const k in S.w)if(+k>=W.length)delete S.w[k]}
+function ntId(h){const b=hIdx(h);if(b!=null)return b;const k=S.nt.cw.findIndex(c=>c.h===h);return k<0?null:NBASE+k}
+function ntEnsure(c){const b=hIdx(c.h);if(b!=null)return b;let k=S.nt.cw.findIndex(x=>x.h===c.h);const v={h:c.h,p:c.p,m:c.m,x:c.x};
+  if(k<0){k=S.nt.cw.length;S.nt.cw.push(v);W.push(ntWord(v,k))}else{S.nt.cw[k]=v;W[NBASE+k]=ntWord(v,k)}return NBASE+k}
+
 /* ---------- state ---------- */
 let REF=null,busy=false,again=false;
 const KEY='tocfl-harian-v1',DAY=864e5,IV=[1,3,7,14,30,60];
-const fresh=()=>({v:6,track:'tocfl',band:'A1',theme:'auto',min:{},ptab:'rev',dtab:'dict',bk:-1,mk:{},rate:.85,py:true,tr:true,plays:2,font:'hei',vf:'',mp:.92,clv:'A2',cv:0,gs:{},gr:[],sp:{},slv:1,quiet:false,vm:'',seen:{},lr:[],lh:[],mocks:[],w:{},lvd:{},act:{},t:0});
+const fresh=()=>({v:6,track:'tocfl',band:'A1',theme:'auto',min:{},ptab:'rev',dtab:'dict',bk:-1,mk:{},rate:.85,py:true,tr:true,plays:2,font:'hei',vf:'',mp:.92,clv:'A2',cv:0,gs:{},gr:[],sp:{},slv:1,quiet:false,vm:'',seen:{},lr:[],lh:[],mocks:[],w:{},lvd:{},act:{},t:0,nt:{l:[],it:[],cw:[],cur:''},nb:NBASE,wc:{}});
 const DRE=/^\d{4}-\d\d-\d\d$/;
 
 function norm(o){if(!o||typeof o!=='object'||(!o.w&&!o.days))return null;const s=fresh(),now=Date.now();
@@ -1367,12 +1407,13 @@ function norm(o){if(!o||typeof o!=='object'||(!o.w&&!o.days))return null;const s
   if(o.min&&typeof o.min==='object')for(const k in o.min)if(DRE.test(k))s.min[k]=Math.max(0,+o.min[k]||0);
   if(['rev','mode','gram','lis'].includes(o.ptab))s.ptab=o.ptab;if(['dict','rad','list'].includes(o.dtab))s.dtab=o.dtab;if(+o.bk>=-1&&+o.bk<BOOK.length)s.bk=+o.bk;
   if(o.mk&&typeof o.mk==='object'&&['A','B','C','CAT'].includes(o.mk.type))s.mk={type:o.mk.type,secs:['L','R','LR'].includes(o.mk.secs)?o.mk.secs:'LR',len:o.mk.len==='short'?'short':'full'};
-  for(const k in (o.w||{})){const i=+k,x=o.w[k];if(W[i]&&x&&typeof x==='object')s.w[i]={p:Math.max(0,Math.min(3,+x.p||0)),m:!!x.m,b:Math.max(0,Math.min(5,+x.b||0)),due:+x.due||now,k:!!x.k}}
+  for(const k in (o.w||{})){const i=+k,x=o.w[k];if(ntCK(o,i,x,s))continue;if(W[i]&&i<NBASE&&x&&typeof x==='object')s.w[i]={p:Math.max(0,Math.min(3,+x.p||0)),m:!!x.m,b:Math.max(0,Math.min(5,+x.b||0)),due:+x.due||now,k:!!x.k}}
   for(const k in (o.act||{}))if(DRE.test(k))s.act[k]=+o.act[k]||1;
   for(const k in (o.done||{}))if(DRE.test(k))s.act[k]=s.act[k]||1;
   if((+o.v||0)>=6)for(const k in (o.lvd||{}))if(LV[+k])s.lvd[+k]=true;
-  LV.forEach((L,n)=>{if(L.ids.every(i=>s.w[i]&&s.w[i].m))s.lvd[n]=true});return s}
+  LV.forEach((L,n)=>{if(L.ids.every(i=>s.w[i]&&s.w[i].m))s.lvd[n]=true});ntNorm(o,s);return s}
 let S=(()=>{try{return norm(JSON.parse(localStorage.getItem(KEY)))}catch(e){return null}})()||fresh();
+ntApply();
 function save(){S.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}cloudSave()}
 const dk=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 let TODAY=dk(new Date());
@@ -1442,14 +1483,14 @@ function vReview(){const P=learned(),D=due(),K=weak(),doneL=LV.map((_,n)=>n).fil
   ${K.length?`<p class="sec">Kata lemah</p><ol class="wlist">${K.slice(0,30).map(row).join('')}</ol>`:''}
   <p class="sec">Aktivitas 14 hari terakhir</p><div class="cal">${cal}</div>
   <p class="sec">Menit belajar</p>${minChart()}
-  <p class="hint">${W.length} kata: daftar resmi TOCFL 2023 (Novice sampai C1–C2), kosakata buku 時代華語 1, dan kosakata kerja QC baja.</p>`}
+  <p class="hint">${NBASE} kata: daftar resmi TOCFL 2023 (Novice sampai C1–C2), kosakata buku 時代華語 1, dan kosakata kerja QC baja.</p>`}
 function vWords(){return `<input class="search" id="q" type="search" placeholder="Cari hanzi, pinyin, atau arti" value="${esc(F.q)}" autocomplete="off"><div class="chips">${[['mine','Sudah dipelajari'],...BANDS.map(b=>[b[0],b[1]]),['QC','QC baja'],['BK','Buku 1']].map(([k,l])=>`<button data-f="${k}" aria-pressed="${F.f===k}">${l}</button>`).join('')}</div><ol class="wlist" id="wl"></ol>`}
 function fillWords(){const strip=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s/g,'').toLowerCase();const q=F.q.trim(),sq=strip(q),seen=seenAll();
   let list=F.f==='mine'?ORDER.filter(i=>seen.has(i)):F.f==='QC'?ORDER.filter(i=>W[i].qc):F.f==='BK'?[...new Set(BOOK.flatMap(b=>b.w))]:ORDER.filter(i=>W[i].lv===F.f);
   if(q)list=list.filter(i=>{const w=W[i];return w.h.includes(q)||strip(w.p).includes(sq)||w.m.toLowerCase().includes(q.toLowerCase())});
   if(list.length>400){$('#wl').innerHTML=list.slice(0,400).map(row).join('')+`<li class="empty">${list.length-400} kata lagi. Ketik di kotak pencarian untuk menyaring.</li>`;return}
   $('#wl').innerHTML=list.length?list.map(row).join(''):`<li class="empty">Tidak ditemukan.</li>`}
-function render(){header();const v=$('#view');v.innerHTML=TAB==='learn'?vLearn():TAB==='book'?vBook():TAB==='prac'?vPrac():TAB==='test'?vTest():vDict();if(TAB==='dict'&&(S.dtab||'dict')==='list')fillWords();if(TAB==='dict'&&(S.dtab||'dict')==='dict'&&DQ)dictSearch();
+function render(){header();const v=$('#view');v.innerHTML=TAB==='learn'?vLearn():TAB==='book'?vBook():TAB==='note'?vNote():TAB==='prac'?vPrac():TAB==='test'?vTest():vDict();if(TAB==='dict'&&(S.dtab||'dict')==='list')fillWords();if(TAB==='dict'&&(S.dtab||'dict')==='dict'&&DQ)dictSearch();if(TAB==='note'&&NQ)ntSearch();
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.tab===TAB)))}
 
 /* ---------- overlay ---------- */
@@ -2042,7 +2083,7 @@ if(HOVER){const tip=document.createElement('div');tip.className='tip';tip.hidden
 function showPop(html){const p=$('#pop');p.innerHTML=`<div class="popc" role="dialog" aria-label="Arti kata">${html}<button class="btn ghost wide" data-act="popx">Tutup</button></div>`;p.hidden=false}
 function hidePop(){const p=$('#pop');if(p)p.hidden=true;STK=null}
 /* ================= v6: tracks, bands, book, practice modes, dictionary, radicals, study time ================= */
-const lvTag=w=>({N:'Novice',C:'C1–C2',QC:'QC',X:'Buku'}[w.lv]||w.lv);
+const lvTag=w=>({N:'Novice',C:'C1–C2',QC:'QC',X:'Buku',NT:'Catatan'}[w.lv]||w.lv);
 const curBand=()=>S.track==='qc'?'QC':S.band;
 const bandOf=n=>LV[n].lv;
 function lvName(n){const b=bandOf(n),k=n-BSPAN[b][0]+1;return b==='QC'?`QC baja ${k}`:`${BANDS[BIDX[b]][1]} · level ${k}`}
@@ -2203,6 +2244,111 @@ function studyIds(ids,label){Q=null;const n=ids.length+1;pt.textContent='Kenalan
   <div class="nav2"><button class="btn ghost" data-act="prev">‹ Sebelumnya</button><span class="count" id="cnt">1/${n}</span><button class="btn ghost" data-act="nxt">Berikutnya ›</button></div>`;
   openOv();const deck=$('#deck');deck.addEventListener('scroll',()=>{const k=Math.round(deck.scrollLeft/(deck.clientWidth+16));$('#cnt').textContent=(k+1)+'/'+n;pb.style.width=((k+1)/n*100)+'%'},{passive:true});say(W[ids[0]].h)}
 
+/* ---------- catatan kelas: tampilan ---------- */
+let NQ='',NSEQ=0,NQT=0,NRES=[],NTE=null,NDALL=null;
+const ntL=()=>S.nt.l.find(l=>l.id===S.nt.cur);
+const ntItems=id=>S.nt.it.filter(x=>x.l===id);
+const ntIds=id=>[...new Set(ntItems(id).map(x=>ntId(x.h)).filter(i=>i!=null&&W[i]))];
+const ntAllIds=()=>[...new Set(S.nt.it.map(x=>ntId(x.h)).filter(i=>i!=null&&W[i]))];
+const ntLab=l=>`Catatan · ${l.n}`;
+const ntDate=t=>{if(!t)return '';const d=new Date(t);return d.getDate()+' '+['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'][d.getMonth()]+' '+d.getFullYear()};
+const NTONE={a:'āáǎàa',e:'ēéěèe',i:'īíǐìi',o:'ōóǒòo',u:'ūúǔùu',v:'ǖǘǚǜü'};
+function ntMarks(p){return p.replace(/([a-zA-Z:]+)([1-5])/g,(_,s,t)=>{s=s.replace(/u:/gi,'v');const lo=s.toLowerCase();let i=lo.search(/[ae]/);if(i<0)i=lo.indexOf('ou');
+  if(i<0)for(let j=lo.length-1;j>=0;j--)if('iouv'.includes(lo[j])){i=j;break}
+  if(i<0)return s.replace(/v/g,'ü');let c=NTONE[lo[i]][+t-1];if(s[i]!==lo[i])c=c.toUpperCase();return (s.slice(0,i)+c+s.slice(i+1)).replace(/v/g,'ü')})}
+function vNote(){const L=ntL();if(L)return vNoteL(L);
+  const all=ntAllIds(),m=all.filter(i=>ws(i).m).length;
+  return `<div class="bkhead"><div class="bkc zs">筆記</div><div><p class="sect" style="margin:0">Catatan kelas</p><h2 class="zh" style="margin:2px 0">我的筆記</h2><p class="hint" style="margin:0">${S.nt.l.length} pertemuan · ${all.length} kata · ${m} khatam</p>${all.length?`<div class="pbar" style="margin-top:8px"><i style="width:${m/all.length*100}%"></i></div>`:''}</div></div>
+  <button class="btn primary wide" data-nt="new">+ Pertemuan baru</button>
+  ${S.nt.l.length?`<ol class="bklist">${S.nt.l.map((l,k)=>{const ids=ntIds(l.id),mm=ids.filter(i=>ws(i).m).length;return `<li><button class="bkrow" data-ntl="${esc(l.id)}"><span class="bkn">${k+1}</span><span class="bkt"><b>${esc(l.n)}</b><span>${l.t?ntDate(l.t)+' · ':''}${ids.length} kata</span></span><span class="bkp${ids.length&&mm===ids.length?' full':''}">${mm}/${ids.length}</span></button></li>`}).join('')}</ol>`:''}
+  ${all.length?`<button class="btn ghost wide" data-nt="all">Latih semua catatan (${all.length} kata)</button>`:''}
+  <p class="hint">Buat satu pertemuan untuk setiap kelas. Saat dosen menyebutkan kata baru, cari kata itu (hanzi, pinyin tanpa nada, atau arti), ketuk <b>+ Catat</b>, lalu tulis artinya. Kata yang sudah dicatat bisa dilatih dengan semua mode latihan dan ikut jadwal pengulangan.</p>`}
+function vNoteL(L){const items=ntItems(L.id),ids=ntIds(L.id),n=ids.length,m=ids.filter(i=>ws(i).m).length;
+  return `<button class="linkb" data-ntl="" style="margin:0 0 6px">‹ Semua pertemuan</button>
+  <section class="lvcard"><p class="sect" style="margin:0">Catatan kelas${L.t?' · '+ntDate(L.t):''}</p><h2 style="margin:2px 0 2px">${esc(L.n)}</h2><p class="hint" style="margin:0 0 8px">${n} kata · ${m} khatam</p>${n?`<div class="pbar"><i style="width:${m/n*100}%"></i></div>
+  <div class="actions"><button class="btn ghost" data-nts="study">Kenalan</button><button class="btn primary" data-nts="quiz">${m===n?'Ulang':'Latihan sampai khatam'}</button></div>
+  <div class="mgrid sm">${MODES.slice(1).map(([k,z,t])=>`<button class="mbtn" data-ntm="${k}"><span class="zh">${z}</span><b>${t}</b></button>`).join('')}</div>`:''}
+  <div class="ntact"><button class="linkb" data-nt="ren">Ganti nama</button><button class="linkb" data-nt="del">Hapus pertemuan</button></div></section>
+  <p class="sec">Tambah kata</p>
+  <input class="search" id="nq" type="search" placeholder="Ketik hanzi, pinyin (mis. laoshi), atau arti" value="${esc(NQ)}" autocomplete="off" lang="zh-TW">
+  <div id="nres"></div>
+  <button class="linkb" data-nt="manual" style="margin:8px 0 0">+ Tulis kata sendiri</button>
+  <p class="sec">Kata di pertemuan ini (${items.length})</p>
+  ${items.length?`<ol class="wlist">${items.map(ntRow).join('')}</ol>`:'<p class="empty">Belum ada kata. Cari kata di atas, lalu ketuk + Catat.</p>'}`}
+function ntRow(x){const i=ntId(x.h),s=i!=null?ws(i):null;
+  return `<li class="wrow ntrow${s&&s.m?' m':''}"${i!=null?` data-say="${i}"`:''} tabindex="0"><span class="hz zh">${esc(x.h)}</span><span class="py">${esc(x.p)}${i!=null&&i<NBASE?`<small>${lvTag(W[i])}</small>`:''}</span><span class="mn">${x.m?`<b>${esc(x.m)}</b>`:''}${x.x?`<span class="ntx">${esc(x.x)}</span>`:''}</span><span class="ntb"><button class="icon2" data-nte="${esc(x.id)}" aria-label="Ubah">✎</button><button class="icon2" data-ntd="${esc(x.id)}" aria-label="Hapus">×</button></span></li>`}
+/* kamus lengkap utuh (32 bagian), hanya dimuat saat mencari dengan pinyin atau arti */
+function ntAllDict(){if(NDALL)return NDALL;
+  NDALL=Promise.all([...Array(32).keys()].map(k=>dChunk(String.fromCodePoint(k)))).then(cs=>{const out=[];cs.forEach(c=>c.forEach(e=>out.push({h:e[0],p:e[1],en:e[2],k:stripT(e[1]),el:e[2].toLowerCase()})));return out}).catch(e=>{NDALL=null;throw e});
+  return NDALL}
+const ntGl=h=>GL[h]&&!String(GL[h][1]).startsWith('EN:')?GL[h][1]:'';
+async function ntSearch(){const q=NQ.trim(),box=$('#nres');if(!box)return;const my=++NSEQ;NRES=[];
+  if(!q){box.innerHTML='';return}
+  const han=[...q].filter(c=>HANR.test(c)).join(''),seen=new Set();
+  const add=(h,p,m,en,app)=>{h=h.replace(/\u200b/g,'');const k=h+'|'+p.replace(/[\s'’]/g,'').toLowerCase();if(seen.has(k))return;seen.add(k);NRES.push({h,p,m,en,app})};
+  const fromW=a=>a.forEach(w=>{const e=w.m.startsWith('EN:');add(w.h,w.p,e?'':w.m,e?w.m.slice(3).trim():'',lvTag(w))});
+  let more=false;
+  if(han){fromW(W.filter(w=>w.h===han));fromW(W.filter(w=>w.h!==han&&w.h.startsWith(han)).sort((a,b)=>a.h.length-b.h.length).slice(0,15));more=true}
+  else{const sq=stripT(q),lq=q.toLowerCase();
+    fromW(W.filter(w=>stripT(w.p)===sq));
+    fromW(W.filter(w=>!w.m.startsWith('EN:')&&w.m.toLowerCase().split(/[;,()\/]\s*/).some(x=>x.trim()===lq)));
+    if(sq.length>=3)fromW(W.filter(w=>stripT(w.p)!==sq&&stripT(w.p).startsWith(sq)).slice(0,10));
+    more=sq.length>=2}
+  ntDraw(more?(NDALL||han?'Mencari di kamus lengkap…':'Memuat kamus lengkap (sekali saja)…'):'');
+  if(!more)return;
+  try{let hits;
+    if(han){const d=await dChunk(han[0]);hits=d.filter(e=>e[0].startsWith(han)).sort((a,b)=>a[0].length-b[0].length).slice(0,30).map(e=>({h:e[0],p:e[1],en:e[2]}))}
+    else{const all=await ntAllDict(),sq=stripT(q),lq=q.toLowerCase(),re=lq.length>=3?new RegExp('(^|[^a-z])'+lq.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^a-z]|$)'):null;
+      const sc=e=>{let s=e.k===sq?0:re&&re.test(e.el)?(e.el.split('; ').some(d=>d===lq||d==='to '+lq)?1:3):-1;if(s<0)return -1;
+        if(/^(surname|variant of|old variant|see |abbr|used in)/.test(e.el))s+=2;if(/^[A-ZĀÁǍÀĒÉĚÈŌÓǑÒ]/.test(e.p))s+=2;if(WPY[e.h]||GL[e.h]||VIDX[e.h]!=null)s-=1;return s+[...e.h].length*.1};
+      hits=all.map(e=>[sc(e),e]).filter(x=>x[0]>=0).sort((a,b)=>a[0]-b[0]).slice(0,30).map(x=>x[1])}
+    if(my!==NSEQ)return;hits.forEach(e=>add(e.h,e.p,ntGl(e.h),e.en,''));ntDraw('')}
+  catch(e){if(my===NSEQ)ntDraw('Kamus lengkap gagal dimuat. Kata dari aplikasi tetap bisa dicatat.')}}
+function ntDraw(note){const box=$('#nres');if(!box)return;const inL=new Set(ntItems(S.nt.cur).map(x=>x.h));
+  box.innerHTML=(NRES.length?`<ol class="wlist">${NRES.slice(0,40).map((r,k)=>`<li class="wrow ntres"><span class="hz zh">${esc(r.h)}</span><span class="py">${esc(r.p)}${r.app?`<small>${esc(r.app)}</small>`:''}</span><span class="mn">${r.m?`<b>${esc(r.m)}</b> `:''}${r.en?`<span class="nten">${esc(r.en)}</span>`:''}</span><span class="ntb">${spk(r.h)}${inL.has(r.h)?'<span class="ntok">✓ Tercatat</span>':`<button class="btn primary" data-nta="${k}">+ Catat</button>`}</span></li>`).join('')}</ol>`:'')
+    +(note?`<p class="hint">${note}</p>`:NRES.length?'':'<p class="empty">Tidak ditemukan. Coba ejaan lain, atau ketuk “Tulis kata sendiri”.</p>')}
+function ntForm(r,it){NTE={it:it||null};const cur=it?it.l:S.nt.cur,base=r.h&&hIdx(r.h)!=null;
+  showPop(`<p class="sect" style="margin:0 0 6px">${it?'Ubah catatan':'Tambah ke catatan'}</p>
+  ${r.h?`<div class="line"><span class="zh pz">${esc(r.h)}</span>${spk(r.h)}</div>`:''}
+  <div class="ntform">
+  <label>Hanzi<input id="ntH" value="${esc(r.h||'')}" lang="zh-TW" autocomplete="off"></label>
+  <label>Pinyin<input id="ntP" value="${esc(r.p||'')}" placeholder="mis. lǎoshī atau lao3shi1" autocomplete="off"></label>
+  <label>Arti (Bahasa Indonesia)<input id="ntM" value="${esc(r.m||'')}" placeholder="Tulis arti dari dosen" autocomplete="off"></label>
+  ${r.en?`<p class="hint" style="margin:0">Kamus (Inggris): ${esc(r.en)}</p>`:''}
+  <label>Catatan / contoh kalimat (opsional)<textarea id="ntX" rows="2">${esc(r.x||'')}</textarea></label>
+  <label>Pertemuan<select id="ntLs">${S.nt.l.map(l=>`<option value="${esc(l.id)}"${l.id===cur?' selected':''}>${esc(l.n)}</option>`).join('')}</select></label>
+  ${base?'<p class="hint" style="margin:0">Kata ini sudah ada di aplikasi. Latihannya memakai arti dan contoh kalimat dari aplikasi; artimu tetap tampil di catatan.</p>':''}
+  <p class="ntmsg" id="ntMsg"></p>
+  <button class="btn primary wide" data-nt="save">Simpan</button></div>`)}
+function ntSave(){const h=$('#ntH').value.replace(/\s+/g,''),msg=$('#ntMsg');
+  if(!HANR.test(h)){msg.textContent='Isi hanzinya dulu.';return}
+  let p=$('#ntP').value.trim();if(/[1-5]/.test(p))p=ntMarks(p);p=p.replace(/\s+/g,'');
+  if(!p){const b=hIdx(h);p=(b!=null?W[b].p:(WPY[h]||(GL[h]&&GL[h][0])||'')).replace(/\s+/g,'')}
+  const m=$('#ntM').value.trim().slice(0,200),x=$('#ntX').value.trim().slice(0,300),l=$('#ntLs').value,it=NTE&&NTE.it;
+  if(!S.nt.l.some(y=>y.id===l))return;
+  if(it&&S.nt.it.includes(it))Object.assign(it,{h,p,m,x,l});
+  else{const dup=S.nt.it.find(y=>y.l===l&&y.h===h);if(dup)Object.assign(dup,{p,m,x});else S.nt.it.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),l,h,p,m,x,t:Date.now()})}
+  ntEnsure({h,p,m,x});S.nt.cur=l;NTE=null;hidePop();save();render()}
+function ntClick(t,d){
+  if(d.ntl!=null){S.nt.cur=d.ntl;NQ='';save();render();window.scrollTo(0,0);return true}
+  if(d.nta!=null){const r=NRES[+d.nta];if(r)ntForm({h:r.h,p:r.p.replace(/\s+/g,''),m:r.m,en:r.en,x:''});return true}
+  if(d.nte!=null){const it=S.nt.it.find(x=>x.id===d.nte);if(it)ntForm({h:it.h,p:it.p,m:it.m,x:it.x},it);return true}
+  if(d.ntd!=null){S.nt.it=S.nt.it.filter(x=>x.id!==d.ntd);save();render();return true}
+  if(d.nts){const L=ntL(),ids=L?ntIds(L.id):[];if(!ids.length)return true;const lab=ntLab(L);MSET={ids,label:lab};if(d.nts==='study')studyIds(ids,lab);else startMode('quiz',ids,lab);return true}
+  if(d.ntm){const L=ntL(),ids=L?ntIds(L.id):[];if(ids.length)startMode(d.ntm,ids,ntLab(L));return true}
+  switch(d.nt){
+    case 'new':{const id=Date.now().toString(36);S.nt.l.push({id,n:'Pertemuan '+(S.nt.l.length+1),t:Date.now()});S.nt.cur=id;NQ='';save();render();window.scrollTo(0,0);return true}
+    case 'all':{const ids=ntAllIds();if(ids.length)modeSheet(ids,'Semua catatan');return true}
+    case 'manual':{const q=NQ.trim(),hz=HANR.test(q);ntForm({h:hz?q:'',p:hz?'':q,m:'',x:''});return true}
+    case 'save':ntSave();return true;
+    case 'ren':{const L=ntL();if(L)showPop(`<p class="sect" style="margin:0 0 6px">Ganti nama pertemuan</p><div class="ntform"><input id="ntRn" value="${esc(L.n)}" autocomplete="off"><button class="btn primary wide" data-nt="rensave">Simpan</button></div>`);return true}
+    case 'rensave':{const L=ntL(),v=$('#ntRn').value.trim();if(L&&v){L.n=v.slice(0,80);save()}hidePop();render();return true}
+    case 'del':{const L=ntL();if(L)showPop(`<p class="sect" style="margin:0 0 6px">Hapus “${esc(L.n)}”?</p><p class="hint">${ntItems(L.id).length} kata di pertemuan ini ikut terhapus dari catatan. Progres hafalannya tetap tersimpan.</p><button class="btn primary wide" data-nt="delok">Hapus</button>`);return true}
+    case 'delok':{const L=ntL();if(L){S.nt.it=S.nt.it.filter(x=>x.l!==L.id);S.nt.l=S.nt.l.filter(x=>x!==L);S.nt.cur=''}hidePop();save();render();return true}
+  }
+  return false}
+document.addEventListener('input',e=>{if(e.target.id==='nq'){NQ=e.target.value;clearTimeout(NQT);NQT=setTimeout(ntSearch,250)}});
+
 /* ---------- practice tab ---------- */
 function vPrac(){const t=S.ptab||'rev';
   const seg=`<div class="sw sw4" role="group">${[['rev','複習','Ulang'],['mode','練習','Mode'],['gram','語法','Grammar'],['lis','聽說','Dengar']].map(([k,z,l])=>`<button data-ptab="${k}" aria-pressed="${t===k}"><span class="zh">${z}</span> ${l}</button>`).join('')}</div>`;
@@ -2249,7 +2395,7 @@ function radPop(no){const r=RAD.find(x=>x[0]===no);if(!r)return;const chars=[...
   ${chars.length?`<p class="sec chsec">${chars.length} huruf di aplikasi memakai radikal ini</p><div class="radc">${chars.slice(0,120).map(c=>`<button class="relw zh" data-g="${c}" title="${esc(CH[c]?CH[c][1]:'')}">${c}</button>`).join('')}</div>`:'<p class="hint">Belum ada huruf di aplikasi yang memakai radikal ini.</p>'}`)}
 
 /* ---------- events ---------- */
-function click6(t,d){
+function click6(t,d){if(ntClick(t,d))return true;
   if(d.track){S.track=d.track;SEL=curLv();save();render();return true}
   if(d.band){S.band=d.band;S.track='tocfl';SEL=curLv(d.band);save();render();return true}
   if(d.ptab){S.ptab=d.ptab;save();render();return true}
@@ -2397,7 +2543,7 @@ function cloudSave(){if(!REF)return;if(busy){again=true;return}busy=true;
   let d=r&&typeof r.data==='function'?r.data():r;if(d&&!d.json&&d.data&&typeof d.data==='object')d=d.data;
   let c=null;try{c=d&&typeof d.json==='string'?norm(JSON.parse(d.json)):null}catch(e){}
   REF=ref;SYNC=true;
-  if(c&&(c.t>S.t||Object.keys(c.w).length>Object.keys(S.w).length)){S=c;SEL=curLv();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(ov.hidden)render()}
+  if(c&&(c.t>S.t||Object.keys(c.w).length>Object.keys(S.w).length)){S=c;ntApply();SEL=curLv();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(ov.hidden)render()}
   else cloudSave();
 }catch(e){}})();
 }

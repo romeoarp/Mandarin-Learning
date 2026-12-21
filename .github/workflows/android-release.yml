@@ -97,7 +97,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ env.VERSION_NAME }}
-          name: Hanzi Path ${{ env.VERSION_NAME }}
+          name: Mandarin Practice ${{ env.VERSION_NAME }}
           make_latest: 'true'
           files: TOCFL-Harian.apk
           body: |

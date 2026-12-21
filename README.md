@@ -1,6 +1,6 @@
-# Hanzi Path · TOCFL A2–B1
+# Mandarin Practice · TOCFL A2–B1
 
-Belajar hanzi selangkah demi selangkah sampai TOCFL A2–B1.
+Latihan Mandarin tradisional Taiwan untuk TOCFL A2–B1.
 
 Aplikasi belajar bahasa Mandarin tradisional (Taiwan) untuk persiapan **TOCFL A2–B1**, plus jalur kosakata kerja **QC baja & teknik sipil**.
 

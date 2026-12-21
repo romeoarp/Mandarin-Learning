@@ -101,7 +101,7 @@ final class Updater {
             if (f.exists()) f.delete();
             DownloadManager dm = (DownloadManager) a.getSystemService(Context.DOWNLOAD_SERVICE);
             DownloadManager.Request r = new DownloadManager.Request(Uri.parse(url))
-                    .setTitle("Hanzi Path " + tag)
+                    .setTitle("Mandarin Practice " + tag)
                     .setDescription("Mengunduh update")
                     .setMimeType("application/vnd.android.package-archive")
                     .setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
@@ -128,7 +128,7 @@ final class Updater {
     private static void install(Activity a, File f) {
         if (!a.getPackageManager().canRequestPackageInstalls()) {
             pending = f;
-            toast(a, "Izinkan \"Instal aplikasi tidak dikenal\" untuk Hanzi Path, lalu kembali ke aplikasi.");
+            toast(a, "Izinkan \"Instal aplikasi tidak dikenal\" untuk Mandarin Practice, lalu kembali ke aplikasi.");
             a.startActivity(new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:" + a.getPackageName())));
             return;
         }

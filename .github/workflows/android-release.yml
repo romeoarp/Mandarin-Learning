@@ -61,8 +61,8 @@ jobs:
             {
               echo "KEYSTORE_FILE=$KS"
               echo "KEYSTORE_PASSWORD=$KEYSTORE_PASSWORD"
-              echo "KEY_ALIAS=$KEY_ALIAS"
-              echo "KEY_PASSWORD=$KEY_PASSWORD"
+              echo "KEY_ALIAS=${KEY_ALIAS:-tocfl}"
+              echo "KEY_PASSWORD=${KEY_PASSWORD:-$KEYSTORE_PASSWORD}"
             } >> "$GITHUB_ENV"
             echo "SIGNING=stable" >> "$GITHUB_ENV"
           else

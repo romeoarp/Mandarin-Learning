@@ -42,8 +42,8 @@ Android hanya mau memasang update kalau APK baru ditandatangani dengan kunci yan
 |---|---|
 | `KEYSTORE_BASE64` | isi file `.jks` dalam base64 (`base64 -w0 release.jks`) |
 | `KEYSTORE_PASSWORD` | password keystore |
-| `KEY_ALIAS` | alias kunci |
-| `KEY_PASSWORD` | password kunci |
+| `KEY_ALIAS` | alias kunci (opsional, bawaan `tocfl`) |
+| `KEY_PASSWORD` | password kunci (opsional, bawaan sama dengan `KEYSTORE_PASSWORD`) |
 
 Kalau secret belum diisi, workflow tetap jalan dengan kunci sementara dan memberi peringatan. Tapi setiap rilis akan punya kunci berbeda, jadi update tidak bisa dipasang tanpa uninstall (dan progres di HP ikut terhapus).
 

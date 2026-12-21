@@ -1,0 +1,214 @@
+1|一||yī|1|satu
+2|丨||gǔn|1|garis tegak
+3|丶||zhǔ|1|titik
+4|丿||piě|1|goresan miring
+5|乙|乚|yǐ|1|kedua; kail
+6|亅||jué|1|kait
+7|二||èr|2|dua
+8|亠||tóu|2|tutup, atap kecil
+9|人|亻|rén|2|orang
+10|儿||ér|2|kaki manusia
+11|入||rù|2|masuk
+12|八|丷|bā|2|delapan; membagi
+13|冂||jiōng|2|batas luar
+14|冖||mì|2|penutup
+15|冫||bīng|2|es
+16|几||jī|2|meja kecil
+17|凵||kǎn|2|wadah terbuka
+18|刀|刂|dāo|2|pisau
+19|力||lì|2|tenaga
+20|勹||bāo|2|membungkus
+21|匕||bǐ|2|sendok
+22|匚||fāng|2|kotak
+23|匸||xì|2|menyembunyikan
+24|十||shí|2|sepuluh
+25|卜||bǔ|2|meramal
+26|卩|㔾|jié|2|segel
+27|厂||hǎn|2|tebing
+28|厶||sī|2|pribadi
+29|又||yòu|2|tangan; lagi
+30|口||kǒu|3|mulut
+31|囗||wéi|3|kurungan
+32|土||tǔ|3|tanah
+33|士||shì|3|cendekiawan
+34|夂||zhǐ|3|datang belakangan
+35|夊||suī|3|berjalan pelan
+36|夕||xī|3|senja
+37|大||dà|3|besar
+38|女||nǚ|3|perempuan
+39|子||zǐ|3|anak
+40|宀||mián|3|atap
+41|寸||cùn|3|inci
+42|小|⺌|xiǎo|3|kecil
+43|尢|尣|wāng|3|pincang
+44|尸||shī|3|mayat; tubuh
+45|屮||chè|3|tunas
+46|山||shān|3|gunung
+47|巛|川|chuān|3|sungai
+48|工||gōng|3|kerja
+49|己||jǐ|3|diri sendiri
+50|巾||jīn|3|kain
+51|干||gān|3|perisai; kering
+52|幺||yāo|3|kecil, halus
+53|广||guǎng|3|atap miring
+54|廴||yǐn|3|langkah panjang
+55|廾||gǒng|3|dua tangan
+56|弋||yì|3|panah bertali
+57|弓||gōng|3|busur
+58|彐|彑|jì|3|kepala babi
+59|彡||shān|3|rambut, bulu
+60|彳||chì|3|langkah
+61|心|忄⺗|xīn|4|hati
+62|戈||gē|4|tombak
+63|戶|户|hù|4|pintu
+64|手|扌|shǒu|4|tangan
+65|支||zhī|4|cabang
+66|攴|攵|pū|4|memukul
+67|文||wén|4|tulisan
+68|斗||dǒu|4|takaran
+69|斤||jīn|4|kapak
+70|方||fāng|4|persegi
+71|无||wú|4|tidak ada
+72|日||rì|4|matahari
+73|曰||yuē|4|berkata
+74|月||yuè|4|bulan; daging
+75|木||mù|4|pohon, kayu
+76|欠||qiàn|4|menguap; kurang
+77|止||zhǐ|4|berhenti
+78|歹||dǎi|4|kematian
+79|殳||shū|4|senjata
+80|毋||wú|4|jangan
+81|比||bǐ|4|membandingkan
+82|毛||máo|4|bulu
+83|氏||shì|4|klan
+84|气||qì|4|uap
+85|水|氵|shuǐ|4|air
+86|火|灬|huǒ|4|api
+87|爪|爫|zhǎo|4|cakar
+88|父||fù|4|ayah
+89|爻||yáo|4|garis bersilang
+90|爿||qiáng|4|potongan kayu
+91|片||piàn|4|lempengan
+92|牙||yá|4|gigi taring
+93|牛|牜|niú|4|sapi
+94|犬|犭|quǎn|4|anjing
+95|玄||xuán|5|gelap, misterius
+96|玉|王|yù|5|giok
+97|瓜||guā|5|labu
+98|瓦||wǎ|5|genteng
+99|甘||gān|5|manis
+100|生||shēng|5|hidup, lahir
+101|用||yòng|5|memakai
+102|田||tián|5|sawah
+103|疋||pǐ|5|kain; kaki
+104|疒||nè|5|penyakit
+105|癶||bō|5|langkah kaki
+106|白||bái|5|putih
+107|皮||pí|5|kulit
+108|皿||mǐn|5|piring, wadah
+109|目||mù|5|mata
+110|矛||máo|5|tombak
+111|矢||shǐ|5|anak panah
+112|石||shí|5|batu
+113|示|礻|shì|5|dewa; memperlihatkan
+114|禸||róu|5|jejak
+115|禾||hé|5|padi
+116|穴||xué|5|gua, lubang
+117|立||lì|5|berdiri
+118|竹|⺮|zhú|6|bambu
+119|米||mǐ|6|beras
+120|糸|糹纟|mì|6|benang sutra
+121|缶||fǒu|6|tempayan
+122|网|罒|wǎng|6|jaring
+123|羊||yáng|6|domba
+124|羽||yǔ|6|bulu sayap
+125|老||lǎo|6|tua
+126|而||ér|6|dan; janggut
+127|耒||lěi|6|bajak
+128|耳||ěr|6|telinga
+129|聿||yù|6|kuas tulis
+130|肉|⺼|ròu|6|daging
+131|臣||chén|6|menteri
+132|自||zì|6|diri
+133|至||zhì|6|tiba
+134|臼||jiù|6|lesung
+135|舌||shé|6|lidah
+136|舛||chuǎn|6|berlawanan
+137|舟||zhōu|6|perahu
+138|艮||gèn|6|berhenti
+139|色||sè|6|warna
+140|艸|艹|cǎo|6|rumput
+141|虍||hū|6|corak harimau
+142|虫||chóng|6|serangga
+143|血||xuè|6|darah
+144|行||xíng|6|berjalan
+145|衣|衤|yī|6|pakaian
+146|襾|覀|yà|6|menutupi
+147|見||jiàn|7|melihat
+148|角||jiǎo|7|tanduk
+149|言|訁|yán|7|kata, ucapan
+150|谷||gǔ|7|lembah
+151|豆||dòu|7|kacang
+152|豕||shǐ|7|babi
+153|豸||zhì|7|binatang buas
+154|貝||bèi|7|kerang; uang
+155|赤||chì|7|merah
+156|走||zǒu|7|berjalan
+157|足|⻊|zú|7|kaki
+158|身||shēn|7|tubuh
+159|車||chē|7|kereta, kendaraan
+160|辛||xīn|7|pahit, getir
+161|辰||chén|7|pagi; waktu
+162|辵|辶|chuò|7|berjalan
+163|邑|阝(kanan)|yì|7|kota
+164|酉||yǒu|7|tempayan arak
+165|釆||biàn|7|membedakan
+166|里||lǐ|7|desa; li
+167|金|釒|jīn|8|logam, emas
+168|長||cháng|8|panjang
+169|門||mén|8|pintu gerbang
+170|阜|阝(kiri)|fù|8|bukit
+171|隶||lì|8|menjangkau
+172|隹||zhuī|8|burung berekor pendek
+173|雨||yǔ|8|hujan
+174|青||qīng|8|hijau biru
+175|非||fēi|8|bukan, salah
+176|面||miàn|9|wajah
+177|革||gé|9|kulit samak
+178|韋||wéi|9|kulit lembut
+179|韭||jiǔ|9|kucai
+180|音||yīn|9|bunyi
+181|頁||yè|9|kepala; halaman
+182|風||fēng|9|angin
+183|飛||fēi|9|terbang
+184|食|飠|shí|9|makan
+185|首||shǒu|9|kepala
+186|香||xiāng|9|harum
+187|馬||mǎ|10|kuda
+188|骨||gǔ|10|tulang
+189|高||gāo|10|tinggi
+190|髟||biāo|10|rambut panjang
+191|鬥||dòu|10|berkelahi
+192|鬯||chàng|10|arak sesaji
+193|鬲||lì|10|kuali
+194|鬼||guǐ|10|hantu
+195|魚||yú|11|ikan
+196|鳥||niǎo|11|burung
+197|鹵||lǔ|11|garam
+198|鹿||lù|11|rusa
+199|麥||mài|11|gandum
+200|麻||má|11|rami
+201|黃||huáng|12|kuning
+202|黍||shǔ|12|jawawut
+203|黑||hēi|12|hitam
+204|黹||zhǐ|12|sulaman
+205|黽||mǐn|13|katak
+206|鼎||dǐng|13|kuali berkaki tiga
+207|鼓||gǔ|13|gendang
+208|鼠||shǔ|13|tikus
+209|鼻||bí|14|hidung
+210|齊||qí|14|rata, seragam
+211|齒||chǐ|15|gigi
+212|龍||lóng|16|naga
+213|龜||guī|16|kura-kura
+214|龠||yuè|17|seruling

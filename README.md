@@ -9,12 +9,12 @@ https://github.com/romeoarp/Mandarin-Learning/releases/latest/download/TOCFL-Har
 
 ## Isi aplikasi
 
-- 937 kosakata dalam level (A2, B1, dan jalur QC baja), latihan sampai khatam, dan pengulangan berjarak
-- Listening: percakapan, pilih respons, dengar kalimat/kata, dan Dengar cerita 4 level
-- Mock test TOCFL 12 soal dengan pembahasan
-- Grammar dan urutan kata (26 poin)
-- Arti per kata dan per huruf, urutan goresan (筆順), dan latihan menulis
-- Mode tanpa suara
+- **Belajar**: 7.400+ kata dari daftar resmi TOCFL 2023, dibagi per level (Novice, A1, A2, B1, B2, C1–C2), plus jalur kosakata kerja QC baja (tombol switch TOCFL ⇄ Kerja). Latihan sampai khatam dan pengulangan berjarak.
+- **Buku**: 時代華語 1 (Modern Chinese 1), kata per pelajaran 0–16.
+- **Latihan**: kuis, kartu (flashcard), cocokkan, isi kata, ketik pinyin, dikte hanzi, menulis dengan urutan goresan; grammar; listening, cerita, dan ngobrol.
+- **Tes**: mock test TOCFL Band A, B, C, dan CAT (adaptif). Listening, membaca, atau keduanya; 35 soal dan 60 menit per bagian (atau versi singkat); skor dengan skala TOCFL dan perkiraan level.
+- **Kamus**: cari dengan hanzi, pinyin, atau arti; kamus lengkap CC-CEDICT offline; 214 radikal dengan arti dan daftar huruf; daftar semua kata.
+- Tampilan gelap, menit belajar per hari, mode tanpa suara, semua jalan offline (font dan data ada di dalam aplikasi).
 
 ## Struktur repo
 
@@ -72,12 +72,15 @@ Catatan untuk versi Android:
 cd source
 npm install                      # kamus CC-CEDICT (paket hanzi) dan data goresan hanzi-writer-data
 pip install -r requirements.txt  # pypinyin, jieba, opencc
-python3 build/build.py           # menulis ../web/index.html dan ../web/strokes/
+python3 build/build.py           # menulis ../web/ (index.html, strokes/, dict/, fonts/); font sumber diunduh sekali ke build/fonts_src/
 ```
 
-Kosakata ada di `source/src.html` (blok `RAW`), `source/build/vocab2.txt`, dan `source/build/vocabqc.txt`. Soal listening, bacaan, dan cerita ada di `source/build/mock.py`; grammar di `source/build/grammar.py`.
+Kosakata buatan sendiri ada di `source/src.html` (blok `RAW`); daftar resmi TOCFL, arti bahasa Indonesia, buku, dan radikal ada di `source/build/data/`. Kata baru selalu ditambahkan di akhir supaya progres tersimpan tidak bergeser. Soal listening, bacaan, dan cerita ada di `source/build/mock.py`; grammar di `source/build/grammar.py`.
 
 ## Lisensi data pihak ketiga
 
-- Urutan goresan: [Hanzi Writer](https://github.com/chanind/hanzi-writer) (MIT) dan [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) (Arphic Public License), berbasis Make Me a Hanzi. Urutan mengikuti standar Tiongkok daratan; sebagian kecil huruf berbeda dari standar Taiwan.
-- Kamus cadangan: [CC-CEDICT](https://cc-cedict.org/) (CC BY-SA 4.0).
+- Daftar kata TOCFL 2023 (華語文能力測驗詞語表, SC-TOP) dan contoh kalimat TBCL (國家教育研究院), dalam format CSV dari [ivankra/tocfl](https://github.com/ivankra/tocfl).
+- Arti bahasa Inggris dan kamus lengkap: [CC-CEDICT](https://cc-cedict.org/) (CC BY-SA 4.0).
+- Urutan goresan: [Hanzi Writer](https://github.com/chanind/hanzi-writer) (MIT) dan [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) (Arphic Public License), berbasis Make Me a Hanzi. Radikal per huruf dari [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) (LGPL). Urutan goresan mengikuti standar Tiongkok daratan; sebagian kecil huruf berbeda dari standar Taiwan.
+- Font: Noto Sans TC dan Noto Serif TC (SIL OFL 1.1), LXGW WenKai TC (SIL OFL 1.1), Plus Jakarta Sans (SIL OFL 1.1). Font disubset ke huruf yang dipakai aplikasi.
+- Daftar kata per pelajaran disusun dari indeks kosakata buku 時代華語 1 (正中書局). Teks dialog dan isi buku tidak disalin; arti dan contoh kalimat dibuat sendiri.

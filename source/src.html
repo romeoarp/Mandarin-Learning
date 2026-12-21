@@ -4,10 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mandarin Practice · TOCFL</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600;900&family=LXGW+WenKai+TC:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#c8102e">
 <style>
+@font-face{font-family:'Noto Sans TC';src:url(fonts/zh-sans-400.woff2) format('woff2');font-weight:100 550;font-display:swap}
+@font-face{font-family:'Noto Sans TC';src:url(fonts/zh-sans-700.woff2) format('woff2');font-weight:551 900;font-display:swap}
+@font-face{font-family:'Noto Serif TC';src:url(fonts/zh-serif-600.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'LXGW WenKai TC';src:url(fonts/zh-kai-400.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Plus Jakarta Sans';src:url(fonts/jakarta-400.woff2) format('woff2');font-weight:100 500;font-display:swap}
+@font-face{font-family:'Plus Jakarta Sans';src:url(fonts/jakarta-600.woff2) format('woff2');font-weight:501 700;font-display:swap}
+@font-face{font-family:'Plus Jakarta Sans';src:url(fonts/jakarta-800.woff2) format('woff2');font-weight:701 900;font-display:swap}
 /* VOICE: a friendly, focused daily study companion, one thumb on a phone
    IDEA: the Taiwanese school 生字卡 (new-character card) with its 田字格 practice grid
    PICTURE: the word itself, huge, set in the red-lined grid; the quiz is the working thing
@@ -156,7 +161,7 @@ main{max-width:640px;margin:0 auto;padding:18px max(4vw,14px) 110px}
 .lvb.d{background:var(--gold);border-color:var(--gold);color:#3b2a00}
 .lvb.c{border-color:var(--red);color:var(--rtx)}
 .lvb.s{outline:3px solid var(--ink);outline-offset:1px}
-.lvb:disabled{opacity:.38;cursor:default}
+.lvb:disabled{opacity:.38;cursor:default}.lvx{display:grid;line-height:1.05;font-size:14px}.lvx small{font-size:9px;font-weight:700}
 .duebox{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 12px 12px 16px;border-radius:18px;background:var(--soft);margin-bottom:16px;font-size:15px}
 .duebox .btn{min-height:44px;background:var(--card)}
 .wrow.wk{border-color:var(--bad)}
@@ -262,26 +267,76 @@ mark.lk{text-decoration:none}
 @keyframes up{from{transform:translateY(8px);opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media (min-width:700px){.wrow .hz{font-size:34px}}
+
+/* ---- v6: compact header, switches, bands, book, modes, dictionary, radicals, mock results ---- */
+.top{padding:10px max(4vw,14px) 10px}.top::after{content:none}
+.brand{gap:6px}.bt{font-weight:800;font-size:17px;letter-spacing:-.01em}.icons{margin-left:auto;display:flex;gap:6px}.icons .icon{margin:0;width:40px;height:40px}
+.hstat{margin:6px 0 0;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;opacity:.95}.hstat b{font-weight:800}
+main{padding-top:14px}
+.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}.tabs button{min-height:58px;font-size:11px}
+.sw{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:14px;background:var(--soft);margin:0 0 12px}
+.sw.sw3{grid-template-columns:repeat(3,minmax(0,1fr))}.sw.sw4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sw button{min-height:42px;border:0;border-radius:11px;background:none;font-weight:800;font-size:14px;color:var(--mute);padding:0 4px}
+.sw button .zh{font-weight:700}
+.sw button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.bands{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px}
+.bandb{display:grid;gap:1px;text-align:left;padding:8px 10px;border-radius:12px;border:2px solid var(--line);background:var(--card)}
+.bandb b{font-size:15px}.bandb span{font-size:11px;color:var(--mute)}.bandb small{font-size:11px;color:var(--mute);font-weight:700}
+.bandb i{display:block;height:5px;border-radius:5px;background:var(--soft);overflow:hidden;margin:3px 0 1px}.bandb i u{display:block;height:100%;background:var(--gold)}
+.bandb[aria-pressed=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.lvcard{padding:14px;border-radius:18px;border:1px solid var(--line);background:var(--card);margin:0 0 10px}
+.lvh2{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:8px}.lvh2 h2{margin:2px 0 0;font-size:26px}.lvh2 h2 small{font:600 14px 'Plus Jakarta Sans',sans-serif;color:var(--mute)}
+.lvpct{font-weight:800;color:var(--rtx);font-size:18px}
+.lvcard .pbar{display:block;margin-bottom:12px}.lvcard .pbar i{height:10px}
+.sm2{min-height:44px;font-size:14px;margin-top:8px}
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;text-align:left}.mgrid.sm{margin-top:10px}
+.mbtn{display:grid;gap:2px;text-align:left;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--card)}
+.mbtn .zh{font-size:13px;color:var(--rtx);font-weight:700}.mbtn b{font-size:15px}.mbtn small{font-size:12px;color:var(--mute);line-height:1.35}
+.fcard{width:100%;min-height:240px;border-radius:24px;border:2px solid var(--line);background:var(--card);display:grid;place-items:center;align-content:center;gap:8px;padding:20px;margin-bottom:12px}
+.fcard .w{font-size:clamp(52px,17vw,96px);font-weight:700;line-height:1.1}.fcard.on{border-color:var(--gold)}
+.fpy{font-size:26px;color:var(--rtx);font-weight:600}.fmn{font-size:20px;font-weight:800}
+.mt{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:8px}.mt>div{display:grid;gap:8px;align-content:start}
+.mtb{min-height:58px;border-radius:14px;border:2px solid var(--line);background:var(--card);font-size:24px;padding:6px 8px}.mtb.mm{font:600 14px/1.3 'Plus Jakarta Sans',sans-serif;text-align:left}
+.mtb.sel{border-color:var(--ink);background:var(--soft)}.mtb.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok);opacity:.55}.mtb.no{border-color:var(--bad);background:var(--badbg);animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.tin{display:flex;gap:8px;margin:6px 0 4px}.tin input{flex:1;min-height:54px;font-size:22px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px;font-family:var(--zhf)}.tin .btn{min-height:54px}
+.bkhead{display:flex;gap:14px;align-items:center;padding:14px;border-radius:18px;background:var(--soft);margin-bottom:12px}.bkhead>div:last-child{flex:1}
+.bkc{flex:none;width:64px;height:84px;border-radius:8px;background:linear-gradient(160deg,#1d6fa5,#2aa2c7);color:#fff;display:grid;place-items:center;text-align:center;font-weight:900;font-size:17px;line-height:1.15;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.bklist{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:6px}
+.bkrow{width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--card)}
+.bkn{width:36px;height:36px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-weight:800;color:var(--rtx)}
+.bkt{display:grid}.bkt b{font-size:16px}.bkt span{font-size:12.5px;color:var(--mute)}
+.bkp{font-weight:800;font-size:13px;color:var(--mute)}.bkp.full{color:var(--ok)}
+.srcl{display:grid;gap:8px}.srcl .lmode:first-child{background:var(--card);border-color:var(--line);color:inherit}.srcl .lmode:first-child span{color:var(--mute)}.srcl .lmode:disabled{opacity:.45}
+.mchart{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;height:120px;align-items:end}
+.mcol{display:grid;grid-template-rows:auto 1fr auto;height:100%;text-align:center;font-size:11px;color:var(--mute);gap:2px}.mcol i{align-self:end;display:block;width:100%;min-height:3px;border-radius:6px 6px 2px 2px;background:var(--red);opacity:.8}.mcol.td i{background:var(--gold);opacity:1}.mcol span{font-weight:800;color:var(--ink)}
+.dinfo{grid-column:3;grid-row:1/span 2;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:20px;color:var(--mute)}
+.chcard{display:flex;gap:14px;align-items:center;padding:12px;border-radius:16px;background:var(--soft);margin:12px 0}.chbig{font-size:64px;font-weight:700;line-height:1;width:80px;text-align:center}
+.radg{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px}
+.radb{display:grid;gap:1px;padding:6px 2px;border-radius:12px;border:1px solid var(--line);background:var(--card);min-height:64px;align-content:center}.radb .zh{font-size:26px;line-height:1.1}.radb small{font-size:10.5px;color:var(--mute);line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 3px}.radb.none{opacity:.55}
+.radc{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.mtype{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mtype button{display:grid;gap:2px;text-align:left;padding:10px 12px;border-radius:14px;border:2px solid var(--line);background:var(--card)}.mtype b{font-size:17px}.mtype span{font-size:12px;color:var(--mute);line-height:1.3}.mtype button[aria-pressed=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.seg button{padding:0 6px;font-size:14px}
+.psgt{white-space:normal}.mq{margin-top:4px}
+.scores{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:6px 0 10px}.scard{padding:14px;border-radius:16px;background:var(--soft)}
+.sbig{font-size:40px;font-weight:900;line-height:1.1}.slv{margin:0;font-weight:800;color:var(--rtx);font-size:17px}
+.sscale{position:relative;height:8px;border-radius:8px;background:linear-gradient(90deg,var(--line),var(--gold));margin:6px 0 2px}.sscale i{position:absolute;top:-3px;width:2px;height:14px;background:var(--mute)}.sscale b{position:absolute;top:-6px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--red);border:3px solid var(--card)}
+.sscl{position:relative;height:26px;font-size:10px;color:var(--mute)}.sscl span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}.sscl span.lo{top:12px}
+@media (max-width:380px){.bands{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
 <header class="top"><div class="topin">
-  <div class="brand"><span style="font-weight:700;font-size:16px">Mandarin Practice</span> <span>· TOCFL A2–B1</span>
-    <button class="icon qbtn" data-act="quiet" aria-pressed="false" aria-label="Mode tanpa suara" title="Mode tanpa suara"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg></button><button class="icon" data-act="set" aria-label="Pengaturan" style="margin-left:6px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
-  </div>
-  <p class="date" id="hDate"></p>
-  <h1 id="hTitle">今天的生字</h1>
-  <div class="meter"><i id="hBar"></i></div>
-  <p class="meta" id="hMeta"></p>
+  <div class="brand"><span class="bt">Mandarin Practice</span><span class="icons"><button class="icon" data-act="theme" aria-label="Ganti tampilan gelap/terang" title="Tampilan gelap/terang"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="icon qbtn" data-act="quiet" aria-pressed="false" aria-label="Mode tanpa suara" title="Mode tanpa suara"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg></button><button class="icon" data-act="set" aria-label="Pengaturan"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></span></div>
+  <p class="hstat" id="hStat"></p>
 </div></header>
 <main id="view"></main>
 <nav class="tabs">
-  <button data-tab="home"><b>今天</b>Hari ini</button>
-  <button data-tab="review"><b>複習</b>Ulang</button>
-  <button data-tab="gram"><b>語法</b>Grammar</button>
-  <button data-tab="listen"><b>聽說</b>Ngobrol</button>
-  <button data-tab="mock"><b>模擬考</b>Mock test</button>
-  <button data-tab="words"><b>生字</b>Daftar</button>
+  <button data-tab="learn"><b>學習</b>Belajar</button>
+  <button data-tab="book"><b>課本</b>Buku</button>
+  <button data-tab="prac"><b>練習</b>Latihan</button>
+  <button data-tab="test"><b>考試</b>Tes</button>
+  <button data-tab="dict"><b>字典</b>Kamus</button>
 </nav>
 <div class="pop" id="pop" hidden></div>
 <div class="ov" id="ov" hidden role="dialog" aria-modal="true">
@@ -543,7 +598,7 @@ const RAW=`#A2
 懷疑|huáiyí|meragukan, curiga|我懷疑他說的不是真的。|Saya curiga yang dia katakan tidak benar.
 記得|jìde|ingat|你還記得我嗎？|Kamu masih ingat saya?
 懂|dǒng|mengerti|你聽得懂台語嗎？|Kamu mengerti bahasa Taiwan (Hokkien)?
-熟悉|shúxī|familiar, akrab|我對這裡還不太熟悉。|Saya belum terlalu familiar dengan daerah ini.
+熟悉|shóuxī|familiar, akrab|我對這裡還不太熟悉。|Saya belum terlalu familiar dengan daerah ini.
 陌生|mòshēng|asing, tidak dikenal|不要跟陌生人走。|Jangan ikut orang yang tidak dikenal.
 當地|dāngdì|setempat, lokal|我們吃了很多當地的小吃。|Kami makan banyak jajanan lokal.
 國外|guówài|luar negeri|他在國外住了五年。|Dia tinggal di luar negeri lima tahun.
@@ -941,7 +996,7 @@ const RAW=`#A2
 到達|dàodá|tiba|飛機幾點到達？|Pesawat tiba jam berapa?
 行李|xínglǐ|bagasi, barang bawaan|你的行李太重了。|Bagasimu terlalu berat.
 行李箱|xínglǐxiāng|koper|我買了一個新的行李箱。|Saya membeli koper baru.
-背包|bèibāo|tas ransel|我把相機放在背包裡。|Kamera saya taruh di tas ransel.
+背包|bēibāo|tas ransel|我把相機放在背包裡。|Kamera saya taruh di tas ransel.
 導遊|dǎoyóu|pemandu wisata|導遊帶我們去參觀故宮。|Pemandu wisata mengajak kami mengunjungi Museum Istana.
 景點|jǐngdiǎn|tempat wisata|九份是很有名的景點。|Jiufen adalah tempat wisata terkenal.
 觀光|guānguāng|wisata|很多人來台灣觀光。|Banyak orang datang ke Taiwan untuk wisata.
@@ -1248,14 +1303,31 @@ const RAW=`#A2
 
 const W=[];{let lv='A2';for(let l of RAW.split('\n')){l=l.trim();if(!l)continue;if(l[0]==='#'){lv=l.slice(1);continue}const [h,p,m,e,et]=l.split('|');W.push({id:W.length,h,p,m,e,et,lv})}}
 /*DATA*/
-W.forEach((w,i)=>{w.xs=(EXX[i]||[[w.e,w.et,'']]).map(a=>({e:a[0],et:a[1],ep:a[2]}));w.ep=w.xs[0].ep});
-const rx=w=>{const c=w.xs.filter(x=>x.e.includes(w.h));return c.length?c[Math.floor(Math.random()*c.length)]:w.xs[0]};
-const A2n=W.filter(w=>w.lv==='A2').length,B1n=W.filter(w=>w.lv==='B1').length,QCn=W.filter(w=>w.lv==='QC').length;
+const NRAW=W.length;
+W2RAW.split('\n').forEach(l=>{const a=l.split('|');W.push({id:W.length,h:a[0],p:a[1],m:a[2],lv:a[3],pos:a[4]||'',e:'',et:''})});
+W.forEach((w,i)=>{w.lv0=w.lv;if(i<NRAW){if(w.lv==='QC')w.qc=true;if(TLV[i])w.lv=TLV[i]}
+  w.xs=i<NRAW?(EXX[i]||[[w.e,w.et,'']]).map(a=>({e:a[0],et:a[1],ep:a[2]})):(EXT[i-NRAW]||[]).map(a=>({e:a[0],et:'',ep:a[1]}));w.ep=w.xs.length?w.xs[0].ep:''});
+const NOX={e:'',et:'',ep:''};
+const rx=w=>{const c=w.xs.filter(x=>x.e.includes(w.h));return c.length?c[Math.floor(Math.random()*c.length)]:(w.xs[0]||NOX)};
+const hasEx=w=>w.xs.some(x=>x.e.includes(w.h));
+const hasTr=w=>w.xs.some(x=>x.et&&x.e.includes(w.h));
+const BANDS=[['N','Novice','準備級'],['A1','A1','入門級'],['A2','A2','基礎級'],['B1','B1','進階級'],['B2','B2','高階級'],['C','C1–C2','流利級']];
+const BIDX={};BANDS.forEach((b,k)=>BIDX[b[0]]=k);
+const LVNUM={N:.5,A1:1,A2:2,B1:3,B2:4,C:5,X:1,QC:3};
+const QCn=W.filter(w=>w.qc).length;
 const shuf=(a,r=Math.random)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function rng(s){return()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const R0=rng(2026);
 const OLDN=278;/* first 278 words keep their original order so earlier progress stays put; later words follow in authored order */
-const ORDER=[...shuf(W.filter(w=>w.lv==='A2'&&w.id<OLDN),R0),...W.filter(w=>w.lv==='A2'&&w.id>=OLDN),...shuf(W.filter(w=>w.lv==='B1'&&w.id<OLDN),R0),...W.filter(w=>w.lv==='B1'&&w.id>=OLDN),...W.filter(w=>w.lv==='QC')].map(w=>w.id);
+const ORDER0=[...shuf(W.filter(w=>w.lv0==='A2'&&w.id<OLDN),R0),...W.filter(w=>w.lv0==='A2'&&w.id>=OLDN&&w.id<NRAW),...shuf(W.filter(w=>w.lv0==='B1'&&w.id<OLDN),R0),...W.filter(w=>w.lv0==='B1'&&w.id>=OLDN&&w.id<NRAW),...W.filter(w=>w.lv0==='QC'&&w.id<NRAW)].map(w=>w.id);
+const RANK={};ORDER0.forEach((id,k)=>RANK[id]=k);
+/* levels: each official TOCFL band is chunked into levels of 8 words (words you already studied come first); work words (QC) in levels of 6 */
+const LV=[],BSPAN={};
+{const chunk=(a,n)=>{const out=[];for(let i=0;i<a.length;i+=n)out.push(a.slice(i,i+n));if(out.length>1&&out[out.length-1].length<Math.ceil(n/2)){const l=out.pop();out[out.length-1].push(...l)}return out};
+ const key=id=>id<NRAW?RANK[id]:1e6+id;
+ BANDS.forEach(([b])=>{const ids=W.filter(w=>w.lv===b).map(w=>w.id).sort((x,y)=>key(x)-key(y)),s=LV.length;chunk(ids,8).forEach(c=>LV.push({lv:b,ids:c}));BSPAN[b]=[s,LV.length]});
+ const q=W.filter(w=>w.qc).map(w=>w.id).sort((x,y)=>key(x)-key(y)),s=LV.length;chunk(q,6).forEach(c=>LV.push({lv:'QC',ids:c}));BSPAN.QC=[s,LV.length]}
+const ORDER=[...new Set(LV.flatMap(L=>L.ids).concat(W.map(w=>w.id)))];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=s=>document.querySelector(s);
 const SPK='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
@@ -1263,17 +1335,20 @@ const SPK='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="c
 /* ---------- state ---------- */
 let REF=null,busy=false,again=false;
 const KEY='tocfl-harian-v1',DAY=864e5,IV=[1,3,7,14,30,60];
-const fresh=()=>({v:5,rate:.85,py:true,tr:true,plays:2,font:'hei',vf:'',mp:.92,clv:'A2',cv:0,gs:{},gr:[],sp:{},slv:1,quiet:false,vm:'',seen:{},lr:[],lh:[],mocks:[],w:{},lvd:{},act:{},t:0});
+const fresh=()=>({v:6,track:'tocfl',band:'A1',theme:'auto',min:{},ptab:'rev',dtab:'dict',bk:-1,mk:{},rate:.85,py:true,tr:true,plays:2,font:'hei',vf:'',mp:.92,clv:'A2',cv:0,gs:{},gr:[],sp:{},slv:1,quiet:false,vm:'',seen:{},lr:[],lh:[],mocks:[],w:{},lvd:{},act:{},t:0});
 const DRE=/^\d{4}-\d\d-\d\d$/;
-const LV=[];{const chunk=a=>{const out=[];for(let i=0;i<a.length;i+=6)out.push(a.slice(i,i+6));if(out.length>1&&out[out.length-1].length<4){const l=out.pop();out[out.length-1].push(...l)}return out};
-  ['A2','B1','QC'].forEach(lv=>chunk(ORDER.filter(i=>W[i].lv===lv)).forEach(ids=>LV.push({lv,ids})))}
+
 function norm(o){if(!o||typeof o!=='object'||(!o.w&&!o.days))return null;const s=fresh(),now=Date.now();
   if([.7,.85,1].includes(+o.rate))s.rate=+o.rate;s.t=+o.t||0;s.py=o.py!==false;s.tr=o.tr!==false;s.plays=+o.plays===1?1:2;if(['ming','kai','hei'].includes(o.font)&&(+o.v||0)>=4)s.font=o.font;if([1,.92,.85].includes(+o.mp))s.mp=+o.mp;if(o.clv==='B1')s.clv='B1';if(o.gs&&typeof o.gs==='object')for(const k in o.gs){const x=o.gs[k];if(GRM.some(g=>g.id===k)&&x)s.gs[k]={n:Math.max(0,+x.n||0),ok:Math.max(0,Math.min(+x.n||0,+x.ok||0))}}if([1,2,3,4].includes(+o.slv))s.slv=+o.slv;s.quiet=o.quiet===true;if(o.sp&&typeof o.sp==='object')for(const k in o.sp){const n=+k;if(n>=0&&n<STO.length)s.sp[n]=Math.max(0,Math.min(5,+o.sp[k]||0))}if(Array.isArray(o.gr))s.gr=o.gr.map(x=>x?1:0).slice(-60);s.cv=+o.cv||0;if(typeof o.vf==='string')s.vf=o.vf.slice(0,200);if(typeof o.vm==='string')s.vm=o.vm.slice(0,200);if(o.seen&&typeof o.seen==='object')for(const k of ['L','P','R','LP','PP'])if(Array.isArray(o.seen[k]))s.seen[k]=o.seen[k].map(Number).filter(n=>n>=0&&n<500);if(Array.isArray(o.lr))s.lr=o.lr.map(x=>x?1:0).slice(-60);if(Array.isArray(o.lh))s.lh=o.lh.filter(x=>x&&DRE.test(x.d)).map(x=>({d:x.d,m:['mix','L','P','S','K','T'].includes(x.m)?x.m:'mix',n:Math.min(10,+x.n||0),ok:Math.min(10,+x.ok||0)})).slice(-20);
-  if(Array.isArray(o.mocks))s.mocks=o.mocks.filter(m=>m&&DRE.test(m.d)).map(m=>({d:m.d,l:Math.max(0,Math.min(6,+m.l||0)),r:Math.max(0,Math.min(6,+m.r||0)),q:m.q===true})).slice(-20);
+  if(Array.isArray(o.mocks))s.mocks=o.mocks.filter(m=>m&&DRE.test(m.d)).map(m=>m.t?{d:m.d,t:String(m.t).slice(0,4),s:String(m.s||'').slice(0,2),l:m.l==null?null:+m.l,r:m.r==null?null:+m.r,n:+m.n||0,ok:+m.ok||0,q:!!m.q}:{d:m.d,old:1,l:Math.max(0,Math.min(6,+m.l||0)),r:Math.max(0,Math.min(6,+m.r||0))}).slice(-30);
+  if(o.track==='qc')s.track='qc';s.band=BIDX[o.band]!=null?o.band:((+o.v||0)<6?'A2':'A1');if(['auto','light','dark'].includes(o.theme))s.theme=o.theme;
+  if(o.min&&typeof o.min==='object')for(const k in o.min)if(DRE.test(k))s.min[k]=Math.max(0,+o.min[k]||0);
+  if(['rev','mode','gram','lis'].includes(o.ptab))s.ptab=o.ptab;if(['dict','rad','list'].includes(o.dtab))s.dtab=o.dtab;if(+o.bk>=-1&&+o.bk<BOOK.length)s.bk=+o.bk;
+  if(o.mk&&typeof o.mk==='object'&&['A','B','C','CAT'].includes(o.mk.type))s.mk={type:o.mk.type,secs:['L','R','LR'].includes(o.mk.secs)?o.mk.secs:'LR',len:o.mk.len==='short'?'short':'full'};
   for(const k in (o.w||{})){const i=+k,x=o.w[k];if(W[i]&&x&&typeof x==='object')s.w[i]={p:Math.max(0,Math.min(3,+x.p||0)),m:!!x.m,b:Math.max(0,Math.min(5,+x.b||0)),due:+x.due||now,k:!!x.k}}
   for(const k in (o.act||{}))if(DRE.test(k))s.act[k]=+o.act[k]||1;
   for(const k in (o.done||{}))if(DRE.test(k))s.act[k]=s.act[k]||1;
-  if((+o.v||0)>=5)for(const k in (o.lvd||{}))if(LV[+k])s.lvd[+k]=true;
+  if((+o.v||0)>=6)for(const k in (o.lvd||{}))if(LV[+k])s.lvd[+k]=true;
   LV.forEach((L,n)=>{if(L.ids.every(i=>s.w[i]&&s.w[i].m))s.lvd[n]=true});return s}
 let S=(()=>{try{return norm(JSON.parse(localStorage.getItem(KEY)))}catch(e){return null}})()||fresh();
 function save(){S.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}cloudSave()}
@@ -1281,15 +1356,15 @@ const dk=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+Strin
 let TODAY=dk(new Date());
 const ws=i=>S.w[i]||{p:0,m:false,b:0,due:0,k:false};
 const lvDone=n=>!!S.lvd[n];
-const curLv=()=>{let last=0;for(let n=0;n<LV.length;n++){if(LV[n].lv==='QC')continue;last=n;if(!S.lvd[n])return n}return last};
-const QC0=LV.findIndex(L=>L.lv==='QC');const qcOpen=n=>n===QC0||lvDone(n)||lvDone(n-1);const qcNext=()=>{for(let n=QC0;n<LV.length;n++)if(!lvDone(n))return n;return QC0};
+function curLv(b){b=b||(S.track==='qc'?'QC':S.band);const [s,e]=BSPAN[b];for(let n=s;n<e;n++)if(!S.lvd[n])return n;return e-1}
+
 let SEL=curLv();
 function markAct(){S.act[TODAY]=(S.act[TODAY]||0)+1;const ks=Object.keys(S.act).sort();while(ks.length>90)delete S.act[ks.shift()]}
 function streak(){const d=new Date();let n=0;if(!S.act[dk(d)])d.setDate(d.getDate()-1);while(S.act[dk(d)]){n++;d.setDate(d.getDate()-1)}return n}
 const learned=()=>Object.keys(S.w).map(Number).filter(i=>W[i]&&S.w[i].m);
 const due=()=>learned().filter(i=>(S.w[i].due||0)<=Date.now()).sort((a,b)=>S.w[a].due-S.w[b].due);
 const weak=()=>learned().filter(i=>S.w[i].k);
-const seenAll=()=>new Set(LV.slice(0,curLv()+1).flatMap(L=>L.ids));
+const seenAll=()=>{const s=new Set(Object.keys(S.w).map(Number).filter(i=>W[i]));if(LV[SEL])LV[SEL].ids.forEach(i=>s.add(i));return s};
 
 /* ---------- speech ---------- */
 const synth=('speechSynthesis' in window)?window.speechSynthesis:null;let VOICE=null,VF=null,VM=null;
@@ -1324,29 +1399,15 @@ const hl=(w,x=w)=>segT(x.e).includes(w.h)?lk(x.e,w.h):x.e.split(w.h).map(p=>lk(p
 const gInfo=tk=>{if(VIDX[tk]!=null){const w=W[VIDX[tk]];return{zh:w.h,py:w.p,m:w.m,id:w.id}}const g=GL[tk];return g?{zh:tk,py:g[0],m:g[1]}:null};
 
 /* ---------- main views ---------- */
-let TAB='home',F={q:'',f:'mine'};
-function header(){const L=LV[SEL],m=L.ids.filter(i=>ws(i).m).length,dn=Object.keys(S.lvd).length;
-  $('#hDate').textContent=L.lv==='QC'?`Kosakata kerja · QC baja ${SEL-QC0+1} dari ${LV.length-QC0}`:`Level ${SEL+1} dari ${QC0} · ${L.lv==='A2'?'A2 (Band A)':'B1 (Band B)'}`;
-  const ln=L.lv==='QC'?`品管 ${SEL-QC0+1}`:`第 ${SEL+1} 關`;$('#hTitle').textContent=lvDone(SEL)?`${ln} · 過關！`:ln;
-  $('#hBar').style.width=m/L.ids.length*100+'%';
-  $('#hMeta').innerHTML=`<span><b>${m}/${L.ids.length}</b> khatam</span><span>Level selesai <b>${dn}</b>/${LV.length}</span><span>Waktunya diulang <b>${due().length}</b></span><span>Beruntun <b>${streak()}</b> hari</span>`}
+let TAB='learn',F={q:'',f:'mine'};
+function header(){const h=$('#hStat');if(!h)return;h.innerHTML=`<span title="Menit belajar hari ini"><b>${minsOn(TODAY)}</b> mnt hari ini</span><span title="Hari beruntun"><b>${streak()}</b> hari beruntun</span><span title="Kata waktunya diulang"><b>${due().length}</b> perlu diulang</span>`}
 const dots=i=>{const s=ws(i);return `<span class="dots" aria-label="${s.m?'khatam':s.p+' dari 3 benar'}">${[0,1,2].map(k=>`<i class="${s.m||k<s.p?'on':''}"></i>`).join('')}</span>`};
-const row=i=>{const w=W[i],s=ws(i);return `<li class="wrow${s.m?' m':''}${s.k?' wk':''}" data-say="${i}" tabindex="0"><span class="hz zh">${w.h}</span><span class="py">${w.p}<small>${w.lv}</small></span><span class="mn">${w.m}</span>${dots(i)}</li>`};
+const row=i=>{const w=W[i],s=ws(i);return `<li class="wrow${s.m?' m':''}${s.k?' wk':''}" data-say="${i}" tabindex="0"><span class="hz zh">${w.h}</span><span class="py">${w.p}<small>${lvTag(w)}</small></span><span class="mn">${w.m}</span>${dots(i)}</li>`};
 const APPURL='https://claude.ai/artifact/9Fg9W9p8zwhuSdTmdUpp5d';
 function sndBox(force){if(!force&&(!SNDCHK||canSay()))return '';
   return `<div class="sndbox"><b>Suara tidak keluar?</b><p>Tampilan artifact di dalam aplikasi Claude sering tidak bisa memutar suara. Buka halaman ini di browser HP (Chrome atau Safari), progresmu ikut karena tersimpan di akun Claude.</p><a class="btn primary" href="${APPURL}" target="_blank" rel="noopener">Buka di browser</a><button class="btn ghost" data-act="test">Tes suara</button><p class="hint" style="margin:8px 0 0">iPhone: matikan mode senyap dan naikkan volume. Android: Setelan → Text-to-speech, pasang bahasa “Chinese (Taiwan)”.</p><p class="hint" style="margin:4px 0 0">Alamat: ${APPURL}</p></div>`}
-function levelMap(){const cur=curLv(),qn=qcNext(),g=lv=>LV.map((L,n)=>{if(L.lv!==lv)return '';const q=lv==='QC',open=q?qcOpen(n):!(n>cur&&!lvDone(n));return `<button class="lvb${lvDone(n)?' d':''}${(q?n===qn:n===cur)?' c':''}${n===SEL?' s':''}" data-lv="${n}" ${open?'':'disabled'} aria-label="Level ${q?'QC '+(n-QC0+1):n+1}">${q?n-QC0+1:n+1}</button>`}).join('');
-  return `<p class="lvh">A2 · Band A</p><div class="lvg">${g('A2')}</div><p class="lvh">B1 · Band B</p><div class="lvg">${g('B1')}</div><p class="lvh">品管 · Kosakata kerja QC baja & teknik sipil (jalur terpisah)</p><div class="lvg">${g('QC')}</div>`}
+
 const quietNote=()=>S.quiet?`<div class="qnote"><b>Mode tanpa suara aktif.</b> Soal dengar diganti teks, dan suara tidak diputar otomatis. Ketuk ikon speaker di atas untuk mematikan.</div>`:'';
-function vHome(){const ids=LV[SEL].ids,done=lvDone(SEL),started=ids.some(i=>ws(i).p||ws(i).m),d=due().length,nx=SEL+1<LV.length?SEL+1:-1;
-  let top='';
-  if(done)top=`<div class="done"><div class="zs big">過關了！</div><p>Level ${SEL+1} selesai.${nx>=0?'':' Semua level sudah kamu selesaikan!'}</p>${nx>=0&&!(lvDone(nx))?`<button class="btn dark wide" data-lvgo="${nx}">Lanjut ke level ${nx+1}</button>`:nx>=0?`<button class="btn dark wide" data-lvgo="${curLv()}">Ke level ${curLv()+1}</button>`:''}</div>`;
-  if(d>=5)top+=`<div class="duebox"><span><b>${d}</b> kata yang sudah dilewati waktunya diulang.</span><button class="btn ghost" data-act="rdue">Ulang</button></div>`;
-  return `${quietNote()}${S.quiet?'':sndBox()}${top}${abilityCard()}<div class="actions"><button class="btn ghost" data-act="study">Kenalan dulu</button><button class="btn primary" data-act="practice">${done?'Ulang level ini':started?'Lanjut latihan':'Mulai latihan'}</button></div>
-  <p class="hint">Satu kata khatam setelah dijawab benar 3 kali (salah = mundur 1 titik). Semua kata khatam = level berikutnya terbuka. Main sebanyak apa pun dalam sehari.</p>
-  <ol class="wlist">${ids.map(row).join('')}</ol>
-  ${SEL<QC0?`<button class="qccard" data-lv="${qcNext()}"><span class="zh">品管</span><span><b>Kosakata kerja: QC baja & teknik sipil</b><span>${QCn} kata untuk magang QC: keselamatan kerja, material baja, proses produksi, inspeksi & pengujian, cacat, laporan, konstruksi. Jalur terpisah, bisa dimulai kapan saja.</span><span class="abm"><i style="width:${LV.slice(QC0).filter((L,k)=>lvDone(QC0+k)).length/(LV.length-QC0)*100}%"></i></span></span></button>`:`<button class="btn ghost wide" data-lv="${curLv()}">Kembali ke level TOCFL</button>`}
-  <p class="sec">Peta level · ketuk untuk membuka</p>${levelMap()}`}
 function vReview(){const P=learned(),D=due(),K=weak(),doneL=LV.map((_,n)=>n).filter(lvDone);
   const d=new Date();d.setDate(d.getDate()-13);let cal='';for(let k=0;k<14;k++){const key=dk(d);cal+=`<i class="${S.act[key]?'on':''}${key===TODAY?' td':''}" title="${key}"></i>`;d.setDate(d.getDate()+1)}
   return `<h2 class="h2 zh">複習<span>Ulang kata yang sudah dilewati</span></h2>
@@ -1355,17 +1416,18 @@ function vReview(){const P=learned(),D=due(),K=weak(),doneL=LV.map((_,n)=>n).fil
   <button class="btn ghost wide" data-act="rweak" ${K.length?'':'disabled'}>Latih kata lemah${K.length?` (${Math.min(K.length,20)})`:''}</button>
   <button class="btn ghost wide" data-act="rall" ${P.length>=4?'':'disabled'}>Acak ${Math.min(15,Math.max(P.length,4))} kata yang sudah dilewati</button>
   <p class="hint">${P.length<4?'Selesaikan level pertama dulu untuk membuka pengulangan. ':''}Pengulangan berjarak: kata yang dijawab benar baru muncul lagi setelah 1 → 3 → 7 → 14 → 30 → 60 hari. Yang salah jadi kata lemah, ditanyakan lagi di akhir sesi sampai benar, lalu dijadwalkan besok.</p>
-  ${doneL.length?`<p class="sec">Ulang per level</p><div class="lvg">${doneL.map(n=>`<button class="lvb d" data-rlv="${n}" aria-label="Ulang level ${n+1}">${n+1}</button>`).join('')}</div>`:''}
+  ${doneL.length?`<p class="sec">Ulang per level</p><div class="lvg">${doneL.map(n=>`<button class="lvb d lvx" data-rlv="${n}" aria-label="Ulang ${lvName(n)}"><small>${bandOf(n)==='QC'?'QC':BANDS[BIDX[bandOf(n)]][1]}</small>${n-BSPAN[bandOf(n)][0]+1}</button>`).join('')}</div>`:''}
   ${K.length?`<p class="sec">Kata lemah</p><ol class="wlist">${K.slice(0,30).map(row).join('')}</ol>`:''}
   <p class="sec">Aktivitas 14 hari terakhir</p><div class="cal">${cal}</div>
-  <p class="sec">Tentang daftar kata</p>
-  <p class="hint">${W.length} kata dalam ${LV.length} level (${A2n} kata A2, lalu ${B1n} kata B1), dipilih dari tema yang sering muncul di TOCFL Band A–B: transportasi, sekolah, kerja, kesehatan, belanja, sewa rumah, urusan visa/ARC, dan kata sambung yang sering diuji di soal membaca. Ini daftar kurasi, bukan daftar resmi SC-TOP.</p>`}
-function vWords(){return `<input class="search" id="q" type="search" placeholder="Cari hanzi, pinyin, atau arti" value="${esc(F.q)}" autocomplete="off"><div class="chips">${[['mine','Sudah dibuka'],['A2','Semua A2'],['B1','Semua B1'],['QC','QC baja']].map(([k,l])=>`<button data-f="${k}" aria-pressed="${F.f===k}">${l}</button>`).join('')}</div><ol class="wlist" id="wl"></ol>`}
+  <p class="sec">Menit belajar</p>${minChart()}
+  <p class="hint">${W.length} kata: daftar resmi TOCFL 2023 (Novice sampai C1–C2), kosakata buku 時代華語 1, dan kosakata kerja QC baja.</p>`}
+function vWords(){return `<input class="search" id="q" type="search" placeholder="Cari hanzi, pinyin, atau arti" value="${esc(F.q)}" autocomplete="off"><div class="chips">${[['mine','Sudah dipelajari'],...BANDS.map(b=>[b[0],b[1]]),['QC','QC baja'],['BK','Buku 1']].map(([k,l])=>`<button data-f="${k}" aria-pressed="${F.f===k}">${l}</button>`).join('')}</div><ol class="wlist" id="wl"></ol>`}
 function fillWords(){const strip=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s/g,'').toLowerCase();const q=F.q.trim(),sq=strip(q),seen=seenAll();
-  let list=F.f==='mine'?ORDER.filter(i=>seen.has(i)):ORDER.filter(i=>W[i].lv===F.f);
+  let list=F.f==='mine'?ORDER.filter(i=>seen.has(i)):F.f==='QC'?ORDER.filter(i=>W[i].qc):F.f==='BK'?[...new Set(BOOK.flatMap(b=>b.w))]:ORDER.filter(i=>W[i].lv===F.f);
   if(q)list=list.filter(i=>{const w=W[i];return w.h.includes(q)||strip(w.p).includes(sq)||w.m.toLowerCase().includes(q.toLowerCase())});
+  if(list.length>400){$('#wl').innerHTML=list.slice(0,400).map(row).join('')+`<li class="empty">${list.length-400} kata lagi. Ketik di kotak pencarian untuk menyaring.</li>`;return}
   $('#wl').innerHTML=list.length?list.map(row).join(''):`<li class="empty">Tidak ditemukan.</li>`}
-function render(){if(!LV[SEL])SEL=curLv();header();$('#view').innerHTML=TAB==='home'?vHome():TAB==='review'?vReview():TAB==='mock'?vMock():TAB==='listen'?vListen():TAB==='gram'?vGrammar():vWords();if(TAB==='words')fillWords();
+function render(){header();const v=$('#view');v.innerHTML=TAB==='learn'?vLearn():TAB==='book'?vBook():TAB==='prac'?vPrac():TAB==='test'?vTest():vDict();if(TAB==='dict'&&(S.dtab||'dict')==='list')fillWords();if(TAB==='dict'&&(S.dtab||'dict')==='dict'&&DQ)dictSearch();
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.tab===TAB)))}
 
 /* ---------- overlay ---------- */
@@ -1375,17 +1437,18 @@ function applyQuiet(){document.documentElement.classList.toggle('quiet',!!S.quie
 function applyTog(){applyFont();applyQuiet();const r=document.documentElement;r.classList.toggle('nopy',!S.py);r.classList.toggle('notr',!S.tr);document.querySelectorAll('.tg[data-tog]').forEach(b=>b.setAttribute('aria-pressed',String(!!S[b.dataset.tog])))}
 function openOv(){applyTog();ov.hidden=false;document.body.style.overflow='hidden';ov.scrollTop=0}
 function closeOv(){hidePop();GS=null;SP=null;if(DT.on&&DICT)DICT.stop().catch(()=>{});C=null;ov.hidden=true;document.body.style.overflow='';Q=null;MK=null;LP=null;clearInterval(MT);stopAudio();render()}
-function openStudy(){const ids=LV[SEL].ids;Q=null;const n=ids.length+1;pt.textContent='Kenalan';pb.style.width=(1/n*100)+'%';
-  ovin.innerHTML=`<p class="qlab">Kenalan dengan kata ${LV[SEL].lv==='QC'?'QC baja '+(SEL-QC0+1):'level '+(SEL+1)} · geser kartu</p><div class="deck" id="deck">${ids.map(card).join('')}<article class="card endc"><div class="zs big2">準備好了嗎？</div><p>Sekarang latihan sampai semua kata khatam.</p><button class="btn primary wide" data-act="practice">Mulai latihan</button></article></div>
-  <div class="nav2"><button class="btn ghost" data-act="prev">‹ Sebelumnya</button><span class="count" id="cnt">1/${n}</span><button class="btn ghost" data-act="nxt">Berikutnya ›</button></div>`;
-  openOv();const deck=$('#deck');deck.addEventListener('scroll',()=>{const k=Math.round(deck.scrollLeft/(deck.clientWidth+16));$('#cnt').textContent=(k+1)+'/'+n;pb.style.width=((k+1)/n*100)+'%'},{passive:true});
-  say(W[ids[0]].h)}
-function card(i){const w=W[i],ch=[...w.h];return `<article class="card" data-w="${i}"><span class="tag">${w.lv}</span><div class="tzw" style="--n:${ch.length}">${ch.map(c=>`<span class="tz">${c}</span>`).join('')}</div><div class="cpy">${w.p} ${spk(w.h)}</div>${stkBtn(w.h)}<div class="cmn">${w.m}</div>${w.xs.map(x=>`<div class="cex"><p class="ex zh">${hl(w,x)} ${spk(x.e,'sm')}</p><p class="pyl pyx">${x.ep}</p><p class="ext trx">${x.et}</p></div>`).join('')}</article>`}
+function openStudy(){MSET={ids:LV[SEL].ids,label:lvName(SEL)};studyIds(LV[SEL].ids,lvName(SEL))}
+
+
+
+
+function card(i){const w=W[i],ch=[...w.h];return `<article class="card" data-w="${i}"><span class="tag">${lvTag(w)}</span><div class="tzw" style="--n:${ch.length}">${ch.map(c=>`<span class="tz">${c}</span>`).join('')}</div><div class="cpy">${w.p} ${spk(w.h)}</div>${stkBtn(w.h)}<div class="cmn">${w.m}</div>${w.xs.map(x=>exLine(w,x)).join('')}</article>`}
 function deckGo(dir){const d=$('#deck');if(!d)return;d.scrollBy({left:dir*(d.clientWidth+16),behavior:'smooth'});const k=Math.round(d.scrollLeft/(d.clientWidth+16))+dir,c=d.children[k];if(c&&c.dataset.w)setTimeout(()=>say(W[+c.dataset.w].h),300)}
 
 /* learn = master a level; rev = spaced review session (wrong answers come back until right) */
 function openPractice(mode,ids,label){MK=null;LP=null;
-  if(mode==='learn'){const L=LV[SEL].ids;if(L.some(i=>!ws(i).m)){Q={mode,lv:SEL,pool:L,last:-1};openOv();return next()}mode='rev';ids=shuf(L);label=`Ulang level ${SEL+1}`}
+  if(mode==='set'){ids=ids.filter(i=>W[i]);if(!ids.length)return;if(ids.some(i=>!ws(i).m)){Q={mode:'set',pool:ids,label:label||'Latihan',last:-1};openOv();return next()}mode='rev';ids=shuf(ids)}
+  if(mode==='learn'){const L=LV[SEL].ids;if(L.some(i=>!ws(i).m)){Q={mode,lv:SEL,pool:L,last:-1};openOv();return next()}mode='rev';ids=shuf(L);label=`Ulang ${lvName(SEL)}`}
   if(!ids||!ids.length)return;Q={mode:'rev',queue:ids.slice(),total:ids.length,asked:new Set(),wr:new Set(),clear:new Set(),ok:0,last:-1,label:label||'Pengulangan'};openOv();next()}
 function prog(){if(!Q)return;if(Q.mode==='rev'){pb.style.width=Q.clear.size/Q.total*100+'%';pt.textContent=`${Q.clear.size}/${Q.total}`}
   else{const got=Q.pool.reduce((a,x)=>a+(ws(x).m?3:ws(x).p),0);pb.style.width=got/(Q.pool.length*3)*100+'%';pt.textContent=`${Q.pool.filter(x=>ws(x).m).length}/${Q.pool.length} khatam`}}
@@ -1395,7 +1458,7 @@ function next(){let i;
   Q.last=i;Q.cur=mkQ(i);drawQ();prog()}
 function mkQ(i){const w=W[i],p=ws(i).p,t=['h2m','m2h'],x=rx(w);if(p>=1||Q.mode==='rev'){t.push('p2h');if(x.e.includes(w.h))t.push('cl','cl');if(canSay()&&!S.quiet)t.push('a2h')}
   const type=t[Math.floor(Math.random()*t.length)],len=[...w.h].length;
-  const grp=x=>(x.lv==='QC')===(w.lv==='QC');let pool=W.filter(x=>x.id!==i&&x.m!==w.m&&x.h!==w.h&&grp(x)&&(type==='h2m'||[...x.h].length===len));if(pool.length<3)pool=W.filter(x=>x.id!==i&&x.m!==w.m&&grp(x));if(pool.length<3)pool=W.filter(x=>x.id!==i&&x.m!==w.m);
+  const grp=x=>!!x.qc===!!w.qc;const near=x=>x.lv===w.lv;let pool=W.filter(x=>x.id!==i&&x.m!==w.m&&x.h!==w.h&&near(x)&&grp(x)&&(type==='h2m'||[...x.h].length===len));if(pool.length<3)pool=W.filter(x=>x.id!==i&&x.m!==w.m&&x.h!==w.h&&grp(x)&&(type==='h2m'||[...x.h].length===len));if(pool.length<3)pool=W.filter(x=>x.id!==i&&x.m!==w.m&&grp(x));if(pool.length<3)pool=W.filter(x=>x.id!==i&&x.m!==w.m);
   return{i,type,x,ch:shuf([w,...shuf(pool).slice(0,3)]),done:false}}
 const LAB={h2m:'Apa arti kata ini?',m2h:'Mana hanzi yang tepat?',p2h:'Pinyin ini kata yang mana?',a2h:'Dengarkan, lalu pilih kata yang tepat',cl:'Isi bagian yang kosong'};
 function drawQ(){const q=Q.cur,w=W[q.i];let big;
@@ -1405,7 +1468,7 @@ function drawQ(){const q=Q.cur,w=W[q.i];let big;
   else if(q.type==='a2h')big=`<button class="say lg" data-speak="${esc(w.h)}" aria-label="Putar lagi">${SPK}</button>`;
   else big=`<span class="s zh">${q.x.e.split(w.h).join('<span class="blank"></span>')}<span class="t trx">${q.x.et}</span></span>`;
   const isM=q.type==='h2m',again=Q.mode==='rev'&&Q.wr.has(q.i);
-  ovin.innerHTML=`<p class="qlab">${Q.mode==='rev'?esc(Q.label)+' · ':''}${LAB[q.type]}${again?' <span class="tagw">ulang</span>':''}</p><div class="qbig">${big}</div><div class="opts">${q.ch.map((c,k)=>`<button class="opt${isM?'':' zh'}" data-c="${k}">${isM?c.m:c.h}</button>`).join('')}</div><div id="fb"></div>`;
+  ovin.innerHTML=`<p class="qlab">${Q.mode!=='learn'?esc(Q.label)+' · ':''}${LAB[q.type]}${again?' <span class="tagw">ulang</span>':''}</p><div class="qbig">${big}</div><div class="opts">${q.ch.map((c,k)=>`<button class="opt${isM?'':' zh'}" data-c="${k}">${isM?c.m:c.h}</button>`).join('')}</div><div id="fb"></div>`;
   ov.scrollTop=0;if(q.type==='a2h')setTimeout(()=>say(w.h),250)}
 function answer(k){const q=Q&&Q.cur;if(!q||q.done)return;q.done=true;const w=W[q.i],ok=q.ch[k].id===q.i,s={...ws(q.i)},now=Date.now();let title;
   if(Q.mode==='rev'){const first=!Q.asked.has(q.i);Q.asked.add(q.i);
@@ -1415,15 +1478,16 @@ function answer(k){const q=Q&&Q.cur;if(!q||q.done)return;q.done=true;const w=W[q
     else{Q.wr.add(q.i);Q.queue.push(q.i);if(s.m){s.b=0;s.k=true;s.due=now+DAY}title='Belum tepat. Nanti ditanyakan lagi di sesi ini.'}}
   else{if(ok){s.p=Math.min(3,s.p+1);if(s.p>=3&&!s.m){s.m=true;s.b=0;s.due=now+DAY;s.k=false}}else s.p=Math.max(0,s.p-1);
     title=ok?(s.m?'Benar! Kata ini sudah khatam ✓':`Benar! (${s.p}/3)`):`Belum tepat (${s.p}/3)`}
-  S.w[q.i]=s;markAct();save();
+  S.w[q.i]=s;if(Q.mode!=='rev')LV.forEach((L2,n)=>{if(!S.lvd[n]&&L2.ids.includes(q.i)&&L2.ids.every(x=>ws(x).m))S.lvd[n]=true});markAct();save();
   document.querySelectorAll('.opt').forEach((b,j)=>{b.classList.add('dn');b.dataset.wd=q.ch[j].id;if(q.ch[j].id===q.i)b.classList.add('ok');else if(j===k)b.classList.add('no')});
-  $('#fb').innerHTML=`<div class="fb ${ok?'good':'bad'}"><h4>${title}</h4><div class="line"><span class="zh">${w.h}</span><span class="py">${w.p}</span>${spk(w.h)}${stkBtn(w.h,'sm')}</div><div>${w.m}</div><p class="ex zh">${hl(w,q.x)} ${spk(q.x.e,'sm')}</p><p class="pyl pyx">${q.x.ep}</p><p class="ext trx">${q.x.et}</p><p class="taph">Ketuk (atau arahkan kursor ke) hanzi mana pun untuk melihat arti dan mendengar suaranya.</p><button class="btn primary next" data-act="next">Lanjut</button></div>`;
+  $('#fb').innerHTML=`<div class="fb ${ok?'good':'bad'}"><h4>${title}</h4><div class="line"><span class="zh">${w.h}</span><span class="py">${w.p}</span>${spk(w.h)}${stkBtn(w.h,'sm')}</div><div>${w.m}</div>${exLine(w,q.x)}<p class="taph">Ketuk (atau arahkan kursor ke) hanzi mana pun untuk melihat arti dan mendengar suaranya.</p><button class="btn primary next" data-act="next">Lanjut</button></div>`;
   say(w.h);prog();setTimeout(()=>{const n=document.querySelector('.next');if(n){n.scrollIntoView({block:'nearest',behavior:'smooth'});n.focus({preventScroll:true})}},80)}
 function finish(){pb.style.width='100%';
+  if(Q.mode==='set'){pt.textContent='Selesai';ovin.innerHTML=`<div class="end"><div class="zs big2">過關了！</div><p>${esc(Q.label)}: semua ${Q.pool.length} kata sudah khatam.</p><button class="btn primary wide" data-modes="again">Latihan mode lain</button><button class="btn ghost wide" data-act="close">Selesai</button></div>`;return}
   if(Q.mode==='rev'){pt.textContent='Selesai';const wr=[...Q.wr],more=due().length;
     ovin.innerHTML=`<div class="end"><div class="zs big2">${Q.ok}/${Q.total}</div><p>benar di percobaan pertama.</p><p>${wr.length?`Kata lemah: <span class="zh">${wr.map(i=>W[i].h).join('、')}</span>. Semuanya sudah dijawab benar dan dijadwalkan diulang besok.`:'Sempurna, semua kata masih kamu ingat!'}</p>${more?`<button class="btn primary wide" data-act="rdue">Ulang lagi (${Math.min(more,20)} kata waktunya)</button>`:''}<button class="btn ${more?'ghost':'primary'} wide" data-act="close">Selesai</button></div>`;return}
-  const n=Q.lv,first=!S.lvd[n];S.lvd[n]=true;save();const nx=n+1<LV.length?n+1:-1;pt.textContent='過關';
-  ovin.innerHTML=`<div class="end"><div class="zs big2">過關了！</div><p>Level ${n+1} selesai${first?`, ${LV[n].ids.length} kata baru masuk ke jadwal pengulangan`:''}.</p>${nx>=0?`<button class="btn primary wide" data-lvgo="${nx}">Lanjut ke level ${nx+1}</button>`:'<p>Semua level sudah selesai. Lanjutkan dengan pengulangan dan mock test!</p>'}<button class="btn ghost wide" data-act="close">Kembali</button></div>`}
+  const n=Q.lv,first=!S.lvd[n];S.lvd[n]=true;save();const [bs,be]=BSPAN[bandOf(n)],nx=n+1<be?n+1:-1;pt.textContent='過關';
+  ovin.innerHTML=`<div class="end"><div class="zs big2">過關了！</div><p>${lvName(n)} selesai${first?`, ${LV[n].ids.length} kata baru masuk ke jadwal pengulangan`:''}.</p>${nx>=0?`<button class="btn primary wide" data-lvgo="${nx}">Lanjut ke level ${nx-bs+1}</button>`:'<p>Semua level di bagian ini sudah selesai. Lanjutkan ke level berikutnya, pengulangan, dan mock test!</p>'}<button class="btn ghost wide" data-act="close">Kembali</button></div>`}
 
 /* ---------- mock test + listening ---------- */
 let MK=null,MT=null,LP=null;
@@ -1440,85 +1504,195 @@ function pickFresh(key,len,n){const seen=new Set(S.seen[key]||[]);let fr=shuf([.
   if(fr.length<n){S.seen[key]=[];fr=fr.concat(shuf([...Array(len).keys()].filter(i=>!fr.includes(i))))}
   const out=fr.slice(0,n);S.seen[key]=(S.seen[key]||[]).concat(out);return out}
 
-/* ---------- ability toward B1 ---------- */
-function ability(){const L=learned(),a2=L.filter(i=>W[i].lv==='A2').length,b1=L.filter(i=>W[i].lv==='B1').length,ms=S.mocks.slice(-5);
-  const msl=ms.filter(m=>!m.q),lisM=msl.length?msl.reduce((a,m)=>a+m.l,0)/(msl.length*6):null,read=ms.length?ms.reduce((a,m)=>a+m.r,0)/(ms.length*6):null;
-  const lr=S.lr.slice(-40),lisP=lr.length>=5?lr.reduce((a,b)=>a+b,0)/lr.length:null;
-  const lis=lisM!=null&&lisP!=null?lisM*.6+lisP*.4:(lisM!=null?lisM:lisP),voc=(a2+b1)/(A2n+B1n),gram=gAll();
-  const score=Math.round(100*(voc*.35+(lis||0)*.25+(read||0)*.25+(gram||0)*.15));
-  const lab=score>=75?'Siap mencoba TOCFL B1':score>=50?'Menuju B1':score>=25?'Level A2':'Membangun dasar A2';
-  return{a2,b1,lis,read,gram,score,lab,nomock:!ms.length}}
-function abilityCard(){const A=ability(),bar=(lab,v,txt)=>`<div class="ab"><span>${lab}</span><div class="abm"><i style="width:${v==null?0:Math.round(v*100)}%"></i></div><b>${txt}</b></div>`;
-  return `<div class="abil"><div class="abh"><div><p class="sect" style="margin:0">Progres menuju B1</p><div class="abs">${A.score}<small>%</small></div><p class="abl">${A.lab}</p></div><div class="abr" style="--p:${A.score}"><span class="zh">B1</span></div></div>
-  ${bar('Kosakata A2',A.a2/A2n,`${A.a2}/${A2n}`)}${bar('Kosakata B1',A.b1/B1n,`${A.b1}/${B1n}`)}${bar('Listening',A.lis,A.lis==null?'belum ada':Math.round(A.lis*100)+'%')}${bar('Membaca',A.read,A.read==null?'belum ada':Math.round(A.read*100)+'%')}${bar('Grammar',A.gram,A.gram==null?'belum ada':Math.round(A.gram*100)+'%')}
-  <p class="hint" style="margin:8px 0 0">Perkiraan dari kosakata yang khatam (35%), listening (25%), membaca di 5 mock test terakhir (25%), dan grammar (15%). Bukan skor resmi TOCFL.${A.nomock?' Ikuti mock test supaya nilai listening dan membaca terisi.':''}</p></div>`}
+/* ================= TOCFL-style mock test: Band A / B / C and CAT, listening + reading ================= */
+/* score scale and cut-offs per section (Novice 1, Novice 2, A1, A2, B1, B2, C1, C2) */
+const LVN=['Novice 1','Novice 2','A1','A2','B1','B2','C1','C2'];
+const CUT={L:[190,295,355,435,480,555,600,655],R:[195,305,355,450,490,570,610,690]};
+const lvOfScore=(sec,s)=>{let k=-1;CUT[sec].forEach((c,i)=>{if(s>=c)k=i});return k};
+const lvLabel=k=>k<0?'Belum Novice 1':LVN[k];
+const lerp=(pts,x)=>{if(x<=pts[0][0])return pts[0][1];for(let i=1;i<pts.length;i++)if(x<=pts[i][0]){const [a,b]=pts[i-1],[c,d]=pts[i];return b+(d-b)*(x-a)/(c-a)}return pts[pts.length-1][1]};
+function bandScore(band,sec,p){const c=CUT[sec];
+  const pts=band==='A'?[[0,Math.round(c[0]*.55)],[.2,c[0]],[.35,c[1]],[.5,c[2]],[.75,c[3]],[1,c[4]-1]]
+    :band==='B'?[[0,c[2]-30],[.3,c[3]],[.5,c[4]],[.75,c[5]],[1,c[6]-1]]
+    :[[0,c[4]-30],[.3,c[5]],[.5,c[6]],[.75,c[7]],[1,c[7]+45]];
+  return Math.round(lerp(pts,p))}
+function catScore(sec,th){const c=CUT[sec];return Math.round(lerp([[0,c[0]-40],[.4,c[0]],[.75,c[1]],[1,c[2]],[2,c[3]],[3,c[4]],[4,c[5]],[5,c[6]],[5.7,c[7]],[6.2,c[7]+45]],th))}
 
-/* ---------- mock test ---------- */
-function vMock(){const h=S.mocks.slice(-5).reverse();
-  return `${quietNote()}${S.quiet?'':sndBox()}<h2 class="h2 zh">模擬考<span>Mock test TOCFL</span></h2>
-  <p class="lead">12 soal · 15 menit: 6 soal <b class="zh">聽力</b> (listening) + 6 soal <b class="zh">閱讀</b> (membaca), level A2–B1. Soalnya diambil dari bank ${LIS.length} percakapan, ${RSP.length} soal respons, ${REA.length} bacaan, dan kosakata, dan yang sudah keluar tidak diulang sampai semua habis.</p>
-  <button class="btn primary wide" data-act="mock">Mulai mock test</button>
-  <p class="sec">Audio di mock test diputar</p><div class="seg s2">${[1,2].map(n=>`<button data-plays="${n}" aria-pressed="${S.plays===n}">${n}×</button>`).join('')}</div>
-  <p class="hint">Seperti saat ujian: audio langsung diputar dan tidak bisa diulang. Urutannya: nomor soal (第1題) → percakapan → pertanyaan “請問…”, lalu kamu pilih jawaban yang tertulis. Setelah selesai ada pembahasan dan penjelasan untuk setiap soal. Mau latihan listening dengan audio yang bisa diulang? Buka tab <b class="zh">聽力</b>.</p>
-  ${h.length?`<p class="sec">Hasil terakhir</p><ul class="hist">${h.map(m=>`<li><span>${esc(m.d)}</span><span><span class="zh">聽</span> ${m.l}/6 · <span class="zh">讀</span> ${m.r}/6 · <b>${m.l+m.r}/12</b></span></li>`).join('')}</ul>`:''}
-  <p class="sec">Kemampuanmu</p>${abilityCard()}`}
-function startMock(){stopAudio();clearInterval(MT);Q=null;LP=null;
-  const P=pickFresh('P',RSP.length,2).map(i=>({k:'P',d:RSP[i],o:shuf([0,1,2,3])}));
-  const L=pickFresh('L',LIS.length,4).map(i=>({k:'L',d:LIS[i],o:shuf([0,1,2,3])}));
-  const R=pickFresh('R',REA.length,3).map(i=>({k:'R',d:REA[i],o:shuf([0,1,2,3])}));
-  const lw=learned().filter(i=>W[i].lv!=='QC'),src=(lw.length>=6?lw:ORDER.slice(0,Math.max(60,seenAll().size))).filter(i=>W[i].lv!=='QC'&&W[i].xs.some(x=>x.e.includes(W[i].h)));
-  const C=shuf(src).slice(0,3).map(i=>{const w=W[i],len=[...w.h].length;let ds=W.filter(x=>x.id!==i&&x.m!==w.m&&[...x.h].length===len);if(ds.length<3)ds=W.filter(x=>x.id!==i);return{k:'C',w:i,x:rx(w),ch:shuf([w,...shuf(ds).slice(0,3)]).map(x=>x.id)}});
-  save();MK={items:[...P,...L,...C,...R],i:-1,ans:[],sel:null,end:0,fin:false};
-  pb.style.width='0';pt.textContent='15:00';openOv();mIntro('L');MT=setInterval(tick,1000)}
-const isLis=it=>it.k==='L'||it.k==='P';
-function mIntro(p){ovin.innerHTML=p==='L'
-  ?`<div class="end"><p class="sect">第一部分</p><div class="zs big2">聽力</div><p>6 soal: 2 soal pilih respons, lalu 4 soal percakapan. Audio diputar ${S.plays}× lalu berhenti, jadi dengarkan baik-baik. Pastikan HP tidak dalam mode senyap.</p><button class="btn primary wide" data-act="mgo">Mulai</button></div>`
-  :`<div class="end"><p class="sect">第二部分</p><div class="zs big2">閱讀</div><p>6 soal: pilih kata yang tepat untuk kalimat, lalu baca pengumuman atau pesan pendek dan jawab pertanyaannya.</p><button class="btn primary wide" data-act="mgo">Lanjut</button></div>`;ov.scrollTop=0}
-function tick(){if(!MK||MK.fin)return;const n=MK.items.length;pb.style.width=Math.max(0,MK.i+1)/n*100+'%';
-  const s=MK.end?Math.max(0,Math.round((MK.end-Date.now())/1000)):900;pt.textContent=`${Math.max(1,MK.i+1)}/${n} · ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
-  if(MK.end&&s<=0)finishMock()}
-const AUDBOX=(t2)=>`<div class="aud on" id="aud"><span class="say lg" aria-hidden="true">${SPK}</span><div><b id="audT">Mendengarkan…</b><span class="s2">${t2}</span></div></div><button class="linkb" data-act="m-read">Tidak bisa mendengar sekarang? Ganti jadi teks</button>`;
-function mShow(i){MK.i=i;MK.sel=null;const it=MK.items[i],last=i===MK.items.length-1;let top,opts;
-  const sec=isLis(it)?'第一部分 聽力':'第二部分 閱讀';
-  const rd=isLis(it)&&(S.quiet||it.read);if(rd){it.read=true;MK.readUsed=true}
-  if(it.k==='L'){top=rd?`<p class="hint" style="margin:0 0 6px">Mode baca (tanpa suara)</p>`+readBox(it):AUDBOX('Audio tidak bisa diulang, seperti ujian.');opts=it.o.map((o,k)=>optZ(it.d.o[o],it.d.op[o],`data-m="${k}"`))}
-  else if(it.k==='P'){top=`<p class="q2"><span class="zh">請選出最適當的回答</span> <span class="hint">· Pilih respons yang paling tepat</span></p>${rd?readBox(it):AUDBOX('Dengarkan kalimatnya, lalu pilih jawaban yang cocok.')}`;opts=it.o.map((o,k)=>optZ(it.d.o[o],it.d.op[o],`data-m="${k}"`))}
-  else if(it.k==='R'){const d=it.d;top=`<div class="psg zh">${d.t}<p class="pyl pyx">${d.tp}</p></div><p class="q2 zh">${d.q}<span class="pyl pyx">${d.qp}</span></p>`;opts=it.o.map((o,k)=>optZ(d.o[o],d.op[o],`data-m="${k}"`))}
-  else{const w=W[it.w];top=`<p class="q2"><span class="zh">選出最適合的詞</span> <span class="hint">· Pilih kata yang paling tepat</span></p><div class="psg zh">${it.x.e.split(w.h).join('<span class="blank"></span>')}</div>`;opts=it.ch.map((id,k)=>optZ(W[id].h,W[id].p,`data-m="${k}"`))}
-  ovin.innerHTML=`<p class="sect">${sec} · 第 ${i+1} 題</p>${top}<div class="opts">${opts.join('')}</div><button class="btn primary next" data-act="mnext" id="mn" disabled>${last?'Selesai & lihat hasil':'Berikutnya'}</button>`;
-  ov.scrollTop=0;tick();if(isLis(it)&&!rd)playMock()}
-async function playMock(){const tok=++PT,it=MK.items[MK.i],seq=it.k==='P'?rspSeq(it.d,MK.i+1):lisSeq(it.d,MK.i+1);try{synth&&synth.cancel()}catch(e){}
+/* ---------- item generators: every item = {sec,k,d,seq|null,read,q,qp,opts:[{z,p}|{t}],ans,rv,ex} ---------- */
+const NUMS='零一二三四五六七八九';
+function zhNum(n){if(n<10)return NUMS[n];if(n<20)return '十'+(n%10?NUMS[n%10]:'');if(n<100)return NUMS[Math.floor(n/10)]+'十'+(n%10?NUMS[n%10]:'');
+  if(n<1000){const h=Math.floor(n/100),r=n%100;return (h===2?'兩':NUMS[h])+'百'+(r===0?'':r<10?'零'+NUMS[r]:r<20?'一十'+(r%10?NUMS[r%10]:''):zhNum(r))}
+  const t=Math.floor(n/1000),r=n%1000;return (t===2?'兩':NUMS[t])+'千'+(r===0?'':r<100?'零'+zhNum(r):zhNum(r))}
+const pyOf=t=>{/* rough pinyin for generated text: per known word, else per char */let out=[];for(const tk of segT(t)){if(!HANR.test(tk)){out.push(tk);continue}const w=VIDX[tk]!=null?W[VIDX[tk]]:null;out.push(w?w.p.toLowerCase():GL[tk]?GL[tk][0]:[...tk].map(c=>CH[c]?CH[c][0]:c).join(' '))}return out.join(' ').replace(/\s+([，。？！、：,.?!])/g,'$1').replace(/，/g,', ').replace(/。/g,'. ').replace(/？/g,'? ').replace(/！/g,'! ').replace(/\s+/g,' ').trim()};
+const rnd=a=>a[Math.floor(Math.random()*a.length)];
+const optSet=(right,wrongs)=>{const all=shuf([right,...wrongs.slice(0,3)]);return{opts:all,ans:all.indexOf(right)}};
+const zo=z=>({z,p:pyOf(z)});
+/* templated short dialogues (Band A): prices, times, days, counts, places */
+const ITEMS=[['這件衣服','件'],['這本書','本'],['這杯咖啡','杯'],['這雙鞋子','雙'],['這個包子','個'],['這把雨傘','把'],['這碗牛肉麵','碗'],['這支手機','支']];
+const ACTS=[['起床','bangun'],['上課','masuk kelas'],['吃晚飯','makan malam'],['去公司','berangkat kerja'],['看電影','menonton film'],['睡覺','tidur']];
+const PLACES=[['圖書館','perpustakaan'],['夜市','pasar malam'],['醫院','rumah sakit'],['郵局','kantor pos'],['銀行','bank'],['超市','supermarket'],['學校','sekolah'],['公園','taman']];
+const DAYS=['星期一','星期二','星期三','星期四','星期五','星期六','星期天'];
+function genLT(){const t=Math.floor(Math.random()*5);let lines,q,right,wr,ex,d=1.5;
+  if(t===0){const [it]=rnd(ITEMS),pr=[35,45,60,80,120,150,180,250,320,450,580,990][Math.floor(Math.random()*12)];const pz=n=>zhNum(n)+'塊';
+    const alt=[pr+10,pr*2,Math.max(5,pr-15),pr+100].filter(x=>x!==pr);
+    lines=[['F',`請問，${it}多少錢？`],['M',`${it}${pz(pr)}，兩個以上打九折。`]];q=`${it}多少錢？`;right=pz(pr);wr=shuf(alt).slice(0,3).map(pz);ex=`Penjual bilang ${pz(pr)} (${pr}). 打九折 (diskon 10%) hanya kalau membeli dua atau lebih.`;d=1.5}
+  else if(t===1){const [a,ai]=rnd(ACTS),h=6+Math.floor(Math.random()*15),hh=h>12?h-12:h,half=Math.random()<.5;const tz=(x,hf)=>(x>=18?'晚上':x>=12?'下午':'早上')+zhNum(x>12?x-12:x).replace(/^二$/,'兩')+'點'+(hf?'半':'');
+    const other=(h+1)%24<6?h-1:h+1;lines=[['M',`你明天幾點${a}？`],['F',`我本來想${tz(other,false)}${a}，可是後來決定${tz(h,half)}。`]];q=`女的明天幾點${a}？`;right=tz(h,half);wr=[tz(other,false),tz(h,!half),tz(other,!half)];ex=`Ia 本來想 (tadinya ingin) ${tz(other,false)}, lalu 決定 (memutuskan) ${tz(h,half)}. ${ai}.`;d=2}
+  else if(t===2){const [p,pi]=rnd(PLACES),k=Math.floor(Math.random()*7),k2=(k+2)%7;lines=[['F',`我們什麼時候一起去${p}？`],['M',`${DAYS[k]}我要上班，${DAYS[k2]}比較有空。`],['F','好，那就那天吧。']];q='他們哪一天去？';right=DAYS[k2];wr=[DAYS[k],DAYS[(k+1)%7],DAYS[(k2+1)%7]];ex=`${DAYS[k]} pria bekerja, ${DAYS[k2]} dia senggang (有空), jadi mereka pergi ${DAYS[k2]} ke ${pi}.`;d=1.5}
+  else if(t===3){const a=2+Math.floor(Math.random()*4),b=1+Math.floor(Math.random()*3);lines=[['M','你家有幾個人？'],['F',`我家有爸爸、媽媽，還有${zhNum(a).replace(/^二$/,'兩')}個哥哥和${zhNum(b).replace(/^二$/,'兩')}個妹妹。`]];q='女的家有幾個人？';const n=a+b+3,nz=x=>zhNum(x).replace(/^二$/,'兩')+'個人';right=nz(n);wr=[nz(n-1),nz(n+1),nz(a+b)];ex=`Ayah + ibu + ${a} kakak + ${b} adik + dirinya sendiri = ${n} orang.`;d=1.5}
+  else{const [p,pi]=rnd(PLACES),[p2]=rnd(PLACES.filter(x=>x[0]!==p));lines=[['M',`請問，${p}在哪裡？`],['F',`你往前走，到了路口往右轉，${p}就在${p2}旁邊。`]];q=`${p}在哪裡？`;right=`在${p2}旁邊`;wr=[`在${p2}對面`,`在路口左邊`,`在${p2}裡面`];ex=`「到了路口往右轉，就在${p2}旁邊」 = di sebelah ${p2}. ${pi}.`;d=2}
+  const o=optSet(right,wr);return{sec:'L',k:'LT',d,seq:[...lines.map(([r,t])=>({r,t})),{p:300},{r:'N',t:'請問：'+q}],lines,q,opts:o.opts.map(zo),ans:o.ans,ex}}
+/* hear a sentence, choose its meaning */
+function genLS(dmin,dmax){const pool=ORDER.filter(i=>{const w=W[i],d=LVNUM[w.lv]||2.5;return d>=dmin&&d<=dmax&&hasTr(w)});if(pool.length<4)return null;
+  const i=rnd(pool),w=W[i],xs=w.xs.filter(x=>x.et&&x.e.includes(w.h)),x=rnd(xs);
+  const wr=shuf(pool.filter(j=>j!==i)).slice(0,3).map(j=>{const y=W[j].xs.find(z=>z.et);return y.et});const o=optSet(x.et,wr);
+  return{sec:'L',k:'LS',d:LVNUM[w.lv]||2.5,seq:[{r:rnd(['F','M']),t:x.e}],lines:[['F',x.e]],q:'這句話是什麼意思？',opts:o.opts.map(t=>({t})),ans:o.ans,w:i,x,ex:`Kata kunci: <b class="zh">${w.h}</b> (${w.p}) = ${esc(w.m)}.`}}
+/* hear a word, choose its hanzi (Novice / A1) */
+function genLW(){const pool=ORDER.filter(i=>['N','A1'].includes(W[i].lv));const i=rnd(pool),w=W[i],len=[...w.h].length;
+  const ds=shuf(pool.filter(j=>j!==i&&[...W[j].h].length===len&&W[j].p!==w.p)).slice(0,3);const o=optSet(i,ds);
+  return{sec:'L',k:'LW',d:LVNUM[w.lv],seq:[{r:'F',t:w.h},{p:700},{r:'F',t:w.h}],lines:[['F',w.h]],q:'你聽到的是哪一個詞？',opts:o.opts.map(j=>({z:W[j].h,p:''})),ans:o.ans,w:i,ex:`<b class="zh">${w.h}</b> (${w.p}) = ${esc(w.m)}.`}}
+function fromLIS(d,k,lv){const o=shuf([0,1,2,3]);return{sec:'L',k,d:lv,seq:[...d.l.map(([w,z])=>({r:w,t:z})),{p:300},{r:'N',t:'請問：'+d.q}],lines:d.l.map(([w,z])=>[w,z]),q:d.q,qp:d.qp,opts:o.map(j=>({z:d.o[j],p:d.op[j]})),ans:o.indexOf(0),tr:d,ex:d.ex}}
+function fromRSP(d){const o=shuf([0,1,2,3]);return{sec:'L',k:'LP',d:2.5,seq:[{r:d.s[0],t:d.s[1]}],lines:[[d.s[0],d.s[1]]],q:'請選出最適當的回答',opts:o.map(j=>({z:d.o[j],p:d.op[j]})),ans:o.indexOf(0),rsp:d,ex:d.ex}}
+function fromTalk(s,q,sec,lv){const o=shuf([0,1,2,3]),voice=s.v||rnd(['F','M']);
+  return{sec,k:sec==='L'?'LG':'RP',d:lv,seq:sec==='L'?[{r:voice,t:s.t},{p:400},{r:'N',t:'請問：'+q.q}]:null,lines:[[voice,s.t]],psg:s,q:q.q,qp:q.qp,qi:q.qi,opts:o.map(j=>({z:q.o[j],p:q.op[j]})),ans:o.indexOf(0),ex:q.ex}}
+/* reading: choose the word for the blank */
+function genRC(dmin,dmax){const pool=ORDER.filter(i=>{const w=W[i],d=LVNUM[w.lv]||2.5;return d>=dmin&&d<=dmax&&hasEx(w)&&!w.qc});if(pool.length<4)return null;
+  const i=rnd(pool),w=W[i],x=rnd(w.xs.filter(z=>z.e.includes(w.h))),len=[...w.h].length,d=LVNUM[w.lv]||2.5;
+  let ds=W.filter(z=>z.id!==i&&z.lv===w.lv&&[...z.h].length===len&&z.m!==w.m&&!x.e.includes(z.h));if(ds.length<3)ds=W.filter(z=>z.id!==i&&[...z.h].length===len&&z.m!==w.m);
+  const o=optSet(i,shuf(ds).slice(0,3).map(z=>z.id));
+  return{sec:'R',k:'RC',d,psgT:x.e.split(w.h).join('＿＿'),q:'請選出最適合的詞',opts:o.opts.map(j=>({z:W[j].h,p:W[j].p})),ans:o.ans,w:i,x,ex:`<b class="zh">${w.h}</b> (${w.p}) = ${esc(w.m)}.`}}
+/* reading: grammar fill-in from the grammar bank */
+function genRG(){const items=[];GRM.forEach(g=>g.q.forEach(q=>{if(q.k==='f')items.push([g,q])}));if(!items.length)return null;const [g,q]=rnd(items);const o=optSet(q.o[0],q.o.slice(1));
+  return{sec:'R',k:'RG',d:g.lv==='A2'?2:3,psgT:q.s,q:'請選出最適合的詞',opts:o.opts.map(zo),ans:o.ans,full:q.full,fullp:q.sp,ex:`${esc(g.t)}: ${esc(g.f)}. Kalimat lengkap: <span class="zh">${q.full}</span> (${esc(q.tr)}).`}}
+/* reading: menu / timetable with arithmetic (Band A) */
+function genRT(){const t=Math.floor(Math.random()*2);
+  if(t===0){const menu=shuf([['紅茶',30],['奶茶',45],['咖啡',60],['果汁',50],['蛋糕',80],['包子',25],['三明治',55],['牛肉麵',120],['水餃（十個）',70]]).slice(0,5);const a=rnd(menu),b=rnd(menu.filter(x=>x!==a)),n=2+Math.floor(Math.random()*2);
+    const tot=a[1]*n+b[1];const nz=zhNum(n).replace(/^二$/,'兩');const psg='小美早餐店　價目表\n'+menu.map(([k,v])=>`${k}　${v}元`).join('\n');
+    const o=optSet(tot+'元',[tot+10,tot-a[1],a[1]+b[1]].filter(x=>x!==tot).map(x=>x+'元'));
+    return{sec:'R',k:'RT',d:2,psgT:psg,q:`買${nz}份${a[0].replace(/（.*）/,'')}和一份${b[0].replace(/（.*）/,'')}，一共多少錢？`,opts:o.opts.map(z=>({z,p:''})),ans:o.ans,ex:`${a[0]} ${a[1]} × ${n} + ${b[0]} ${b[1]} = ${tot} 元.`}}
+  const st=['台北','板橋','桃園','新竹','台中'],h0=7+Math.floor(Math.random()*3),rows=[0,1,2].map(k=>{const dep=h0*60+k*40+Math.floor(Math.random()*3)*5;return [dep,dep+35+k*5]});
+  const f=m=>`${String(Math.floor(m/60)).padStart(2,'0')}:${String(m%60).padStart(2,'0')}`,ft=m=>`${zhNum(Math.floor(m/60))}點${m%60?zhNum(m%60)+'分':''}`,dest=rnd(st.slice(2)),need=rows[1][1]+5;
+  const psg=`高鐵時刻表（台北 → ${dest}）\n`+rows.map((r,k)=>`${['801','803','805'][k]}次　${f(r[0])}開　${f(r[1])}到`).join('\n');
+  const o=optSet(`803次`,['801次','805次','都可以']);
+  return{sec:'R',k:'RT',d:2.5,psgT:psg,q:`王先生要在${ft(need)}以前到${dest}，但他${ft(rows[0][0]+5)}才到車站，他應該坐哪一班車？`,opts:o.opts.map(z=>({z,p:''})),ans:o.ans,ex:`801 sudah berangkat (${f(rows[0][0])}) saat ia tiba (${f(rows[0][0]+5)}). 803 tiba ${f(rows[1][1])}, sebelum ${f(need)}. 805 tiba terlambat (${f(rows[2][1])}).`}}
+function fromREA(d){const o=shuf([0,1,2,3]);return{sec:'R',k:'RR',d:d.t.length>60?3:2,psgT:d.t,psgP:d.tp,psgI:d.ti,q:d.q,qp:d.qp,opts:o.map(j=>({z:d.o[j],p:d.op[j]})),ans:o.indexOf(0),ex:d.ex}}
+
+/* pool for one section; each item gets a difficulty d (0.5 Novice … 5 C) */
+function mockPool(sec){const P=[];const take=(n,f)=>{for(let k=0;k<n;k++){const it=f();if(it)P.push(it)}};
+  const stoLv=s=>({1:1,2:2,3:3,4:3.5}[s.lv]);
+  if(sec==='L'){take(10,genLW);take(16,genLT);take(14,()=>genLS(.5,1.5));take(14,()=>genLS(2,2.5));take(14,()=>genLS(3,3));take(10,()=>genLS(4,5));
+    LIS.forEach(d=>P.push(fromLIS(d,'LD',d.l.reduce((a,x)=>a+x[1].length,0)>40?3:2.5)));RSP.forEach(d=>P.push(fromRSP(d)));DLG.forEach(d=>P.push(fromLIS(d,'LD',d.lv==='B'?3.5:5)));
+    STO.forEach(s=>s.qs.forEach(q=>P.push(fromTalk(s,q,'L',stoLv(s)))));PSG.forEach(s=>s.qs.forEach(q=>P.push(fromTalk(s,q,'L',s.lv==='B'?3.8:5))))}
+  else{take(14,()=>genRC(.5,1));take(14,()=>genRC(2,2));take(14,()=>genRC(3,3));take(12,()=>genRC(4,5));take(10,genRT);take(12,genRG);
+    REA.forEach(d=>P.push(fromREA(d)));STO.forEach(s=>s.qs.forEach(q=>P.push(fromTalk(s,q,'R',stoLv(s)))));PSG.forEach(s=>s.qs.forEach(q=>P.push(fromTalk(s,q,'R',s.lv==='B'?3.6:5))))}
+  return P}
+const BANDR={A:[.4,2.5],B:[2.5,4],C:[3.6,5.2]};
+function pickBand(pool,band,n){const [lo,hi]=BANDR[band],seenK=new Set(S.seen.MQ||[]),key=it=>it.k+':'+(it.q||'')+':'+(it.psgT||'')+':'+(it.w==null?'':it.w);
+  let c=shuf(pool.filter(it=>it.d>=lo&&it.d<=hi));const fresh=c.filter(it=>!seenK.has(key(it)));c=[...fresh,...c.filter(it=>seenK.has(key(it)))];
+  /* keep variety: at most a few of each kind, one question per passage */
+  const lim={LT:8,LW:6,LS:9,LP:6,LD:12,LG:10,RC:13,RT:6,RG:6,RR:8,RP:14},cnt={},out=[],used=new Set();
+  for(const it of c){if(out.length>=n)break;if((cnt[it.k]||0)>=(lim[it.k]||10))continue;const pk=it.psg?it.psg.t:null;if(pk&&used.has(pk)&&band!=='C')continue;if(pk)used.add(pk);cnt[it.k]=(cnt[it.k]||0)+1;out.push(it)}
+  for(const it of c){if(out.length>=n)break;if(!out.includes(it))out.push(it)}
+  S.seen.MQ=[...(S.seen.MQ||[]),...out.map(key)].slice(-600);
+  const ord={LW:0,LT:1,LS:2,LP:3,LD:4,LG:5,RC:0,RG:1,RT:2,RR:3,RP:4};return out.sort((a,b)=>(ord[a.k]-ord[b.k])||(a.d-b.d))}
+
+/* ---------- running a test ---------- */
+const MKN={full:[35,60],short:[12,20]};
+function startMock2(type,secs,len){stopAudio();clearInterval(MT);Q=null;LP=null;PS2=null;const [n,min]=MKN[len]||MKN.full;
+  const parts=secs.split('').map(sec=>{const pool=mockPool(sec);return{sec,n,min,pool,items:type==='CAT'?[]:pickBand(pool,type,n),th:2,step:1.2,ths:[],used:new Set(),end:0}});
+  MK={type,len,parts,pi:0,i:-1,sel:null,fin:false,ans:[]};S.mk={type,secs,len};save();pb.style.width='0';openOv();mIntro2();MT=setInterval(tick2,1000)}
+const curPart=()=>MK.parts[MK.pi];
+function mIntro2(){const P=curPart(),L=P.sec==='L',cat=MK.type==='CAT';
+  ovin.innerHTML=`<div class="end"><p class="sect">${MK.parts.length>1?`第${MK.pi+1}部分 · `:''}${cat?'CAT · tes adaptif':'Band '+MK.type}</p><div class="zs big2">${L?'聽力':'閱讀'}</div>
+  <p>${P.n} soal · ${P.min} menit. ${L?`Audio diputar ${S.plays}× lalu berhenti, seperti ujian. Pastikan HP tidak dalam mode senyap.`:'Baca teks, lalu pilih jawaban yang paling tepat.'}${cat?' Soal berikutnya menyesuaikan jawabanmu: benar → lebih sulit, salah → lebih mudah.':''}</p>
+  ${L&&S.quiet?'<p class="hint">Mode tanpa suara aktif: soal listening ditampilkan sebagai teks dan nilainya hanya perkiraan.</p>':''}<button class="btn primary wide" data-act="mgo2">Mulai</button></div>`;ov.scrollTop=0}
+function tick2(){if(!MK||MK.fin)return;const P=curPart(),n=P.n,done=MK.ans.filter(a=>a&&a.pi===MK.pi).length;pb.style.width=done/n*100+'%';
+  const s=P.end?Math.max(0,Math.round((P.end-Date.now())/1000)):P.min*60;pt.textContent=`${P.sec==='L'?'聽':'讀'} ${Math.min(n,Math.max(1,MK.i+1))}/${n} · ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+  if(P.end&&s<=0){P.timeout=true;nextPart()}}
+function catPick(P){let best=null,bd=9;const cand=shuf(P.pool.filter((it,k)=>!P.used.has(k)));
+  for(const it of cand){const dd=Math.abs(it.d-P.th)+(P.items.some(x=>x.k===it.k&&P.items.slice(-2).includes(x))?.4:0);if(dd<bd){bd=dd;best=it}}
+  if(best)P.used.add(P.pool.indexOf(best));return best}
+function mGo(){const P=curPart();if(!P.end)P.end=Date.now()+P.min*60000;mShow2(MK.i+1)}
+function mShow2(i){const P=curPart();if(i>=P.n)return nextPart();
+  if(MK.type==='CAT'&&!P.items[i]){const it=catPick(P);if(!it)return nextPart();P.items[i]=it}
+  const it=P.items[i];if(!it)return nextPart();MK.i=i;MK.sel=null;const last=i===P.n-1&&MK.pi===MK.parts.length-1;
+  const L=it.sec==='L',rd=L&&(S.quiet||it.read);if(rd){it.read=true;MK.readUsed=true}
+  let top='';
+  if(L){const head=it.k==='LP'?`<p class="q2"><span class="zh">請選出最適當的回答</span> <span class="hint">· Pilih respons yang paling tepat</span></p>`:it.k==='LS'?`<p class="q2"><span class="zh">這句話是什麼意思？</span> <span class="hint">· Apa arti kalimat yang kamu dengar?</span></p>`:it.k==='LW'?`<p class="q2"><span class="zh">你聽到的是哪一個詞？</span> <span class="hint">· Kata mana yang kamu dengar?</span></p>`:'';
+    top=head+(rd?`<div class="psg">${it.lines.map(([w,z])=>`<p class="tl">${WHO[w]?`<span class="who">${WHO[w]}：</span>`:''}<span class="zh">${esc(z)}</span></p>`).join('')}${['LD','LT','LG'].includes(it.k)?`<p class="tl"><span class="who">問：</span><span class="zh">${esc(it.q)}</span></p>`:''}</div>`:AUDBOX('Audio tidak bisa diulang, seperti ujian.').replace('data-act="m-read"','data-act="m-read2"'))
+      +(!rd&&['LD','LT','LG'].includes(it.k)?`<p class="q2 zh mq">${esc(it.q)}</p>`:'')}
+  else top=`${it.psgT?`<div class="psg zh psgt">${esc(it.psgT).replace(/＿＿/g,'<span class="blank"></span>').replace(/\n/g,'<br>')}</div>`:''}${it.psg?`<div class="psg zh">${lk(it.psg.t)}</div>`:''}<p class="q2 zh">${esc(it.q)}</p>`;
+  const opts=it.opts.map((o,k)=>o.t!=null?`<button class="opt mk" data-m2="${k}">${esc(o.t)}</button>`:`<button class="opt zh mk" data-m2="${k}">${esc(o.z)}${o.p?`<span class="pyl pyx">${esc(o.p)}</span>`:''}</button>`).join('');
+  ovin.innerHTML=`<p class="sect">${it.sec==='L'?'聽力 Listening':'閱讀 Membaca'} · 第 ${i+1} 題${MK.type==='CAT'?` · <span class="hint">tingkat ${lvShort(it.d)}</span>`:''}</p>${top}<div class="opts">${opts}</div><button class="btn primary next" data-act="mnext2" id="mn" disabled>${last?'Selesai & lihat hasil':'Berikutnya'}</button>`;
+  ov.scrollTop=0;tick2();if(L&&!rd)playMock2(it)}
+const lvShort=d=>d<1?'Novice':d<1.8?'A1':d<2.8?'A2':d<3.5?'B1':d<4.5?'B2':'C';
+async function playMock2(it){const tok=++PT;try{synth&&synth.cancel()}catch(e){}
   if(!synth&&!TTS){setAud(false,'Suara tidak tersedia di tampilan ini.');return}
-  for(let r=0;r<S.plays;r++){setAud(true,r?`Diputar sekali lagi (${r+1}/${S.plays})`:`Mendengarkan… (${r+1}/${S.plays})`);if(r)await wait(1500);if(!(await playSeq(seq,tok)))return}
+  const seq=[{r:'N',t:'第'+(MK.i+1)+'題'},{p:500},...it.seq];
+  for(let r=0;r<S.plays;r++){setAud(true,r?`Diputar sekali lagi (${r+1}/${S.plays})`:`Mendengarkan… (${r+1}/${S.plays})`);if(r)await wait(1500);if(!(await playSeq(r?it.seq:seq,tok)))return}
   if(tok===PT)setAud(false,'Audio selesai. Pilih jawabanmu.')}
-function mSel(k){if(!MK||MK.fin)return;MK.sel=k;document.querySelectorAll('[data-m]').forEach(b=>b.classList.toggle('sel',+b.dataset.m===k));const n=$('#mn');if(n)n.disabled=false}
-function mNext(){if(!MK)return;MK.ans[MK.i]=MK.sel;stopAudio();const n=MK.i+1;
-  if(n>=MK.items.length)return finishMock();
-  if(!isLis(MK.items[n])&&isLis(MK.items[MK.i])){MK.i=n-1;mIntro('R');tick();return}
-  mShow(n)}
-function finishMock(){if(!MK||MK.fin)return;clearInterval(MT);stopAudio();if(MK.i>=0&&MK.ans[MK.i]==null&&MK.sel!=null)MK.ans[MK.i]=MK.sel;MK.fin=true;
-  const res=MK.items.map((it,k)=>{const a=MK.ans[k];return{it,a,ok:a!=null&&(it.k==='C'?it.ch[a]===it.w:it.o[a]===0)}});
-  const l=res.filter(x=>isLis(x.it)&&x.ok).length,r=res.filter(x=>!isLis(x.it)&&x.ok).length,t=l+r,wrong=res.filter(x=>!x.ok).length;
-  S.mocks.push({d:TODAY,l,r,q:!!MK.readUsed});S.mocks=S.mocks.slice(-20);save();
+function mSel2(k){if(!MK||MK.fin)return;MK.sel=k;document.querySelectorAll('[data-m2]').forEach(b=>b.classList.toggle('sel',+b.dataset.m2===k));const n=$('#mn');if(n)n.disabled=false}
+function mNext2(){if(!MK||MK.fin)return;const P=curPart(),it=P.items[MK.i],ok=MK.sel!=null&&MK.sel===it.ans;stopAudio();
+  MK.ans.push({pi:MK.pi,i:MK.i,a:MK.sel,ok});
+  if(MK.type==='CAT'){P.ths.push(P.th);P.th=Math.max(0,Math.min(6.2,P.th+(ok?P.step:-P.step)));P.step=Math.max(.3,P.step*.82)}
+  if(MK.i+1>=P.n)return nextPart();mShow2(MK.i+1)}
+function nextPart(){if(!MK||MK.fin)return;stopAudio();const P=curPart();P.done=true;
+  if(MK.pi+1<MK.parts.length){MK.pi++;MK.i=-1;mIntro2();return}finishMock2()}
+function partScore(P,k){const res=MK.ans.filter(a=>a.pi===k),ok=res.filter(a=>a.ok).length;
+  if(MK.type==='CAT'){const tail=P.ths.slice(-10).concat([P.th]),th=tail.reduce((a,b)=>a+b,0)/tail.length;return{ok,n:P.n,th,score:catScore(P.sec,th)}}
+  return{ok,n:P.n,score:bandScore(MK.type,P.sec,ok/P.n)}}
+function finishMock2(){if(!MK||MK.fin)return;clearInterval(MT);stopAudio();MK.fin=true;
+  const R=MK.parts.map((P,k)=>Object.assign({sec:P.sec},partScore(P,k)));const g=sec=>R.find(r=>r.sec===sec);
+  const L=g('L'),Rd=g('R');S.mocks.push({d:TODAY,t:MK.type,s:MK.parts.map(p=>p.sec).join(''),l:L?L.score:null,r:Rd?Rd.score:null,n:R.reduce((a,r)=>a+r.n,0),ok:R.reduce((a,r)=>a+r.ok,0),q:!!MK.readUsed});S.mocks=S.mocks.slice(-30);markAct();save();
   pt.textContent='Hasil';pb.style.width='100%';
-  ovin.innerHTML=`<div class="end" style="padding:14px 0 4px"><div class="zs big2">${t}/12</div><p>${t>=10?'Bagus sekali, pertahankan!':t>=7?'Lumayan! Pelajari penjelasan soal yang salah di bawah.':'Terus latihan. Baca penjelasan di bawah, lalu coba lagi.'}</p></div>
-  <div class="score"><div><span class="zh">聽力</span> Listening<b>${l}/6</b></div><div><span class="zh">閱讀</span> Membaca<b>${r}/6</b></div></div>
+  const lvs=R.map(r=>lvOfScore(r.sec,r.score)),overall=Math.min(...lvs);
+  const card=r=>{const k=lvOfScore(r.sec,r.score),c=CUT[r.sec],mx=c[7]+60,pos=Math.min(100,r.score/mx*100);
+    return `<div class="scard"><p class="sect" style="margin:0"><span class="zh">${r.sec==='L'?'聽力':'閱讀'}</span> ${r.sec==='L'?'Listening':'Membaca'}</p><div class="sbig">${r.score}</div><p class="slv">${lvLabel(k)}</p><p class="hint" style="margin:2px 0 8px">${r.ok}/${r.n} benar${MK.type==='CAT'?` · kemampuan ≈ ${lvShort(r.th)}`:''}</p>
+    <div class="sscale">${c.map((x,i)=>`<i style="left:${x/mx*100}%" title="${LVN[i]} ${x}"></i>`).join('')}<b style="left:${pos}%"></b></div><div class="sscl">${c.map((x,i)=>`<span class="${i%2?'lo':''}" style="left:${x/mx*100}%">${LVN[i].replace('Novice ','N')}</span>`).join('')}</div></div>`};
+  const wrong=MK.ans.filter(a=>!a.ok).length;
+  ovin.innerHTML=`<div class="end" style="padding:10px 0 2px"><p class="sect">${MK.type==='CAT'?'CAT · tes adaptif':'Band '+MK.type} · ${MK.len==='short'?'versi singkat':'versi penuh'}</p><div class="zs big2">${R.length>1?lvLabel(overall):lvLabel(lvs[0])}</div><p>${R.length>1?'Level keseluruhan (diambil dari bagian yang lebih rendah)':'Perkiraan level'}</p></div>
+  <div class="scores">${R.map(card).join('')}</div>
+  <p class="hint">Skor memakai skala dan batas level yang kamu berikan (Listening: A1 ${CUT.L[2]}, A2 ${CUT.L[3]}, B1 ${CUT.L[4]} …; Reading: A1 ${CUT.R[2]}, A2 ${CUT.R[3]}, B1 ${CUT.R[4]} …). ${MK.type==='CAT'?'Di tes adaptif, skor dihitung dari tingkat soal yang bisa kamu jawab.':`Di tes Band ${MK.type}, skor dihitung dari persentase jawaban benar.`} Ini perkiraan latihan, bukan skor resmi.${MK.readUsed?' Sebagian soal listening dikerjakan sebagai teks.':''}${MK.parts.some(p=>p.timeout)?' Waktu habis sebelum semua soal dijawab.':''}</p>
   <div class="chips" style="margin:4px 0 10px"><button data-rvf="all" aria-pressed="true">Semua soal</button><button data-rvf="no" aria-pressed="false">Hanya yang salah (${wrong})</button></div>
-  ${MK.readUsed?'<p class="hint">Sebagian soal listening dikerjakan dalam mode baca, jadi nilai listening tes ini tidak dihitung ke progres B1.</p>':''}<p class="hint">Setiap soal punya penjelasan, transkrip audio, pinyin, dan terjemahan. Tombol 拼音 dan ID di atas untuk tampil/sembunyi.</p>
-  <div id="rvl">${res.map(rv).join('')}</div>${abilityCard()}<button class="btn primary wide" data-act="mock">Mock test baru (soal berbeda)</button><button class="btn ghost wide" data-act="close">Selesai</button>`;ov.scrollTop=0}
-function rv({it,a,ok},k){let body,your,right;
-  if(it.k==='C'){const w=W[it.w];your=a!=null?W[it.ch[a]].h:'—';right=w.h;
-    body=`<p class="ex zh">${hl(w,it.x)}</p><p class="pyl pyx">${it.x.ep}</p><p class="ext trx">${it.x.et}</p>${exBox(`${wordEx(w)}${a!=null&&!ok?` Pilihanmu <b class="zh">${W[it.ch[a]].h}</b> = ${W[it.ch[a]].m}, tidak cocok di kalimat ini.`:''}`)}`}
-  else{const d=it.d;your=a!=null?d.o[it.o[a]]:'—';right=d.o[0];
-    const play=spk('')?`<button class="btn ghost" style="min-height:40px;margin:4px 0" data-speakl="${it.k}:${(it.k==='L'?LIS:RSP).indexOf(d)}">Putar audio</button>`:'';
-    if(it.k==='L')body=play+trans(d);
-    else if(it.k==='P')body=play+transP(d)+`<p class="tl"><span class="who">答：</span><span class="zh">${lk(d.o[0])}</span><span class="pyl pyx">${d.op[0]}</span></p>`;
-    else body=`<p class="tl zh">${lk(d.t)}<span class="pyl pyx">${d.tp}</span><span class="ext trx">${d.ti}</span></p><p class="tl"><span class="who">問：</span><span class="zh">${lk(d.q)}</span><span class="pyl pyx">${d.qp}</span></p>`;
-    body+=exBox(d.ex)}
-  const lab={L:'聽力 · 對話',P:'聽力 · 回應',C:'閱讀 · 選詞',R:'閱讀 · 短文'}[it.k];
-  return `<div class="rv${ok?'':' bad'}"><h4><span class="${ok?'ok':'no'}">${ok?'✓':'✗'}</span> ${k+1}. <span class="zh">${lab}</span></h4><p class="hint" style="margin:0 0 4px">Jawabanmu: <span class="zh lk" ${pa(it,a)}>${your}</span>${ok?'':` · Benar: <b class="zh lk" ${pa(it,it.k==='C'?it.ch.indexOf(it.w):it.o.indexOf(0))}>${right}</b>`}</p>${body}</div>`}
+  <div id="rvl">${MK.ans.map((a,k)=>rv2(a,k)).join('')}</div>
+  <button class="btn primary wide" data-mk="${MK.type}|${MK.parts.map(p=>p.sec).join('')}|${MK.len}">Ulangi dengan soal baru</button><button class="btn ghost wide" data-act="close">Selesai</button>`;ov.scrollTop=0}
+function rv2(a,k){const it=MK.parts[a.pi].items[a.i],o=x=>x==null?'—':it.opts[x].t!=null?esc(it.opts[x].t):`<span class="zh">${esc(it.opts[x].z)}</span>`;
+  let body='';
+  if(it.sec==='L'){const play=`<button class="btn ghost" style="min-height:40px;margin:4px 0" data-mp2="${a.pi}:${a.i}">Putar audio</button>`;
+    body=play+it.lines.map(([w,z])=>`<p class="tl">${WHO[w]?`<span class="who">${WHO[w]}：</span>`:''}<span class="zh">${lk(z)}</span>${it.tr||it.psg||it.x?'':`<span class="pyl pyx">${esc(pyOf(z))}</span>`}</p>`).join('');
+    if(it.tr)body=play+trans(it.tr);if(it.rsp)body=play+transP(it.rsp);
+    if(it.x&&it.x.ep)body+=`<p class="pyl pyx">${it.x.ep}</p><p class="ext trx">${esc(it.x.et)}</p>`;
+    if(it.psg)body+=`<p class="pyl pyx">${it.psg.tp}</p><p class="ext trx">${esc(it.psg.ti)}</p>`}
+  else{if(it.psg)body=`<p class="tl zh">${lk(it.psg.t)}</p><p class="pyl pyx">${it.psg.tp}</p><p class="ext trx">${esc(it.psg.ti)}</p>`;
+    else if(it.x)body=`<p class="ex zh">${hl(W[it.w],it.x)}</p><p class="pyl pyx">${it.x.ep}</p>${it.x.et?`<p class="ext trx">${esc(it.x.et)}</p>`:''}`;
+    else if(it.full)body=`<p class="ex zh">${lk(it.full)}</p><p class="pyl pyx">${it.fullp}</p>`;
+    else if(it.psgT)body=`<p class="tl zh">${esc(it.psgT).replace(/\n/g,'<br>')}</p>${it.psgP?`<p class="pyl pyx">${it.psgP}</p><p class="ext trx">${esc(it.psgI)}</p>`:''}`}
+  if(it.qi)body+=`<p class="hint" style="margin:4px 0 0">Pertanyaan: <span class="zh">${esc(it.q)}</span> = ${esc(it.qi)}</p>`;
+  body+=exBox(it.ex);const lab={LT:'聽力 · 對話',LD:'聽力 · 對話',LS:'聽力 · 句子',LW:'聽力 · 生字',LP:'聽力 · 回應',LG:'聽力 · 短文',RC:'閱讀 · 選詞',RG:'閱讀 · 語法',RT:'閱讀 · 圖表',RR:'閱讀 · 短文',RP:'閱讀 · 文章'}[it.k];
+  return `<div class="rv${a.ok?'':' bad'}"><h4><span class="${a.ok?'ok':'no'}">${a.ok?'✓':'✗'}</span> ${k+1}. <span class="zh">${lab}</span> <span class="hint">· ${lvShort(it.d)}</span></h4><p class="hint" style="margin:0 0 4px">Jawabanmu: ${o(a.a)}${a.ok?'':` · Benar: <b>${o(it.ans)}</b>`}</p>${body}</div>`}
+function playRv2(v){const [pi,i]=v.split(':').map(Number),it=MK&&MK.parts[pi]&&MK.parts[pi].items[i];if(!it||!it.seq)return;const tok=++PT;try{synth&&synth.cancel()}catch(e){}playSeq(it.seq,tok)}
 
-function pa(it,a){if(a==null||a<0)return '';if(it.k==='C')return `data-wd="${it.ch[a]}"`;const o=it.o[a];return `data-pz="${esc(it.d.o[o])}" data-pp="${esc(it.d.op[o])}"`}
+/* ---------- test tab ---------- */
+function lastScores(){const m=S.mocks.filter(x=>!x.old).slice().reverse();const l=m.find(x=>x.l!=null),r=m.find(x=>x.r!=null);return{l:l&&l.l,r:r&&r.r}}
+function vTest(){const cfg=S.mk||{},h=S.mocks.slice(-8).reverse();
+  const T=[['A','Band A','A1–A2 · 準備級/入門級/基礎級'],['B','Band B','B1–B2 · 進階級/高階級'],['C','Band C','C1–C2 · 流利級'],['CAT','CAT','Adaptif: semua level, soal menyesuaikan jawabanmu']];
+  const ls=lastScores();
+  return `${quietNote()}${S.quiet?'':sndBox()}<h2 class="h2 zh">模擬考<span>Mock test TOCFL</span></h2>
+  <p class="lead">Seperti tes asli: 35 soal dan 60 menit per bagian. Soalnya dibuat ulang setiap kali, jadi tidak sama saat kamu mengulang.</p>
+  <p class="sec">1 · Jenis tes</p><div class="mtype">${T.map(([k,t,d])=>`<button data-mkt="${k}" aria-pressed="${(cfg.type||'A')===k}"><b>${t}</b><span>${d}</span></button>`).join('')}</div>
+  <p class="sec">2 · Bagian</p><div class="seg s3">${[['L','聽力 Listening'],['R','閱讀 Membaca'],['LR','Keduanya']].map(([k,l])=>`<button data-mks="${k}" aria-pressed="${(cfg.secs||'LR')===k}">${l}</button>`).join('')}</div>
+  <p class="sec">3 · Panjang</p><div class="seg s2">${[['full','Penuh · 35 soal, 60 mnt'],['short','Singkat · 12 soal, 20 mnt']].map(([k,l])=>`<button data-mkl="${k}" aria-pressed="${(cfg.len||'full')===k}">${l}</button>`).join('')}</div>
+  <button class="btn primary wide" data-mk="go">Mulai mock test</button>
+  <p class="sec">Audio listening diputar</p><div class="seg s2">${[1,2].map(n=>`<button data-plays="${n}" aria-pressed="${S.plays===n}">${n}×</button>`).join('')}</div>
+  <p class="hint">Listening: nomor soal → audio → pertanyaan, audio tidak bisa diulang. Setelah selesai ada skor dengan skala TOCFL, perkiraan level, dan pembahasan setiap soal.</p>
+  ${h.length?`<p class="sec">Hasil terakhir</p><ul class="hist">${h.map(m=>m.old?`<li><span>${esc(m.d)} · mock lama</span><b>${m.l+m.r}/12</b></li>`:`<li><span>${esc(m.d)} · ${m.t==='CAT'?'CAT':'Band '+esc(m.t)}</span><span>${m.l!=null?`<span class="zh">聽</span> <b>${m.l}</b> ${lvLabel(lvOfScore('L',m.l))}`:''}${m.l!=null&&m.r!=null?' · ':''}${m.r!=null?`<span class="zh">讀</span> <b>${m.r}</b> ${lvLabel(lvOfScore('R',m.r))}`:''}</span></li>`).join('')}</ul>`:''}
+  <p class="sec">Kemampuanmu</p>${abilityCard()}`}
+function abilityCard(){const ls=lastScores(),bar=(lab,v,txt)=>`<div class="ab"><span>${lab}</span><div class="abm"><i style="width:${Math.round(v*100)}%"></i></div><b>${txt}</b></div>`;
+  const lk_=ls.l!=null?lvOfScore('L',ls.l):null,rk=ls.r!=null?lvOfScore('R',ls.r):null;
+  return `<div class="abil"><div class="abh"><div><p class="sect" style="margin:0">Perkiraan level dari mock test terakhir</p><div class="abs" style="font-size:30px">${lk_==null&&rk==null?'—':lvLabel(Math.min(...[lk_,rk].filter(x=>x!=null)))}</div><p class="abl">${ls.l!=null?`Listening ${ls.l}`:'Listening belum ada'} · ${ls.r!=null?`Membaca ${ls.r}`:'Membaca belum ada'}</p></div></div>
+  ${BANDS.map(([b,l])=>{const [m,n]=bandPct(b);return bar('Kosakata '+l,n?m/n:0,`${m}/${n}`)}).join('')}${bar('Grammar',gAll()||0,gAll()==null?'belum ada':Math.round(gAll()*100)+'%')}
+  <p class="hint" style="margin:8px 0 0">Kosakata dihitung dari kata yang sudah khatam per level resmi TOCFL. Bukan skor resmi.</p></div>`}
+
 /* ---------- listening practice ---------- */
 const LMODES=[['mix','綜合 Campuran','Semua jenis soal diacak'],['L','對話 Percakapan','Dialog pria–wanita, lalu jawab pertanyaannya'],['P','回應 Pilih respons','Dengar satu kalimat, pilih jawaban yang pas'],['S','句子 Kalimat','Dengar kalimat contoh, pilih artinya'],['K','生字 Dengar kata','Dengar satu kata, pilih hanzinya']];
 function vListen(){const lr=S.lr.slice(-40),acc=lr.length?Math.round(lr.reduce((a,b)=>a+b,0)/lr.length*100):null,h=S.lh.slice(-5).reverse();
@@ -1531,12 +1705,12 @@ function vListen(){const lr=S.lr.slice(-40),acc=lr.length?Math.round(lr.reduce((
   ${h.length?`<p class="sec">Sesi terakhir</p><ul class="hist">${h.map(x=>`<li><span>${esc(x.d)} · ${esc(x.m==='T'?'段落 Cerita':(LMODES.find(m=>m[0]===x.m)||LMODES[0])[1])}</span><b>${x.ok}/${x.n}</b></li>`).join('')}</ul>`:''}`}
 function startLis(mode){stopAudio();clearInterval(MT);Q=null;MK=null;LP={mode:mode||'mix',n:0,ok:0,total:10,wrong:[]};pb.style.width='0';openOv();lpNext()}
 function lpType(){if(LP.mode!=='mix')return LP.mode;const r=Math.random();return r<.35?'L':r<.6?'P':r<.8?'S':'K'}
-const lpPool=()=>{const s=[...seenAll()];return s.length>=4?s:ORDER.slice(0,24)};
+const lpPool=()=>{const s=[...seenAll()].filter(i=>hasTr(W[i]));return s.length>=4?s:ORDER.filter(i=>hasTr(W[i])).slice(0,40)};
 function lpNext(){stopAudio();if(LP.n>=LP.total)return lpEnd();const t=lpType();let it;
   if(t==='L'){const i=pickFresh('LP',LIS.length,1)[0];it={k:'L',d:LIS[i],o:shuf([0,1,2,3])}}
   else if(t==='P'){const i=pickFresh('PP',RSP.length,1)[0];it={k:'P',d:RSP[i],o:shuf([0,1,2,3])}}
   else{const pool=lpPool(),i=pool[Math.floor(Math.random()*pool.length)],w=W[i];
-    if(t==='S'){const xx=rx(w),ch=shuf([w,...shuf(W.filter(x=>x.id!==i)).slice(0,3)]).map(x=>x.id);it={k:'S',w:i,x:xx,ch,ct:ch.map(id=>id===i?xx.et:rx(W[id]).et)}}
+    if(t==='S'){const xx=(()=>{const c=w.xs.filter(x=>x.et&&x.e.includes(w.h));return c[Math.floor(Math.random()*c.length)]||rx(w)})(),ch=shuf([w,...shuf(W.filter(x=>x.id!==i&&hasTr(x))).slice(0,3)]).map(x=>x.id);it={k:'S',w:i,x:xx,ch,ct:ch.map(id=>id===i?xx.et:W[id].xs.find(z=>z.et).et)}}
     else{const len=[...w.h].length;let ds=W.filter(x=>x.id!==i&&x.h!==w.h&&[...x.h].length===len);if(ds.length<3)ds=W.filter(x=>x.id!==i);it={k:'K',w:i,ch:shuf([w,...shuf(ds).slice(0,3)]).map(x=>x.id)}}}
   LP.cur=it;LP.done=false;it.read=!!S.quiet;lpDraw()}
 function lpDraw(){const it=LP.cur;pt.textContent=`${LP.n+1}/${LP.total} · benar ${LP.ok}`;pb.style.width=LP.n/LP.total*100+'%';
@@ -1820,7 +1994,7 @@ function openSet(){Q=null;pt.textContent='Pengaturan';pb.style.width='0';ovin.in
 
 /* ---------- word lookup sheet ---------- */
 function lookupW(i){const w=W[i];if(!w)return;const x=rx(w),s=ws(i);
-  showPop(`<div class="line"><span class="zh pz">${w.h}</span>${spk(w.h)}<span class="tag">${w.lv}</span></div><p class="pyl" style="font-size:18px">${w.p}</p><p class="pm">${w.m}</p>${stkBtn(w.h)}<div class="cex" style="text-align:left"><p class="ex zh">${hl(w,x)} ${spk(x.e,'sm')}</p><p class="pyl pyx">${x.ep}</p><p class="ext trx">${x.et}</p></div><p class="hint" style="margin:8px 0 0">${s.m?'Sudah khatam ✓':`Ada di level ${LV.findIndex(L=>L.ids.includes(i))+1}`}</p>${charBreak(w.h)}`);say(w.h)}
+  showPop(`<div class="line"><span class="zh pz">${w.h}</span>${spk(w.h)}<span class="tag">${lvTag(w)}</span></div><p class="pyl" style="font-size:18px">${w.p}</p><p class="pm">${w.m}</p>${stkBtn(w.h)}<div style="text-align:left">${exLine(w,x)}</div><p class="hint" style="margin:8px 0 0">${s.m?'Sudah khatam ✓':(()=>{const n=LV.findIndex(L=>L.ids.includes(i));const b=BOOK.find(b=>b.w.includes(i));return (n>=0?'Ada di '+lvName(n):'')+(b?(n>=0?' · ':'')+'Buku 1 pelajaran '+b.n:'')})()}</p>${charBreak(w.h)}`);say(w.h)}
 function lookupP(zh,py){const found=[...new Set(segT(zh).filter(t=>HANR.test(t)))].map(gInfo).filter(Boolean);
   showPop(`<div class="line"><span class="zh pz">${esc(zh)}</span>${spk(zh)}</div>${py?`<p class="pyl" style="font-size:17px">${esc(py)}</p>`:''}${found.length?`<p class="sec" style="margin:12px 0 6px">Arti per kata</p>${found.map(w=>`<button class="pw" data-g="${esc(w.zh)}"><span class="zh">${esc(w.zh)}</span> <span class="pyl" style="display:inline">${esc(w.py)}</span> · ${esc(w.m)}</button>`).join('')}`:''}`);say(zh)}
 /* per-character meaning + other words that use the same character */
@@ -1845,7 +2019,246 @@ if(HOVER){const tip=document.createElement('div');tip.className='tip';tip.hidden
   document.addEventListener('scroll',()=>{tip.hidden=true},true)}
 function showPop(html){const p=$('#pop');p.innerHTML=`<div class="popc" role="dialog" aria-label="Arti kata">${html}<button class="btn ghost wide" data-act="popx">Tutup</button></div>`;p.hidden=false}
 function hidePop(){const p=$('#pop');if(p)p.hidden=true;STK=null}
+/* ================= v6: tracks, bands, book, practice modes, dictionary, radicals, study time ================= */
+const lvTag=w=>({N:'Novice',C:'C1–C2',QC:'QC',X:'Buku'}[w.lv]||w.lv);
+const curBand=()=>S.track==='qc'?'QC':S.band;
+const bandOf=n=>LV[n].lv;
+function lvName(n){const b=bandOf(n),k=n-BSPAN[b][0]+1;return b==='QC'?`QC baja ${k}`:`${BANDS[BIDX[b]][1]} · level ${k}`}
+function bandPct(b){const [s,e]=BSPAN[b];let n=0,m=0;for(let k=s;k<e;k++)LV[k].ids.forEach(i=>{n++;if(ws(i).m)m++});return [m,n]}
+const lvOpen=n=>{const b=bandOf(n),[s]=BSPAN[b];return n===s||lvDone(n)||lvDone(n-1)||n<=curLv(b)||LV[n].ids.some(i=>ws(i).p||ws(i).m)};
+function trackSwitch(){return `<div class="sw" role="group" aria-label="Pilih materi"><button data-track="tocfl" aria-pressed="${S.track!=='qc'}"><span class="zh">華語</span> TOCFL</button><button data-track="qc" aria-pressed="${S.track==='qc'}"><span class="zh">品管</span> Kerja QC</button></div>`}
+function bandChips(){return `<div class="bands">${BANDS.map(([b,l,z])=>{const [m,n]=bandPct(b);return `<button class="bandb" data-band="${b}" aria-pressed="${S.band===b}"><b>${l}</b><span class="zh">${z}</span><i><u style="width:${n?m/n*100:0}%"></u></i><small>${m}/${n}</small></button>`}).join('')}</div>`}
+function levelMap(b){const [s,e]=BSPAN[b],cur=curLv(b);let h='';for(let n=s;n<e;n++)h+=`<button class="lvb${lvDone(n)?' d':''}${n===cur?' c':''}${n===SEL?' s':''}" data-lv="${n}" ${lvOpen(n)?'':'disabled'} aria-label="Level ${n-s+1}">${n-s+1}</button>`;return `<div class="lvg">${h}</div>`}
+function vLearn(){const b=curBand();if(!LV[SEL]||bandOf(SEL)!==b)SEL=curLv(b);
+  const L=LV[SEL],ids=L.ids,done=lvDone(SEL),started=ids.some(i=>ws(i).p||ws(i).m),d=due().length,[s,e]=BSPAN[b],k=SEL-s+1,m=ids.filter(i=>ws(i).m).length;
+  let top='';
+  if(done){const nx=SEL+1<e?SEL+1:-1;top=`<div class="done"><div class="zs big">過關了！</div><p>${lvName(SEL)} selesai.</p>${nx>=0?`<button class="btn dark wide" data-lvgo="${nx}">Lanjut ke level ${nx-s+1}</button>`:'<p>Semua level di bagian ini selesai!</p>'}</div>`}
+  if(d>=5)top+=`<div class="duebox"><span><b>${d}</b> kata yang sudah dilewati waktunya diulang.</span><button class="btn ghost" data-act="rdue">Ulang</button></div>`;
+  const [bm,bn]=b==='QC'?bandPct('QC'):bandPct(b);
+  const intro=b==='QC'?`<p class="hint" style="margin:0 0 10px">${QCn} kata untuk magang QC: keselamatan kerja, material baja, proses produksi, inspeksi & pengujian, cacat, laporan, dan konstruksi.</p>`:bandChips();
+  return `${trackSwitch()}${intro}${quietNote()}${S.quiet?'':sndBox()}${top}
+  <section class="lvcard"><div class="lvh2"><div><p class="sect" style="margin:0">${b==='QC'?'品管 · Kosakata kerja QC':BANDS[BIDX[b]][1]+' · '+BANDS[BIDX[b]][2]} · ${bm}/${bn} khatam</p><h2><span class="zh">第 ${k} 關</span> <small>dari ${e-s}</small></h2></div><span class="lvpct">${m}/${ids.length}</span></div>
+  <div class="pbar"><i style="width:${m/ids.length*100}%"></i></div>
+  <div class="actions"><button class="btn ghost" data-act="study">Kenalan</button><button class="btn primary" data-act="practice">${done?'Ulang level':started?'Lanjut latihan':'Mulai latihan'}</button></div>
+  <button class="btn ghost wide sm2" data-modes="lv">Mode lain: cocokkan · kartu · ketik · isi kata</button></section>
+  <p class="hint">Kata khatam setelah dijawab benar 3 kali (salah = mundur 1 titik). Semua kata khatam membuka level berikutnya.</p>
+  <ol class="wlist">${ids.map(row).join('')}</ol>
+  <p class="sec">Peta level · ketuk untuk membuka</p>${levelMap(b)}`}
+
+window.__app=()=>({S,W,LV,BSPAN,SEL,PS2,MK,Q});/* used by automated tests */
+/* ---------- study time: counts while the app is visible and you touched it in the last 90 s ---------- */
+let LASTIN=Date.now();
+['pointerdown','keydown','touchstart'].forEach(ev=>document.addEventListener(ev,()=>{LASTIN=Date.now()},{passive:true,capture:true}));
+setInterval(()=>{if(document.visibilityState!=='visible'||Date.now()-LASTIN>90000)return;const k=dk(new Date());S.min[k]=(S.min[k]||0)+15;const ks=Object.keys(S.min).sort();while(ks.length>60)delete S.min[ks.shift()];
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if((S.min[k]/15)%4===0)cloudSave();const h=$('#hStat');if(h)header()},15000);
+const minsOn=k=>Math.round((S.min[k]||0)/60);
+function minChart(){const d=new Date();d.setDate(d.getDate()-6);const days=[];for(let k=0;k<7;k++){days.push([dk(d),'MSSRKJS'[d.getDay()]]);d.setDate(d.getDate()+1)}
+  const mx=Math.max(10,...days.map(([k])=>minsOn(k)));
+  return `<div class="mchart">${days.map(([k,l])=>`<div class="mcol${k===TODAY?' td':''}"><span>${minsOn(k)}</span><i style="height:${minsOn(k)/mx*100}%"></i><small>${l}</small></div>`).join('')}</div><p class="hint" style="margin:6px 0 0">Menit belajar 7 hari terakhir (M = Minggu). Waktu dihitung selama aplikasi terbuka dan kamu sedang berlatih.</p>`}
+
+/* ---------- theme ---------- */
+function applyTheme(){const r=document.documentElement;if(S.theme==='auto')delete r.dataset.theme;else r.dataset.theme=S.theme;
+  const dark=S.theme==='dark'||(S.theme==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);const m=document.querySelector('meta[name=theme-color]');if(m)m.content=dark?'#141011':'#c8102e';
+  document.querySelectorAll('[data-act=theme]').forEach(b=>b.setAttribute('aria-label',dark?'Ganti ke tampilan terang':'Ganti ke tampilan gelap'))}
+const isDark=()=>S.theme==='dark'||(S.theme==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);
+
+/* ---------- grading shared by every practice mode ---------- */
+function grade(i,ok){const s={...ws(i)},now=Date.now();
+  if(ok){s.p=Math.min(3,s.p+1);if(s.p>=3&&!s.m){s.m=true;s.b=0;s.due=now+DAY;s.k=false}}else{s.p=Math.max(0,s.p-1);if(s.m){s.k=true}}
+  S.w[i]=s;markAct();LV.forEach((L,n)=>{if(!S.lvd[n]&&L.ids.includes(i)&&L.ids.every(x=>ws(x).m))S.lvd[n]=true});save();return s}
+
+/* ---------- practice modes for any set of words ---------- */
+const MODES=[['quiz','測驗','Kuis pilihan ganda','Arti, hanzi, pinyin, dengar, isi kalimat. Sampai semua khatam.'],
+  ['card','字卡','Kartu (flashcard)','Lihat hanzi, tebak artinya, balik kartu. Yang belum hafal diulang.'],
+  ['match','配對','Cocokkan','Pasangkan hanzi dengan artinya secepat mungkin.'],
+  ['cloze','填空','Isi kata','Pilih kata yang tepat untuk kalimat yang rumpang.'],
+  ['type','打拼音','Ketik pinyin','Lihat hanzi, ketik pinyinnya (nada boleh dengan angka: hao3).'],
+  ['dict','聽寫','Dikte hanzi','Dengar kata, ketik hanzinya dengan keyboard Mandarin.'],
+  ['write','寫字','Menulis','Tulis hanzinya dengan jari sesuai urutan goresan.']];
+let PS2=null;/* active practice-mode session */
+function modeSheet(ids,label){ids=[...new Set(ids)].filter(i=>W[i]);if(!ids.length)return;MSET={ids,label};
+  showPop(`<p class="sect" style="margin:0 0 4px">Pilih mode latihan</p><p class="hint" style="margin:0 0 10px">${esc(label)} · ${ids.length} kata</p><div class="mgrid">${MODES.map(([k,z,t,dsc])=>`<button class="mbtn" data-mode="${k}"><span class="zh">${z}</span><b>${t}</b><small>${dsc}</small></button>`).join('')}</div>`)}
+let MSET=null;
+function startMode(k,ids,label){hidePop();ids=ids||(MSET&&MSET.ids);label=label||(MSET&&MSET.label)||'Latihan';if(!ids||!ids.length)return;
+  stopAudio();clearInterval(MT);MK=null;LP=null;Q=null;PS2=null;
+  if(k==='quiz'){openPractice('set',ids,label);return}
+  const pool=shuf(ids);
+  if(k==='card')PS2={k,label,q:pool.slice(),n:pool.length,known:new Set(),miss:new Set(),flip:false};
+  else if(k==='match')PS2={k,label,all:pool,r:0,rounds:Math.ceil(pool.length/5),miss:new Set(),errs:0,t0:Date.now()};
+  else if(k==='cloze'){let it=pool.filter(i=>hasEx(W[i]));if(it.length<Math.min(4,pool.length)){it=[...it,...shuf(ORDER.filter(i=>hasTr(W[i])&&W[i].lv===W[pool[0]].lv)).slice(0,8-it.length)]}
+    if(!it.length){showPop('<p>Kata-kata ini belum punya contoh kalimat. Coba mode lain.</p>');return}PS2={k,label,q:it.slice(0,20),n:Math.min(20,it.length),i:0,ok:0,miss:[],pool:ids}}
+  else PS2={k,label,q:pool.slice(0,25),n:Math.min(25,pool.length),i:0,ok:0,miss:[]};
+  pb.style.width='0';openOv();psDraw()}
+function psProg(done,n,txt){pb.style.width=(n?done/n*100:0)+'%';pt.textContent=txt||`${done}/${n}`}
+function psDraw(){const P=PS2;if(!P)return;ov.scrollTop=0;
+  if(P.k==='card')return cardDraw();if(P.k==='match')return matchDraw();if(P.k==='cloze')return clozeDraw();if(P.k==='type'||P.k==='dict')return typeDraw();if(P.k==='write')return writeDraw()}
+function psEnd(title,sub,miss){pb.style.width='100%';pt.textContent='Selesai';const P=PS2;
+  ovin.innerHTML=`<div class="end"><div class="zs big2">${title}</div><p>${sub}</p></div>${miss&&miss.length?`<p class="sec">Yang perlu diulang</p><ol class="wlist">${[...new Set(miss)].map(row).join('')}</ol>`:''}
+  <button class="btn primary wide" data-mode="${P.k}">Ulangi mode ini</button><button class="btn ghost wide" data-modes="again">Pilih mode lain</button><button class="btn ghost wide" data-act="close">Selesai</button>`;PS2=Object.assign({},P,{done:true})}
+const exLine=(w,x)=>x&&x.e?`<div class="cex"><p class="ex zh">${hl(w,x)} ${spk(x.e,'sm')}</p><p class="pyl pyx">${x.ep}</p>${x.et?`<p class="ext trx">${x.et}</p>`:''}</div>`:'';
+/* flashcards */
+function cardDraw(){const P=PS2;if(!P.q.length)return psEnd(`${P.known.size}/${P.n}`,`kata sudah kamu hafal.${P.miss.size?' Kata yang sempat lupa sudah diulang sampai hafal.':''}`,[...P.miss]);
+  const i=P.q[0],w=W[i],x=rx(w);psProg(P.known.size,P.n,`${P.known.size}/${P.n} hafal`);
+  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Kartu</p><button class="fcard${P.flip?' on':''}" data-fc="flip" aria-label="Balik kartu"><span class="w zh">${w.h}</span>${P.flip?`<span class="fpy">${w.p}</span><span class="fmn">${w.m}</span>`:'<span class="hint">Ketuk untuk membalik</span>'}</button>
+  ${P.flip?`<div class="line" style="justify-content:center;margin:8px 0">${spk(w.h)}${stkBtn(w.h,'sm')}</div>${exLine(w,x)}<div class="crow" style="margin-top:12px"><button class="btn ghost" data-fc="no">✗ Belum hafal</button><button class="btn primary" data-fc="yes">✓ Sudah hafal</button></div>`:`<button class="btn primary wide" data-fc="flip">Balik kartu</button>`}`;
+  if(P.flip)say(w.h)}
+function cardAct(a){const P=PS2;if(!P||P.k!=='card')return;if(a==='flip'){P.flip=!P.flip;return cardDraw()}
+  const i=P.q.shift();P.flip=false;if(a==='yes'){P.known.add(i);if(!P.miss.has(i))grade(i,true)}else{P.miss.add(i);P.q.splice(Math.min(P.q.length,3),0,i)}cardDraw()}
+/* matching */
+function matchDraw(){const P=PS2;if(P.r>=P.rounds){const sec=Math.round((Date.now()-P.t0)/1000);return psEnd(`${Math.floor(sec/60)}:${String(sec%60).padStart(2,'0')}`,`${P.all.length} pasangan selesai dengan ${P.errs} kesalahan.`,[...P.miss])}
+  const ids=P.all.slice(P.r*5,P.r*5+5);P.cur={ids,left:shuf(ids),right:shuf(ids),sel:null,done:new Set()};psProg(P.r,P.rounds,`Ronde ${P.r+1}/${P.rounds}`);matchRender()}
+function matchRender(){const P=PS2,c=P.cur;
+  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Cocokkan hanzi dengan artinya</p><div class="mt"><div>${c.left.map(i=>`<button class="mtb zh${c.sel===i?' sel':''}${c.done.has(i)?' ok':''}" data-mt="L${i}" ${c.done.has(i)?'disabled':''}>${W[i].h}</button>`).join('')}</div><div>${c.right.map(i=>`<button class="mtb mm${c.done.has(i)?' ok':''}" data-mt="R${i}" ${c.done.has(i)?'disabled':''}>${esc(W[i].m)}</button>`).join('')}</div></div><p class="hint">Ketuk hanzi di kiri, lalu artinya di kanan. Kesalahan: ${P.errs}</p>`}
+function matchTap(v){const P=PS2;if(!P||P.k!=='match')return;const c=P.cur,side=v[0],i=+v.slice(1);
+  if(side==='L'){c.sel=i;say(W[i].h);return matchRender()}
+  if(c.sel==null)return;
+  if(i===c.sel||W[i].m===W[c.sel].m){c.done.add(c.sel);if(!P.miss.has(c.sel))grade(c.sel,true);c.sel=null;
+    if(c.done.size===c.ids.length){P.r++;return setTimeout(matchDraw,350)}return matchRender()}
+  P.errs++;if(!P.miss.has(c.sel)){P.miss.add(c.sel);grade(c.sel,false)}const b=document.querySelector(`[data-mt="R${i}"]`);if(b){b.classList.add('no');setTimeout(()=>b.classList.remove('no'),450)}$('.mt+.hint').textContent=`Ketuk hanzi di kiri, lalu artinya di kanan. Kesalahan: ${P.errs}`}
+/* cloze */
+function clozeDraw(){const P=PS2;if(P.i>=P.q.length)return psEnd(`${P.ok}/${P.q.length}`,'kalimat benar di percobaan pertama.',P.miss);
+  const i=P.q[P.i],w=W[i],x=(()=>{const c=w.xs.filter(z=>z.e.includes(w.h));return c[Math.floor(Math.random()*c.length)]})(),len=[...w.h].length;
+  let ds=P.pool.filter(j=>j!==i&&W[j].h!==w.h&&W[j].m!==w.m&&[...W[j].h].length===len);if(ds.length<3)ds=ds.concat(shuf(W.filter(z=>z.id!==i&&z.lv===w.lv&&[...z.h].length===len&&z.m!==w.m).map(z=>z.id)).slice(0,6));
+  P.cur={i,x,ch:shuf([i,...shuf([...new Set(ds)]).slice(0,3)]),done:false};psProg(P.i,P.q.length);
+  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Isi bagian yang kosong</p><div class="qbig"><span class="s zh">${esc(x.e).split(esc(w.h)).join('<span class="blank"></span>')}${x.et?`<span class="t trx">${x.et}</span>`:''}</span></div><div class="opts">${P.cur.ch.map((id,k)=>`<button class="opt zh" data-cz="${k}">${W[id].h}</button>`).join('')}</div><div id="fb"></div>`}
+function clozeAns(k){const P=PS2,c=P&&P.cur;if(!c||c.done)return;c.done=true;const w=W[c.i],ok=c.ch[k]===c.i;if(ok)P.ok++;else P.miss.push(c.i);grade(c.i,ok);
+  document.querySelectorAll('[data-cz]').forEach((b,j)=>{b.classList.add('dn');b.dataset.wd=c.ch[j];if(c.ch[j]===c.i)b.classList.add('ok');else if(j===k)b.classList.add('no')});
+  $('#fb').innerHTML=`<div class="fb ${ok?'good':'bad'}"><h4>${ok?'Benar!':'Belum tepat'}</h4><div class="line"><span class="zh">${w.h}</span><span class="py">${w.p}</span>${spk(w.h)}</div><div>${w.m}</div>${exLine(w,c.x)}<button class="btn primary next" data-cz="next">Lanjut</button></div>`;say(c.x.e);P.i++}
+/* typing pinyin / dictation */
+const TM={'ā':'a1','á':'a2','ǎ':'a3','à':'a4','ē':'e1','é':'e2','ě':'e3','è':'e4','ī':'i1','í':'i2','ǐ':'i3','ì':'i4','ō':'o1','ó':'o2','ǒ':'o3','ò':'o4','ū':'u1','ú':'u2','ǔ':'u3','ù':'u4','ǖ':'v1','ǘ':'v2','ǚ':'v3','ǜ':'v4','ü':'v0'};
+function pyKey(s){/* -> {bare:'nihao', tones:'34'} from either marks (nǐhǎo) or numbers (ni3hao3) */
+  s=String(s).toLowerCase().replace(/u:|ü/g,m=>m==='ü'?'ü':'v').replace(/[\s'’\-·]/g,'');let bare='',tones='',t='';
+  for(const ch of s){const m=TM[ch];if(m){bare+=m[0];if(m[1]!=='0')t=m[1]}else if(/[1-5]/.test(ch)){tones+=ch==='5'?'0':ch;t=''}else if(/[a-z]/.test(ch))bare+=ch;
+    if(t){tones+=t;t=''}}
+  return{bare:bare.replace(/ü/g,'v'),tones}}
+function typeDraw(){const P=PS2;if(P.i>=P.q.length)return psEnd(`${P.ok}/${P.q.length}`,P.k==='type'?'pinyin benar.':'hanzi benar.',P.miss);
+  const i=P.q[P.i],w=W[i];P.cur={i,done:false};psProg(P.i,P.q.length);const aud=canSay()&&!S.quiet;
+  const prompt=P.k==='type'?`<div class="qbig"><span class="w zh">${w.h}</span><span class="t trx">${esc(w.m)}</span></div>`
+    :`<div class="qbig">${aud?`<button class="say lg" data-speak="${esc(w.h)}" aria-label="Putar lagi">${SPK}</button>`:''}<span class="t">${aud?'':`<b class="pyl" style="font-size:22px">${w.p}</b><br>`}${esc(w.m)}</span></div>`;
+  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · ${P.k==='type'?'Ketik pinyin kata ini':'Dengarkan, lalu ketik hanzinya'}</p>${prompt}
+  <form class="tin" data-tf="1" autocomplete="off"><input id="ti" ${P.k==='type'?'autocapitalize="off" spellcheck="false" inputmode="text" placeholder="contoh: ni3hao3 atau nihao"':'lang="zh-TW" placeholder="ketik hanzi…"'} aria-label="Jawaban"><button class="btn primary" type="submit">Cek</button></form>
+  <button class="linkb" data-ty="skip">Tidak tahu, lihat jawaban</button><div id="fb"></div>`;
+  setTimeout(()=>{const t=$('#ti');if(t)t.focus()},60);if(P.k==='dict'&&aud)setTimeout(()=>say(w.h),250)}
+function typeCheck(skip){const P=PS2,c=P&&P.cur;if(!c||c.done)return;const w=W[c.i],inp=$('#ti'),v=inp?inp.value.trim():'';if(!v&&!skip)return;c.done=true;
+  let ok=false,note='';
+  if(P.k==='type'){const a=pyKey(v),b=pyKey(w.p);ok=!skip&&a.bare===b.bare;if(ok&&a.tones&&a.tones.replace(/0/g,'')!==b.tones.replace(/0/g,''))note=`Hurufnya benar, tapi nadanya belum: yang benar <b>${w.p}</b>.`}
+  else{const forms=[w.h,...W.filter(z=>z.m===w.m&&z.p===w.p).map(z=>z.h)];ok=!skip&&forms.includes(v.replace(/\s/g,''))}
+  if(ok)P.ok++;else P.miss.push(c.i);grade(c.i,ok);if(inp)inp.disabled=true;
+  $('#fb').innerHTML=`<div class="fb ${ok?'good':'bad'}"><h4>${ok?'Benar!':skip?'Jawabannya:':'Belum tepat'}</h4>${!ok&&v?`<p class="hint" style="margin:0 0 6px">Jawabanmu: ${esc(v)}</p>`:''}${note?`<p class="hint" style="margin:0 0 6px">${note}</p>`:''}<div class="line"><span class="zh">${w.h}</span><span class="py">${w.p}</span>${spk(w.h)}${stkBtn(w.h,'sm')}</div><div>${w.m}</div>${exLine(w,rx(w))}<button class="btn primary next" data-ty="next">Lanjut</button></div>`;
+  say(w.h);P.i++;setTimeout(()=>{const n=document.querySelector('[data-ty=next]');if(n)n.focus()},80)}
+/* writing with Hanzi Writer quizzes */
+function writeDraw(){const P=PS2;if(P.i>=P.q.length)return psEnd(`${P.ok}/${P.q.length}`,'kata ditulis tanpa banyak kesalahan.',P.miss);
+  const i=P.q[P.i],w=W[i],chars=[...w.h].filter(c=>HANR.test(c));psProg(P.i,P.q.length);
+  if(typeof HanziWriter==='undefined'){ovin.innerHTML='<p>Data goresan tidak tersedia.</p>';return}
+  const size=Math.min(260,Math.floor((Math.min(innerWidth,640)-40)/Math.min(chars.length,2))-8);
+  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Tulis kata ini</p><div class="qbig" style="min-height:0;padding:14px"><span class="t" style="margin:0"><b class="pyl" style="font-size:22px">${w.p}</b> · ${esc(w.m)}</span></div><div class="stk">${chars.map((c,k)=>`<div class="stkc"><div class="stkw" id="wq${k}" style="width:${size}px;height:${size}px"></div></div>`).join('')}</div><p class="hint" id="wqh">Tulis huruf ke-1. Petunjuk muncul setelah 2 kali salah.</p><div class="crow"><button class="btn ghost" data-wr="show">Lihat contoh</button><button class="btn ghost" data-wr="skip">Lewati</button></div>`;
+  const ink=getComputedStyle(document.body).color;let miss=0;
+  const ws_=chars.map((c,k)=>HanziWriter.create('wq'+k,c,{width:size,height:size,padding:6,showOutline:false,showCharacter:false,strokeColor:ink,drawingColor:'#c8102e',highlightColor:'#ffc72c',outlineColor:'rgba(140,120,120,.22)',drawingWidth:Math.max(14,size/9),charDataLoader:hwLoader}));
+  P.wr={ws:ws_,chars,i};
+  const go=k=>{if(!PS2||PS2.wr!==P.wr)return;const h=$('#wqh');if(h)h.textContent=`Tulis huruf ke-${k+1} dari ${chars.length}.`;
+    ws_[k].quiz({showHintAfterMisses:2,onMistake:()=>{miss++},onComplete:()=>{if(k+1<chars.length)go(k+1);else{const ok=miss<=chars.length*2;if(ok)P.ok++;else P.miss.push(i);grade(i,ok);say(w.h);
+      const hh=$('#wqh');if(hh)hh.innerHTML=`${ok?'Bagus!':'Selesai, tapi masih banyak yang salah.'} ${w.h} (${w.p})`;P.i++;setTimeout(()=>{if(PS2===P&&P.wr&&P.wr.i===i)writeDraw()},1300)}}})};
+  go(0)}
+function writeAct(a){const P=PS2;if(!P||!P.wr)return;if(a==='show'){P.wr.ws.forEach(x=>{try{x.cancelQuiz();x.showCharacter();x.animateCharacter()}catch(e){}});setTimeout(()=>{if(PS2===P)writeDraw()},2600);return}
+  P.miss.push(P.wr.i);P.i++;P.wr=null;writeDraw()}
+
+/* ---------- book: 時代華語 1 ---------- */
+function bkPct(b){const m=b.w.filter(i=>ws(i).m).length;return [m,b.w.length]}
+function vBook(){if(S.bk>=0&&BOOK[S.bk])return vLesson(BOOK[S.bk]);
+  const all=[...new Set(BOOK.flatMap(b=>b.w))],m=all.filter(i=>ws(i).m).length;
+  return `<div class="bkhead"><div class="bkc zs">時代<br>華語</div><div><p class="sect" style="margin:0">Buku 1 · Modern Chinese 1</p><h2 class="zh" style="margin:2px 0">時代華語 1</h2><p class="hint" style="margin:0">${all.length} kata dari 17 pelajaran · ${m} khatam</p><div class="pbar" style="margin-top:8px"><i style="width:${m/all.length*100}%"></i></div></div></div>
+  <ol class="bklist">${BOOK.map((b,k)=>{const [mm,n]=bkPct(b);return `<li><button class="bkrow" data-bk="${k}"><span class="bkn">${b.n?b.n:'0'}</span><span class="bkt"><b class="zh">${b.n?`第${b.n}課 `:''}${esc(b.t)}</b><span>${esc(b.ti)} · ${n} kata</span></span><span class="bkp${mm===n?' full':''}">${mm}/${n}</span></button></li>`}).join('')}</ol>
+  <p class="hint">Daftar kata per pelajaran disusun dari indeks kosakata buku 時代華語 1. Arti dan contoh kalimat dibuat ulang untuk aplikasi ini; pakai bukumu untuk teks dialog dan grammar.</p>`}
+function vLesson(b){const [m,n]=bkPct(b);
+  return `<button class="linkb" data-bk="-1" style="margin:0 0 6px">‹ Semua pelajaran</button>
+  <section class="lvcard"><p class="sect" style="margin:0">時代華語 1 · ${b.n?`Pelajaran ${b.n}`:'Dasar'}</p><h2 class="zh" style="margin:2px 0 2px">${b.n?`第${b.n}課 `:''}${esc(b.t)}</h2><p class="hint" style="margin:0 0 8px">${esc(b.ti)} · ${m}/${n} khatam</p><div class="pbar"><i style="width:${m/n*100}%"></i></div>
+  <div class="actions"><button class="btn ghost" data-bks="study">Kenalan</button><button class="btn primary" data-bks="quiz">${m===n?'Ulang':'Latihan sampai khatam'}</button></div>
+  <div class="mgrid sm">${MODES.slice(1).map(([k,z,t])=>`<button class="mbtn" data-bkm="${k}"><span class="zh">${z}</span><b>${t}</b></button>`).join('')}</div></section>
+  <ol class="wlist">${b.w.map(row).join('')}</ol>
+  <div class="nav2" style="margin-top:14px">${S.bk>0?`<button class="btn ghost" data-bk="${S.bk-1}">‹ Pelajaran ${S.bk-1}</button>`:'<span></span>'}${S.bk<BOOK.length-1?`<button class="btn ghost" data-bk="${S.bk+1}">Pelajaran ${S.bk+1} ›</button>`:''}</div>`}
+function studyIds(ids,label){Q=null;const n=ids.length+1;pt.textContent='Kenalan';pb.style.width=(1/n*100)+'%';
+  ovin.innerHTML=`<p class="qlab">${esc(label)} · geser kartu</p><div class="deck" id="deck">${ids.map(card).join('')}<article class="card endc"><div class="zs big2">準備好了嗎？</div><p>Sekarang latihan sampai semua kata khatam.</p><button class="btn primary wide" data-modes="go-quiz">Mulai latihan</button></article></div>
+  <div class="nav2"><button class="btn ghost" data-act="prev">‹ Sebelumnya</button><span class="count" id="cnt">1/${n}</span><button class="btn ghost" data-act="nxt">Berikutnya ›</button></div>`;
+  openOv();const deck=$('#deck');deck.addEventListener('scroll',()=>{const k=Math.round(deck.scrollLeft/(deck.clientWidth+16));$('#cnt').textContent=(k+1)+'/'+n;pb.style.width=((k+1)/n*100)+'%'},{passive:true});say(W[ids[0]].h)}
+
+/* ---------- practice tab ---------- */
+function vPrac(){const t=S.ptab||'rev';
+  const seg=`<div class="sw sw4" role="group">${[['rev','複習','Ulang'],['mode','練習','Mode'],['gram','語法','Grammar'],['lis','聽說','Dengar']].map(([k,z,l])=>`<button data-ptab="${k}" aria-pressed="${t===k}"><span class="zh">${z}</span> ${l}</button>`).join('')}</div>`;
+  if(t==='gram')return seg+vGrammar();if(t==='lis')return seg+vListen();
+  if(t==='mode'){const L=learned(),K=weak(),cur=LV[SEL]?LV[SEL].ids:[];
+    const src=[['learned','Kata yang sudah khatam',L.length,'Acak 20 kata'],['weak','Kata lemah',K.length,'Yang pernah salah'],['due','Waktunya diulang',due().length,'Jadwal pengulangan'],['level','Level saat ini',cur.length,LV[SEL]?lvName(SEL):'']];
+    return seg+`<p class="lead" style="margin:4px 0 12px">Pilih kumpulan kata, lalu pilih mode latihannya.</p><div class="srcl">${src.map(([k,t2,n,d])=>`<button class="lmode" data-msrc="${k}" ${n?'':'disabled'}><b>${t2} <small>(${n})</small></b><span>${d}</span></button>`).join('')}</div>
+    <p class="hint">Untuk kata per pelajaran buku, buka tab <b class="zh">課本</b> Buku. Semua mode ikut menambah titik khatam: jawaban benar +1, salah −1.</p>`}
+  return seg+vReview()}
+
+/* ---------- dictionary + radicals + word list ---------- */
+const DCH={};
+const dChunk=c=>{const k=c.codePointAt(0)%32;return DCH[k]||(DCH[k]=fetch('dict/d'+k+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>a.map(l=>l.split('\t'))).catch(e=>{delete DCH[k];throw e}))};
+let DQ='',DSEQ=0;
+const stripT=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s'’]/g,'').toLowerCase().replace(/ü/g,'v');
+function vDict(){const t=S.dtab||'dict';
+  const seg=`<div class="sw sw3" role="group">${[['dict','字典','Kamus'],['rad','部首','Radikal'],['list','生字','Daftar kata']].map(([k,z,l])=>`<button data-dtab="${k}" aria-pressed="${t===k}"><span class="zh">${z}</span> ${l}</button>`).join('')}</div>`;
+  if(t==='rad')return seg+vRad();
+  if(t==='list')return seg+vWords();
+  return seg+`<input class="search" id="dq" type="search" placeholder="Ketik hanzi, pinyin, atau arti" value="${esc(DQ)}" autocomplete="off" lang="zh-TW"><div id="dres"><p class="hint">Bisa mencari dengan hanzi (我們), pinyin tanpa nada (women), atau arti dalam bahasa Indonesia (kami). Kamus lengkap berisi ${'±120.000'} entri CC-CEDICT (bahasa Inggris) dan tersedia offline.</p></div>`}
+function dictRow(w){return `<li class="wrow${ws(w.id).m?' m':''}" data-say="${w.id}" tabindex="0"><span class="hz zh">${w.h}</span><span class="py">${w.p}<small>${lvTag(w)}</small></span><span class="mn">${esc(w.m)}</span><button class="dinfo" data-wd="${w.id}" aria-label="Detail">›</button></li>`}
+async function dictSearch(){const q=DQ.trim(),box=$('#dres');if(!box)return;const my=++DSEQ;
+  if(!q){box.innerHTML='<p class="hint">Ketik kata yang ingin dicari.</p>';return}
+  const han=[...q].filter(c=>HANR.test(c)).join('');let html='';
+  if(han){const exact=W.filter(w=>w.h===han),cont=W.filter(w=>w.h!==han&&w.h.includes(han)).sort((a,b)=>a.h.length-b.h.length).slice(0,40);
+    if(han.length===1){const c=han,e=CH[c],r=RAD.find(x=>x[6].includes(c));html+=`<div class="chcard"><span class="zh chbig">${c}</span><div><p class="pyl" style="font-size:20px;margin:0">${esc(e?e[0]:'')}</p><b>${esc(e?e[1]:'')}</b>${r?`<p class="hint" style="margin:4px 0 0">Radikal: <button class="relw zh" data-rad="${r[0]}">${r[1]}</button> ${esc(r[5])}</p>`:''}<div class="line" style="margin-top:6px">${spk(c)}${stkBtn(c,'sm')}</div></div></div>`}
+    if(exact.length+cont.length)html+=`<p class="sec">Di aplikasi (${exact.length+cont.length})</p><ol class="wlist">${[...exact,...cont].map(dictRow).join('')}</ol>`;
+    box.innerHTML=html+'<p class="hint" id="dmore">Mencari di kamus lengkap…</p>';
+    try{const d=await dChunk(han[0]);if(my!==DSEQ)return;const known=new Set(W.map(w=>w.h));
+      const hits=d.filter(e=>e[0].startsWith(han)&&!known.has(e[0])).sort((a,b)=>a[0].length-b[0].length).slice(0,40);
+      const m=$('#dmore');if(m)m.outerHTML=hits.length?`<p class="sec">Kamus lengkap · CC-CEDICT (${hits.length})</p><ol class="wlist">${hits.map(e=>`<li class="wrow" data-g="${esc(e[0])}" tabindex="0"><span class="hz zh">${esc(e[0])}</span><span class="py">${esc(e[1])}</span><span class="mn">${esc(e[2])}</span></li>`).join('')}</ol>`:(html?'':'<p class="empty">Tidak ditemukan.</p>')}
+    catch(e){const m=$('#dmore');if(m)m.textContent='Kamus lengkap gagal dimuat.'}
+    return}
+  const sq=stripT(q),lq=q.toLowerCase();
+  const byP=W.filter(w=>stripT(w.p)===sq),byP2=W.filter(w=>stripT(w.p)!==sq&&stripT(w.p).startsWith(sq)).slice(0,30),byM=W.filter(w=>!w.m.startsWith('EN:')&&w.m.toLowerCase().split(/[;,()\/]\s*/).some(x=>x.trim()===lq)),byM2=W.filter(w=>w.m.toLowerCase().includes(lq)&&!byM.includes(w)).slice(0,40);
+  const all=[...new Set([...byP,...byM,...byP2,...byM2])];
+  box.innerHTML=all.length?`<p class="sec">Hasil (${all.length})</p><ol class="wlist">${all.map(dictRow).join('')}</ol>`:'<p class="empty">Tidak ditemukan. Coba ketik hanzinya.</p>'}
+function vRad(){const groups={};RAD.forEach(r=>{(groups[r[4]]=groups[r[4]]||[]).push(r)});
+  return `<p class="lead" style="margin:4px 0 10px">214 radikal Kangxi (部首), dikelompokkan menurut jumlah goresan. Ketuk radikal untuk melihat artinya dan huruf-huruf di aplikasi yang memakainya.</p>
+  ${Object.keys(groups).map(k=>`<p class="lvh">${k} goresan</p><div class="radg">${groups[k].map(r=>`<button class="radb${r[6]?'':' none'}" data-rad="${r[0]}"><span class="zh">${r[1]}</span><small>${esc(r[5].split(/[;,]/)[0])}</small></button>`).join('')}</div>`).join('')}
+  <p class="hint">Data radikal per huruf dari Make Me a Hanzi. Bentuk variasi (mis. 氵 untuk 水) ditampilkan di detail radikal.</p>`}
+function radPop(no){const r=RAD.find(x=>x[0]===no);if(!r)return;const chars=[...r[6]];
+  showPop(`<div class="line"><span class="zh pz">${r[1]}</span>${r[2]?`<span class="zh" style="font-size:28px;color:var(--mute)">${esc(r[2].replace(/\(.*?\)/g,''))}</span>`:''}</div><p class="pyl" style="font-size:18px">${esc(r[3])} · radikal no. ${r[0]} · ${r[4]} goresan</p><p class="pm">${esc(r[5])}</p>
+  ${chars.length?`<p class="sec chsec">${chars.length} huruf di aplikasi memakai radikal ini</p><div class="radc">${chars.slice(0,120).map(c=>`<button class="relw zh" data-g="${c}" title="${esc(CH[c]?CH[c][1]:'')}">${c}</button>`).join('')}</div>`:'<p class="hint">Belum ada huruf di aplikasi yang memakai radikal ini.</p>'}`)}
+
 /* ---------- events ---------- */
+function click6(t,d){
+  if(d.track){S.track=d.track;SEL=curLv();save();render();return true}
+  if(d.band){S.band=d.band;S.track='tocfl';SEL=curLv(d.band);save();render();return true}
+  if(d.ptab){S.ptab=d.ptab;save();render();return true}
+  if(d.dtab){S.dtab=d.dtab;save();render();if(d.dtab==='dict')setTimeout(()=>{const q=$('#dq');if(q)q.focus()},50);return true}
+  if(d.bk!=null){S.bk=+d.bk;save();render();window.scrollTo(0,0);return true}
+  if(d.bks){const b=BOOK[S.bk];if(!b)return true;const lab=`Buku 1 · ${b.n?'Pelajaran '+b.n:'Dasar'}`;MSET={ids:b.w,label:lab};if(d.bks==='study')studyIds(b.w,lab);else startMode('quiz',b.w,lab);return true}
+  if(d.bkm){const b=BOOK[S.bk];if(!b)return true;startMode(d.bkm,b.w,`Buku 1 · ${b.n?'Pelajaran '+b.n:'Dasar'}`);return true}
+  if(d.modes){if(d.modes==='lv')modeSheet(LV[SEL].ids,lvName(SEL));else if(d.modes==='go-quiz'){const m=MSET;closeOv();if(m)startMode('quiz',m.ids,m.label)}else if(MSET){closeOv();modeSheet(MSET.ids,MSET.label)}return true}
+  if(d.mode){const m=MSET;if(PS2&&PS2.done)closeOv();if(m)startMode(d.mode,m.ids,m.label);return true}
+  if(d.msrc){const src={learned:shuf(learned()).slice(0,20),weak:shuf(weak()).slice(0,20),due:due().slice(0,20),level:LV[SEL]?LV[SEL].ids:[]}[d.msrc]||[];
+    modeSheet(src,{learned:'Kata yang sudah khatam',weak:'Kata lemah',due:'Waktunya diulang',level:LV[SEL]?lvName(SEL):'Level'}[d.msrc]);return true}
+  if(d.fc){cardAct(d.fc);return true}
+  if(d.mt){matchTap(d.mt);return true}
+  if(d.cz!=null){if(d.cz==='next')clozeDraw();else clozeAns(+d.cz);return true}
+  if(d.ty){if(d.ty==='next')typeDraw();else typeCheck(true);return true}
+  if(d.wr){writeAct(d.wr);return true}
+  if(d.rad!=null){radPop(+d.rad);return true}
+  if(d.mkt){S.mk=Object.assign({type:'A',secs:'LR',len:'full'},S.mk,{type:d.mkt});save();render();return true}
+  if(d.mks){S.mk=Object.assign({type:'A',secs:'LR',len:'full'},S.mk,{secs:d.mks});save();render();return true}
+  if(d.mkl){S.mk=Object.assign({type:'A',secs:'LR',len:'full'},S.mk,{len:d.mkl});save();render();return true}
+  if(d.mk){let type,secs,len;if(d.mk==='go'){const c=Object.assign({type:'A',secs:'LR',len:'full'},S.mk);type=c.type;secs=c.secs;len=c.len}else[type,secs,len]=d.mk.split('|');startMock2(type,secs,len);return true}
+  if(d.m2!=null){mSel2(+d.m2);return true}
+  if(d.mp2){playRv2(d.mp2);return true}
+  switch(d.act){
+    case 'theme':S.theme=isDark()?'light':'dark';save();applyTheme();return true;
+    case 'mgo2':mGo();return true;
+    case 'mnext2':mNext2();return true;
+    case 'm-read2':if(MK&&!MK.fin){stopAudio();const P=curPart();P.items[MK.i].read=true;mShow2(MK.i)}return true;
+  }
+  return false}
+
 document.addEventListener('click',e=>{const pop=$('#pop');if(!pop.hidden&&e.target===pop){hidePop();return}
   const t=e.target.closest('button,[data-say],[data-wd],[data-pz],[data-g]');if(!t||t.disabled)return;const d=t.dataset;
   if(d.act==='popx'){hidePop();return}
@@ -1858,12 +2271,13 @@ document.addEventListener('click',e=>{const pop=$('#pop');if(!pop.hidden&&e.targ
   if(answered&&d.wd!=null){lookupW(+d.wd);return}
   if(answered&&d.pz!=null){lookupP(d.pz,d.pp||'');return}
   if(d.speak!=null){say(d.speak,true);return}
+  if(click6(t,d))return;
   if(d.c!=null){answer(+d.c);return}
   if(d.tab){TAB=d.tab;render();window.scrollTo(0,0);return}
   if(d.f){F.f=d.f;render();return}
   if(d.lv!=null){SEL=+d.lv;render();window.scrollTo({top:0,behavior:'smooth'});return}
   if(d.lvgo!=null){SEL=+d.lvgo;closeOv();openStudy();return}
-  if(d.rlv!=null){openPractice('rev',shuf(LV[+d.rlv].ids),`Ulang level ${+d.rlv+1}`);return}
+  if(d.rlv!=null){openPractice('rev',shuf(LV[+d.rlv].ids),`Ulang ${lvName(+d.rlv)}`);return}
   if(d.rate){S.rate=+d.rate;save();if(ov.hidden)render();else ovin.innerHTML=setHTML();say('你好');return}
   if(d.speakl!=null){const [k,ix]=d.speakl.split(':'),tok=++PT;try{synth&&synth.cancel()}catch(e){}playSeq(k==='P'?rspSeq(RSP[+ix],0):lisSeq(LIS[+ix],0),tok);return}
   if(d.lm){startLis(d.lm);return}
@@ -1884,7 +2298,6 @@ document.addEventListener('click',e=>{const pop=$('#pop');if(!pop.hidden&&e.targ
   if(d.rvf){document.querySelectorAll('[data-rvf]').forEach(b=>b.setAttribute('aria-pressed',String(b===t)));const l=$('#rvl');if(l)l.classList.toggle('onlybad',d.rvf==='no');return}
   if(d.tog){S[d.tog]=!S[d.tog];save();applyTog();return}
   if(d.plays){S.plays=+d.plays;save();render();return}
-  if(d.m!=null){mSel(+d.m);return}
   if(d.lc!=null){lpAns(+d.lc);return}
   if(d.say!=null){say(W[+d.say].h);t.classList.add('pulse');setTimeout(()=>t.classList.remove('pulse'),200);return}
   switch(d.act){
@@ -1898,9 +2311,6 @@ document.addEventListener('click',e=>{const pop=$('#pop');if(!pop.hidden&&e.targ
     case 'nxt':deckGo(1);break;
     case 'close':closeOv();break;
     case 'set':openSet();break;
-    case 'mock':startMock();break;
-    case 'mgo':if(!MK.end)MK.end=Date.now()+15*60000;mShow(MK.i+1);break;
-    case 'mnext':mNext();break;
     case 'lis':startLis();break;
     case 'lplay':lpPlay();break;
     case 'lnext':lpNext();break;
@@ -1911,11 +2321,10 @@ document.addEventListener('click',e=>{const pop=$('#pop');if(!pop.hidden&&e.targ
     case 'quiet':S.quiet=!S.quiet;save();applyQuiet();stopAudio();
       if(ov.hidden)render();
       else if(LP&&!LP.done&&LP.cur){LP.cur.read=S.quiet;lpDraw()}
-      else if(MK&&!MK.fin&&MK.i>=0&&isLis(MK.items[MK.i])&&document.querySelector('[data-m]')){if(S.quiet)MK.items[MK.i].read=true;mShow(MK.i)}
+      else if(MK&&!MK.fin&&MK.i>=0&&document.querySelector('[data-m2]')&&curPart().items[MK.i].sec==='L'){if(S.quiet)curPart().items[MK.i].read=true;mShow2(MK.i)}
       else if(SP&&SP.step!=='rev'){if(S.quiet)SP.read=true;spDraw()}
       break;
     case 'lp-read':if(LP&&!LP.done){stopAudio();LP.cur.read=true;lpDraw()}break;
-    case 'm-read':if(MK&&!MK.fin){stopAudio();MK.items[MK.i].read=true;mShow(MK.i)}break;
     case 'sp-read':if(SP){stopAudio();SP.read=true;spDraw()}break;
     case 'sp-new':startStory(SP?SP.s.lv:null);break;
     case 'sp-play':spPlay();break;
@@ -1931,10 +2340,11 @@ document.addEventListener('click',e=>{const pop=$('#pop');if(!pop.hidden&&e.targ
     case 'cend':cEnd();break;
     case 'tdlg':{const tok=++PT;try{synth&&synth.cancel()}catch(e){}playSeq([{r:'F',t:'你好，請問你叫什麼名字？'},{p:400},{r:'M',t:'我姓王，叫王大明。很高興認識你。'}],tok);break}
     case 'reset':t.textContent='Ketuk sekali lagi untuk menghapus';t.dataset.act='reset2';break;
-    case 'reset2':S=fresh();SEL=0;save();closeOv();break;
+    case 'reset2':S=fresh();SEL=curLv();save();closeOv();break;
   }});
 document.addEventListener('change',e=>{const id=e.target.id;if(id==='selF'||id==='selM'){if(id==='selF')S.vf=e.target.value;else S.vm=e.target.value;save();pickVoice();ovin.innerHTML=setHTML();const tok=++PT;try{synth.cancel()}catch(x){}playSeq([{r:id==='selF'?'F':'M',t:id==='selF'?'你好，我是女生。':'你好，我是男生。'}],tok)}});
-document.addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;fillWords()}});
+let DQT=0;document.addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;fillWords()}if(e.target.id==='dq'){DQ=e.target.value;clearTimeout(DQT);DQT=setTimeout(dictSearch,220)}});
+document.addEventListener('submit',e=>{if(e.target.dataset&&e.target.dataset.tf){e.preventDefault();typeCheck(false)}});
 document.addEventListener('keydown',e=>{
   if(e.key==='Enter'&&e.target.id==='cmsg'){e.preventDefault();const b=document.querySelector('[data-act=csend]');if(b&&!b.disabled)b.click();return}
   if(e.target.id==='cmsg')return;
@@ -1943,12 +2353,13 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){if(!$('#pop').hidden){hidePop();return}closeOv();return}
   if($('#deck')&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){deckGo(e.key==='ArrowRight'?1:-1);return}
   if(Q&&Q.cur&&!Q.cur.done&&/^[1-4]$/.test(e.key)){answer(+e.key-1);return}
-  if(MK&&MK.i>=0&&!MK.fin&&/^[1-4]$/.test(e.key)&&document.querySelector('[data-m]')){mSel(+e.key-1);return}
+  if(MK&&MK.i>=0&&!MK.fin&&/^[1-4]$/.test(e.key)&&document.querySelector('[data-m2]')){mSel2(+e.key-1);return}
   if(LP&&!LP.done&&/^[1-4]$/.test(e.key)){lpAns(+e.key-1);return}
   if(Q&&Q.cur&&Q.cur.done&&e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();next()}});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible')return;const k=dk(new Date());if(k!==TODAY){TODAY=k;if(ov.hidden)render()}});
 
-applyFont();applyQuiet();render();
+applyTheme();applyFont();applyQuiet();if(!LV[SEL])SEL=curLv();render();
+try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',applyTheme)}catch(e){}
 setTimeout(()=>{SNDCHK=true;pickVoice&&synth&&pickVoice();if(ov.hidden)render()},1800);
 (async()=>{try{if(typeof claude==='undefined'||!claude||typeof claude.use!=='function')return;const [t,sm,dc]=await Promise.all([claude.use('tts'),claude.use('sample'),claude.use('dictation')]);if(t)TTS=t;if(sm)SAMPLE=sm;if(dc){DICT=dc;wireDict()}if(ov.hidden)render()}catch(e){}})();
 

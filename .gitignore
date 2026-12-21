@@ -16,3 +16,5 @@ keystore.properties
 source/node_modules/
 __pycache__/
 .DS_Store
+source/build/fonts_src/
+source/build/__pycache__/

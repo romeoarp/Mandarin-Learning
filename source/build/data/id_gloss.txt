@@ -1,0 +1,3238 @@
+姓名|nama lengkap
+國|negara
+中國|Tiongkok, China
+姓|bermarga; marga
+女兒|anak perempuan
+兒子|anak laki-laki
+禮拜天|hari Minggu
+快樂|gembira, bahagia
+矮|pendek (tinggi badan)
+鐘頭|jam (durasi)
+前天|kemarin lusa
+前年|dua tahun lalu
+後年|dua tahun lagi
+它|ia, itu (benda/hewan)
+它們|mereka (benda/hewan)
+紙|kertas
+畫|menggambar; lukisan
+讀|membaca; belajar (sekolah)
+枝|kata bantu untuk pena/batang
+牛|sapi
+豬|babi
+風|angin
+雞|ayam
+茶|teh
+跳|melompat
+球|bola
+外頭|di luar
+出|keluar
+外國|luar negeri
+鼻子|hidung
+耳朵|telinga
+嘴巴|mulut
+看見|melihat (terlihat)
+聽見|mendengar (terdengar)
+短|pendek
+舊|lama, usang
+夠|cukup
+筷子|sumpit
+肉|daging
+酒|minuman beralkohol
+蛋|telur
+餃子|pangsit (jiaozi)
+包子|bakpao
+巧克力|cokelat
+邊|sisi, pinggir
+家庭|keluarga, rumah tangga
+大人|orang dewasa
+男生|cowok, siswa laki-laki
+市|kota
+名|nama; kata bantu orang
+禮拜|minggu (pekan)
+從前|dahulu, dulu kala
+一會兒|sebentar
+笑|tertawa, tersenyum
+可愛|lucu, imut
+當然|tentu saja
+小學|sekolah dasar
+高中|SMA
+開學|mulai sekolah (semester baru)
+圖|gambar, peta
+學習|belajar
+認為|berpendapat
+棒|hebat; tongkat
+行|boleh, bisa; baris
+講|berbicara, menerangkan
+屋子|ruangan, rumah
+家具|perabot rumah
+沙發|sofa
+世界|dunia
+火|api
+雪|salju
+湖|danau
+馬|kuda
+鳥|burung
+海|laut
+草|rumput
+掛|menggantung
+脫|melepas (pakaian)
+踢|menendang
+足球|sepak bola
+網球|tenis
+棒球|bisbol
+總是|selalu
+各|masing-masing
+不客氣|sama-sama
+小朋友|anak-anak
+信封|amplop
+事情|urusan, hal
+拉|menarik
+怎麼辦|bagaimana ini?
+汽車|mobil
+十字路口|perempatan jalan
+旅館|hotel, penginapan
+袋子|kantong, tas
+南|selatan
+西|barat
+北|utara
+東|timur
+離開|meninggalkan, pergi dari
+向|ke arah; kepada
+病人|pasien, orang sakit
+頭髮|rambut
+手指頭|jari tangan
+心|hati, jantung
+書店|toko buku
+襪子|kaus kaki
+大衣|mantel
+皮包|tas kulit, dompet
+樣子|rupa, penampilan
+聲音|suara
+好像|sepertinya
+三明治|roti lapis
+漢堡|hamburger
+西瓜|semangka
+啤酒|bir
+點心|kudapan, camilan
+冰淇淋|es krim
+叉子|garpu
+刀子|pisau
+湯匙|sendok
+片|lembar, irisan
+一半|setengah
+包|membungkus; bungkus
+烤|memanggang
+要是|kalau, jika
+啦|partikel penegas (le + a)
+呀|partikel seru (a)
+以為|mengira (ternyata salah)
+有的|ada yang, sebagian
+替|menggantikan; untuk
+住址|alamat tempat tinggal
+母語|bahasa ibu
+傳真|faks
+夜晚|malam hari
+春季|musim semi
+時|waktu; jam
+不久|tidak lama kemudian
+正好|kebetulan, pas
+男人|laki-laki (dewasa)
+女人|perempuan (dewasa)
+父親|ayah
+母親|ibu
+外公|kakek (dari ibu)
+外婆|nenek (dari ibu)
+伯伯|paman (kakak ayah)
+伯父|paman (kakak ayah)
+伯母|bibi (istri kakak ayah)
+叔叔|paman (adik ayah); om
+姑姑|bibi (saudari ayah)
+孫女|cucu perempuan
+孫子|cucu laki-laki
+傷心|sedih, patah hati
+美麗|cantik, indah
+帥|ganteng
+笨|bodoh
+幸福|bahagia (sejahtera)
+兄弟|saudara laki-laki
+阿姨|bibi; tante
+身邊|di sisi, di dekat
+管理|mengelola
+例如|misalnya
+題目|soal; judul
+書法|kaligrafi
+英語|bahasa Inggris
+作文|karangan
+詞|kata
+文法|tata bahasa
+減|mengurangi
+乘|mengalikan; naik (kendaraan)
+除|membagi; kecuali
+國小|sekolah dasar
+中學|sekolah menengah
+學院|fakultas, akademi
+教授|profesor
+春假|libur musim semi
+寒假|libur musim dingin
+操場|lapangan sekolah
+校園|kampus
+書桌|meja belajar
+書包|tas sekolah
+本子|buku catatan
+尺|penggaris
+遍|kali (dari awal sampai akhir)
+以上|di atas, lebih dari
+用功|rajin belajar
+研究|meneliti; penelitian
+知識|pengetahuan
+臥室|kamar tidur
+臥房|kamar tidur
+浴室|kamar mandi
+院子|halaman rumah
+書房|ruang belajar
+餐桌|meja makan
+箱|kotak, peti
+櫃子|lemari
+大門|pintu gerbang
+房屋|rumah, bangunan
+開水|air matang
+朵|kata bantu untuk bunga/awan
+蚊子|nyamuk
+星星|bintang
+乾|kering
+汙染|polusi; mencemari
+底|dasar, bawah
+底下|di bawah
+深|dalam; tua (warna)
+淺|dangkal; muda (warna)
+日記|buku harian
+流|mengalir
+流汗|berkeringat
+夢|mimpi
+枕頭|bantal
+鬧鐘|jam weker
+拖鞋|sandal
+肥皂|sabun
+牙膏|pasta gigi
+衛生紙|tisu toilet
+籃子|keranjang
+假日|hari libur
+結束|selesai, berakhir
+慢跑|jogging
+野餐|piknik
+爬|mendaki, merangkak
+抓|menangkap
+座位|tempat duduk
+體育|olahraga (pelajaran)
+美術|seni rupa
+畫家|pelukis
+談|berbincang
+樂器|alat musik
+吉他|gitar
+可怕|menakutkan
+游|berenang
+茶館|kedai teh
+陪|menemani
+利用|memanfaatkan
+目的|tujuan
+合作|bekerja sama
+主人|tuan rumah
+請客|mentraktir
+約會|janji temu, kencan
+郵票|perangko
+回信|membalas surat
+郵件|surat, pos
+現代|modern; zaman sekarang
+除夕|malam tahun baru Imlek
+帶來|membawa (datang)
+當中|di antara
+方面|segi, aspek
+開玩笑|bercanda
+可惜|sayang sekali
+老太太|nenek, ibu tua
+自由|bebas; kebebasan
+時差|perbedaan waktu
+公路|jalan raya
+速度|kecepatan
+巴士|bus
+加油|semangat!; isi bensin
+船|kapal
+地鐵|kereta bawah tanah
+飛|terbang
+這些|ini (jamak)
+那些|itu (jamak)
+東方|timur; Asia Timur
+非洲|Afrika
+美洲|Amerika (benua)
+歐洲|Eropa
+亞洲|Asia
+大陸|daratan; Tiongkok daratan
+動|bergerak
+中心|pusat
+入口|pintu masuk
+方向|arah
+腿|kaki (paha-betis)
+背|punggung; menghafal
+脖子|leher
+汗|keringat
+牙刷|sikat gigi
+藥房|apotek
+救命|tolong!; menyelamatkan nyawa
+商人|pedagang
+客滿|penuh (tamu)
+藍色|biru
+綠色|hijau
+黑色|hitam
+毛衣|sweter
+雨衣|jas hujan
+內衣|pakaian dalam
+上衣|atasan, baju
+皮鞋|sepatu kulit
+口袋|saku
+小費|tip
+零用錢|uang saku
+毛|bulu; 10 sen
+高級|tingkat tinggi, mewah
+圓|bulat
+光|cahaya; habis
+死|mati
+髒|kotor
+破|rusak, sobek
+袋|kantong
+套|set; kata bantu untuk set
+沙拉|salad
+牛排|steik
+火腿|ham
+熱狗|hot dog
+饅頭|mantou (roti kukus)
+米|beras; meter
+橘子|jeruk
+葡萄|anggur (buah)
+烏龍茶|teh oolong
+可樂|cola
+汽水|minuman bersoda
+冰塊|es batu
+甜點|makanan penutup
+餅乾|biskuit
+鹽|garam
+味|rasa; bau
+聞|mencium (bau)
+臭|bau busuk
+罐|kaleng
+顆|kata bantu benda kecil bulat
+許多|banyak
+熟|matang; akrab
+炒|menumis
+炸|menggoreng
+嚐|mencicipi
+裝|memasukkan, mengisi
+不必|tidak perlu
+不得了|luar biasa; gawat
+不管|tidak peduli
+原來|ternyata; semula
+也許|mungkin
+必須|harus
+多麼|betapa
+這樣|begini
+那樣|begitu
+極|sangat, amat
+接著|lalu, selanjutnya
+立刻|segera
+沒想到|tak disangka
+其中|di antaranya
+完全|sepenuhnya
+相當|cukup, lumayan
+一切|segala
+已|sudah
+整|seluruh, utuh
+正|sedang; tepat
+同樣|sama
+空|kosong; luang
+倍|kali lipat
+步|langkah
+當時|saat itu
+煩|kesal, repot
+剛好|kebetulan, pas
+或者|atau
+哇|wah
+需|perlu
+須|harus
+總|selalu; total
+且|lagi pula
+比方|misalnya
+比方說|misalnya
+另|lain
+左右|kira-kira; kiri-kanan
+類|jenis
+樣|macam
+哎|aduh, hei
+唉|ah (mengeluh)
+愛惜|menyayangi, menghargai
+愛心|kasih sayang, kepedulian
+按|menekan; menurut
+安定|stabil, tenteram
+安心|tenang hati
+白|putih; sia-sia
+白菜|sawi putih
+擺|menata, meletakkan
+榜樣|teladan
+辦理|mengurus (prosedur)
+半天|setengah hari; lama sekali
+包含|mencakup
+寶貝|sayang; barang berharga
+寶貴|berharga
+保守|konservatif
+保養|merawat
+保證|menjamin
+抱|memeluk, menggendong
+抱怨|mengeluh
+把握|keyakinan; memegang
+北方|utara; wilayah utara
+被動|pasif
+背後|di belakang
+背景|latar belakang
+輩子|seumur hidup
+本人|saya sendiri; yang bersangkutan
+逼|memaksa
+鞭炮|petasan
+變更|mengubah
+便條|memo, catatan kecil
+表示|menyatakan
+表現|penampilan; menunjukkan
+畢竟|bagaimanapun juga
+餅|kue pipih, roti
+必要|perlu, penting
+播|menyiarkan
+博士|doktor (S3)
+布|kain
+不得不|terpaksa
+不斷|terus-menerus
+不論|tidak peduli, apa pun
+不滿|tidak puas
+不如|lebih baik; kalah dibanding
+不少|tidak sedikit
+不幸|malang, sial
+不用說|tak perlu dikatakan
+不足|kurang
+猜|menebak
+採用|memakai, mengadopsi
+參考|referensi; merujuk
+草地|padang rumput
+草原|padang rumput luas
+曾|pernah
+差點|hampir saja
+嘗試|mencoba
+產生|menimbulkan
+超級|super
+吵架|bertengkar
+差異|perbedaan
+趁|selagi, memanfaatkan
+襯衫|kemeja
+成果|hasil
+成就|prestasi
+承認|mengakui
+成熟|matang, dewasa
+吃喝玩樂|makan-minum bersenang-senang
+蟲子|serangga, cacing
+充實|kaya isi, padat
+醜|jelek
+抽|mengisap; menarik
+初|awal
+串|tusuk; untai
+創造|menciptakan
+出版|menerbitkan
+出差|dinas luar kota
+出現|muncul
+廚師|koki
+吹|meniup
+此|ini
+刺激|merangsang; seru
+從不|tidak pernah
+醋|cuka
+寸|inci (cun)
+存在|ada, eksis
+挫折|kegagalan, hambatan
+達成|mencapai
+打架|berkelahi
+大多數|sebagian besar
+大方|murah hati
+代替|menggantikan
+帶領|memimpin
+單純|sederhana, polos
+淡|hambar; muda (warna)
+當場|di tempat
+當面|secara langsung (berhadapan)
+當年|waktu itu
+當天|hari itu juga
+當作|menganggap sebagai
+擔任|menjabat
+單身|lajang
+導演|sutradara
+倒是|malah, justru
+道德|moral
+道教|Taoisme
+道理|alasan, logika
+打聽|mencari tahu
+大小|ukuran
+打仗|berperang
+得意|bangga diri
+等待|menunggu
+燈光|cahaya lampu
+敵人|musuh
+地板|lantai
+地帶|zona
+地理|geografi
+地球|bumi
+地區|wilayah
+地攤|lapak kaki lima
+地位|kedudukan
+地下|bawah tanah
+地形|bentuk muka bumi
+電車|trem, kereta listrik
+電燈|lampu listrik
+調查|menyelidiki; survei
+東北|timur laut
+東南|tenggara
+懂事|pengertian, dewasa
+逗|menggoda; lucu
+都市|kota besar
+毒品|narkoba
+獨特|khas, unik
+讀者|pembaca
+堆|tumpukan
+對話|percakapan
+對了|oh iya
+對象|sasaran; pasangan
+頓|kata bantu untuk makan/omelan
+多多少少|sedikit banyak
+嗯|hmm, ya
+而|dan, tetapi
+兒童|anak-anak
+發表|mengumumkan, memublikasikan
+發財|menjadi kaya
+發出|mengeluarkan
+發揮|mengembangkan (potensi)
+發覺|menyadari
+發明|menemukan; penemuan
+犯|melanggar
+反而|malah
+房客|penyewa
+訪問|mengunjungi; wawancara
+煩惱|risau
+範圍|lingkup
+反應|reaksi
+發脾氣|marah
+非|bukan; sangat
+豐富|kaya, melimpah
+風格|gaya
+風俗|adat istiadat
+分開|berpisah
+佛教|agama Buddha
+否則|kalau tidak
+夫婦|suami istri
+福利|kesejahteraan
+服裝|busana
+腐敗|busuk; korup
+付出|mengorbankan
+該|seharusnya
+改進|memperbaiki
+改天|lain hari
+概念|konsep
+趕上|menyusul; sempat
+感想|kesan
+感興趣|tertarik
+鋼琴|piano
+高速|kecepatan tinggi
+搞|mengerjakan
+歌曲|lagu
+歌星|penyanyi terkenal
+隔壁|sebelah
+個子|postur tubuh
+革命|revolusi
+更加|semakin
+各式各樣|beraneka ragam
+公尺|meter
+公分|sentimeter
+功夫|kungfu; usaha
+公共|umum, publik
+工具|alat
+公克|gram
+公里|kilometer
+工業|industri
+共同|bersama
+貢獻|sumbangan, kontribusi
+姑娘|gadis
+古|kuno
+古代|zaman kuno
+古蹟|situs bersejarah
+古老|kuno, tua
+顧|menjaga; memperhatikan
+故意|sengaja
+刮|mengikis; bertiup
+乖|penurut
+怪|aneh; menyalahkan
+觀察|mengamati
+觀點|sudut pandang
+管|mengurus
+廣播|siaran
+廣場|alun-alun
+觀念|gagasan
+觀眾|penonton
+規矩|aturan
+規模|skala
+鬼|hantu
+貴姓|siapa marga Anda?
+國內|dalam negeri
+國王|raja
+國語|bahasa nasional (Mandarin)
+過日子|menjalani hidup
+嗨|hai
+還要|masih ingin; bahkan lebih
+海報|poster
+海灘|pantai
+海洋|samudra
+害|merugikan
+航空|penerbangan
+漢語|bahasa Mandarin
+好了|sudah; baiklah
+合唱|paduan suara
+黑|hitam; gelap
+恨|benci
+恨不得|ingin sekali
+紅豆|kacang merah
+忽然|tiba-tiba
+糊塗|bingung, linglung
+互相|saling
+黃|kuning
+花心|mata keranjang
+花園|taman bunga
+滑雪|bermain ski
+話題|topik
+化妝品|kosmetik
+回想|mengenang
+會場|tempat acara
+會話|percakapan
+婚姻|pernikahan
+混亂|kacau
+活|hidup
+或許|barangkali
+基本|dasar
+基礎|fondasi
+激動|terharu, bersemangat
+基督教|Kristen
+積極|aktif, positif
+及|dan; sempat
+及時|tepat waktu
+紀念|memperingati
+技巧|teknik, keterampilan
+記憶|ingatan
+記者|wartawan
+架|rak; kata bantu pesawat
+肩|bahu
+肩膀|bahu
+剪|menggunting
+將來|masa depan
+講話|berbicara
+講價|menawar harga
+講究|mementingkan
+醬油|kecap asin
+堅強|tegar
+減輕|meringankan
+簡直|benar-benar
+建立|mendirikan
+建設|membangun
+驕傲|sombong; bangga
+交流|bertukar
+郊區|pinggiran kota
+交友|berteman
+角度|sudut
+教材|bahan ajar
+教導|mendidik
+教法|metode mengajar
+教練|pelatih
+教師|guru
+教堂|gereja
+教訓|pelajaran (dari pengalaman)
+加強|memperkuat
+加入|bergabung
+家鄉|kampung halaman
+家長|orang tua murid
+假如|seandainya
+假裝|berpura-pura
+價值|nilai
+接觸|bersentuhan, kontak
+結|simpul; mengikat
+節|hari raya; kata bantu jam pelajaran
+結局|akhir cerita
+姊妹|kakak beradik perempuan
+金子|emas
+僅|hanya
+僅僅|hanya saja
+盡|sepenuhnya
+經|melalui
+經費|dana
+儘管|meskipun
+進一步|lebih lanjut
+酒吧|bar
+救|menolong
+就算|sekalipun
+舅舅|paman (saudara ibu)
+舅媽|bibi (istri paman)
+居住|tinggal
+舉辦|menyelenggarakan
+舉手|mengangkat tangan
+聚|berkumpul
+距|berjarak
+距離|jarak
+劇本|naskah
+劇情|alur cerita
+具有|memiliki
+絕對|mutlak
+角色|peran
+軍隊|tentara
+軍人|prajurit
+卡車|truk
+開花|berbunga
+開朗|ceria
+看不起|meremehkan
+科|jurusan, bagian
+科學|ilmu pengetahuan
+可靠|dapat diandalkan
+可憐|kasihan
+渴望|mendambakan
+可惡|menyebalkan
+刻|seperempat jam; mengukir
+克|gram
+課程|kurikulum
+課堂|kelas
+課文|teks pelajaran
+克服|mengatasi
+肯|mau
+肯定|pasti
+空間|ruang
+空軍|angkatan udara
+恐怕|jangan-jangan
+口味|selera
+寬|lebar
+況且|lagi pula
+誇張|berlebihan
+擴大|memperluas
+拉肚子|diare
+藍|biru
+浪漫|romantis
+老公|suami
+老虎|harimau
+老婆|istri
+老實|jujur
+老是|selalu (mengeluh)
+樂|senang
+樂觀|optimis
+樂趣|kesenangan
+淚|air mata
+冷淡|dingin, cuek
+力|tenaga
+里|li (setengah km)
+練|berlatih
+戀愛|berpacaran
+良好|baik
+連續劇|sinetron
+了不起|hebat
+離婚|bercerai
+裡邊|di dalam
+厲害|hebat; parah
+理解|memahami
+理論|teori
+禮堂|aula
+力量|kekuatan
+領|menerima; memimpin
+領導|pemimpin
+靈魂|jiwa
+領域|bidang
+令|membuat; perintah
+留言|meninggalkan pesan
+流血|berdarah
+理想|cita-cita
+利益|keuntungan
+綠|hijau
+律師|pengacara
+錄|merekam
+錄取|diterima (sekolah/kerja)
+錄音|rekaman
+露營|berkemah
+龍|naga
+輪胎|ban
+嘛|partikel (kan, dong)
+滿足|puas
+慢用|silakan dinikmati
+毛筆|kuas tulis
+毛病|kebiasaan buruk; kerusakan
+馬桶|kloset
+碼頭|dermaga
+螞蟻|semut
+玫瑰|mawar
+美好|indah
+迷人|memesona
+密切|erat
+面積|luas
+面前|di depan
+麵條|mi
+秒|detik
+描寫|menggambarkan
+米飯|nasi
+米粉|bihun
+秘密|rahasia
+明白|mengerti; jelas
+名詞|kata benda
+民國|Republik (tahun Minguo)
+明顯|jelas, nyata
+明星|bintang (artis)
+命|nyawa; nasib
+民族|bangsa, suku
+摸|meraba
+某|suatu, tertentu
+木|kayu
+目前|saat ini
+木頭|kayu
+奶|susu
+南方|selatan
+難怪|pantas saja
+難看|jelek
+腦|otak
+腦子|otak
+拿手|ahli, jago
+能夠|mampu
+年代|era, dekade
+年齡|umur
+年年|tiap tahun
+牛仔褲|celana jins
+農業|pertanian
+女士|nyonya, ibu
+喔|oh
+哦|oh
+排|baris; mengantre
+牌子|merek; papan
+盼望|mengharapkan
+培養|membina
+配|mencocokkan
+配合|bekerja sama, menyesuaikan
+碰|menyentuh
+碰到|bertemu
+碰上|kebetulan menemui
+批評|mengkritik
+皮|kulit
+皮帶|ikat pinggang
+騙子|penipu
+坪|ping (3,3 m²)
+平|datar; seri
+平安|selamat
+平等|setara
+平時|biasanya
+平原|dataran
+破壞|merusak
+普遍|umum, merata
+氣|udara; marah
+鉛筆|pensil
+謙虛|rendah hati
+強盜|perampok
+強調|menekankan
+搶|merebut
+欺負|menindas
+其次|kedua; selanjutnya
+期間|selama
+起飛|lepas landas
+親|mencium; kandung
+親切|ramah
+親手|dengan tangan sendiri
+親眼|dengan mata sendiri
+親自|secara pribadi
+清|jernih
+青年|pemuda
+青少年|remaja
+晴|cerah
+情|perasaan
+情人|kekasih
+請教|minta petunjuk
+請求|permohonan
+窮|miskin
+求|memohon
+球場|lapangan bola
+球賽|pertandingan bola
+球員|pemain bola
+企業|perusahaan
+去世|meninggal dunia
+全球|seluruh dunia
+取代|menggantikan
+卻|tetapi, malah
+忍|menahan
+認|mengenali
+認得|kenal
+扔|membuang
+仍|masih
+人家|orang lain
+人間|dunia manusia
+人類|umat manusia
+人們|orang-orang
+人民|rakyat
+人人|setiap orang
+人數|jumlah orang
+人物|tokoh
+忍耐|bersabar
+熱水|air panas
+日出|matahari terbit
+日期|tanggal
+如|seperti
+如此|begitu
+如下|sebagai berikut
+如意|sesuai harapan
+弱|lemah
+森林|hutan
+失戀|patah hati
+失去|kehilangan
+獅子|singa
+時代|zaman
+實話|kata jujur
+實際|nyata, praktis
+時刻|saat; jadwal
+實力|kemampuan nyata
+石頭|batu
+實行|melaksanakan
+石油|minyak bumi
+實在|sungguh
+使得|menyebabkan
+事業|karier, usaha
+事實|fakta
+市長|wali kota
+殺|membunuh
+晒|menjemur
+傷害|melukai
+商品|barang dagangan
+商業|perdagangan
+上當|tertipu
+上帝|Tuhan
+上街|turun ke jalan
+山區|daerah pegunungan
+燒|membakar
+蛇|ular
+設備|peralatan
+設計|desain
+升|naik
+聲|suara
+生|melahirkan; mentah
+生產|memproduksi
+聲調|nada
+生動|hidup, menarik
+生命|kehidupan
+深入|mendalam
+身上|pada diri
+省|provinsi; menghemat
+剩|tersisa
+收穫|hasil
+收音機|radio
+受得了|tahan
+輸|kalah
+舒適|nyaman
+數|menghitung
+水餃|pangsit rebus
+水平|taraf
+睡著|tertidur
+樹木|pepohonan
+說法|pendapat
+說起來|kalau dibicarakan
+思考|berpikir
+思想|pemikiran
+似乎|seolah-olah
+寺廟|kuil
+算了|sudahlah
+隨時|kapan saja
+所謂|yang disebut
+抬|mengangkat
+態度|sikap
+堂|kata bantu pelajaran; balai
+躺|berbaring
+談話|berbincang
+特地|khusus, sengaja
+特色|ciri khas
+特殊|khusus
+田|sawah
+天堂|surga
+天天|setiap hari
+天下|seluruh dunia
+題材|bahan, tema
+提到|menyebutkan
+體會|memahami (lewat pengalaman)
+體力|tenaga fisik
+體貼|perhatian
+貼|menempel
+鐵路|rel kereta
+聽起來|kedengarannya
+聽眾|pendengar
+挺|cukup, sangat
+通|tembus; lancar
+同|sama
+同情|bersimpati
+痛苦|menderita
+投資|berinvestasi
+土|tanah
+團體|kelompok
+團圓|berkumpul (keluarga)
+土地|lahan
+推|mendorong
+推銷|memasarkan
+退步|mundur
+兔子|kelinci
+外邊|di luar
+外文|bahasa asing
+外語|bahasa asing
+外祖父|kakek (dari ibu)
+外祖母|nenek (dari ibu)
+玩具|mainan
+萬一|seandainya
+網|jaring; internet
+往往|sering kali
+娃娃|boneka
+維持|mempertahankan
+微笑|tersenyum
+偉大|agung, hebat
+為|untuk; menjadi
+未來|masa depan
+位置|posisi
+溫暖|hangat
+溫柔|lembut
+文字|tulisan
+問好|menyampaikan salam
+問候|menanyakan kabar
+握手|berjabat tangan
+無|tidak ada
+無法|tidak bisa
+無論如何|bagaimanapun
+無窮|tak terbatas
+無所謂|tidak masalah
+物價|harga barang
+西北|barat laut
+西餐|masakan Barat
+西方|Barat
+西南|barat daya
+吸毒|memakai narkoba
+犧牲|berkorban
+吸收|menyerap
+吸引|menarik
+喜愛|menyukai
+細|halus, tipis
+戲|pertunjukan
+戲劇|drama
+系統|sistem
+嚇|mengejutkan
+相對|relatif
+相反|berlawanan
+相關|terkait
+香水|parfum
+詳細|terperinci
+想到|teringat
+想像|membayangkan
+項|butir, item
+相聲|lawak dialog
+現實|kenyataan
+現象|fenomena
+限制|membatasi
+小組|kelompok kecil
+效果|efek
+笑話|lelucon
+孝順|berbakti
+校長|kepala sekolah
+嚇一跳|kaget
+協助|membantu
+血|darah
+謝|berterima kasih
+心得|pelajaran yang didapat
+心理|psikologi
+心意|niat baik
+欣賞|menikmati, mengagumi
+新生|siswa baru
+信心|kepercayaan diri
+行動|tindakan
+形容|menggambarkan
+行為|perilaku
+醒|bangun
+醒來|terbangun
+性別|jenis kelamin
+性格|watak
+幸好|untungnya
+幸虧|untungnya
+幸運|beruntung
+兇|galak
+熊貓|panda
+修|memperbaiki
+修改|merevisi
+需求|kebutuhan
+學問|ilmu
+尋找|mencari
+鴨子|bebek
+牙|gigi
+演|memerankan
+演出|pertunjukan
+羊|kambing, domba
+陽光|sinar matahari
+樣樣|segala macam
+煙火|kembang api
+眼光|pandangan
+演講|pidato
+眼淚|air mata
+演員|aktor
+咬|menggigit
+要不然|kalau tidak
+要不是|kalau bukan karena
+要緊|penting
+也好|juga baik
+頁|halaman
+夜裡|malam hari
+一般來說|umumnya
+一方面|di satu sisi
+衣櫃|lemari pakaian
+依靠|bergantung
+一連|berturut-turut
+一生|seumur hidup
+一時|sementara
+一同|bersama
+一向|selalu
+以|dengan; untuk
+以及|serta
+以來|sejak
+以免|agar tidak
+藝術|seni
+意義|makna
+陰|mendung
+因此|oleh karena itu
+音響|pengeras suara
+引起|menimbulkan
+英俊|tampan
+影片|video, film
+擁有|memiliki
+用法|cara pakai
+優秀|unggul
+遊客|wisatawan
+由於|karena
+有效|efektif; berlaku
+友誼|persahabatan
+愉快|menyenangkan
+噢|oh
+玉|giok
+玉米|jagung
+預備|bersiap
+預習|mempelajari terlebih dahulu
+樂團|band
+雲|awan
+運氣|keberuntungan
+在於|terletak pada
+早日|segera
+早晚|pagi dan malam; cepat atau lambat
+噪音|kebisingan
+知|tahu
+之後|setelah
+之前|sebelum
+直|lurus; terus
+直到|sampai
+值得|layak
+殖民地|tanah jajahan
+職員|pegawai
+指|menunjuk
+制度|sistem
+智慧|kebijaksanaan
+至於|mengenai
+摘|memetik
+暫時|sementara
+戰爭|perang
+掌握|menguasai
+障礙|hambatan
+著急|cemas
+招牌|papan nama
+珍貴|berharga
+真理|kebenaran
+真實|nyata
+真是|sungguh
+真心|tulus
+真正|sejati
+整齊|rapi
+政治|politik
+哲學|filsafat
+這樣子|seperti ini
+中部|bagian tengah
+中餐|masakan Tionghoa
+周圍|sekeliling
+煮|memasak (merebus)
+主動|inisiatif
+主婦|ibu rumah tangga
+主任|kepala bagian
+助|membantu
+祝福|memberkati
+助理|asisten
+著名|terkenal
+狀態|keadaan
+專心|fokus
+專業|profesional; jurusan
+追求|mengejar
+仔細|teliti
+自從|sejak
+自動|otomatis
+自殺|bunuh diri
+自在|bebas, santai
+總而言之|singkatnya
+總算|akhirnya
+總統|presiden
+總之|pokoknya
+走走|jalan-jalan
+組|kelompok
+祖父|kakek
+祖母|nenek
+祖先|leluhur
+醉|mabuk
+最初|mula-mula
+最佳|terbaik
+尊敬|menghormati
+作|membuat
+做夢|bermimpi
+作品|karya
+做事|bekerja
+愛好|hobi; menggemari
+愛護|menyayangi, melindungi
+愛人|pasangan (suami/istri)
+哎呀|aduh
+哎喲|aduh (kesakitan)
+癌症|kanker
+案子|kasus, perkara
+骯髒|kotor, jorok
+按時|tepat waktu
+安慰|menghibur
+暗中|diam-diam
+安裝|memasang
+熬|merebus lama; bertahan
+拔|mencabut
+罷工|mogok kerja
+敗|kalah
+拜|menyembah; mengunjungi
+拜訪|berkunjung
+拜年|mengucapkan selamat tahun baru
+拜託|tolong (mohon)
+擺脫|melepaskan diri
+罷了|hanya saja
+拌|mengaduk
+般|semacam
+磅|pon (berat)
+棒子|tongkat
+辦公|bekerja di kantor
+傍晚|senja
+半路|di tengah jalan
+半數|separuh jumlah
+扮演|memerankan
+班長|ketua kelas
+報|melapor; koran
+保|menjaga
+寶|harta
+保持|mempertahankan
+報仇|membalas dendam
+保存|menyimpan
+報答|membalas budi
+報導|liputan berita
+暴力|kekerasan
+保留|menyisakan, mempertahankan
+報社|kantor surat kabar
+保衛|membela
+暴躁|pemarah
+爆炸|meledak
+保障|menjamin
+備|menyiapkan
+悲劇|tragedi
+背面|sisi belakang
+悲痛|duka mendalam
+背心|rompi
+奔|berlari kencang
+本領|kemampuan
+奔跑|berlari
+本身|itu sendiri
+本土|lokal, tanah air
+笨重|berat, kikuk
+閉|menutup
+便|lalu; praktis
+扁|pipih
+編|menyusun; menganyam
+變動|perubahan
+便利|praktis
+表情|ekspresi wajah
+標題|judul
+表揚|memuji
+標誌|tanda, logo
+彼此|satu sama lain
+比例|proporsi
+丙|ketiga (urutan)
+病毒|virus
+病房|bangsal
+並且|dan juga
+病情|kondisi penyakit
+筆試|ujian tertulis
+鼻涕|ingus
+薄|tipis
+撥|memutar (nomor)
+菠菜|bayam
+波動|fluktuasi
+玻璃|kaca
+薄弱|lemah
+捕|menangkap
+補|menambal; melengkapi
+不安|gelisah
+補償|kompensasi
+不成|tidak jadi
+補充|menambahkan
+不當|tidak pantas
+不得已|terpaksa
+部隊|pasukan
+不敢當|tidak berani menerima (merendah)
+布告|pengumuman
+布告欄|papan pengumuman
+不顧|tidak menghiraukan
+不見得|belum tentu
+不僅|tidak hanya
+補課|kelas pengganti
+不良|buruk
+不平|tidak adil
+不然|kalau tidak
+補習|les tambahan
+不許|tidak boleh
+不宜|tidak cocok
+不由得|tanpa sadar
+部長|menteri
+不止|lebih dari
+補助|subsidi
+踩|menginjak
+採|memetik; memakai
+財產|harta
+財富|kekayaan
+採購|pengadaan, membeli
+裁判|wasit
+彩色|berwarna
+裁員|PHK
+蠶|ulat sutra
+慘|tragis
+藏|menyembunyikan
+慚愧|malu (merasa bersalah)
+參與|ikut serta
+操心|khawatir
+操作|mengoperasikan
+冊|jilid
+策略|strategi
+測驗|tes
+插|menyisipkan
+差錯|kesalahan
+插花|merangkai bunga
+茶會|jamuan teh
+拆|membongkar
+差距|selisih
+產|menghasilkan
+長處|kelebihan
+場地|lokasi
+長方形|persegi panjang
+長久|lama
+廠商|produsen
+常識|pengetahuan umum
+場所|tempat
+長途|jarak jauh
+產業|industri
+朝|menghadap
+抄|menyalin
+超出|melebihi
+潮流|tren
+吵鬧|berisik
+鈔票|uang kertas
+超人|manusia super
+潮溼|lembap
+超越|melampaui
+超重|kelebihan berat
+插圖|ilustrasi
+茶葉|daun teh
+扯|menarik, merobek
+澈底|tuntas
+沉|tenggelam
+稱|menyebut; menimbang
+撐|menopang
+成本|biaya produksi
+成交|transaksi jadi
+誠懇|tulus
+成立|didirikan
+成人|orang dewasa
+成天|sepanjang hari
+成為|menjadi
+呈現|menampilkan
+程序|prosedur
+誠意|ketulusan
+成語|peribahasa
+陳列|memajang
+遲|terlambat
+翅膀|sayap
+吃虧|rugi
+持續|berlanjut
+遲早|cepat atau lambat
+沖|membilas; menyeduh
+衝|menerjang
+崇拜|memuja
+充分|cukup, penuh
+崇高|luhur
+充滿|penuh dengan
+衝突|konflik
+充足|cukup
+愁|cemas
+抽屜|laci
+處|tempat; menangani
+傳播|menyebarkan
+傳達|menyampaikan
+傳單|selebaran
+幢|kata bantu gedung
+闖|menerobos
+床單|seprai
+窗口|loket; jendela
+創新|inovasi
+創作|berkarya
+傳染|menular
+傳說|legenda
+傳送|mengirim
+初步|tahap awal
+出產|menghasilkan
+處處|di mana-mana
+儲存|menyimpan
+處罰|menghukum
+除非|kecuali
+初級|tingkat dasar
+出境|keluar negeri (imigrasi)
+純|murni
+出色|menonjol
+出身|asal-usul
+出事|terjadi kecelakaan
+出售|menjual
+出席|hadir
+儲蓄|menabung
+出院|keluar rumah sakit
+刺|menusuk; duri
+詞典|kamus
+詞彙|kosakata
+次數|frekuensi
+此外|selain itu
+從此|sejak itu
+從沒|belum pernah
+從事|bekerja di bidang
+湊|mengumpulkan
+催|mendesak
+促進|mendorong, memajukan
+搓|menggosok
+措施|langkah, tindakan
+錯字|salah tulis
+大半|sebagian besar
+打扮|berdandan
+大便|buang air besar
+大膽|berani
+達到|mencapai
+大地|bumi
+大都|sebagian besar
+打斷|memotong (pembicaraan)
+大哥|kakak tertua
+代|generasi; mewakili
+帶動|mendorong
+大夫|dokter
+代溝|kesenjangan generasi
+待會|sebentar lagi
+代價|harga, pengorbanan
+貸款|pinjaman
+代理|mewakili, agen
+帶路|menunjukkan jalan
+待遇|gaji, perlakuan
+大街|jalan raya
+大力|sekuat tenaga
+大量|dalam jumlah besar
+單|tunggal; daftar
+單子|daftar, formulir
+大腦|otak besar
+蛋白質|protein
+擔保|menjamin
+單調|monoton
+擋|menghalangi
+檔案|berkas
+當初|semula
+當選|terpilih
+膽量|keberanian
+誕生|lahir
+耽誤|menunda, menghambat
+膽小|penakut
+道路|jalan
+倒楣|sial
+大清早|pagi-pagi buta
+打擾|mengganggu
+大嫂|kakak ipar
+大腿|paha
+大型|berukuran besar
+大意|ceroboh; garis besar
+大有|sangat ada
+打招呼|menyapa
+大致|secara garis besar
+打字|mengetik
+得分|mencetak skor
+得獎|mendapat hadiah
+得了|sudahlah
+登|naik; memuat
+凳子|bangku
+等不及|tak sabar
+登記|mendaftar
+登山|mendaki gunung
+等於|sama dengan
+得罪|menyinggung
+抵|menahan; tiba
+遞|menyerahkan
+滴|tetes
+墊|alas
+電報|telegram
+電動|elektrik; gim video
+典禮|upacara
+電器|alat listrik
+點燃|menyalakan
+電扇|kipas angin
+電視劇|drama TV
+電視台|stasiun TV
+電台|stasiun radio
+點頭|mengangguk
+電線|kabel listrik
+典型|tipikal
+釣|memancing
+雕刻|ukiran
+釣魚|memancing ikan
+低潮|masa terpuruk
+跌|jatuh
+跌倒|terjatuh
+抵抗|melawan
+地面|permukaan tanah
+頂|puncak; kata bantu topi
+丁|keempat (urutan); dadu
+盯|menatap
+訂購|memesan
+訂婚|bertunangan
+定期|berkala
+的確|memang benar
+地毯|karpet
+丟臉|memalukan
+丟人|memalukan
+洞|lubang
+凍|membeku
+動不動|sedikit-sedikit
+動詞|kata kerja
+懂得|memahami
+冬季|musim dingin
+動人|mengharukan
+動身|berangkat
+動手|mulai mengerjakan
+動作|gerakan
+鬥爭|perjuangan
+毒|racun
+賭|berjudi
+斷|putus
+端|membawa (dengan tangan)
+鍛鍊|melatih
+度過|melewati
+隊|tim
+對岸|seberang
+對待|memperlakukan
+對付|menghadapi
+對抗|melawan
+對立|berlawanan
+對於|mengenai
+隊員|anggota tim
+獨立|mandiri
+噸|ton
+蹲|berjongkok
+躲|bersembunyi
+奪|merebut
+多半|kebanyakan
+多多|banyak-banyak
+多數|mayoritas
+多謝|terima kasih banyak
+獨自|sendirian
+鵝|angsa
+惡劣|buruk sekali
+而已|hanya itu
+發動|menyalakan; melancarkan
+發抖|gemetar
+反|terbalik; menentang
+番|kali; macam
+翻|membalik
+犯錯|berbuat salah
+犯法|melanggar hukum
+反覆|berulang-ulang
+防|mencegah
+方|persegi; pihak
+方案|rencana
+放大|memperbesar
+防守|bertahan
+放手|melepaskan
+放鬆|bersantai
+放學|pulang sekolah
+防止|mencegah
+返回|kembali
+反抗|melawan
+繁忙|sibuk
+反面|sisi sebaliknya
+犯人|narapidana
+繁榮|makmur
+反問|bertanya balik
+反映|mencerminkan
+反正|lagi pula
+繁殖|berkembang biak
+犯罪|melakukan kejahatan
+發起|memprakarsai
+發射|meluncurkan
+髮型|gaya rambut
+發行|menerbitkan
+發言|berbicara (di rapat)
+發炎|meradang
+發揚|mengembangkan
+發音|pelafalan
+法院|pengadilan
+法子|cara
+肥|gemuk
+肺|paru-paru
+非法|ilegal
+廢話|omong kosong
+肥胖|kegemukan
+廢氣|gas buang
+廢水|air limbah
+廢物|sampah; tidak berguna
+粉筆|kapur tulis
+分別|berpisah; masing-masing
+分布|tersebar
+奮鬥|berjuang
+紛紛|berbondong-bondong
+吩咐|memerintahkan
+逢|bertemu
+縫|menjahit
+瘋|gila
+諷刺|menyindir
+封建|feodal
+瘋狂|gila-gilaan
+蜂蜜|madu
+分工|pembagian kerja
+風氣|suasana umum
+風趣|jenaka
+風險|risiko
+瘋子|orang gila
+粉紅|merah muda
+分明|jelas
+憤怒|marah besar
+分散|menyebar
+分手|putus (hubungan)
+分數|nilai, skor
+分析|menganalisis
+否定|menyangkal
+否認|menyangkal
+幅|kata bantu lukisan
+扶|memapah
+服|mengenakan; tunduk
+浮|mengapung
+赴|pergi ke
+副|wakil; sepasang
+富|kaya
+輔導|membimbing
+符號|simbol
+附加|tambahan
+婦女|wanita
+夫人|nyonya
+富裕|makmur
+複製|menyalin, menggandakan
+改革|reformasi
+改造|merombak
+改正|membetulkan
+幹|melakukan
+肝|hati (organ)
+乾杯|bersulang
+幹部|kader
+乾脆|langsung saja
+感到|merasa
+感恩|bersyukur
+鋼筆|pena
+港幣|dolar Hong Kong
+港口|pelabuhan
+感激|berterima kasih
+趕緊|cepat-cepat
+幹嘛|ngapain
+感情|perasaan
+感染|infeksi
+幹什麼|sedang apa
+感受|merasakan
+告|memberi tahu; menuntut
+高潮|klimaks
+告辭|berpamitan
+高大|tinggi besar
+高度|ketinggian
+高峰|puncak
+高貴|mulia
+高明|cerdik
+高手|ahli
+高原|dataran tinggi
+隔|terpisah
+割|memotong
+擱|meletakkan
+個別|individual
+各行各業|berbagai profesi
+歌劇|opera
+根本|sama sekali; dasar
+歌手|penyanyi
+各自|masing-masing
+供|menyediakan
+工夫|waktu, usaha
+公公|mertua laki-laki
+工會|serikat pekerja
+公開|terbuka
+公立|negeri
+公平|adil
+工錢|upah
+公式|rumus
+供應|memasok
+公用|umum
+公元|Masehi
+工資|gaji
+構成|membentuk
+構造|struktur
+鼓|gendang
+掛號信|surat tercatat
+怪不得|pantas saja
+慣|terbiasa
+罐子|toples
+管道|saluran
+官方|resmi
+廣|luas
+廣大|luas
+廣泛|luas, meluas
+廣闊|luas
+光亮|terang
+光臨|kedatangan (Anda)
+光明|cerah
+光榮|kehormatan
+光是|hanya
+光線|cahaya
+關鍵|kunci
+冠軍|juara
+慣例|kebiasaan
+關上|menutup
+罐頭|makanan kaleng
+官員|pejabat
+管制|mengendalikan
+瓜子|kuaci
+孤單|kesepian
+古典|klasik
+跪|berlutut
+規畫|rencana
+規律|keteraturan
+規則|aturan
+貴族|bangsawan
+估計|memperkirakan
+鼓勵|mendorong, memberi semangat
+滾|berguling
+裹|membungkus
+鍋子|panci
+過程|proses
+過度|berlebihan
+過渡|peralihan
+國會|parlemen
+國籍|kewarganegaraan
+國際|internasional
+國立|negeri (nasional)
+過節|merayakan hari raya
+過濾|menyaring
+國旗|bendera nasional
+過世|meninggal
+國中|SMP
+骨頭|tulang
+顧問|konsultan
+鼓舞|menyemangati
+故鄉|kampung halaman
+姑丈|suami bibi
+鼓掌|bertepuk tangan
+還不如|lebih baik
+害處|kerugian
+海關|bea cukai
+海軍|angkatan laut
+海外|luar negeri
+海峽|selat
+喊|berteriak
+寒冷|dingin
+含量|kandungan
+耗|menghabiskan
+好客|ramah pada tamu
+好奇|penasaran
+毫無|sama sekali tidak
+好在|untungnya
+號召|menyerukan
+何必|buat apa
+合不來|tidak cocok
+合成|sintesis
+合得來|cocok (akur)
+合法|legal
+和好|berbaikan
+合乎|sesuai
+嘿|hei
+黑暗|gelap
+黑夜|malam gelap
+何況|apalagi
+合理|masuk akal
+河流|sungai
+橫|melintang
+痕跡|jejak
+和平|damai
+和氣|ramah
+合算|untung, sepadan
+猴子|monyet
+後代|keturunan
+後方|belakang
+後果|akibat
+後頭|belakang
+後退|mundur
+後院|halaman belakang
+戶|rumah tangga
+呼|menghembuskan
+鬍子|janggut, kumis
+划|mendayung
+化|berubah; -isasi
+花草|bunga dan rumput
+花費|biaya
+壞蛋|orang jahat
+懷念|merindukan
+懷孕|hamil
+畫面|gambar, adegan
+慌|panik
+皇帝|kaisar
+黃豆|kedelai
+黃昏|senja
+緩和|meredakan
+歡呼|bersorak
+歡樂|keceriaan
+緩慢|lambat
+歡喜|gembira
+幻想|khayalan
+花盆|pot bunga
+花瓶|vas bunga
+華僑|Tionghoa perantauan
+花色|motif
+花生|kacang tanah
+化學|kimia
+化妝|berdandan
+化裝|menyamar
+蝴蝶|kupu-kupu
+互動|interaksi
+灰|abu
+揮|melambaikan
+回電|menelepon balik
+回教|Islam
+灰色|abu-abu
+回頭|menoleh; nanti
+灰心|putus asa
+回憶|kenangan
+會員|anggota
+忽略|mengabaikan
+混|mencampur
+昏倒|pingsan
+混合|campuran
+昏迷|koma
+獲|memperoleh
+禍|bencana
+火柴|korek api
+獲得|memperoleh
+或多或少|sedikit banyak
+活該|rasakan!
+活力|vitalitas
+貨物|barang
+活躍|aktif
+火災|kebakaran
+忽視|mengabaikan
+戶外|luar ruangan
+呼吸|bernapas
+互助|saling bantu
+級|tingkat
+集|mengumpulkan; episode
+夾|menjepit
+嫁|menikah (perempuan)
+甲|pertama (urutan)
+家電|peralatan rumah tangga elektronik
+建|membangun
+箭|panah
+揀|memilih
+撿|memungut
+尖|tajam, runcing
+兼|merangkap
+煎|menggoreng (sedikit minyak)
+剪刀|gunting
+堅定|teguh
+江|sungai besar
+將|akan
+降價|turun harga
+獎金|bonus
+獎品|hadiah
+建國|mendirikan negara
+將要|akan
+漸漸|perlahan-lahan
+間接|tidak langsung
+堅決|tegas
+鍵盤|keyboard
+健全|sehat, sempurna
+尖銳|tajam
+監視|mengawasi
+監獄|penjara
+較|relatif; dibanding
+角|sudut; tanduk; 10 sen
+澆|menyiram
+腳步|langkah kaki
+交代|menjelaskan, menitipkan
+叫喊|berteriak
+教會|gereja (organisasi)
+交際|bergaul
+角落|sudut
+郊外|pinggiran kota
+交往|bergaul; berpacaran
+教學|pengajaran
+交易|transaksi
+假期|liburan
+家事|pekerjaan rumah tangga
+駕駛|mengemudi
+加速|mempercepat
+加以|melakukan (terhadap)
+基本上|pada dasarnya
+疾病|penyakit
+嫉妒|iri
+屆|angkatan
+解|melepas; memecahkan
+解除|membatalkan
+解答|jawaban
+接待|menyambut
+接到|menerima
+街道|jalan
+階段|tahap
+結合|menggabungkan
+接見|menerima (tamu resmi)
+接近|mendekati
+結論|kesimpulan
+節慶|perayaan
+結算|melunasi
+街頭|jalanan
+接下來|selanjutnya
+界線|batas
+截止|batas akhir
+戒指|cincin
+及格|lulus (nilai)
+機構|lembaga
+機關|instansi
+計較|perhitungan
+基金|dana
+急忙|tergesa-gesa
+浸|merendam
+靜|tenang
+竟|ternyata
+鏡子|cermin
+敬愛|menghormati dan mencintai
+警告|memperingatkan
+淨化|memurnikan
+敬酒|bersulang
+京劇|opera Peking
+敬禮|memberi hormat
+精力|tenaga
+經歷|pengalaman
+竟然|tak disangka
+驚人|mencengangkan
+景色|pemandangan
+精細|teliti, halus
+經營|mengelola usaha
+今後|mulai sekarang
+進口|impor
+近來|akhir-akhir ini
+盡力|berusaha sekuat tenaga
+盡量|sebisa mungkin
+儘量|sebisa mungkin
+金錢|uang
+金融|keuangan
+近視|rabun jauh
+金屬|logam
+極其|amat sangat
+肌肉|otot
+即使|meskipun
+技術|teknologi, teknik
+計算|menghitung
+酒會|pesta koktail
+救火|memadamkan api
+究竟|sebenarnya
+就是說|artinya
+就業|bekerja, mendapat kerja
+糾正|mengoreksi
+機械|mesin
+記性|daya ingat
+集郵|mengoleksi perangko
+記載|mencatat
+急診|gawat darurat
+集中|memusatkan
+記住|mengingat
+局|biro; babak
+具|kata bantu alat
+卷|gulungan; jilid
+捲|menggulung
+捐|menyumbang
+捐款|donasi
+具備|memiliki
+聚餐|makan bersama
+劇場|teater
+巨大|raksasa
+決|memutuskan
+絕不|sama sekali tidak
+絕大部分|sebagian besar
+覺悟|kesadaran
+鞠躬|membungkuk hormat
+聚集|berkumpul
+俱樂部|klub
+舉例|memberi contoh
+劇烈|hebat, keras
+居民|penduduk
+軍|tentara
+軍事|militer
+據說|katanya
+具體|konkret
+劇院|gedung teater
+卡|kartu; tersangkut
+開除|memecat
+開動|mulai makan; menjalankan
+開發|mengembangkan
+開戶|membuka rekening
+開課|membuka kelas
+開明|berpikiran terbuka
+開設|membuka
+開拓|merintis
+開演|mulai pertunjukan
+砍|menebang
+看得起|menghargai
+抗議|protes
+看家|menjaga rumah
+看來|tampaknya
+看樣子|kelihatannya
+考察|meninjau
+靠近|mendekati
+考卷|kertas ujian
+考慮|mempertimbangkan
+考取|lulus ujian masuk
+卡通|kartun
+客房|kamar tamu
+客觀|objektif
+科目|mata pelajaran
+課外|ekstrakurikuler
+可喜|menggembirakan
+可笑|menggelikan
+恐怖|mengerikan
+空前|belum pernah terjadi
+控制|mengendalikan
+空中|di udara
+扣|memotong (potongan); mengancingkan
+口才|kefasihan bicara
+口號|slogan
+口紅|lipstik
+口氣|nada bicara
+口試|ujian lisan
+口水|air liur
+口音|logat
+口語|bahasa lisan
+跨|melangkahi
+誇|memuji
+會計|akuntan
+快速|cepat
+誇獎|memuji
+款式|model
+喇叭|terompet; klakson
+來回|bolak-balik
+來臨|datang
+來往|bergaul; lalu-lalang
+來信|surat masuk
+來源|sumber
+來自|berasal dari
+爛|busuk; hancur
+懶得|malas
+狼|serigala
+浪|ombak
+濫用|menyalahgunakan
+牢|kuat; penjara
+撈|meraup
+老百姓|rakyat biasa
+老大|anak sulung; bos
+嘮叨|cerewet
+勞動|kerja fisik
+勞工|buruh
+老家|kampung halaman
+勞力|tenaga kerja
+老年|usia lanjut
+牢騷|keluhan
+老實說|terus terang
+蠟燭|lilin
+類似|mirip
+類型|tipe
+冷靜|tenang
+冷門|tidak populer
+冷飲|minuman dingin
+樂意|bersedia
+理|mengurus; menghiraukan
+禮|hadiah; etiket
+立|berdiri
+利|keuntungan
+粒|butir
+梨子|pir
+倆|berdua
+諒解|memaklumi
+糧食|bahan pangan
+聯合|bersatu
+聯合國|PBB
+連接|menyambung
+連忙|bergegas
+連續|berturut-turut
+立場|pendirian
+列|barisan
+裂|retak
+立即|segera
+淋|kehujanan; menyiram
+臨|menjelang
+凌晨|dini hari
+領帶|dasi
+靈活|lincah, fleksibel
+零件|suku cadang
+零售|eceran
+領土|wilayah
+零下|di bawah nol
+領先|memimpin
+領袖|pemimpin
+臨時|sementara
+禮品|cendera mata
+力氣|tenaga
+利潤|laba
+裡頭|di dalam
+溜|menyelinap
+溜冰|bermain sepatu roda/es
+流動|mengalir
+流利|lancar
+留念|kenang-kenangan
+例外|pengecualian
+理由|alasan
+嘍|partikel (lho)
+摟|merangkul
+露|menampakkan
+路燈|lampu jalan
+綠豆|kacang hijau
+略|sedikit; meringkas
+陸軍|angkatan darat
+論|membahas
+輪子|roda
+輪船|kapal uap
+論文|skripsi, tesis
+落|jatuh
+落後|tertinggal
+落實|melaksanakan
+落伍|ketinggalan zaman
+路線|rute
+旅行社|agen perjalanan
+陸續|satu demi satu
+錄用|merekrut
+麻|kesemutan; rami
+馬虎|ceroboh
+埋|mengubur
+買單|membayar tagihan
+買賣|jual beli
+賣座|laris
+忙碌|sibuk
+盲目|membabi buta
+漫畫|komik
+冒|mengeluarkan (uap); berisiko
+矛盾|kontradiksi
+麻雀|burung gereja
+煤|batu bara
+美觀|indah dipandang
+梅花|bunga plum
+魅力|daya tarik
+美妙|indah
+美容院|salon kecantikan
+美食|kuliner
+媒體|media
+猛|hebat, garang
+夢到|bermimpi tentang
+悶熱|gerah
+門診|rawat jalan
+迷|terpikat; penggemar
+密|rapat, rahasia
+棉|kapas
+棉被|selimut
+免得|supaya tidak
+面對|menghadapi
+麵粉|tepung terigu
+棉花|kapas
+面臨|menghadapi
+面貌|wajah, rupa
+勉強|terpaksa
+面談|wawancara
+面子|gengsi, muka
+妙|indah, cerdik
+滅亡|binasa
+蜜蜂|lebah
+迷糊|linglung
+名稱|nama
+名單|daftar nama
+明亮|terang
+命令|perintah
+明明|jelas-jelas
+名牌|merek terkenal
+名片|kartu nama
+明確|jelas
+命運|nasib
+民間|rakyat
+民謠|lagu rakyat
+民眾|masyarakat
+民主|demokrasi
+迷失|tersesat
+秘書|sekretaris
+迷信|takhayul
+抹|mengoleskan
+磨|menggosok, menggiling
+末|akhir
+模仿|meniru
+模糊|kabur, samar
+模型|model
+模樣|rupa
+目的地|tempat tujuan
+目錄|daftar isi
+奶粉|susu bubuk
+耐用|awet
+難道|masakan, apakah
+難得|jarang
+難受|tidak enak (badan/hati)
+男性|pria
+難以|sulit untuk
+鬧|ribut
+腦袋|kepala
+腦筋|pikiran
+鬧區|pusat keramaian
+哪怕|sekalipun
+內部|internal
+內地|pedalaman
+內行|ahli
+內科|penyakit dalam
+能幹|cakap
+泥|lumpur
+膩|bosan; berminyak
+黏|lengket
+尿|air seni
+捏|mencubit
+寧可|lebih baik
+寧願|lebih memilih
+泥土|tanah
+鈕扣|kancing
+濃|pekat
+農場|peternakan, ladang
+農產品|hasil pertanian
+農村|desa
+弄錯|keliru
+濃厚|kental, kuat
+農民|petani
+農藥|pestisida
+暖|hangat
+暖氣|pemanas
+女性|wanita
+偶然|kebetulan
+派|mengutus; aliran
+排斥|menolak
+排列|menyusun
+排球|bola voli
+攀|memanjat
+判斷|menilai
+炮|meriam; petasan
+砲|meriam
+賠|mengganti rugi
+賠償|ganti rugi
+佩服|kagum
+陪同|menemani
+盆|baskom
+噴|menyemprot
+捧|menangkup
+碰見|kebetulan bertemu
+膨脹|memuai
+匹|kata bantu kuda
+披|menyampirkan
+騙|menipu
+偏|miring; berat sebelah
+片面|sepihak
+偏食|pilih-pilih makanan
+偏向|condong
+片子|film
+飄|melayang
+屁股|pantat
+疲倦|lelah
+疲勞|kelelahan
+品德|akhlak
+平衡|seimbang
+平靜|tenang
+平均|rata-rata
+乒乓球|tenis meja
+拼命|mati-matian
+聘請|mempekerjakan
+貧窮|miskin
+批判|mengkritik
+脾氣|watak, emosi
+頗|cukup, agak
+破爛|compang-camping
+破裂|pecah
+婆婆|ibu mertua
+迫切|mendesak
+撲|menerkam
+鋪|menghamparkan
+瀑布|air terjun
+普及|merata, populer
+撲滅|memadamkan
+普通話|bahasa Mandarin standar
+其|nya; itu
+棋|catur
+齊|rapi; lengkap
+旗子|bendera
+妻|istri
+欠|berutang
+牽|menuntun
+遷|pindah
+簽訂|menandatangani (perjanjian)
+前方|depan
+槍|senapan
+牆|dinding
+強大|kuat
+搶救|menyelamatkan (darurat)
+強烈|kuat, hebat
+強迫|memaksa
+強人|orang kuat
+前進|maju
+前頭|depan
+前途|masa depan, prospek
+千萬|jangan sampai; sepuluh juta
+前往|pergi ke
+歉意|permintaan maaf
+前院|halaman depan
+簽約|menandatangani kontrak
+簽字|menandatangani
+巧|kebetulan; terampil
+瞧|melihat
+敲|mengetuk
+巧妙|cerdik
+悄悄|diam-diam
+器材|peralatan
+起初|mula-mula
+期待|menantikan
+氣憤|geram
+氣氛|suasana
+器官|organ
+氣候|iklim
+起火|terbakar
+親愛|tersayang
+青|hijau biru; muda
+清晨|pagi buta
+清除|membersihkan
+輕傷|luka ringan
+輕視|meremehkan
+情書|surat cinta
+清晰|jelas
+傾向|kecenderungan
+清醒|sadar
+情緒|emosi
+侵害|merugikan
+親口|dari mulut sendiri
+勤勞|rajin
+親戚|kerabat
+親人|keluarga dekat
+侵入|menyerbu masuk
+寢室|kamar asrama
+旗袍|qipao
+欺騙|menipu
+齊全|lengkap
+歧視|diskriminasi
+企圖|berusaha (niat)
+球隊|tim bola
+求婚|melamar
+秋季|musim gugur
+球鞋|sepatu olahraga
+期望|harapan
+氣味|bau
+氣息|napas; nuansa
+汽油|bensin
+其餘|sisanya
+娶|menikahi (istri)
+勸|menasihati
+圈|lingkaran
+全家|seluruh keluarga
+全面|menyeluruh
+全體|semua anggota
+拳頭|kepalan tangan
+區別|perbedaan
+取得|memperoleh
+缺|kurang
+缺乏|kekurangan
+缺少|kurang
+確實|memang benar
+缺席|absen
+群|kelompok
+群眾|massa
+取笑|mengejek
+曲折|berliku
+染|mewarnai
+然而|namun
+讓步|mengalah
+燃料|bahan bakar
+燃燒|membakar
+繞|memutar, berkeliling
+惹|memancing (masalah)
+熱愛|sangat mencintai
+熱量|kalori
+熱烈|meriah
+熱門|populer
+任|menjabat; terserah
+忍不住|tidak tahan
+人才|orang berbakat
+人格|kepribadian
+人工|buatan
+人力|tenaga manusia
+人情味|kehangatan manusiawi
+人權|hak asasi manusia
+人生|kehidupan
+人事|personalia
+忍受|menahan
+人體|tubuh manusia
+人心|hati orang
+忍心|tega
+任性|keras kepala
+人行道|trotoar
+日常|sehari-hari
+日後|kelak
+日用品|barang sehari-hari
+容|memuat
+融化|mencair
+榮幸|merasa terhormat
+入|masuk
+軟|lunak
+如果說|jika dikatakan
+如何|bagaimana
+如今|kini
+入境|masuk negara
+如同|seperti
+入學|masuk sekolah
+賽跑|lomba lari
+散|bubar; tersebar
+喪失|kehilangan
+三角形|segitiga
+掃|menyapu
+艘|kata bantu kapal
+色彩|warna
+色情|pornografi
+傻|bodoh
+沙|pasir
+殺價|menawar habis-habisan
+沙漠|gurun
+閃|berkilat; menghindar
+山地|pegunungan
+傷|luka
+商標|merek dagang
+商場|pusat perbelanjaan
+上級|atasan
+商量|berunding
+傷腦筋|memusingkan
+上升|naik
+上市|dipasarkan
+上述|tersebut di atas
+上頭|di atas
+上下|atas-bawah; sekitar
+上游|hulu
+善於|pandai dalam
+扇子|kipas
+稍|sedikit
+少年|remaja laki-laki
+少女|gadis remaja
+少數|minoritas
+稍微|sedikit
+沙灘|pantai berpasir
+沙子|pasir
+射|menembak
+捨不得|tidak rela
+捨得|rela
+社交|pergaulan
+設立|mendirikan
+神|dewa
+伸|merentangkan
+審查|memeriksa
+身分|identitas
+勝|menang
+繩子|tali
+生存|bertahan hidup
+省得|supaya tidak
+升高|meningkat
+升級|naik tingkat
+勝利|kemenangan
+生肖|shio
+升學|melanjutkan sekolah
+生長|tumbuh
+神話|mitos
+神經|saraf
+深刻|mendalam
+神秘|misterius
+神奇|ajaib
+神氣|berlagak
+深淺|kedalaman
+神聖|suci
+伸手|mengulurkan tangan
+神仙|dewa
+深夜|larut malam
+慎重|hati-hati
+社區|komunitas
+舌頭|lidah
+社團|klub
+攝影|fotografi
+設置|memasang
+使|membuat, menyuruh
+世|dunia; generasi
+視|melihat
+詩|puisi
+時常|sering
+適當|tepat
+失掉|kehilangan
+是非|benar-salah
+是否|apakah
+師父|guru (keahlian)
+師傅|tukang ahli
+時機|kesempatan
+世紀|abad
+事件|peristiwa
+市立|milik kota
+勢力|kekuatan
+市民|warga kota
+師母|istri guru
+食品|makanan
+時期|periode
+詩人|penyair
+時時|setiap saat
+實施|menerapkan
+事實上|sebenarnya
+示威|demonstrasi
+事物|hal
+事先|sebelumnya
+試驗|uji coba
+式樣|model
+視野|wawasan
+失業|menganggur
+實用|praktis
+適用|berlaku
+始終|dari awal sampai akhir
+售|menjual
+受不了|tidak tahan
+受到|menerima
+手電筒|senter
+首都|ibu kota
+手段|cara
+手工|buatan tangan
+收集|mengumpulkan
+收據|kuitansi
+收看|menonton
+壽命|umur hidup
+手術|operasi
+首先|pertama-tama
+屬|termasuk; shio
+鼠|tikus
+耍|bermain-main
+甩|mengibaskan
+摔|terjatuh; membanting
+率領|memimpin
+衰退|merosot
+雙胞胎|anak kembar
+雙方|kedua pihak
+輸出|ekspor; keluaran
+疏忽|lalai
+稅|pajak
+水分|kadar air
+說服|membujuk
+水災|banjir
+書籍|buku-buku
+熟練|mahir
+數量|jumlah
+樹林|hutan kecil
+數目|angka
+順|lancar; searah
+順手|sekalian
+順序|urutan
+說不定|mungkin saja
+碩士|magister (S2)
+暑期|musim panas
+熟人|kenalan
+屬於|termasuk
+絲|sutra; benang
+撕|merobek
+四處|di mana-mana
+四方|segala penjuru
+四季|empat musim
+私立|swasta
+私人|pribadi
+思索|merenung
+死亡|kematian
+飼養|memelihara
+四周|sekeliling
+鬆|longgar
+送行|mengantar pergi
+俗|kampungan; adat
+算起來|kalau dihitung
+算是|terhitung
+算帳|menghitung tagihan
+俗話|pepatah
+俗話說|pepatah mengatakan
+隨|mengikuti
+碎|pecah
+隨手|sambil lalu
+歲數|umur
+隨意|sesuka hati
+隨著|seiring
+塑膠|plastik
+損失|kerugian
+縮|menyusut
+縮短|memperpendek
+縮水|menyusut
+踏|menginjak
+塌|runtuh
+太極拳|taichi
+太空|luar angkasa
+抬頭|mengangkat kepala
+彈|memetik (alat musik); memantul
+探|menjenguk; menyelidiki
+趟|kali (perjalanan)
+燙|panas; menyetrika
+湯圓|onde kuah
+談判|bernegosiasi
+探親|mengunjungi keluarga
+探討|membahas
+攤位|lapak
+毯子|selimut
+逃|kabur
+討|meminta
+掏|merogoh
+逃避|menghindari
+陶瓷|keramik
+淘氣|nakal
+桃子|persik
+逃走|melarikan diri
+特點|ciri khas
+天才|jenius
+天空|langit
+天然|alami
+天文|astronomi
+田野|ladang
+天真|polos
+天主教|Katolik
+調|menyesuaikan; memindahkan
+挑|memilih; memikul
+跳高|lompat tinggi
+挑選|memilih
+跳遠|lompat jauh
+條約|perjanjian
+調整|menyesuaikan
+貼心|perhatian
+停止|berhenti
+提起|menyinggung
+提前|lebih awal
+體溫|suhu tubuh
+提醒|mengingatkan
+體驗|mengalami
+銅|tembaga
+桶|ember
+同胞|sebangsa
+通常|biasanya
+統計|statistik
+痛快|puas, lega
+通信|berkirim surat
+通訊|komunikasi
+統一|menyatukan
+同志|kawan
+統治|memerintah
+透|tembus
+頭腦|otak, akal
+投票|memilih (suara)
+投入|terjun ke
+投降|menyerah
+吐|meludah; muntah
+禿|botak
+團|kelompok
+團結|bersatu
+突出|menonjol
+圖畫|gambar
+退出|keluar (mundur)
+推動|mendorong
+推翻|menggulingkan
+推廣|mempromosikan
+途徑|jalan, cara
+吞|menelan
+拖|menyeret
+妥當|tepat
+托兒所|penitipan anak
+脫離|melepaskan diri
+妥善|baik, layak
+妥協|kompromi
+突破|terobosan
+圖書|buku
+圖章|stempel
+挖|menggali
+歪|miring
+外表|penampilan
+外部|bagian luar
+外出|keluar rumah
+外觀|tampilan luar
+外行|awam
+外匯|valuta asing
+外交|diplomasi
+外界|dunia luar
+外科|bedah
+彎|bengkok; belokan
+晚輩|generasi muda
+完畢|selesai
+望|memandang
+完美|sempurna
+完善|sempurna
+玩笑|lelucon
+彎腰|membungkuk
+完整|utuh
+瓦斯|gas
+圍|mengelilingi
+未|belum
+尾巴|ekor
+為何|mengapa
+維護|memelihara
+未婚|belum menikah
+危機|krisis
+味精|MSG, vetsin
+為難|menyulitkan
+委屈|merasa diperlakukan tidak adil
+衛生|kebersihan
+維生素|vitamin
+維他命|vitamin
+委託|mempercayakan
+慰問|menghibur (menjenguk)
+威脅|ancaman
+衛星|satelit
+位於|terletak di
+委員|anggota komite
+吻|mencium
+溫|hangat; mengulang
+溫和|lembut
+文具|alat tulis
+文憑|ijazah
+文物|benda budaya
+文藝|sastra dan seni
+握|menggenggam
+勿|jangan
+誤|salah; terlambat
+霧|kabut
+舞蹈|tarian
+無可奈何|tak berdaya
+物理|fisika
+無論|bagaimanapun
+武器|senjata
+無情|tak berperasaan
+無數|tak terhitung
+武術|bela diri
+舞台|panggung
+舞廳|ruang dansa
+無限|tak terbatas
+無意|tidak sengaja
+物質|materi
+系|jurusan
+吸|menghisap
+瞎|buta; asal
+蝦子|udang
+下巴|dagu
+蝦米|ebi
+閒|senggang
+嫌|tidak suka
+現|sekarang; muncul
+鮮|segar
+現成|siap pakai
+顯得|tampak
+相|saling; foto
+巷子|gang
+象|gajah
+想不到|tak disangka
+香腸|sosis
+鄉村|desa
+相互|saling
+向來|selalu
+項目|proyek, item
+相親|perjodohan
+相親相愛|saling menyayangi
+享受|menikmati
+相似|mirip
+響應|menanggapi
+享有|menikmati (hak)
+鮮花|bunga segar
+先進|maju, modern
+鮮奶|susu segar
+顯然|jelas
+顯示|menunjukkan
+鮮血|darah segar
+顯著|mencolok
+消|hilang
+小便|buang air kecil
+校車|bus sekolah
+消除|menghilangkan
+曉得|tahu
+小販|pedagang kecil
+消費|konsumsi
+消化|mencerna
+消極|pasif, negatif
+銷路|pasar (penjualan)
+小麥|gandum
+消滅|memusnahkan
+小氣|pelit
+笑容|senyuman
+消失|menghilang
+銷售|penjualan
+小腿|betis
+消夜|makan larut malam
+校友|alumni
+小子|bocah
+下棋|bermain catur
+下午茶|teh sore
+下游|hilir
+細胞|sel
+斜|miring
+歇|beristirahat
+血管|pembuluh darah
+血型|golongan darah
+血液|darah
+寫作|menulis
+媳婦|menantu perempuan
+細節|detail
+喜酒|pesta pernikahan
+喜劇|komedi
+細菌|bakteri
+系列|seri
+形成|membentuk
+星光|cahaya bintang
+行人|pejalan kaki
+形式|bentuk
+形象|citra
+性質|sifat
+形狀|bentuk
+信號|sinyal
+新郎|pengantin pria
+心靈|jiwa
+心目中|di mata (hati)
+新娘|pengantin wanita
+信任|percaya
+心聲|isi hati
+新式|model baru
+心跳|detak jantung
+新興|baru berkembang
+信仰|keyakinan
+信用|kepercayaan, kredit
+心臟|jantung
+雄偉|megah
+吸取|menyerap
+吸食|mengonsumsi (narkoba)
+休假|cuti
+休閒|santai, rekreasi
+修正|merevisi
+細小|kecil
+吸菸|merokok
+許|mengizinkan
+懸|menggantung
+宣傳|promosi
+選手|atlet
+靴子|sepatu bot
+雪花|kepingan salju
+削減|memangkas
+學歷|riwayat pendidikan
+學術|akademis
+學位|gelar
+學業|studi
+學者|sarjana, ilmuwan
+尋|mencari
+循環|siklus
+迅速|cepat
+許願|membuat permohonan
+須知|hal yang perlu diketahui
+壓|menekan
+煙|asap
+沿|menyusuri
+嚴|ketat
+鹽巴|garam
+延長|memperpanjang
+演唱|bernyanyi (di panggung)
+癢|gatal
+掩蓋|menutupi
+嚴格|ketat
+氧氣|oksigen
+宴會|pesta jamuan
+嚴肅|serius
+厭惡|benci
+演奏|memainkan musik
+搖|menggoyang
+喲|yo (seru)
+腰|pinggang
+搖擺|bergoyang
+要不|kalau tidak
+藥方|resep obat
+要好|akrab
+要命|parah sekali
+藥水|obat cair
+搖頭|menggeleng
+藥物|obat-obatan
+壓迫|menindas
+野|liar
+葉子|daun
+野獸|binatang buas
+業務|urusan bisnis
+野心|ambisi
+業餘|amatir
+乙|kedua (urutan)
+移|memindahkan
+易|mudah
+億|seratus juta
+醫|mengobati
+一般而言|secara umum
+以便|agar
+一帶|sekitar daerah
+一旦|begitu, sekali
+一大早|pagi-pagi sekali
+移動|bergerak
+議會|dewan
+已婚|sudah menikah
+依據|berdasarkan
+一口氣|sekaligus
+一面|sambil
+銀|perak
+印|mencetak
+飲|minum
+因而|sehingga
+引發|memicu
+影子|bayangan
+影本|fotokopi
+應當|seharusnya
+贏得|memenangkan
+嬰兒|bayi
+應付|menghadapi
+迎接|menyambut
+英雄|pahlawan
+應邀|atas undangan
+影印|memfotokopi
+應用|aplikasi, menerapkan
+印刷|mencetak
+因素|faktor
+印章|stempel
+一旁|samping
+一齊|serentak
+依然|tetap
+衣裳|pakaian
+儀式|upacara
+意識|kesadaran
+一天到晚|sepanjang hari
+以往|dahulu
+疑問|pertanyaan, keraguan
+義務|kewajiban
+醫學|kedokteran
+意願|keinginan
+一再|berkali-kali
+意志|tekad
+一致|sepakat
+擁抱|memeluk
+用不著|tidak perlu
+用處|kegunaan
+用得著|berguna
+擁護|mendukung
+擁擠|berdesakan
+用具|perkakas
+用力|sekuat tenaga
+勇氣|keberanian
+用心|sungguh-sungguh
+郵差|tukang pos
+有關|berkaitan
+友好|bersahabat
+有力|kuat
+有利|menguntungkan
+優良|unggul
+優美|indah
+油膩|berminyak
+有些|beberapa
+遊行|pawai
+猶豫|ragu-ragu
+憂鬱|murung
+優越|unggul
+遇|bertemu
+願|bersedia
+遠大|besar (cita-cita)
+元旦|Tahun Baru (1 Jan)
+緣故|sebab
+原理|prinsip
+圓滿|sukses sempurna
+原始|primitif
+冤枉|difitnah
+原先|semula
+圓形|bulat
+原則|prinsip
+原則上|pada prinsipnya
+原子筆|pulpen
+預報|prakiraan
+語調|intonasi
+預定|memesan; dijadwalkan
+月分|bulan
+月光|cahaya bulan
+月球|bulan (benda langit)
+預計|memperkirakan
+遇見|bertemu
+娛樂|hiburan
+暈|pusing
+運輸|transportasi
+運送|mengangkut
+運用|memakai
+運轉|beroperasi
+與其|daripada
+語氣|nada bicara
+預算|anggaran
+預先|terlebih dahulu
+語音|suara, fonetik
+砸|memukul pecah
+雜|campur aduk
+載|mengangkut
+再度|sekali lagi
+災害|bencana
+在乎|peduli
+災難|malapetaka
+再三|berulang kali
+贊成|setuju
+葬禮|pemakaman
+讚美|memuji
+咱們|kita
+贊同|menyetujui
+糟|buruk
+早晨|pagi
+遭到|mengalami (hal buruk)
+糟糕|celaka
+造句|membuat kalimat
+遭受|menderita
+早已|sejak lama
+遭遇|mengalami
+則|maka
+怎|bagaimana
+贈|memberi
+贈品|hadiah gratis
+贈送|menghadiahkan
+增長|bertambah
+窄|sempit
+占|menempati
+戰場|medan perang
+展出|dipamerkan
+章|bab
+長輩|orang yang lebih tua
+丈夫|suami
+漲價|naik harga
+張開|membuka
+掌聲|tepuk tangan
+展開|melancarkan
+展示|memamerkan
+占有|menguasai
+站住|berhenti!
+招呼|menyapa
+召開|mengadakan (rapat)
+招手|melambai
+者|orang yang
+折合|setara dengan
+折扣|diskon
+折磨|menyiksa
+陣|kata bantu (sesaat)
+針|jarum
+震動|getaran
+針對|ditujukan pada
+爭|berebut
+睜|membuka (mata)
+政策|kebijakan
+政黨|partai politik
+正方形|persegi
+正規|resmi, formal
+整潔|rapi bersih
+正經|serius
+證據|bukti
+爭論|berdebat
+正面|sisi depan; positif
+徵求|mencari (meminta)
+爭取|memperjuangkan
+證實|membuktikan
+整數|bilangan bulat
+整體|keseluruhan
+正月|bulan pertama Imlek
+症狀|gejala
+偵探|detektif
+珍惜|menghargai
+珍珠|mutiara
+陣子|beberapa waktu
+止|berhenti
+值|bernilai
+擲|melempar
+治|mengobati
+至|sampai
+支持|mendukung
+指出|menunjukkan
+支出|pengeluaran
+指導|membimbing
+制定|menetapkan
+指定|menunjuk
+之類|dan sejenisnya
+支票|cek
+志氣|tekad
+指示|instruksi
+職位|jabatan
+直線|garis lurus
+執行|melaksanakan
+秩序|ketertiban
+志願|cita-cita; sukarela
+支援|membantu
+製造|memproduksi
+指責|menyalahkan
+紙張|kertas
+制止|mencegah
+製作|membuat
+腫|bengkak
+重大|besar, penting
+中毒|keracunan
+中級|tingkat menengah
+種類|jenis
+中年|setengah baya
+重傷|luka parah
+中途|di tengah jalan
+重心|titik berat
+中央|pusat
+中藥|obat Tionghoa
+種子|biji
+種族|ras
+州|negara bagian
+周|minggu; sekeliling
+週|minggu (pekan)
+粥|bubur
+周到|teliti, cermat
+竹子|bambu
+轉變|berubah
+轉播|siaran langsung
+轉達|menyampaikan
+壯|kekar
+撞|menabrak
+轉告|meneruskan pesan
+狀況|keadaan
+裝飾|hiasan
+轉機|transit; titik balik
+專家|ahli
+專利|paten
+專門|khusus
+專人|petugas khusus
+轉身|berbalik badan
+轉向|berbelok arah
+主辦|menyelenggarakan
+註冊|mendaftar
+主持|memandu
+主觀|subjektif
+祝賀|memberi selamat
+追|mengejar
+逐漸|berangsur-angsur
+主角|pemeran utama
+准|mengizinkan
+準|akurat
+准考證|kartu ujian
+準確|tepat
+捉|menangkap
+桌|meja
+注射|menyuntik
+主席|ketua
+住宅|tempat tinggal
+主張|berpendapat
+紫|ungu
+資本|modal
+資格|kualifikasi
+資金|dana
+自來水|air ledeng
+字幕|subtitle
+字母|huruf alfabet
+子女|anak-anak
+自私|egois
+自願|sukarela
+自主|mandiri
+總共|semuanya
+綜合|gabungan
+總理|perdana menteri
+走道|lorong
+走私|menyelundupkan
+足|kaki; cukup
+阻礙|menghalangi
+鑽|mengebor; berlian
+鑽石|berlian
+足夠|cukup
+祖國|tanah air
+罪|dosa, kejahatan
+最少|paling sedikit
+遵守|menaati
+尊重|menghormati
+做客|bertamu
+作為|sebagai; tindakan
+作用|fungsi
+足以|cukup untuk
+阻止|mencegah
+組織|organisasi
+一點兒|sedikit
+上面|di atas
+世界上|di dunia
+中國大陸|Tiongkok daratan
+什麼時候|kapan
+公共汽車|bus umum
+午安|selamat siang
+卡片|kartu
+口罩|masker
+台北101|Taipei 101
+台灣高鐵|Kereta Cepat Taiwan (THSR)
+合歡山|Gunung Hehuan
+圖片|gambar, foto
+大聲|keras (suara)
+太魯閣|Taroko
+好玩|seru, menyenangkan
+妳|kamu (perempuan)
+姊姊|kakak perempuan
+展|pameran
+忘了|lupa
+手指|jari
+手錶|jam tangan
+接電話|mengangkat telepon
+早安|selamat pagi
+早飯|sarapan
+明天見|sampai jumpa besok
+晚安|selamat malam (tidur)
+晚會|pesta malam
+曬太陽|berjemur
+有一點兒|agak, sedikit
+有的時候|kadang-kadang
+期中考|ujian tengah semester
+沒問題|tidak masalah
+沒空|tidak sempat
+洗手間|toilet
+演唱會|konser
+照相機|kamera
+燈籠|lampion
+瓶子|botol
+畫畫|menggambar
+盤子|piring
+相片|foto
+綠茶|teh hijau
+網址|alamat situs
+老鼠|tikus
+自行車|sepeda
+英國|Inggris
+荷蘭|Belanda
+菲律賓|Filipina
+西子灣|Teluk Sizih (Kaohsiung)
+語言交換|tukar bahasa
+護理師|perawat
+超級市場|supermarket
+越南|Vietnam
+這次|kali ini
+進去|masuk (ke dalam)
+錶|jam tangan
+韓國|Korea Selatan
+飛機場|bandara
+飯館|rumah makan
+點鐘|jam (pukul)

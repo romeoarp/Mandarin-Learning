@@ -339,9 +339,27 @@ main{padding-top:14px}
 .ntform input,.ntform textarea,.ntform select{width:100%;min-height:46px;font:16px inherit;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:8px 12px;color:var(--ink)}
 .ntform textarea{min-height:64px;resize:vertical}
 .ntmsg{margin:0;color:var(--bad);font-weight:700;font-size:14px;min-height:0}
+
+#splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:linear-gradient(150deg,#e8323c,#8e0a1d);color:#fff;transition:opacity .45s ease;text-align:center}
+#splash .spin{animation:spup .7s ease both}
+.splogo{position:relative;width:118px;height:118px;margin:0 auto 18px;border-radius:26px;background:#fffbf3;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid;place-items:center;
+  background-image:linear-gradient(rgba(200,16,46,.22),rgba(200,16,46,.22)),linear-gradient(90deg,rgba(200,16,46,.22),rgba(200,16,46,.22));background-size:100% 1.5px,1.5px 100%;background-position:center;background-repeat:no-repeat}
+.splogo span{font-size:74px;color:#231817;line-height:1}.splogo i{position:absolute;right:12px;bottom:12px;width:14px;height:14px;border-radius:3px;background:#ffc72c}
+.spname{font-weight:800;font-size:24px;letter-spacing:.01em}
+.spby{margin-top:22px;font-size:30px;font-weight:700;letter-spacing:.12em}
+.spwith{margin-top:4px;font-size:14px;opacity:.9}.spwith b{font-weight:800}
+@keyframes spup{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
 </style>
 </head>
 <body>
+<div id="splash" aria-label="Mandarin Practice oleh 羅明宇 bersama Claude AI"><div class="spin">
+  <div class="splogo"><span class="zs">學</span><i></i></div>
+  <div class="spname">Mandarin Practice</div>
+  <div class="spby"><span class="zh">羅明宇</span></div>
+  <div class="spwith">bersama <b>Claude AI</b></div>
+</div></div>
+<script>(function(){var s=document.getElementById('splash');function go(){if(!s||s.dataset.out)return;s.dataset.out=1;s.style.opacity='0';setTimeout(function(){s.remove()},450)}
+s.addEventListener('click',go);setTimeout(go,1900)})();</script>
 <header class="top"><div class="topin">
   <div class="brand"><span class="bt">Mandarin Practice</span><span class="icons"><button class="icon" data-act="theme" aria-label="Ganti tampilan gelap/terang" title="Tampilan gelap/terang"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="icon qbtn" data-act="quiet" aria-pressed="false" aria-label="Mode tanpa suara" title="Mode tanpa suara"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg></button><button class="icon" data-act="set" aria-label="Pengaturan"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></span></div>
   <p class="hstat" id="hStat"></p>

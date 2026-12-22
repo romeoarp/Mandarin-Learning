@@ -349,6 +349,33 @@ main{padding-top:14px}
 .spby{margin-top:22px;font-size:30px;font-weight:700;letter-spacing:.12em}
 .spwith{margin-top:4px;font-size:14px;opacity:.9}.spwith b{font-weight:800}
 @keyframes spup{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+
+/* ---- motion: short, soft, and off when the phone asks for reduced motion ---- */
+.ovin>*{animation:fadein .22s ease-out both}
+@keyframes fadein{from{opacity:0;transform:translateY(5px)}}
+.btn,.opt,.mbtn,.bkrow,.lvb,.bandb,.mtb,.radb,.wrow,.sw button,.mtype button,.lmode{transition:transform .12s ease,background-color .2s,border-color .2s,box-shadow .2s}
+.btn:active,.opt:active,.mbtn:active,.bkrow:active,.lvb:active,.bandb:active,.mtb:active,.radb:active,.lmode:active,.mtype button:active{transform:scale(.97)}
+.opt.ok{animation:pop .38s ease}.opt.no{animation:shake .32s ease}
+@keyframes pop{40%{transform:scale(1.04)}}
+.zs.big,.zs.big2{animation:cheer .6s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes cheer{from{opacity:0;transform:scale(.6)}}
+.fcwrap{perspective:1200px;margin-bottom:12px}
+.fcard3{position:relative;display:block;width:100%;height:260px;border:0;background:none;padding:0;color:inherit;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.3,.75,.3,1)}
+.fcard3.on{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:24px;border:2px solid var(--line);background:var(--card);display:grid;place-items:center;align-content:center;gap:8px;padding:20px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.fcf.bk{transform:rotateY(180deg);border-color:var(--gold)}
+.fcf .w{font-size:clamp(52px,17vw,96px);font-weight:700;line-height:1.1}.fcf .w.sm{font-size:42px}
+.fcwrap.in{animation:fcin .3s ease-out}
+.fcwrap.out-r{animation:outr .23s ease-in forwards}.fcwrap.out-l{animation:outl .23s ease-in forwards}
+@keyframes fcin{from{opacity:0;transform:translateY(18px) scale(.96)}}
+@keyframes outr{to{opacity:0;transform:translateX(45%) rotate(7deg)}}
+@keyframes outl{to{opacity:0;transform:translateX(-45%) rotate(-7deg)}}
+.fcin{animation:fadein .3s .15s ease-out both}
+.mtb.pop{animation:pop .35s ease}
+.sscale b{animation:slidein .9s cubic-bezier(.2,.8,.2,1) both}@keyframes slidein{from{left:0}}
+.bandb i u,.bkhead .pbar i,.lvcard .pbar i{transition:width .6s ease}
+#hStat b{display:inline-block;transition:transform .2s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -1485,7 +1512,8 @@ function fillWords(){const strip=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').re
   if(q)list=list.filter(i=>{const w=W[i];return w.h.includes(q)||strip(w.p).includes(sq)||w.m.toLowerCase().includes(q.toLowerCase())});
   if(list.length>400){$('#wl').innerHTML=list.slice(0,400).map(row).join('')+`<li class="empty">${list.length-400} kata lagi. Ketik di kotak pencarian untuk menyaring.</li>`;return}
   $('#wl').innerHTML=list.length?list.map(row).join(''):`<li class="empty">Tidak ditemukan.</li>`}
-function render(){header();const v=$('#view');v.innerHTML=TAB==='learn'?vLearn():TAB==='book'?vBook():TAB==='prac'?vPrac():TAB==='test'?vTest():vDict();if(TAB==='dict'&&(S.dtab||'dict')==='list')fillWords();if(TAB==='dict'&&(S.dtab||'dict')==='dict'&&DQ)dictSearch();if(TAB==='dict'&&S.dtab==='note'&&NQ)ntSearch();
+let LASTTAB=null;
+function render(){header();const v=$('#view');const tabChanged=LASTTAB!==null&&LASTTAB!==TAB;LASTTAB=TAB;if(tabChanged&&!RM&&v.animate)requestAnimationFrame(()=>v.animate([{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:220,easing:'ease-out'}));v.innerHTML=TAB==='learn'?vLearn():TAB==='book'?vBook():TAB==='prac'?vPrac():TAB==='test'?vTest():vDict();if(TAB==='dict'&&(S.dtab||'dict')==='list')fillWords();if(TAB==='dict'&&(S.dtab||'dict')==='dict'&&DQ)dictSearch();if(TAB==='dict'&&S.dtab==='note'&&NQ)ntSearch();
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.tab===TAB)))}
 
 /* ---------- overlay ---------- */
@@ -1713,7 +1741,7 @@ function finishMock2(){if(!MK||MK.fin)return;clearInterval(MT);stopAudio();MK.fi
   <p class="hint">Skor memakai skala dan batas level yang kamu berikan (Listening: A1 ${CUT.L[2]}, A2 ${CUT.L[3]}, B1 ${CUT.L[4]} …; Reading: A1 ${CUT.R[2]}, A2 ${CUT.R[3]}, B1 ${CUT.R[4]} …). ${MK.type==='CAT'?'Di tes adaptif, skor dihitung dari tingkat soal yang bisa kamu jawab.':`Di tes Band ${MK.type}, skor dihitung dari persentase jawaban benar.`} Ini perkiraan latihan, bukan skor resmi.${MK.readUsed?' Sebagian soal listening dikerjakan sebagai teks.':''}${MK.parts.some(p=>p.timeout)?' Waktu habis sebelum semua soal dijawab.':''}</p>
   <div class="chips" style="margin:4px 0 10px"><button data-rvf="all" aria-pressed="true">Semua soal</button><button data-rvf="no" aria-pressed="false">Hanya yang salah (${wrong})</button></div>
   <div id="rvl">${MK.ans.map((a,k)=>rv2(a,k)).join('')}</div>
-  <button class="btn primary wide" data-mk="${MK.type}|${MK.parts.map(p=>p.sec).join('')}|${MK.len}">Ulangi dengan soal baru</button><button class="btn ghost wide" data-act="close">Selesai</button>`;ov.scrollTop=0}
+  <button class="btn primary wide" data-mk="${MK.type}|${MK.parts.map(p=>p.sec).join('')}|${MK.len}">Ulangi dengan soal baru</button><button class="btn ghost wide" data-act="close">Selesai</button>`;ov.scrollTop=0;countUp()}
 function rv2(a,k){const it=MK.parts[a.pi].items[a.i],o=x=>x==null?'—':it.opts[x].t!=null?esc(it.opts[x].t):`<span class="zh">${esc(it.opts[x].z)}</span>`;
   let body='';
   if(it.sec==='L'){const play=`<button class="btn ghost" style="min-height:40px;margin:4px 0" data-mp2="${a.pi}:${a.i}">Putar audio</button>`;
@@ -2077,6 +2105,8 @@ if(HOVER){const tip=document.createElement('div');tip.className='tip';tip.hidden
   document.addEventListener('scroll',()=>{tip.hidden=true},true)}
 function showPop(html){const p=$('#pop');p.innerHTML=`<div class="popc" role="dialog" aria-label="Arti kata">${html}<button class="btn ghost wide" data-act="popx">Tutup</button></div>`;p.hidden=false}
 function hidePop(){const p=$('#pop');if(p)p.hidden=true;STK=null}
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function countUp(){if(RM)return;document.querySelectorAll('.sbig').forEach(el=>{const to=+el.textContent;if(!to)return;const t0=performance.now(),d=900;const f=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=Math.round(to*e);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
 /* ================= v6: tracks, bands, book, practice modes, dictionary, radicals, study time ================= */
 const lvTag=w=>({N:'Novice',C:'C1–C2',QC:'QC',X:'Buku',NT:'Catatan'}[w.lv]||w.lv);
 const curBand=()=>S.track==='qc'?'QC':S.band;
@@ -2155,23 +2185,25 @@ function psEnd(title,sub,miss){pb.style.width='100%';pt.textContent='Selesai';co
   <button class="btn primary wide" data-mode="${P.k}">Ulangi mode ini</button><button class="btn ghost wide" data-modes="again">Pilih mode lain</button><button class="btn ghost wide" data-act="close">Selesai</button>`;PS2=Object.assign({},P,{done:true})}
 const exLine=(w,x)=>x&&x.e?`<div class="cex"><p class="ex zh">${hl(w,x)} ${spk(x.e,'sm')}</p><p class="pyl pyx">${x.ep}</p>${x.et?`<p class="ext trx">${x.et}</p>`:''}</div>`:'';
 /* flashcards */
-function cardDraw(){const P=PS2;if(!P.q.length)return psEnd(`${P.known.size}/${P.n}`,`kata sudah kamu hafal.${P.miss.size?' Kata yang sempat lupa sudah diulang sampai hafal.':''}`,[...P.miss]);
-  const i=P.q[0],w=W[i],x=rx(w);psProg(P.known.size,P.n,`${P.known.size}/${P.n} hafal`);
-  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Kartu</p><button class="fcard${P.flip?' on':''}" data-fc="flip" aria-label="Balik kartu"><span class="w zh">${w.h}</span>${P.flip?`<span class="fpy">${w.p}</span><span class="fmn">${w.m}</span>`:'<span class="hint">Ketuk untuk membalik</span>'}</button>
-  ${P.flip?`<div class="line" style="justify-content:center;margin:8px 0">${spk(w.h)}${stkBtn(w.h,'sm')}</div>${exLine(w,x)}<div class="crow" style="margin-top:12px"><button class="btn ghost" data-fc="no">✗ Belum hafal</button><button class="btn primary" data-fc="yes">✓ Sudah hafal</button></div>`:`<button class="btn primary wide" data-fc="flip">Balik kartu</button>`}`;
+function cardDraw(enter){const P=PS2;if(!P.q.length)return psEnd(`${P.known.size}/${P.n}`,`kata sudah kamu hafal.${P.miss.size?' Kata yang sempat lupa sudah diulang sampai hafal.':''}`,[...P.miss]);
+  const i=P.q[0],w=W[i],x=rx(w);P.x=x;P.busy=false;psProg(P.known.size,P.n,`${P.known.size}/${P.n} hafal`);
+  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Kartu</p><div class="fcwrap${enter?' in':''}"><button class="fcard3${P.flip?' on':''}" data-fc="flip" aria-label="Balik kartu"><span class="fcf fr"><span class="w zh">${w.h}</span><span class="hint">Ketuk untuk membalik</span></span><span class="fcf bk"><span class="w zh sm">${w.h}</span><span class="fpy">${w.p}</span><span class="fmn">${esc(w.m)}</span></span></button></div><div id="fcx">${fcBelow(P,w,x)}</div>`;
   if(P.flip)say(w.h)}
-function cardAct(a){const P=PS2;if(!P||P.k!=='card')return;if(a==='flip'){P.flip=!P.flip;return cardDraw()}
-  const i=P.q.shift();P.flip=false;if(a==='yes'){P.known.add(i);if(!P.miss.has(i))grade(i,true)}else{P.miss.add(i);P.q.splice(Math.min(P.q.length,3),0,i)}cardDraw()}
+function fcBelow(P,w,x){return P.flip?`<div class="fcin"><div class="line" style="justify-content:center;margin:8px 0">${spk(w.h)}${stkBtn(w.h,'sm')}</div>${exLine(w,x)}<div class="crow" style="margin-top:12px"><button class="btn ghost" data-fc="no">✗ Belum hafal</button><button class="btn primary" data-fc="yes">✓ Sudah hafal</button></div></div>`:`<button class="btn primary wide" data-fc="flip">Balik kartu</button>`}
+function cardAct(a){const P=PS2;if(!P||P.k!=='card'||P.busy)return;
+  if(a==='flip'){P.flip=!P.flip;const c=$('.fcard3'),f=$('#fcx');if(!c||!f)return cardDraw();c.classList.toggle('on',P.flip);f.innerHTML=fcBelow(P,W[P.q[0]],P.x);if(P.flip)say(W[P.q[0]].h);return}
+  P.busy=true;const wrap=$('.fcwrap');if(wrap)wrap.classList.add(a==='yes'?'out-r':'out-l');
+  setTimeout(()=>{if(PS2!==P)return;const i=P.q.shift();P.flip=false;if(a==='yes'){P.known.add(i);if(!P.miss.has(i))grade(i,true)}else{P.miss.add(i);P.q.splice(Math.min(P.q.length,3),0,i)}cardDraw(true)},RM?0:230)}
 /* matching */
 function matchDraw(){const P=PS2;if(P.r>=P.rounds){const sec=Math.round((Date.now()-P.t0)/1000);return psEnd(`${Math.floor(sec/60)}:${String(sec%60).padStart(2,'0')}`,`${P.all.length} pasangan selesai dengan ${P.errs} kesalahan.`,[...P.miss])}
   const ids=P.all.slice(P.r*5,P.r*5+5);P.cur={ids,left:shuf(ids),right:shuf(ids),sel:null,done:new Set()};psProg(P.r,P.rounds,`Ronde ${P.r+1}/${P.rounds}`);matchRender()}
 function matchRender(){const P=PS2,c=P.cur;
-  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Cocokkan hanzi dengan artinya</p><div class="mt"><div>${c.left.map(i=>`<button class="mtb zh${c.sel===i?' sel':''}${c.done.has(i)?' ok':''}" data-mt="L${i}" ${c.done.has(i)?'disabled':''}>${W[i].h}</button>`).join('')}</div><div>${c.right.map(i=>`<button class="mtb mm${c.done.has(i)?' ok':''}" data-mt="R${i}" ${c.done.has(i)?'disabled':''}>${esc(W[i].m)}</button>`).join('')}</div></div><p class="hint">Ketuk hanzi di kiri, lalu artinya di kanan. Kesalahan: ${P.errs}</p>`}
+  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Cocokkan hanzi dengan artinya</p><div class="mt"><div>${c.left.map(i=>`<button class="mtb zh${c.sel===i?' sel':''}${c.done.has(i)?' ok':''}${c.just===i?' pop':''}" data-mt="L${i}" ${c.done.has(i)?'disabled':''}>${W[i].h}</button>`).join('')}</div><div>${c.right.map(i=>`<button class="mtb mm${c.done.has(i)?' ok':''}${c.just===i?' pop':''}" data-mt="R${i}" ${c.done.has(i)?'disabled':''}>${esc(W[i].m)}</button>`).join('')}</div></div><p class="hint">Ketuk hanzi di kiri, lalu artinya di kanan. Kesalahan: ${P.errs}</p>`}
 function matchTap(v){const P=PS2;if(!P||P.k!=='match')return;const c=P.cur,side=v[0],i=+v.slice(1);
-  if(side==='L'){c.sel=i;say(W[i].h);return matchRender()}
+  if(side==='L'){c.sel=i;c.just=null;say(W[i].h);return matchRender()}
   if(c.sel==null)return;
   if(i===c.sel||W[i].m===W[c.sel].m){c.done.add(c.sel);if(!P.miss.has(c.sel))grade(c.sel,true);c.sel=null;
-    if(c.done.size===c.ids.length){P.r++;return setTimeout(matchDraw,350)}return matchRender()}
+    c.just=i;if(c.done.size===c.ids.length){matchRender();P.r++;return setTimeout(matchDraw,450)}return matchRender()}
   P.errs++;if(!P.miss.has(c.sel)){P.miss.add(c.sel);grade(c.sel,false)}const b=document.querySelector(`[data-mt="R${i}"]`);if(b){b.classList.add('no');setTimeout(()=>b.classList.remove('no'),450)}$('.mt+.hint').textContent=`Ketuk hanzi di kiri, lalu artinya di kanan. Kesalahan: ${P.errs}`}
 /* cloze */
 function clozeDraw(){const P=PS2;if(P.i>=P.q.length)return psEnd(`${P.ok}/${P.q.length}`,'kalimat benar di percobaan pertama.',P.miss);

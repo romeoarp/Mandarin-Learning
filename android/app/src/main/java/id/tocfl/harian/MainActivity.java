@@ -41,6 +41,8 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         web = new WebView(this);
+        // Same red as the launch screen, so there is no white flash before the page paints
+        web.setBackgroundColor(0xFFB3122A);
         setContentView(web);
 
         WebSettings s = web.getSettings();
@@ -188,5 +190,17 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface
         public void checkUpdate() { runOnUiThread(() -> Updater.check(MainActivity.this, true)); }
+
+        /** Status bar and navigation bar heights in dp ("top,bottom"), so the opening screen can line its logo up with the system splash. */
+        @JavascriptInterface
+        public String bars() {
+            float d = getResources().getDisplayMetrics().density;
+            return Math.round(dim("status_bar_height") / d) + "," + Math.round(dim("navigation_bar_height") / d);
+        }
+    }
+
+    private int dim(String name) {
+        int id = getResources().getIdentifier(name, "dimen", "android");
+        return id > 0 ? getResources().getDimensionPixelSize(id) : 0;
     }
 }

@@ -340,15 +340,25 @@ main{padding-top:14px}
 .ntform textarea{min-height:64px;resize:vertical}
 .ntmsg{margin:0;color:var(--bad);font-weight:700;font-size:14px;min-height:0}
 
-#splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:linear-gradient(150deg,#e8323c,#8e0a1d);color:#fff;transition:opacity .45s ease;text-align:center}
-#splash .spin{animation:spup .7s ease both}
-.splogo{position:relative;width:118px;height:118px;margin:0 auto 18px;border-radius:26px;background:#fffbf3;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid;place-items:center;
-  background-image:linear-gradient(rgba(200,16,46,.22),rgba(200,16,46,.22)),linear-gradient(90deg,rgba(200,16,46,.22),rgba(200,16,46,.22));background-size:100% 1.5px,1.5px 100%;background-position:center;background-repeat:no-repeat}
-.splogo span{font-size:74px;color:#231817;line-height:1}.splogo i{position:absolute;right:12px;bottom:12px;width:14px;height:14px;border-radius:3px;background:#ffc72c}
-.spname{font-weight:800;font-size:24px;letter-spacing:.01em}
-.spby{margin-top:22px;font-size:30px;font-weight:700;letter-spacing:.12em}
-.spwith{margin-top:4px;font-size:14px;opacity:.9}.spwith b{font-weight:800}
-@keyframes spup{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+#splash{--shift:0px;position:fixed;inset:0;z-index:9999;background:#b3122a;color:#fff;overflow:hidden;transition:opacity .45s ease,visibility .45s;-webkit-font-smoothing:antialiased}
+#splash.out{opacity:0;visibility:hidden}
+.sp-glow{position:absolute;inset:-20%;background:radial-gradient(60% 45% at 50% 42%,rgba(255,255,255,.16),transparent 70%),linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.18));opacity:0;animation:spfade .9s .1s ease forwards}
+.sp-logo{position:absolute;left:50%;top:calc(50% + var(--shift));width:107px;height:107px;margin:-53.5px 0 0 -53.5px;border-radius:20px;background:#fffbf3;box-shadow:4px 5px 0 rgba(0,0,0,.25);display:grid;place-items:center;overflow:hidden;transition:transform .45s ease}
+#splash.out .sp-logo{transform:scale(1.06)}
+.sp-ch{position:relative;z-index:1;font-family:'Noto Serif TC',serif;font-weight:600;font-size:64px;line-height:1;color:#231817;transform:translate(1px,2px)}
+.sp-h,.sp-v{position:absolute;background:rgba(200,16,46,.22)}.sp-h{left:10px;right:10px;top:50%;height:1.5px}.sp-v{top:10px;bottom:10px;left:50%;width:1.5px}
+.sp-logo b{position:absolute;right:9px;bottom:9px;width:13px;height:13px;border-radius:3px;background:#ffc72c}
+.sp-title{position:absolute;left:0;right:0;top:calc(50% + var(--shift) + 82px);text-align:center;opacity:0;animation:sprise .6s .2s cubic-bezier(.2,.8,.2,1) forwards}
+.sp-name{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:23px;letter-spacing:-.01em}
+.sp-tag{margin-top:6px;font-size:12.5px;letter-spacing:.32em;opacity:.78;padding-left:.32em}
+.sp-bar{width:96px;height:2px;margin:22px auto 0;border-radius:2px;background:rgba(255,255,255,.22);overflow:hidden}
+.sp-bar i{display:block;width:40%;height:100%;border-radius:2px;background:#ffc72c;animation:spbar 1.1s .3s ease-in-out infinite}
+.sp-foot{position:absolute;left:0;right:0;bottom:max(34px,env(safe-area-inset-bottom));text-align:center;opacity:0;animation:sprise .6s .35s cubic-bezier(.2,.8,.2,1) forwards}
+.sp-by{font-size:17px;font-weight:700;letter-spacing:.3em;padding-left:.3em}
+.sp-with{margin-top:4px;font-size:11.5px;letter-spacing:.06em;opacity:.72}
+@keyframes spfade{to{opacity:1}}
+@keyframes sprise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes spbar{0%{transform:translateX(-110%)}100%{transform:translateX(260%)}}
 
 /* ---- motion: short, soft, and off when the phone asks for reduced motion ---- */
 .ovin>*{animation:fadein .22s ease-out both}
@@ -371,24 +381,33 @@ main{padding-top:14px}
 @keyframes outr{to{opacity:0;transform:translateX(45%) rotate(7deg)}}
 @keyframes outl{to{opacity:0;transform:translateX(-45%) rotate(-7deg)}}
 .fcin{animation:fadein .3s .15s ease-out both}
-.mtb.pop{animation:pop .35s ease}
+.mtb.mpop{animation:pop .35s ease}.mtb:disabled{pointer-events:none}
 .sscale b{animation:slidein .9s cubic-bezier(.2,.8,.2,1) both}@keyframes slidein{from{left:0}}
 .bandb i u,.bkhead .pbar i,.lvcard .pbar i{transition:width .6s ease}
 #hStat b{display:inline-block;transition:transform .2s}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.bmark{flex:none;width:30px;height:30px;border-radius:8px;background:#fffbf3;color:#231817;display:grid;place-items:center;font-size:19px;font-weight:600;box-shadow:2px 2px 0 rgba(0,0,0,.18)}
+.bt{font-size:17px;font-weight:800;letter-spacing:-.01em}
+.hstat{gap:6px}.hstat span{display:inline-flex;align-items:center;gap:5px;padding:4px 10px 4px 8px;border-radius:999px;background:rgba(255,255,255,.14);font-size:12.5px;line-height:1.2}
+.hstat svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.top{box-shadow:0 2px 12px rgba(0,0,0,.12)}
 </style>
 </head>
 <body>
-<div id="splash" aria-label="Mandarin Practice oleh 羅明宇 bersama Claude AI"><div class="spin">
-  <div class="splogo"><span class="zs">學</span><i></i></div>
-  <div class="spname">Mandarin Practice</div>
-  <div class="spby"><span class="zh">羅明宇</span></div>
-  <div class="spwith">bersama <b>Claude AI</b></div>
-</div></div>
-<script>(function(){var s=document.getElementById('splash');function go(){if(!s||s.dataset.out)return;s.dataset.out=1;s.style.opacity='0';setTimeout(function(){s.remove()},450)}
-s.addEventListener('click',go);setTimeout(go,1900)})();</script>
+<div id="splash" role="img" aria-label="Mandarin Practice. Dibuat oleh 羅明宇 bersama Claude AI">
+  <div class="sp-glow"></div>
+  <div class="sp-logo"><span class="sp-ch">學</span><i class="sp-h"></i><i class="sp-v"></i><b></b></div>
+  <div class="sp-title"><div class="sp-name">Mandarin Practice</div><div class="sp-tag">華語學習 · TOCFL</div><div class="sp-bar"><i></i></div></div>
+  <div class="sp-foot"><div class="sp-by">羅明宇</div><div class="sp-with">Dibuat bersama Claude AI</div></div>
+</div>
+<script>(function(){var s=document.getElementById('splash'),t0=Date.now(),done=false;
+try{if(window.AndroidApp&&AndroidApp.bars){var b=String(AndroidApp.bars()).split(',');s.style.setProperty('--shift',((+b[1]||0)-(+b[0]||0))/2+'px')}}catch(e){}
+function go(){if(done||!s)return;done=true;s.classList.add('out');setTimeout(function(){s.remove()},520)}
+window.__splashReady=function(){setTimeout(go,Math.max(0,1500-(Date.now()-t0)))};
+s.addEventListener('click',go);setTimeout(go,4000)})();</script>
 <header class="top"><div class="topin">
-  <div class="brand"><span class="bt">Mandarin Practice</span><span class="icons"><button class="icon" data-act="theme" aria-label="Ganti tampilan gelap/terang" title="Tampilan gelap/terang"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="icon qbtn" data-act="quiet" aria-pressed="false" aria-label="Mode tanpa suara" title="Mode tanpa suara"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg></button><button class="icon" data-act="set" aria-label="Pengaturan"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></span></div>
+  <div class="brand"><span class="bmark zs" aria-hidden="true">學</span><span class="bt">Mandarin Practice</span><span class="icons"><button class="icon" data-act="theme" aria-label="Ganti tampilan gelap/terang" title="Tampilan gelap/terang"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="icon qbtn" data-act="quiet" aria-pressed="false" aria-label="Mode tanpa suara" title="Mode tanpa suara"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg></button><button class="icon" data-act="set" aria-label="Pengaturan"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></span></div>
   <p class="hstat" id="hStat"></p>
 </div></header>
 <main id="view"></main>
@@ -1485,7 +1504,7 @@ const gInfo=tk=>{if(VIDX[tk]!=null){const w=W[VIDX[tk]];return{zh:w.h,py:w.p,m:w
 
 /* ---------- main views ---------- */
 let TAB='learn',F={q:'',f:'mine'};
-function header(){const h=$('#hStat');if(!h)return;h.innerHTML=`<span title="Menit belajar hari ini"><b>${minsOn(TODAY)}</b> mnt hari ini</span><span title="Hari beruntun"><b>${streak()}</b> hari beruntun</span><span title="Kata waktunya diulang"><b>${due().length}</b> perlu diulang</span>`}
+function header(){const h=$('#hStat');if(!h)return;h.innerHTML=`<span title="Menit belajar hari ini"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg><b>${minsOn(TODAY)}</b> mnt</span><span title="Hari beruntun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-7 2 1 3 2 3 4"/></svg><b>${streak()}</b> hari</span><span title="Kata waktunya diulang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></svg><b>${due().length}</b> ulang</span>`}
 const dots=i=>{const s=ws(i);return `<span class="dots" aria-label="${s.m?'khatam':s.p+' dari 3 benar'}">${[0,1,2].map(k=>`<i class="${s.m||k<s.p?'on':''}"></i>`).join('')}</span>`};
 const row=i=>{const w=W[i],s=ws(i);return `<li class="wrow${s.m?' m':''}${s.k?' wk':''}" data-say="${i}" tabindex="0"><span class="hz zh">${w.h}</span><span class="py">${w.p}<small>${lvTag(w)}</small></span><span class="mn">${w.m}</span>${dots(i)}</li>`};
 const APPURL='https://claude.ai/artifact/9Fg9W9p8zwhuSdTmdUpp5d';
@@ -2198,7 +2217,7 @@ function cardAct(a){const P=PS2;if(!P||P.k!=='card'||P.busy)return;
 function matchDraw(){const P=PS2;if(P.r>=P.rounds){const sec=Math.round((Date.now()-P.t0)/1000);return psEnd(`${Math.floor(sec/60)}:${String(sec%60).padStart(2,'0')}`,`${P.all.length} pasangan selesai dengan ${P.errs} kesalahan.`,[...P.miss])}
   const ids=P.all.slice(P.r*5,P.r*5+5);P.cur={ids,left:shuf(ids),right:shuf(ids),sel:null,done:new Set()};psProg(P.r,P.rounds,`Ronde ${P.r+1}/${P.rounds}`);matchRender()}
 function matchRender(){const P=PS2,c=P.cur;
-  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Cocokkan hanzi dengan artinya</p><div class="mt"><div>${c.left.map(i=>`<button class="mtb zh${c.sel===i?' sel':''}${c.done.has(i)?' ok':''}${c.just===i?' pop':''}" data-mt="L${i}" ${c.done.has(i)?'disabled':''}>${W[i].h}</button>`).join('')}</div><div>${c.right.map(i=>`<button class="mtb mm${c.done.has(i)?' ok':''}${c.just===i?' pop':''}" data-mt="R${i}" ${c.done.has(i)?'disabled':''}>${esc(W[i].m)}</button>`).join('')}</div></div><p class="hint">Ketuk hanzi di kiri, lalu artinya di kanan. Kesalahan: ${P.errs}</p>`}
+  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Cocokkan hanzi dengan artinya</p><div class="mt"><div>${c.left.map(i=>`<button class="mtb zh${c.sel===i?' sel':''}${c.done.has(i)?' ok':''}${c.just===i?' mpop':''}" data-mt="L${i}" ${c.done.has(i)?'disabled':''}>${W[i].h}</button>`).join('')}</div><div>${c.right.map(i=>`<button class="mtb mm${c.done.has(i)?' ok':''}${c.just===i?' mpop':''}" data-mt="R${i}" ${c.done.has(i)?'disabled':''}>${esc(W[i].m)}</button>`).join('')}</div></div><p class="hint">Ketuk hanzi di kiri, lalu artinya di kanan. Kesalahan: ${P.errs}</p>`}
 function matchTap(v){const P=PS2;if(!P||P.k!=='match')return;const c=P.cur,side=v[0],i=+v.slice(1);
   if(side==='L'){c.sel=i;c.just=null;say(W[i].h);return matchRender()}
   if(c.sel==null)return;
@@ -2558,7 +2577,7 @@ document.addEventListener('keydown',e=>{
   if(Q&&Q.cur&&Q.cur.done&&e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();next()}});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible')return;const k=dk(new Date());if(k!==TODAY){TODAY=k;if(ov.hidden)render()}});
 
-applyTheme();applyFont();applyQuiet();if(!LV[SEL])SEL=curLv();render();
+applyTheme();applyFont();applyQuiet();if(!LV[SEL])SEL=curLv();render();try{(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(()=>{window.__splashReady&&window.__splashReady()})}catch(e){window.__splashReady&&window.__splashReady()}
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',applyTheme)}catch(e){}
 setTimeout(()=>{SNDCHK=true;pickVoice&&synth&&pickVoice();if(ov.hidden)render()},1800);
 (async()=>{try{if(typeof claude==='undefined'||!claude||typeof claude.use!=='function')return;const [t,sm,dc]=await Promise.all([claude.use('tts'),claude.use('sample'),claude.use('dictation')]);if(t)TTS=t;if(sm)SAMPLE=sm;if(dc){DICT=dc;wireDict()}if(ov.hidden)render()}catch(e){}})();

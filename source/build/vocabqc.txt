@@ -91,11 +91,11 @@
 化學成分|huàxué chéngfèn|komposisi kimia|請檢查化學成分是不是合格。|Tolong periksa apakah komposisi kimianya memenuhi syarat.
 成分|chéngfèn|komposisi, kandungan|碳的成分不能太高。|Kandungan karbon tidak boleh terlalu tinggi.
 碳|tàn|karbon|碳越多，鋼越硬。|Semakin banyak karbon, baja semakin keras.
-厚度|hòudù|ketebalan|厚度的誤差不能超過零點一毫米。|Galat ketebalan tidak boleh lebih dari 0,1 mm.
+厚度|hòudù|ketebalan|厚度的誤差不能超過零點一毫米。|Selisih ketebalan tidak boleh lebih dari 0,1 mm.
 寬度|kuāndù|lebar|請量一下鋼捲的寬度。|Tolong ukur lebar coil baja.
 長度|chángdù|panjang|長度不夠就要重新切。|Kalau panjangnya kurang harus dipotong ulang.
 重量|zhòngliàng|berat|每個鋼捲都要秤重量。|Setiap coil baja harus ditimbang beratnya.
-誤差|wùchā|galat, selisih ukur|這個尺寸的誤差太大了。|Galat dimensi ini terlalu besar.
+誤差|wùchā|selisih ukur, galat|這個尺寸的誤差太大了。|Selisih dimensi ini terlalu besar.
 公差|gōngchā|toleransi (teknik)|厚度的公差是正負零點零五毫米。|Toleransi ketebalan ±0,05 mm.
 標準|biāozhǔn|standar|這批產品符合國家標準。|Batch produk ini memenuhi standar nasional.
 規範|guīfàn|standar teknis, norma|檢驗要按照公司的規範。|Inspeksi harus sesuai standar perusahaan.

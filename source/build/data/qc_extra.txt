@@ -1,0 +1,135 @@
+非破壞檢測|fēipòhuài jiǎncè|uji tak merusak (NDT)|非破壞檢測不會損壞產品。|Uji tak merusak tidak akan merusak produk.
+超音波檢測|chāoyīnbō jiǎncè|uji ultrasonik (UT)|鋼板要做超音波檢測，看裡面有沒有缺陷。|Pelat baja harus diuji ultrasonik untuk melihat ada cacat di dalam atau tidak.
+磁粒檢測|cílì jiǎncè|uji partikel magnetik (MT)|磁粒檢測可以找到表面的小裂縫。|Uji partikel magnetik bisa menemukan retakan kecil di permukaan.
+滲透檢測|shèntòu jiǎncè|uji penetran (PT)|不鏽鋼銲道常用滲透檢測。|Jalur las baja tahan karat sering memakai uji penetran.
+放射線檢測|fàngshèxiàn jiǎncè|uji radiografi (RT)|做放射線檢測的時候，其他人要離開。|Saat uji radiografi dilakukan, orang lain harus menjauh.
+目視檢查|mùshì jiǎnchá|inspeksi visual|每一捲鋼捲都要先做目視檢查。|Setiap gulungan baja harus diinspeksi visual dulu.
+尺寸|chǐcùn|ukuran, dimensi|請量一下這塊鋼板的尺寸。|Tolong ukur dimensi pelat baja ini.
+平整度|píngzhěngdù|kerataan|這批鋼板的平整度不合格。|Kerataan pelat baja batch ini tidak lolos.
+直度|zhídù|kelurusan|鋼管的直度要符合規範。|Kelurusan pipa baja harus sesuai spesifikasi.
+真圓度|zhēnyuándù|kebundaran|鋼棒的真圓度有點問題。|Kebundaran batang baja ini agak bermasalah.
+粗糙度|cūcāodù|kekasaran (permukaan)|加工後要檢查表面粗糙度。|Setelah pemesinan harus memeriksa kekasaran permukaan.
+鍍層|dùcéng|lapisan pelapis|鍍層太薄會容易生鏽。|Lapisan pelapis yang terlalu tipis mudah berkarat.
+膜厚|móhòu|ketebalan lapisan (cat)|請用膜厚計量油漆的膜厚。|Silakan ukur ketebalan lapisan cat dengan alat pengukur tebal lapisan.
+塗裝|túzhuāng|pengecatan, coating|塗裝前表面要先清潔。|Sebelum pengecatan permukaan harus dibersihkan dulu.
+底漆|dǐqī|cat dasar (primer)|先上一層底漆，再上面漆。|Lapisi cat dasar dulu, baru cat akhir.
+防鏽|fángxiù|antikarat|出貨前要塗防鏽油。|Sebelum dikirim harus dioles minyak antikarat.
+噴砂|pēnshā|sandblasting|鋼材塗裝前要先噴砂。|Baja harus di-sandblasting sebelum dicat.
+除鏽|chúxiù|menghilangkan karat|這些鋼板需要除鏽。|Pelat baja ini perlu dihilangkan karatnya.
+夾雜物|jiázáwù|inklusi (kotoran dalam baja)|鋼裡面的夾雜物會降低強度。|Inklusi di dalam baja akan menurunkan kekuatan.
+偏析|piānxī|segregasi|中心偏析是連鑄常見的問題。|Segregasi pusat adalah masalah umum di pengecoran kontinu.
+夾層|jiácéng|laminasi (cacat berlapis)|超音波發現鋼板有夾層。|Uji ultrasonik menemukan laminasi pada pelat baja.
+氧化皮|yǎnghuàpí|kerak oksida (mill scale)|熱軋鋼板表面有一層氧化皮。|Permukaan pelat baja canai panas ada lapisan kerak oksida.
+銲道|hàndào|jalur las (weld bead)|這條銲道的寬度不一樣。|Lebar jalur las ini tidak seragam.
+銲條|hàntiáo|elektroda las|銲條要放在乾燥的地方。|Elektroda las harus disimpan di tempat kering.
+銲工|hàngōng|tukang las|銲工都要有證照。|Semua tukang las harus punya sertifikat.
+銲機|hànjī|mesin las|這台銲機的電流不穩定。|Arus mesin las ini tidak stabil.
+氣孔|qìkǒng|porositas, lubang gas|銲道裡有很多氣孔。|Di dalam jalur las ada banyak porositas.
+咬邊|yǎobiān|undercut (cacat las)|咬邊太深要補銲。|Undercut yang terlalu dalam harus dilas ulang.
+未熔合|wèi rónghé|kurang fusi (cacat las)|未熔合是很嚴重的銲接缺陷。|Kurang fusi adalah cacat las yang sangat serius.
+熔渣|róngzhā|terak (slag)|銲完以後要把熔渣清乾淨。|Setelah mengelas, terak harus dibersihkan.
+鋼種|gāngzhǒng|jenis/grade baja|請確認這批貨的鋼種。|Tolong pastikan grade baja barang batch ini.
+低碳鋼|dītàngāng|baja karbon rendah|低碳鋼比較容易銲接。|Baja karbon rendah lebih mudah dilas.
+高強度鋼|gāo qiángdù gāng|baja kekuatan tinggi|橋梁常用高強度鋼。|Jembatan sering memakai baja kekuatan tinggi.
+耐候鋼|nàihòugāng|baja tahan cuaca|耐候鋼不需要塗裝。|Baja tahan cuaca tidak perlu dicat.
+角鋼|jiǎogāng|baja siku|請準備二十支角鋼。|Tolong siapkan dua puluh batang baja siku.
+槽鋼|cáogāng|baja kanal (UNP)|槽鋼的尺寸跟圖面不一樣。|Ukuran baja kanal berbeda dengan gambar.
+扁鋼|biǎngāng|baja pelat strip|扁鋼要切成一公尺長。|Baja strip harus dipotong sepanjang satu meter.
+盤元|pányuán|batang kawat gulung (wire rod)|盤元可以做成螺絲和鐵絲。|Batang kawat gulung bisa dibuat menjadi sekrup dan kawat.
+棒鋼|bànggāng|baja batangan|棒鋼的表面不可以有裂縫。|Permukaan baja batangan tidak boleh ada retakan.
+扁鋼胚|biǎngāngpēi|slab (bakal pelat)|扁鋼胚送去熱軋廠。|Slab dikirim ke pabrik canai panas.
+小鋼胚|xiǎogāngpēi|billet|小鋼胚可以軋成鋼筋。|Billet bisa dicanai menjadi besi beton.
+鐵礦砂|tiěkuàngshā|bijih besi|高爐用鐵礦砂煉鐵。|Tanur tinggi melebur besi dari bijih besi.
+焦炭|jiāotàn|kokas|焦炭是高爐的燃料。|Kokas adalah bahan bakar tanur tinggi.
+石灰|shíhuī|kapur|煉鋼的時候要加石灰。|Saat pembuatan baja harus ditambahkan kapur.
+轉爐|zhuǎnlú|konverter (BOF)|鐵水送進轉爐煉成鋼。|Besi cair dimasukkan ke konverter untuk dijadikan baja.
+鋼液|gāngyè|baja cair|鋼液的溫度超過一千五百度。|Suhu baja cair lebih dari seribu lima ratus derajat.
+鐵水|tiěshuǐ|besi cair (hot metal)|高爐每天生產很多鐵水。|Tanur tinggi setiap hari memproduksi banyak besi cair.
+出鋼|chūgāng|tapping (menuang baja dari tungku)|電爐出鋼時要注意安全。|Saat tapping dari tanur listrik harus memperhatikan keselamatan.
+澆鑄|jiāozhù|pengecoran|鋼液澆鑄成鋼胚。|Baja cair dicor menjadi bakal baja.
+軋輥|zhágǔn|rol canai|軋輥磨損會影響表面品質。|Keausan rol canai akan memengaruhi kualitas permukaan.
+軋機|zhájī|mesin canai (rolling mill)|軋機停機維修兩天。|Mesin canai berhenti dua hari untuk perawatan.
+矯直|jiǎozhí|meluruskan (straightening)|鋼管彎了，要再矯直。|Pipa bajanya bengkok, harus diluruskan lagi.
+剪切|jiǎnqiē|pemotongan geser (shearing)|鋼板剪切以後要量長度。|Setelah pelat baja dipotong geser, panjangnya harus diukur.
+捲取|juǎnqǔ|penggulungan (coiling)|捲取溫度太高會影響材質。|Suhu penggulungan terlalu tinggi akan memengaruhi sifat material.
+開捲|kāijuǎn|membuka gulungan (uncoiling)|鋼捲開捲以後再分條。|Gulungan baja dibuka dulu, lalu dibelah.
+分條|fēntiáo|pembelahan (slitting)|客戶要求分條成五十公釐寬。|Pelanggan meminta dibelah selebar lima puluh milimeter.
+爐溫|lúwēn|suhu tungku|請每小時記錄一次爐溫。|Tolong catat suhu tungku setiap jam.
+熱電偶|rèdiàn'ǒu|termokopel|熱電偶壞了，溫度不準。|Termokopelnya rusak, suhunya tidak akurat.
+冷卻水|lěngquèshuǐ|air pendingin|冷卻水的溫度太高了。|Suhu air pendingin terlalu tinggi.
+潤滑油|rùnhuáyóu|oli pelumas|機器要定期加潤滑油。|Mesin harus diberi oli pelumas secara berkala.
+試驗機|shìyànjī|mesin uji|拉伸試驗機今天要校正。|Mesin uji tarik hari ini harus dikalibrasi.
+試樣|shìyàng|spesimen uji|請把試樣送到實驗室。|Tolong kirim spesimen uji ke laboratorium.
+夏比衝擊|xiàbǐ chōngjí|uji impak Charpy|夏比衝擊試驗要在零下二十度做。|Uji impak Charpy harus dilakukan pada suhu minus dua puluh derajat.
+洛氏硬度|luòshì yìngdù|kekerasan Rockwell|這個零件的洛氏硬度是四十五。|Kekerasan Rockwell komponen ini empat puluh lima.
+布氏硬度|bùshì yìngdù|kekerasan Brinell|鑄件常用布氏硬度測試。|Benda cor sering diuji dengan kekerasan Brinell.
+維氏硬度|wéishì yìngdù|kekerasan Vickers|薄板適合用維氏硬度測試。|Pelat tipis cocok diuji dengan kekerasan Vickers.
+金相|jīnxiàng|metalografi|金相檢查可以看到鋼的組織。|Pemeriksaan metalografi bisa melihat struktur baja.
+晶粒|jīnglì|butir kristal (grain)|晶粒越細，韌性越好。|Makin halus butir kristalnya, makin baik ketangguhannya.
+光譜儀|guāngpǔyí|spektrometer|用光譜儀分析化學成分。|Gunakan spektrometer untuk menganalisis komposisi kimia.
+斷面|duànmiàn|penampang|請拍下斷面的照片。|Tolong foto penampangnya.
+斷裂|duànliè|patah, fraktur|試片在銲道的地方斷裂了。|Spesimen patah di bagian jalur las.
+韌性|rènxìng|ketangguhan (toughness)|低溫的時候鋼的韌性會變差。|Pada suhu rendah ketangguhan baja akan menurun.
+延展性|yánzhǎnxìng|keuletan (ductility)|鋁的延展性很好。|Keuletan aluminium sangat baik.
+脆性|cuìxìng|kegetasan|淬火後鋼的脆性會增加。|Setelah dicelup cepat, kegetasan baja akan meningkat.
+應力|yìnglì|tegangan (stress)|銲接後要消除殘留應力。|Setelah pengelasan harus menghilangkan tegangan sisa.
+品質手冊|pǐnzhí shǒucè|manual mutu|新人要先看品質手冊。|Karyawan baru harus membaca manual mutu dulu.
+標準作業程序|biāozhǔn zuòyè chéngxù|SOP, prosedur operasi standar|請按照標準作業程序操作機器。|Operasikan mesin sesuai SOP.
+管制圖|guǎnzhìtú|diagram kendali (control chart)|管制圖上有一個點超出界限。|Ada satu titik di diagram kendali yang melewati batas.
+製程能力|zhìchéng nénglì|kemampuan proses|這條生產線的製程能力不夠。|Kemampuan proses lini produksi ini tidak cukup.
+抽樣計畫|chōuyàng jìhuà|rencana sampling|請依照抽樣計畫取樣。|Ambil sampel sesuai rencana sampling.
+允收|yǔnshōu|diterima (lolos inspeksi)|這批貨檢驗後判定允收。|Barang batch ini setelah diinspeksi dinyatakan diterima.
+拒收|jùshōu|ditolak (tidak diterima)|客戶拒收了這批鋼板。|Pelanggan menolak pelat baja batch ini.
+特採|tècǎi|penerimaan khusus (konsesi)|小缺陷可以申請特採。|Cacat kecil bisa diajukan penerimaan khusus.
+矯正措施|jiǎozhèng cuòshī|tindakan korektif|請在三天內提出矯正措施。|Tolong ajukan tindakan korektif dalam tiga hari.
+預防措施|yùfáng cuòshī|tindakan pencegahan|我們要做好預防措施，避免問題再發生。|Kita harus menyiapkan tindakan pencegahan agar masalah tidak terulang.
+根本原因|gēnběn yuányīn|akar penyebab|先找出根本原因，再想對策。|Temukan akar penyebabnya dulu, baru pikirkan solusinya.
+魚骨圖|yúgǔtú|diagram tulang ikan|我們用魚骨圖分析原因。|Kami menganalisis penyebab dengan diagram tulang ikan.
+柏拉圖|bólātú|diagram Pareto|柏拉圖顯示刮傷是最多的缺陷。|Diagram Pareto menunjukkan goresan adalah cacat terbanyak.
+異常單|yìchángdān|laporan ketidaksesuaian|發現問題要馬上開異常單。|Kalau menemukan masalah harus segera membuat laporan ketidaksesuaian.
+首件檢查|shǒujiàn jiǎnchá|inspeksi produk pertama|換模以後要做首件檢查。|Setelah ganti cetakan harus melakukan inspeksi produk pertama.
+巡檢|xúnjiǎn|inspeksi keliling (patroli)|品管每兩個小時巡檢一次。|QC melakukan inspeksi keliling setiap dua jam.
+終檢|zhōngjiǎn|inspeksi akhir|產品通過終檢才能出貨。|Produk baru bisa dikirim setelah lolos inspeksi akhir.
+進料檢驗|jìnliào jiǎnyàn|inspeksi bahan masuk (IQC)|原料到廠後要先做進料檢驗。|Setelah bahan baku tiba di pabrik harus diinspeksi masuk dulu.
+出貨檢驗|chūhuò jiǎnyàn|inspeksi sebelum kirim (OQC)|出貨檢驗發現包裝破了。|Inspeksi sebelum kirim menemukan kemasannya rusak.
+可追溯性|kě zhuīsùxìng|ketertelusuran|每一捲鋼捲都要有可追溯性。|Setiap gulungan baja harus bisa ditelusuri.
+批號|pīhào|nomor batch|請在報告上寫清楚批號。|Tolong tulis nomor batch dengan jelas di laporan.
+鋼印|gāngyìn|cap/stempel baja|鋼板上要打鋼印。|Pelat baja harus diberi cap baja.
+噴碼|pēnmǎ|kode semprot (marking)|噴碼不清楚，請重新噴。|Kode semprotnya tidak jelas, tolong semprot ulang.
+防護具|fánghùjù|alat pelindung diri (APD)|進現場一定要穿戴防護具。|Masuk area produksi wajib memakai alat pelindung diri.
+滅火器|mièhuǒqì|alat pemadam api|每個月要檢查滅火器。|Alat pemadam api harus diperiksa setiap bulan.
+緊急停止|jǐnjí tíngzhǐ|berhenti darurat|有危險時請按緊急停止按鈕。|Saat ada bahaya, tekan tombol berhenti darurat.
+上鎖掛牌|shàngsuǒ guàpái|lockout-tagout (LOTO)|修理機器前要先上鎖掛牌。|Sebelum memperbaiki mesin harus melakukan lockout-tagout dulu.
+墜落|zhuìluò|jatuh dari ketinggian|高處作業要防止墜落。|Bekerja di ketinggian harus mencegah jatuh.
+高溫|gāowēn|suhu tinggi|小心，這裡是高溫區。|Hati-hati, ini area bersuhu tinggi.
+燙傷|tàngshāng|luka bakar (kena panas)|碰到熱的鋼材會燙傷。|Menyentuh baja yang panas bisa terkena luka bakar.
+粉塵|fěnchén|debu (industri)|噴砂的時候粉塵很多。|Saat sandblasting banyak debu.
+通道|tōngdào|jalur lalu lintas, lorong|通道上不可以放東西。|Di jalur lalu lintas tidak boleh menaruh barang.
+鋼構|gānggòu|struktur baja|這棟大樓是鋼構建築。|Gedung ini bangunan struktur baja.
+鋼骨|gānggǔ|rangka baja|鋼骨結構比較抗震。|Struktur rangka baja lebih tahan gempa.
+樓板|lóubǎn|pelat lantai|樓板的厚度是十五公分。|Tebal pelat lantai lima belas sentimeter.
+鋼承板|gāngchéngbǎn|dek baja (deck plate)|鋼承板上面要灌混凝土。|Di atas dek baja harus dicor beton.
+剪力釘|jiǎnlìdīng|shear stud|剪力釘要銲在鋼梁上。|Shear stud harus dilas di balok baja.
+錨栓|máoshuān|baut angkur|錨栓的位置要很準。|Posisi baut angkur harus sangat tepat.
+扭力|niǔlì|torsi|螺栓的扭力不夠。|Torsi bautnya tidak cukup.
+扭力扳手|niǔlì bānshǒu|kunci torsi|請用扭力扳手鎖緊螺栓。|Silakan kencangkan baut dengan kunci torsi.
+高拉力螺栓|gāolālì luóshuān|baut kekuatan tinggi|鋼構接頭要用高拉力螺栓。|Sambungan struktur baja harus memakai baut kekuatan tinggi.
+吊裝|diàozhuāng|pemasangan dengan derek (erection)|今天下午要吊裝鋼梁。|Sore ini balok baja akan dipasang dengan derek.
+鷹架|yīngjià|perancah|上鷹架一定要戴安全帽。|Naik perancah wajib memakai helm keselamatan.
+模板|móbǎn|bekisting|灌混凝土前要檢查模板。|Sebelum mengecor beton harus memeriksa bekisting.
+搭接|dājiē|sambungan tumpang (lap joint)|鋼筋搭接的長度要夠。|Panjang sambungan tumpang besi beton harus cukup.
+對接|duìjiē|sambungan tumpul (butt joint)|兩塊鋼板用對接銲接。|Dua pelat baja disambung dengan las tumpul.
+開槽|kāicáo|membuat alur (groove)|銲接前要先開槽。|Sebelum dilas harus dibuat alurnya dulu.
+工單|gōngdān|perintah kerja (work order)|請照工單上的數量生產。|Silakan produksi sesuai jumlah di perintah kerja.
+生產排程|shēngchǎn páichéng|jadwal produksi|生產排程改了，明天先做冷軋。|Jadwal produksi berubah, besok canai dingin dulu.
+盤點|pándiǎn|stok opname|月底倉庫要盤點。|Akhir bulan gudang harus stok opname.
+供應商|gōngyìngshāng|pemasok|這批原料的供應商在日本。|Pemasok bahan baku batch ini ada di Jepang.
+會議記錄|huìyì jìlù|notulen rapat|請把會議記錄寄給大家。|Tolong kirim notulen rapat kepada semua orang.
+日報表|rìbàobiǎo|laporan harian|下班前要交日報表。|Sebelum pulang kerja harus menyerahkan laporan harian.
+游標卡尺|yóubiāo kǎchǐ|jangka sorong|用游標卡尺量鋼管的外徑。|Ukur diameter luar pipa baja dengan jangka sorong.
+測厚儀|cèhòuyí|alat ukur ketebalan|超音波測厚儀可以量鋼板厚度。|Alat ukur ketebalan ultrasonik bisa mengukur tebal pelat baja.
+硬度計|yìngdùjì|alat uji kekerasan|硬度計每年要校正一次。|Alat uji kekerasan harus dikalibrasi setahun sekali.
+量規|liángguī|gauge, alat ukur cek|請用量規檢查螺紋。|Silakan periksa ulir dengan gauge.
+水平儀|shuǐpíngyí|waterpass|用水平儀檢查機台平不平。|Gunakan waterpass untuk mengecek mesin rata atau tidak.
+公釐|gōnglí|milimeter|厚度的公差是正負零點五公釐。|Toleransi ketebalan plus minus nol koma lima milimeter.
+兆帕|zhàopà|megapascal (MPa)|這種鋼的降伏強度是三百五十兆帕。|Kekuatan luluh baja ini tiga ratus lima puluh megapascal.

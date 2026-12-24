@@ -85,7 +85,7 @@ dict(id='prep',lv='A2',t='跟、對、幫＋人',ti='跟 / 對 / 幫 sebelum kat
  ex='Bahasa Indonesia: "Saya pergi dengan teman", "Olahraga baik untuk tubuh". Dalam Mandarin, frasa 跟 (dengan), 對 (untuk/terhadap), 幫 (membantu/untuk) diletakkan SEBELUM kata kerja atau sifat.',ok='我跟朋友一起去。',ng='我去跟朋友一起。',q=[
  ("我|跟|朋友|一起|去看電影","Saya nonton film bersama teman.",["我去看電影跟朋友一起。","我一起去看電影跟朋友。"],[],"。"),
  ("運動|對|身體|很好","Olahraga baik untuk tubuh.",["運動很好對身體。","運動身體對很好。"],[],"。"),
- ("你|可以|幫|我|拍照|嗎","Bisa fotokan saya?",["你可以拍照幫我嗎？","你可以拍照我幫嗎？"],[],"？"),
+ ("你|可以|幫|我|拍照|嗎","Bisa tolong fotokan saya?",["你可以拍照幫我嗎？","你可以拍照我幫嗎？"],[],"？"),
  ("我|想|跟|你|說|一件事","Saya ingin bilang satu hal padamu.",["我想說一件事跟你。","我說想一件事跟你。"],[],"。"),
  ("她|對|台灣文化|很有興趣","Dia sangat tertarik dengan budaya Taiwan.",["她很有興趣對台灣文化。","她有興趣很對台灣文化。"],[],"。"),
 ]),

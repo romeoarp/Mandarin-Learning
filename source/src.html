@@ -1212,7 +1212,7 @@ const RAW=`#A2
 宗教|zōngjiào|agama|台灣有很多不同的宗教。|Di Taiwan ada banyak agama berbeda.
 廟|miào|kuil|台灣到處都有廟。|Di Taiwan ada kuil di mana-mana.
 拜拜|bàibài|bersembahyang (di kuil)|過年的時候很多人去廟裡拜拜。|Saat Imlek banyak orang sembahyang di kuil.
-紅包|hóngbāo|angpao|過年的時候小孩會拿到紅包。|Saat Imlek anak-anak mendapat angpao.
+紅包|hóngbāo|angpau|過年的時候小孩會拿到紅包。|Saat Imlek anak-anak mendapat angpau.
 元宵節|yuánxiāojié|Festival Lampion|元宵節的時候可以看燈會。|Saat Festival Lampion bisa melihat pameran lampion.
 清明節|qīngmíngjié|Festival Ceng Beng|清明節的時候大家去掃墓。|Saat Ceng Beng orang membersihkan makam.
 跨年|kuànián|pergantian tahun|今年跨年你要去哪裡？|Malam tahun baru ini kamu mau ke mana?
@@ -1309,11 +1309,11 @@ const RAW=`#A2
 化學成分|huàxué chéngfèn|komposisi kimia|請檢查化學成分是不是合格。|Tolong periksa apakah komposisi kimianya memenuhi syarat.
 成分|chéngfèn|komposisi, kandungan|碳的成分不能太高。|Kandungan karbon tidak boleh terlalu tinggi.
 碳|tàn|karbon|碳越多，鋼越硬。|Semakin banyak karbon, baja semakin keras.
-厚度|hòudù|ketebalan|厚度的誤差不能超過零點一毫米。|Galat ketebalan tidak boleh lebih dari 0,1 mm.
+厚度|hòudù|ketebalan|厚度的誤差不能超過零點一毫米。|Selisih ketebalan tidak boleh lebih dari 0,1 mm.
 寬度|kuāndù|lebar|請量一下鋼捲的寬度。|Tolong ukur lebar coil baja.
 長度|chángdù|panjang|長度不夠就要重新切。|Kalau panjangnya kurang harus dipotong ulang.
 重量|zhòngliàng|berat|每個鋼捲都要秤重量。|Setiap coil baja harus ditimbang beratnya.
-誤差|wùchā|galat, selisih ukur|這個尺寸的誤差太大了。|Galat dimensi ini terlalu besar.
+誤差|wùchā|selisih ukur, galat|這個尺寸的誤差太大了。|Selisih dimensi ini terlalu besar.
 公差|gōngchā|toleransi (teknik)|厚度的公差是正負零點零五毫米。|Toleransi ketebalan ±0,05 mm.
 標準|biāozhǔn|standar|這批產品符合國家標準。|Batch produk ini memenuhi standar nasional.
 規範|guīfàn|standar teknis, norma|檢驗要按照公司的規範。|Inspeksi harus sesuai standar perusahaan.
@@ -1385,7 +1385,7 @@ const W=[];{let lv='A2';for(let l of RAW.split('\n')){l=l.trim();if(!l)continue;
 /*DATA*/
 const NRAW=W.length;
 W2RAW.split('\n').forEach(l=>{const a=l.split('|');W.push({id:W.length,h:a[0],p:a[1],m:a[2],lv:a[3],pos:a[4]||'',e:'',et:''})});
-W.forEach((w,i)=>{w.lv0=w.lv;if(i<NRAW){if(w.lv==='QC')w.qc=true;if(TLV[i])w.lv=TLV[i]}
+W.forEach((w,i)=>{w.lv0=w.lv;if(w.lv==='QC')w.qc=true;if(i<NRAW&&TLV[i])w.lv=TLV[i];
   w.xs=i<NRAW?(EXX[i]||[[w.e,w.et,'']]).map(a=>({e:a[0],et:a[1],ep:a[2]})):(EXT[i-NRAW]||[]).map(a=>({e:a[0],et:a[2]||'',ep:a[1]}));w.ep=w.xs.length?w.xs[0].ep:''});
 const NOX={e:'',et:'',ep:''};
 const rx=w=>{const c=w.xs.filter(x=>x.e.includes(w.h));return c.length?c[Math.floor(Math.random()*c.length)]:(w.xs[0]||NOX)};
@@ -2180,7 +2180,7 @@ const MODES=[['quiz','測驗','Kuis pilihan ganda','Arti, hanzi, pinyin, dengar,
   ['match','配對','Cocokkan','Pasangkan hanzi dengan artinya secepat mungkin.'],
   ['cloze','填空','Isi kata','Pilih kata yang tepat untuk kalimat yang rumpang.'],
   ['type','打拼音','Ketik pinyin','Lihat hanzi, ketik pinyinnya (nada boleh dengan angka: hao3).'],
-  ['dict','聽寫','Dikte hanzi','Dengar kata, ketik hanzinya dengan keyboard Mandarin.'],
+  ['dict','聽寫','Dikte hanzi','Dengar kata (atau baca pinyinnya), lalu ketik hanzinya.'],
   ['write','寫字','Menulis','Tulis hanzinya dengan jari sesuai urutan goresan.']];
 let PS2=null;/* active practice-mode session */
 function modeSheet(ids,label){ids=[...new Set(ids)].filter(i=>W[i]);if(!ids.length)return;MSET={ids,label};
@@ -2247,15 +2247,15 @@ function pyKey(s){/* -> {bare:'nihao', tones:'34'} from either marks (nǐhǎo) o
 function typeDraw(){const P=PS2;if(P.i>=P.q.length)return psEnd(`${P.ok}/${P.q.length}`,P.k==='type'?'pinyin benar.':'hanzi benar.',P.miss);
   const i=P.q[P.i],w=W[i];P.cur={i,done:false};psProg(P.i,P.q.length);const aud=canSay()&&!S.quiet;
   const prompt=P.k==='type'?`<div class="qbig"><span class="w zh">${w.h}</span><span class="t trx">${esc(w.m)}</span></div>`
-    :`<div class="qbig">${aud?`<button class="say lg" data-speak="${esc(w.h)}" aria-label="Putar lagi">${SPK}</button>`:''}<span class="t">${aud?'':`<b class="pyl" style="font-size:22px">${w.p}</b><br>`}${esc(w.m)}</span></div>`;
-  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · ${P.k==='type'?'Ketik pinyin kata ini':'Dengarkan, lalu ketik hanzinya'}</p>${prompt}
+    :`<div class="qbig">${aud?`<button class="say lg" data-speak="${esc(w.h)}" aria-label="Putar lagi">${SPK}</button>`:''}${aud?'':`<span class="t"><b class="pyl" style="font-size:24px">${w.p}</b></span>`}</div>`;
+  ovin.innerHTML=`<p class="qlab">${esc(P.label)} · ${P.k==='type'?'Ketik pinyin kata ini':(aud?'Dengarkan, lalu ketik hanzinya':'Baca pinyin, lalu ketik hanzinya')}</p>${prompt}
   <form class="tin" data-tf="1" autocomplete="off"><input id="ti" ${P.k==='type'?'autocapitalize="off" spellcheck="false" inputmode="text" placeholder="contoh: ni3hao3 atau nihao"':'lang="zh-TW" placeholder="ketik hanzi…"'} aria-label="Jawaban"><button class="btn primary" type="submit">Cek</button></form>
   <button class="linkb" data-ty="skip">Tidak tahu, lihat jawaban</button><div id="fb"></div>`;
   setTimeout(()=>{const t=$('#ti');if(t)t.focus()},60);if(P.k==='dict'&&aud)setTimeout(()=>say(w.h),250)}
 function typeCheck(skip){const P=PS2,c=P&&P.cur;if(!c||c.done)return;const w=W[c.i],inp=$('#ti'),v=inp?inp.value.trim():'';if(!v&&!skip)return;c.done=true;
   let ok=false,note='';
   if(P.k==='type'){const a=pyKey(v),b=pyKey(w.p);ok=!skip&&a.bare===b.bare;if(ok&&a.tones&&a.tones.replace(/0/g,'')!==b.tones.replace(/0/g,''))note=`Hurufnya benar, tapi nadanya belum: yang benar <b>${w.p}</b>.`}
-  else{const forms=[w.h,...W.filter(z=>z.m===w.m&&z.p===w.p).map(z=>z.h)];ok=!skip&&forms.includes(v.replace(/\s/g,''))}
+  else{const forms=[w.h,...W.filter(z=>z.p===w.p).map(z=>z.h)];ok=!skip&&forms.includes(v.replace(/\s/g,''))}
   if(ok)P.ok++;else P.miss.push(c.i);grade(c.i,ok);if(inp)inp.disabled=true;
   $('#fb').innerHTML=`<div class="fb ${ok?'good':'bad'}"><h4>${ok?'Benar!':skip?'Jawabannya:':'Belum tepat'}</h4>${!ok&&v?`<p class="hint" style="margin:0 0 6px">Jawabanmu: ${esc(v)}</p>`:''}${note?`<p class="hint" style="margin:0 0 6px">${note}</p>`:''}<div class="line"><span class="zh">${w.h}</span><span class="py">${w.p}</span>${spk(w.h)}${stkBtn(w.h,'sm')}</div><div>${w.m}</div>${exLine(w,rx(w))}<button class="btn primary next" data-ty="next">Lanjut</button></div>`;
   say(w.h);P.i++;setTimeout(()=>{const n=document.querySelector('[data-ty=next]');if(n)n.focus()},80)}
@@ -2282,7 +2282,7 @@ const bkLab=b=>`${BKS().en.replace('Modern Chinese','Buku')} · ${b.n?'Pelajaran
 function vBook(){const B=BKS();if(S.bk>=0&&B.ls[S.bk])return vLesson(B.ls[S.bk]);
   const all=[...new Set(B.ls.flatMap(b=>b.w))],m=all.filter(i=>ws(i).m).length;
   return `<div class="sw" role="group">${BOOKS.map((x,k)=>`<button data-bkb="${k}" aria-pressed="${S.bkb===k}"><span class="zh">${x.t}</span></button>`).join('')}</div>
-  <div class="bkhead"><div class="bkc zs${S.bkb?' b2':''}">時代<br>華語<br>${S.bkb+1}</div><div><p class="sect" style="margin:0">${B.en}</p><h2 class="zh" style="margin:2px 0">${B.t}</h2><p class="hint" style="margin:0">${all.length} kata dari ${B.ls.length} pelajaran · ${m} khatam</p><div class="pbar" style="margin-top:8px"><i style="width:${m/all.length*100}%"></i></div></div></div>
+  <div class="bkhead"><div class="bkc zs${S.bkb?' b2':''}">時代<br>華語<br>${S.bkb+1}</div><div><p class="sect" style="margin:0">Buku ${S.bkb+1}</p><h2 class="zh" style="margin:2px 0">${B.t}</h2><p class="hint" style="margin:0">${all.length} kata dari ${B.ls.length} pelajaran · ${m} khatam</p><div class="pbar" style="margin-top:8px"><i style="width:${m/all.length*100}%"></i></div></div></div>
   <ol class="bklist">${B.ls.map((b,k)=>{const [mm,n]=bkPct(b);return `<li><button class="bkrow" data-bk="${k}"><span class="bkn">${b.n}</span><span class="bkt"><b class="zh">${b.n?`第${b.n}課 `:''}${esc(b.t)}</b><span>${esc(b.ti)} · ${n} kata</span></span><span class="bkp${mm===n?' full':''}">${mm}/${n}</span></button></li>`}).join('')}</ol>
   <p class="hint">Daftar kata per pelajaran disusun dari indeks kosakata buku 時代華語. Arti dan contoh kalimat dibuat ulang untuk aplikasi ini; pakai bukumu untuk teks dialog dan grammar.</p>`}
 function vLesson(b){const [m,n]=bkPct(b),B=BKS(),k=S.bk;
@@ -2422,7 +2422,7 @@ function vDict(){const t=S.dtab||'dict';
   if(t==='rad')return seg+vRad();
   if(t==='list')return seg+vWords();
   if(t==='note')return seg+vNote();
-  return seg+`<input class="search" id="dq" type="search" placeholder="Ketik hanzi, pinyin, atau arti" value="${esc(DQ)}" autocomplete="off" lang="zh-TW"><div id="dres"><p class="hint">Bisa mencari dengan hanzi (我們), pinyin tanpa nada (women), atau arti dalam bahasa Indonesia (kami). Kamus lengkap berisi ${'±120.000'} entri CC-CEDICT (bahasa Inggris) dan tersedia offline.</p></div>`}
+  return seg+`<input class="search" id="dq" type="search" placeholder="Ketik hanzi, pinyin, atau arti" value="${esc(DQ)}" autocomplete="off" lang="zh-TW"><div id="dres"><p class="hint">Bisa mencari dengan hanzi (我們), pinyin tanpa nada (women), atau arti dalam bahasa Indonesia (kami). Kamus lengkap berisi ±120.000 entri CC-CEDICT dan tersedia offline; kata yang ada di aplikasi tampil dalam bahasa Indonesia, sisanya masih bahasa Inggris.</p></div>`}
 function dictRow(w){return `<li class="wrow${ws(w.id).m?' m':''}" data-say="${w.id}" tabindex="0"><span class="hz zh">${w.h}</span><span class="py">${w.p}<small>${lvTag(w)}</small></span><span class="mn">${esc(w.m)}</span><button class="dinfo" data-wd="${w.id}" aria-label="Detail">›</button></li>`}
 async function dictSearch(){const q=DQ.trim(),box=$('#dres');if(!box)return;const my=++DSEQ;
   if(!q){box.innerHTML='<p class="hint">Ketik kata yang ingin dicari.</p>';return}

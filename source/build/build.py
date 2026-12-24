@@ -109,6 +109,18 @@ for _,_,BOOK in BOOKS:
     if wid(h) is None:
       W2I[h]=len(W2);W2.append([h,'',IDG.get(h,''),'X',''])
       FORMS.setdefault(h,h)
+QCX={};_qskip=[]
+for l in open(D+'qc_extra.txt',encoding='utf-8'):
+  l=l.rstrip('\n')
+  if not l: continue
+  h,p,m,se,tr=l.split('|');assert h in se,l
+  if wid(h) is not None or h in W2I: _qskip.append(h);continue
+  W2I[h]=len(W2);W2.append([h,p.replace(' ',''),m,'QC','N']);FORMS.setdefault(h,h);QCX[h]=(se,tr)
+print('qc extra',len(QCX),'skipped',_qskip)
+for w in W2:
+  if '(' in w[1]:
+    full=re.sub(r'[()]','',w[1]);short=re.sub(r'\(.*?\)','',w[1])
+    w[1]=full if split_py(full,len(w[0])) else short
 segm.init([h for h,_,_,_ in RAWW]+[w[0] for w in W2])
 for w in W2:
   if not w[1]: w[1]=py(w[0]).replace(' ','')
@@ -146,6 +158,16 @@ for k,w in enumerate(W2):
   if not cand: continue
   good=[s for s in cand if h in s and 4<=len(s)<=40 and not re.search(r'[A-Za-z「」]',s) and s[-1] in '。！？']
   if good: EXT[k]=[[s,py_word(s,h,w[1].lower() if not w[1][:1].isupper() else w[1]),EXID.get(s,'')] for s in good[:2]]
+for h,(se,tr) in QCX.items():
+  k=W2I[h];w=W2[k];EXT[k]=[[se,py_word(se,w[0],w[1]),tr]]
+for l in open(D+'extra_ex.txt',encoding='utf-8'):
+  l=l.rstrip('\n')
+  if not l: continue
+  h,se,tr=l.split('|');assert h in se,l
+  k=W2I.get(h)
+  if k is None and FORMS.get(h) in W2I: k=W2I[FORMS[h]]
+  if k is None or k in EXT: continue
+  w=W2[k];EXT[k]=[[se,py_word(se,w[0],w[1].lower() if not w[1][:1].isupper() else w[1]),tr]]
 print('examples for new words',len(EXT))
 
 # ---------- listening / reading banks ----------
@@ -249,7 +271,7 @@ for row in RAD: row[6]=''.join(byr.get(row[0],[]))
 print('radical chars',sum(len(v) for v in byr.values()))
 
 # ---------- assemble ----------
-W2S='\n'.join('|'.join(w) for w in W2)
+W2S='\n'.join('|'.join(str(x).replace('|','/').replace('\n',' ') for x in w) for w in W2)
 data='const EXX='+json.dumps(expy,ensure_ascii=False)+';\nconst LIS='+json.dumps(L,ensure_ascii=False)+';\nconst REA='+json.dumps(R,ensure_ascii=False)+';\nconst RSP='+json.dumps(P,ensure_ascii=False)+';'
 data+='\nconst W2RAW='+json.dumps(W2S,ensure_ascii=False)+';\nconst TLV='+json.dumps(TLV)+';\nconst EXT='+json.dumps(EXT,ensure_ascii=False)+';'
 data+='\nconst BOOKS='+json.dumps(BK,ensure_ascii=False)+';\nconst RAD='+json.dumps(RAD,ensure_ascii=False)+';'
@@ -313,6 +335,10 @@ if os.path.isdir(HWD):
 # ---------- offline dictionary (CC-CEDICT, traditional), split by first character ----------
 from pyengine import num2mark
 DC=collections.defaultdict(list);seen=set()
+IDALL={w:m for w,m in list(IDG.items())+list(GLS.items()) if m and not m.startswith('EN:')}
+for w in W2:
+  if w[2] and not w[2].startswith('EN:'): IDALL.setdefault(w[0],w[2])
+idused=set();NID=[0]
 for l in open('node_modules/hanzi/lib/data/cedict_ts.u8.js',encoding='utf-8'):
   m=re.match(r'(\S+) \S+ \[([^\]]+)\] /(.*)/',l)
   if not m: continue
@@ -323,8 +349,11 @@ for l in open('node_modules/hanzi/lib/data/cedict_ts.u8.js',encoding='utf-8'):
   pm=' '.join(num2mark(x) for x in p.split())
   key=(t,pm)
   if key in seen: continue
-  seen.add(key);DC[ord(t[0])%32].append(t+'\t'+pm+'\t'+'; '.join(ds)[:160])
+  seen.add(key);mm='; '.join(ds)[:160]
+  if len(t)>1 and t in IDALL and t not in idused: mm=IDALL[t];idused.add(t);NID[0]+=1
+  elif len(t)==1 and t in CH and CH[t][1] and not CH[t][1].startswith('EN:') and plain(CH[t][0])==plain(pm.replace(' ','')) and t not in idused: mm=CH[t][1];idused.add(t);NID[0]+=1
+  DC[ord(t[0])%32].append(t+'\t'+pm+'\t'+mm)
 os.makedirs(WEB+'dict',exist_ok=True)
 for k in range(32): json.dump(DC[k],open(WEB+f'dict/d{k}.json','w'),ensure_ascii=False,separators=(',',':'))
-print('dict entries',sum(len(v) for v in DC.values()))
+print('dict id',NID[0]);print('dict entries',sum(len(v) for v in DC.values()))
 print('index.html',len(out.encode())//1024,'KB')

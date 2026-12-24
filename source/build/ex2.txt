@@ -126,7 +126,7 @@
 送|他送了我一束花。|Dia memberi saya seikat bunga.|這個是送你的。|Ini untukmu.
 帶|明天上課要帶課本。|Besok ke kelas harus bawa buku pelajaran.|你可以帶我去參觀嗎？|Bisa bawa saya berkeliling?
 傘|我的傘忘在捷運上了。|Payung saya ketinggalan di MRT.|便利商店有賣傘。|Minimarket menjual payung.
-充電|這裡可以充電嗎？|Di sini bisa ngecas?|我忘了帶充電器。|Saya lupa bawa charger.
+充電|這裡可以充電嗎？|Di sini bisa mengisi daya (cas) ponsel?|我忘了帶充電器。|Saya lupa bawa charger.
 網路|我家的網路壞了。|Internet di rumah saya rusak.|在網路上買東西很方便。|Belanja di internet sangat praktis.
 上網|這家咖啡店可以免費上網。|Di kafe ini bisa internetan gratis.|我每天晚上上網看新聞。|Setiap malam saya online membaca berita.
 密碼|請輸入你的密碼。|Silakan masukkan kata sandimu.|我忘記密碼了。|Saya lupa kata sandi.

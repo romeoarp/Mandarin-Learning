@@ -811,3 +811,932 @@
 蹤|jejak
 吸|menghisap
 貌|rupa
+兒|anak
+旦|fajar; hari
+致|mengirim; menyebabkan
+貫|menembus; berurutan
+帝|kaisar
+旬|periode sepuluh hari
+族|suku, bangsa
+癮|kecanduan
+述|menceritakan
+巴|mengharap; menempel
+堪|sanggup; layak
+妨|menghalangi
+幸|beruntung
+惜|menyayangkan; menghargai
+懈|lengah
+肖|mirip
+界|batas; dunia
+丘|bukit kecil
+陵|bukit; makam
+陸|daratan; enam (resmi)
+央|tengah
+庸|biasa
+洲|benua
+葉|daun
+途|jalan
+翁|lelaki tua
+婦|wanita
+宰|menyembelih; memimpin
+旨|maksud; titah
+義|kebenaran; makna
+軸|poros
+乒|ping (bunyi)
+乓|pong (bunyi)
+乞|mengemis
+丐|pengemis
+脆|renyah; rapuh
+態|sikap, keadaan
+互|saling
+亞|Asia; kedua
+亡|mati; hilang
+涉|menyeberang; menyangkut
+際|batas; antar
+京|ibu kota
+劇|drama; hebat
+仁|baik hati
+仕|menjadi pejabat
+仙|dewa
+丹|merah; pil
+仿|meniru
+企|berharap; perusahaan
+伙|rekan; makanan
+伴|teman, pendamping
+伯|paman (kakak ayah)
+估|menaksir
+伺|melayani; mengintai
+似|seperti
+佇|berdiri lama
+置|menaruh
+潮|pasang air; lembap
+佛|Buddha
+佩|mengagumi; memakai
+佳|baik, indah
+併|menggabungkan
+喚|memanggil
+賓|tamu
+賴|bergantung; menyalahkan
+侮|menghina
+辱|aib, menghina
+侵|menyerbu
+蝕|mengikis
+襲|menyerang
+銷|menjual; menghapus
+俘|menawan
+虜|tawanan
+佑|melindungi
+姆|pengasuh
+衛|menjaga
+障|rintangan
+齡|umur
+徒|murid; sia-sia
+俱|semua
+楣|ambang pintu
+倘|seandainya
+貸|meminjamkan
+倡|menganjurkan
+倫|hubungan manusia
+偉|agung
+滯|mandek
+偵|menyelidiki
+傍|dekat; menjelang
+傢|perabot
+授|memberi; mengajar
+瓜|melon, labu
+傾|condong; menuang
+儒|cendekiawan Konfusian
+儘|sebisa mungkin
+勢|kekuatan; situasi
+秀|indah; unggul
+儲|menyimpan
+蓄|menimbun
+兄|kakak laki-laki
+斥|mencela
+裕|berlimpah
+驅|mengusir
+榮|kemuliaan
+輝|cahaya
+兌|menukar
+疫|wabah
+童|anak
+兔|kelinci
+涵|memuat
+閣|paviliun; kabinet
+卦|trigram ramalan
+債|utang
+汽|uap
+益|manfaat
+冠|mahkota; juara
+冤|ketidakadilan
+枉|sia-sia; bengkok
+冥|gelap; alam baka
+淇|nama sungai (kata serapan)
+凋|layu
+凌|melampaui; menghina
+晨|pagi
+凳|bangku
+版|edisi; papan cetak
+叉|garpu; menyilang
+泌|mengeluarkan (cairan)
+貝|kerang
+辨|membedakan
+磋|menggosok; berunding
+刊|menerbitkan
+刑|hukuman
+墅|vila
+弊|keburukan
+潤|lembap; mengilap
+裁|memotong; memutuskan
+削|mengupas; memotong
+剎|mengerem; kuil
+剔|mencungkil
+劃|merencanakan; menggores
+劑|ramuan, dosis
+勞|kerja keras
+速|cepat
+勉|mendorong
+勒|mengekang
+索|tali; meminta
+脈|pembuluh nadi
+募|menghimpun
+勤|rajin
+勾|mencentang; mengait
+袱|kain bungkus
+匆|tergesa-gesa
+妝|berdandan
+石|batu
+匾|papan nama
+卓|unggul
+協|bekerja sama
+狀|bentuk; keadaan
+厲|keras, tegas
+謀|merencanakan
+誼|persahabatan
+映|memantulkan
+叔|paman (adik ayah)
+悅|gembira
+締|mengikat (perjanjian)
+罩|penutup; menyelubungi
+籍|buku; asal
+蹟|jejak, peninggalan
+召|memanggil
+憐|kasihan
+階|tangga; tingkat
+吉|beruntung
+祥|bertuah
+志|cita-cita
+戀|cinta
+胞|kandung; sel
+牌|papan; merek
+君|raja; tuan
+否|tidak; menyangkal
+吩|berpesan
+咐|berpesan
+吭|bersuara
+嘴|mulut
+獻|mempersembahkan
+詳|rinci
+籲|menyerukan
+睦|rukun
+諧|selaras
+德|kebajikan; Jerman
+哈|tertawa (ha)
+哲|bijak
+哺|menyusui
+乳|susu
+腔|rongga
+榷|merundingkan
+啤|bir
+喇|terompet
+叭|terompet
+喪|duka; kehilangan
+獨|sendiri
+嗓|tenggorokan
+嗜|gemar
+嘀|berbisik
+咕|menggerutu
+嘉|baik; memuji
+嘗|mencicipi
+嘮|cerewet
+叨|cerewet
+唇|bibir
+噪|bising
+嚮|menuju
+肅|khidmat
+囉|cerewet
+嗦|bertele-tele
+囊|kantong
+囑|berpesan
+憶|mengingat
+擾|mengganggu
+執|memegang; melaksanakan
+旗|bendera
+騰|melonjak
+壤|tanah
+毯|selimut, karpet
+獄|penjara
+衡|menimbang
+鎮|kota kecil; menenangkan
+坦|datar; terus terang
+培|memupuk
+督|mengawasi
+礎|fondasi
+酬|imbalan
+塵|debu
+墮|jatuh
+胎|janin
+墳|makam
+迫|memaksa
+壟|pematang; memonopoli
+麗|indah
+壽|umur panjang
+祖|leluhur
+媒|perantara; media
+寡|sedikit; janda
+嫂|kakak ipar perempuan
+洋|samudra; asing
+敵|musuh
+災|bencana
+魯|kasar, bodoh
+奉|mempersembahkan
+契|kontrak
+奠|meletakkan dasar
+奢|mewah
+侈|boros
+奧|misterius
+魁|pemimpin, juara
+鬥|bertarung
+奴|budak
+隸|budak; di bawah
+粉|bubuk
+妥|tepat
+礙|menghalangi
+姊|kakak perempuan
+姑|bibi (saudari ayah)
+委|menugaskan
+屈|membengkok; teraniaya
+託|menitipkan
+姿|postur
+威|wibawa
+脅|mengancam
+娃|bayi; boneka
+娛|menghibur
+姻|pernikahan
+媳|menantu perempuan
+嫉|iri
+妒|cemburu
+嬰|bayi
+孫|cucu
+孕|hamil
+孝|berbakti
+孤|sendirian; yatim
+術|teknik, seni
+宇|semesta
+宙|waktu tak terbatas
+寧|tenang; lebih baik
+慰|menghibur
+撫|membelai; mengasuh
+宏|besar
+揚|mengangkat; menyebarkan
+誓|sumpah
+殿|aula istana
+蟲|serangga
+宴|jamuan
+庭|halaman; pengadilan
+納|menerima
+寒|dingin
+寢|tidur; kamar tidur
+踐|menginjak; melaksanakan
+審|memeriksa
+慎|hati-hati
+闊|lebar; kaya
+寺|kuil Buddha
+專|khusus
+岸|tepi pantai
+峙|berdiri tegak
+販|berdagang
+麥|gandum
+峰|puncak
+銳|tajam
+緒|permulaan; perasaan
+尷|canggung
+尬|canggung
+尾|ekor
+屁|kentut
+屋|rumah
+屍|mayat
+谷|lembah
+岩|batu karang
+峭|terjal
+壁|dinding
+嶼|pulau kecil
+峽|selat
+崇|tinggi; memuja
+崗|bukit; pos
+崩|runtuh
+潰|hancur
+嶄|menjulang
+巡|berpatroli
+邏|berpatroli
+藝|seni
+巨|raksasa
+巷|gang
+傅|guru
+篷|tenda
+幣|uang
+干|perisai; terlibat
+福|berkah
+幻|khayalan
+幼|kecil, muda
+稚|kekanak-kanakan
+序|urutan
+銘|mengukir
+廉|bersih; murah
+墟|reruntuhan
+泛|mengambang; umum
+擎|mengangkat
+盜|mencuri
+彌|mengisi; penuh
+彗|komet
+繪|melukis
+彼|itu, sana
+甦|bangkit kembali
+循|mengikuti
+臟|organ dalam
+碌|sibuk
+忠|setia
+忽|tiba-tiba; mengabaikan
+怒|marah
+怠|malas
+躁|tidak sabar
+獸|binatang buas
+恍|samar
+惚|linglung
+恐|takut
+怖|ngeri
+懼|takut
+恩|budi, anugerah
+恰|tepat
+悄|diam-diam
+悲|sedih
+哀|pilu
+侶|pasangan
+操|memegang; berlatih
+惋|menyesali
+劣|buruk
+惦|memikirkan
+惶|cemas
+愉|gembira
+愚|bodoh
+蠢|tolol
+滋|menyuburkan
+觸|menyentuh
+慈|welas asih
+慚|malu
+愧|malu
+慫|menghasut
+恿|menghasut
+慷|murah hati
+慨|bergelora; menghela
+憂|cemas
+鬱|murung; lebat
+憤|geram
+憧|mendambakan
+憬|menyadari
+憲|konstitusi
+懊|menyesal
+惱|kesal
+懦|pengecut
+惰|malas
+崖|tebing
+殊|istimewa; berbeda
+兢|berhati-hati
+謂|menyebut
+扇|kipas
+筒|tabung
+智|cerdas
+仗|senjata; perang
+扮|berdandan sebagai
+烊|tutup toko; meleleh
+獵|berburu
+瞌|mengantuk
+扭|memutar
+諾|janji
+抉|memilih
+抑|menahan
+薩|bodhisattva (kata serapan)
+屜|laci
+攝|mengambil; memotret
+訪|mengunjungi
+控|mengendalikan
+紋|garis, corak
+摩|menggosok
+挫|kegagalan
+振|menggoyang; membangkitkan
+捨|merelakan
+掌|telapak tangan
+洽|cocok; berunding
+掩|menutupi
+措|mengatur
+描|melukis
+揭|menyingkap
+曉|fajar; mengetahui
+援|menolong
+搏|bergulat
+晃|bergoyang
+搜|mencari
+摧|menghancurkan
+殘|sisa; kejam
+撤|menarik mundur
+撮|sejumput; menjodohkan
+撰|mengarang
+擁|memeluk; memiliki
+擅|pandai; sewenang-wenang
+縱|vertikal; membiarkan
+擴|memperluas
+氏|marga
+攪|mengaduk
+穫|panen
+革|kulit; mengubah
+蕩|bergoyang; berfoya
+黨|partai
+敘|menceritakan
+誨|mengajar
+敷|mengoles
+衍|berkembang
+壇|altar; panggung
+槓|palang
+斧|kapak
+斯|ini
+穎|cerdas
+竹|bambu
+郎|pemuda
+旋|berputar
+幟|bendera
+袍|jubah
+旺|makmur
+昂|mendongak; mahal
+昆|kakak; banyak
+顯|tampak
+昔|dulu
+辰|waktu; bintang
+髦|poni rambut; modis
+晉|naik pangkat
+慧|cerdas
+暢|lancar
+暴|ganas; mendadak
+曝|menjemur; mengekspos
+緣|jodoh; tepi
+飾|hiasan
+朗|terang
+誦|membaca nyaring
+縛|mengikat
+松|pinus
+枕|bantal
+枷|belenggu
+柔|lembut
+柳|dedalu
+梅|plum
+棍|tongkat
+森|hutan lebat
+棺|peti mati
+榜|daftar pengumuman
+譽|reputasi
+籤|undian; label
+模|meniru; pola
+糊|lem; bubur; kabur
+樸|sederhana
+苗|bibit
+樑|balok, jembatan
+橘|jeruk mandarin
+械|alat; senjata
+檔|berkas; gigi (mobil)
+櫻|ceri
+欣|gembira
+欺|menipu, menindas
+欽|mengagumi
+頌|memuji
+歐|Eropa
+驟|tiba-tiba
+武|militer; bela diri
+歧|bercabang; diskriminasi
+歹|jahat
+殖|berkembang biak
+酷|kejam; keren
+毅|teguh
+喻|perumpamaan
+謠|kabar burung
+氛|suasana
+氧|oksigen
+晶|kristal
+稻|padi
+餃|pangsit
+汲|menimba
+沐|mandi
+浴|mandi
+漠|gurun
+灘|pantai
+沮|patah semangat
+沸|mendidih
+療|mengobati
+沼|rawa
+澤|kolam; kilau
+沫|busa
+穴|gua, lubang
+津|tunjangan; dermaga
+洩|bocor
+洪|banjir
+遣|mengirim
+氓|preman
+漫|meluap; bebas
+嘯|melolong
+液|cairan
+淒|dingin; sedih
+淘|mencuci (beras)
+汰|menyingkirkan
+淪|tenggelam
+淆|kacau
+濁|keruh
+晰|jelas
+澈|jernih
+渠|saluran
+港|pelabuhan
+渾|keruh; seluruh
+溪|sungai kecil
+馴|jinak
+滲|meresap
+漁|menangkap ikan
+奏|memainkan musik
+堡|benteng
+漸|berangsur
+潛|menyelam; tersembunyi
+潺|gemericik
+濫|meluap; berlebihan
+瀑|air terjun
+瀟|anggun; deras
+溉|mengairi
+柴|kayu bakar
+焰|nyala api
+烏|gagak; hitam
+鴉|gagak
+龜|kura-kura
+烹|memasak
+飪|memasak
+奈|bagaimana; tak berdaya
+焦|hangus; cemas
+耀|bersinar
+熊|beruang
+燃|membakar
+燕|burung walet
+窩|sarang
+燦|cemerlang
+爆|meledak
+爽|segar
+膏|salep, pasta
+騷|mengganggu
+牧|menggembala
+犧|kurban
+牲|ternak
+狂|gila
+妄|ngawur
+狐|rubah
+狩|berburu
+狹|sempit
+猖|ganas
+獗|merajalela
+忌|cemburu; pantangan
+猴|monyet
+猶|seperti; ragu
+豫|ragu; senang
+獅|singa
+勵|mendorong
+玫|mawar
+瑰|mawar; batu indah
+玻|kaca
+璃|kaca
+財|harta
+瑣|remeh
+瓦|genteng
+甘|manis; rela
+蔗|tebu
+徑|jalan setapak; diameter
+畸|cacat
+疏|jarang; renggang
+慮|memikirkan
+疙|benjolan
+瘩|benjolan
+疲|lelah
+倦|lelah
+憊|letih
+疾|penyakit; cepat
+菌|bakteri; jamur
+症|penyakit
+痕|bekas luka
+跡|jejak
+瘟|wabah
+癌|kanker
+掘|menggali
+炎|radang; panas
+脾|limpa
+皇|kaisar
+睹|melihat
+盲|buta
+眉|alis
+瞬|berkedip
+矚|memandang
+矛|tombak
+盾|perisai
+筷|sumpit
+碩|besar
+賀|mengucapkan selamat
+秘|rahasia
+聖|suci
+祭|sembahyang
+祀|sembahyang
+私|pribadi
+賃|menyewa
+秩|urutan
+稠|kental, padat
+曠|luas; bolos
+梭|torak; mondar-mandir
+兀|menjulang
+竊|mencuri
+賊|pencuri
+竭|menghabiskan
+嘻|tertawa kecil
+笛|seruling
+儉|hemat
+簇|kelompok
+糙|kasar
+緻|halus
+髓|sumsum
+糧|bahan pangan
+糾|membetulkan; kusut
+紛|ramai, kacau
+紊|kacau
+紡|memintal
+綜|menyeluruh
+綱|garis besar
+綿|kapas sutra; lembut
+輯|menyusun
+緩|lambat
+縣|kabupaten
+繁|rumit; banyak
+繩|tali
+纖|halus; serat
+乏|kurang
+罷|berhenti
+罹|menderita (musibah)
+玲|lincah
+翅|sayap
+膀|bahu; sayap
+翌|berikutnya
+虎|harimau
+耕|membajak
+耽|menunda; tenggelam dalam
+賢|bijak
+聘|mengangkat (pegawai)
+盟|sekutu
+肌|otot
+皂|sabun
+胡|asal-asalan; asing
+胳|lengan
+膊|lengan
+脂|lemak
+肪|lemak
+脖|leher
+朽|lapuk
+腸|usus
+膨|mengembang
+脹|membengkak
+醇|alkohol; lembut
+譜|daftar; partitur
+龐|besar
+臘|bulan ke-12; asinan
+豪|hebat; mewah
+舅|paman (dari ibu)
+舌|lidah
+蹈|menginjak
+航|berlayar
+艱|sulit
+鉅|besar
+卉|tanaman
+瓣|kelopak
+苛|keras
+衷|isi hati
+俊|tampan
+茂|lebat
+茫|luas tak berbatas
+叢|semak
+荒|terlantar
+唐|Dinasti Tang
+荷|teratai; memikul
+蘭|anggrek
+莊|desa; khidmat
+菠|bayam
+僑|perantau
+裔|keturunan
+菲|harum
+萎|layu
+伍|regu
+魄|jiwa
+葡|anggur
+萄|anggur
+葬|mengubur
+蒼|biru tua; pucat
+蠅|lalat
+蓬|lebat
+勃|berkembang
+蔓|merambat
+薯|ubi
+藉|meminjam; alasan
+藩|pagar
+籬|pagar
+蘇|bangkit kembali
+蘿|lobak
+蔔|lobak
+虐|kejam
+虔|saleh
+虛|kosong; palsu
+蚊|nyamuk
+蜂|lebah
+蝦|udang
+蝴|kupu-kupu
+蝶|kupu-kupu
+蝸|siput
+融|meleleh; berpadu
+螞|semut
+蟻|semut
+螢|kunang-kunang
+蠟|lilin
+燭|lilin
+蠻|liar; sangat
+坊|bengkel; jalan kecil
+裳|pakaian bawah
+衰|melemah
+償|mengganti rugi
+潢|hiasan
+褪|luntur
+襪|kaus kaki
+襯|lapisan; kemeja
+衫|baju
+矩|aturan
+戚|kerabat
+悟|memahami
+剖|membelah
+註|mencatat
+彙|menghimpun
+詢|menanyakan
+誕|kelahiran
+誘|membujuk
+惑|bingung
+懇|tulus
+摯|tulus
+諷|menyindir
+諸|segala
+謙|rendah hati
+遜|kalah; rendah hati
+謹|hati-hati
+惕|waspada
+譬|perumpamaan
+讚|memuji
+嘆|menghela napas
+豁|terbuka; lapang
+豐|melimpah
+貢|upeti
+貧|miskin
+徹|tuntas
+賄|suap
+賂|suap
+賦|memberikan; puisi prosa
+贊|mendukung
+贓|barang curian
+廊|lorong
+趨|cenderung
+踴|melompat
+廂|kamar samping; gerbong
+軌|rel
+艦|kapal perang
+閥|katup; kelompok berkuasa
+輔|membantu
+蔑|meremehkan
+煌|gemilang
+廓|luas; garis luar
+輻|jari-jari roda
+輿|kereta; publik
+轎|tandu
+轟|gemuruh
+辜|dosa
+農|pertanian
+村|desa
+迅|cepat
+迴|berputar balik
+逍|bebas
+遙|jauh
+緝|menangkap
+逝|berlalu; wafat
+逮|menangkap
+濾|menyaring
+蔽|menutupi
+鈍|tumpul
+遵|mematuhi
+憾|penyesalan
+遼|jauh
+郊|pinggiran kota
+酌|menuang; menimbang
+酗|mabuk
+醞|memfermentasi
+釀|menyeduh, fermentasi
+醬|saus fermentasi
+灸|moksibusi
+鈔|uang kertas
+鈕|kancing; tombol
+鋒|ujung tajam
+鋤|cangkul
+鍋|panci, wajan
+鍛|menempa
+鍊|menempa, melatih
+鍵|tombol
+爍|berkilau
+拓|memperluas
+闢|membuka
+禦|bertahan
+阻|menghalangi
+撓|menggaruk; menghalangi
+姨|bibi (saudari ibu)
+夕|senja
+陶|tembikar
+瓷|porselen
+閡|terhalang
+隧|terowongan
+隱|tersembunyi
+雕|mengukir
+魂|jiwa
+翠|hijau zamrud
+蛙|katak
+靴|sepatu bot
+鞏|memperkuat
+鞠|membungkuk
+躬|badan; membungkuk
+鞭|cambuk
+韓|Korea
+頑|bandel
+頒|menganugerahkan
+袖|lengan baju
+髮|rambut
+顛|puncak; terbalik
+顫|gemetar
+翔|terbang melayang
+飢|lapar
+飼|memelihara
+饅|bakpao
+駕|mengemudi
+駛|melaju
+駱|unta
+駝|unta; bungkuk
+驕|sombong
+傲|angkuh
+骨|tulang
+骯|kotor
+鬍|janggut
+魅|pesona
+魔|setan
+魷|cumi-cumi
+鯨|paus
+鴨|bebek
+鴿|merpati
+雀|burung pipit
+黎|banyak; fajar
+涕|air mata; ingus
+嘉|baik; memuji
+羅|jaring; nama keluarga Luo
+軋|mencanai (baja); menggilas
+模|meniru; pola
+重|berat; ulang
+機|mesin
+宇|semesta
+敦|tulus, jujur
+兆|pertanda; triliun; mega
+帕|kain; pascal (satuan)
+釐|seperseribu; milimeter
+溯|menelusuri ke hulu
+墜|jatuh
+扳|menarik; kunci (alat)
+役|tugas, dinas
+柏|pohon cemara
+洛|nama sungai (kata serapan)
+澳|teluk; Australia; Makau
+炫|pamer; menyilaukan
+炭|arang
+渣|ampas, terak
+矯|meluruskan
+磁|magnet
+膜|selaput, lapisan
+莓|beri
+輥|rol
+銲|mengelas
+錨|jangkar
+霄|langit
+韌|liat, tangguh
+舟|perahu

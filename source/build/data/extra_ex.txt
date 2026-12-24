@@ -1,0 +1,1244 @@
+中國|他是從中國來的留學生。|Dia mahasiswa asing yang datang dari Tiongkok.
+美國|我哥哥明年要去美國念書。|Kakak laki-laki saya tahun depan akan kuliah di Amerika Serikat.
+日本|很多台灣人喜歡去日本旅行。|Banyak orang Taiwan suka berwisata ke Jepang.
+台灣|台灣的夜市很熱鬧。|Pasar malam di Taiwan sangat ramai.
+姊姊|我姊姊在銀行工作。|Kakak perempuan saya bekerja di bank.
+小孩子|小孩子不可以一個人過馬路。|Anak kecil tidak boleh menyeberang jalan sendirian.
+第|這是我第一次來台北。|Ini pertama kalinya saya datang ke Taipei.
+打電話|到了以後記得打電話給我。|Setelah sampai, ingat telepon saya.
+電視機|我們家的電視機壞了。|Televisi di rumah kami rusak.
+再見|老師，再見！明天見。|Selamat tinggal, Guru! Sampai jumpa besok.
+謝謝|謝謝你幫我這麼多忙。|Terima kasih sudah banyak membantu saya.
+那|那是誰的書包？|Itu tas sekolah siapa?
+車子|我的車子停在樓下。|Mobil saya diparkir di bawah.
+那裡|那裡的風景很漂亮。|Pemandangan di sana sangat indah.
+了|我已經吃飽了。|Saya sudah kenyang.
+它們|這些貓很可愛，它們都很乖。|Kucing-kucing ini lucu, semuanya penurut.
+沒關係|你來晚了也沒關係。|Kamu datang terlambat pun tidak apa-apa.
+上面|你的手機在桌子上面。|Ponselmu ada di atas meja.
+下面|鞋子放在床下面。|Sepatu diletakkan di bawah ranjang.
+中|在這些水果中，我最喜歡芒果。|Di antara buah-buahan ini, saya paling suka mangga.
+聽見|你聽見外面的聲音了嗎？|Apakah kamu mendengar suara di luar?
+著|他笑著跟我說早安。|Dia mengucapkan selamat pagi kepada saya sambil tersenyum.
+笑|她一聽就笑了。|Begitu mendengarnya, dia langsung tertawa.
+上學|我每天搭公車上學。|Setiap hari saya naik bus ke sekolah.
+冷氣機|這台冷氣機很省電。|AC ini sangat hemat listrik.
+地|地很濕，小心滑倒。|Lantainya basah, hati-hati terpeleset.
+湖|公園裡有一個小湖。|Di taman ada sebuah danau kecil.
+不客氣|「謝謝你！」「不客氣。」|"Terima kasih!" "Sama-sama."
+手指頭|我的手指頭被紙割傷了。|Jari saya teriris kertas.
+黃色|她穿了一件黃色的裙子。|Dia memakai rok berwarna kuning.
+白色|我想買白色的球鞋。|Saya ingin membeli sepatu kets putih.
+啦|好啦，我現在就去。|Iya deh, saya pergi sekarang.
+呀|你怎麼現在才來呀？|Kenapa kamu baru datang sekarang?
+一下子|他一下子就把飯吃完了。|Sekejap saja dia sudah menghabiskan makanannya.
+表|請先填這張表。|Silakan isi formulir ini dulu.
+傳真|請把文件傳真給我。|Tolong kirim dokumennya ke saya lewat faks.
+不久|他搬來不久就認識了很多朋友。|Tak lama setelah pindah ke sini, dia sudah kenal banyak teman.
+男人|那個男人是我的老闆。|Laki-laki itu bos saya.
+女人|那個女人在找她的孩子。|Perempuan itu sedang mencari anaknya.
+傷心|聽到這個消息，她很傷心。|Mendengar kabar ini, dia sangat sedih.
+幸福|祝你們永遠幸福。|Semoga kalian selalu bahagia.
+管理|他負責管理這間工廠。|Dia bertanggung jawab mengelola pabrik ini.
+數學|我的數學不太好。|Matematika saya kurang bagus.
+學院|他在工學院念土木工程。|Dia kuliah teknik sipil di fakultas teknik.
+操場|下課後學生們在操場打球。|Sepulang sekolah para siswa bermain bola di lapangan.
+尺|可以借我一把尺嗎？|Boleh saya pinjam sebuah penggaris?
+打開|請打開課本第十頁。|Silakan buka buku pelajaran halaman sepuluh.
+開水|多喝開水對身體好。|Banyak minum air matang baik untuk tubuh.
+流汗|天氣太熱了，我一直流汗。|Cuacanya terlalu panas, saya terus berkeringat.
+體育|我最喜歡上體育課。|Saya paling suka pelajaran olahraga.
+美術|她的美術作品得了獎。|Karya seni rupanya mendapat penghargaan.
+樂器|你會彈什麼樂器？|Kamu bisa memainkan alat musik apa?
+吉他|他每天晚上練習吉他。|Dia berlatih gitar setiap malam.
+這些|這些書都是我的。|Buku-buku ini semuanya milik saya.
+那些|那些人在等公車。|Orang-orang itu sedang menunggu bus.
+非洲|他去過非洲當志工。|Dia pernah ke Afrika menjadi relawan.
+美洲|美洲有很多國家說西班牙文。|Di benua Amerika banyak negara berbahasa Spanyol.
+歐洲|我想去歐洲看看古老的城市。|Saya ingin ke Eropa melihat kota-kota tua.
+亞洲|台灣在亞洲的東邊。|Taiwan terletak di sebelah timur Asia.
+脖子|我睡覺姿勢不好，脖子很痛。|Posisi tidur saya salah, leher saya sakit.
+救命|他掉進水裡，大叫「救命！」|Dia jatuh ke air dan berteriak, "Tolong!"
+商人|這位商人做生意很成功。|Pedagang ini sangat sukses berbisnis.
+訂位|週末吃飯最好先訂位。|Kalau makan di akhir pekan sebaiknya reservasi dulu.
+藍色|天空是藍色的。|Langit berwarna biru.
+綠色|山上到處都是綠色的樹。|Di gunung ada pohon hijau di mana-mana.
+紅色|過年的時候大家喜歡穿紅色的衣服。|Saat Imlek orang-orang suka memakai baju merah.
+黑色|他今天穿黑色的西裝。|Hari ini dia memakai jas hitam.
+內衣|天氣冷的時候要多穿一件內衣。|Saat cuaca dingin pakailah satu lapis pakaian dalam lagi.
+罐|我買了兩罐咖啡。|Saya membeli dua kaleng kopi.
+任何|有任何問題都可以問我。|Kalau ada pertanyaan apa pun, boleh tanya saya.
+嚐|你嚐嚐看這道菜。|Coba kamu cicipi hidangan ini.
+最好|下雨了，你最好帶傘。|Hujan turun, sebaiknya kamu bawa payung.
+當時|當時我還是大學生。|Saat itu saya masih mahasiswa.
+哎|哎，我又忘了帶鑰匙。|Aduh, saya lupa bawa kunci lagi.
+唉|唉，今天又要加班了。|Ah, hari ini harus lembur lagi.
+愛情|這部電影講的是愛情故事。|Film ini bercerita tentang kisah cinta.
+愛惜|我們應該愛惜地球的資源。|Kita harus menghargai sumber daya bumi.
+愛心|她很有愛心，常常幫助別人。|Dia penuh kasih sayang dan sering membantu orang lain.
+按|請按這個按鈕開門。|Silakan tekan tombol ini untuk membuka pintu.
+安定|他希望有一份安定的工作。|Dia berharap punya pekerjaan yang stabil.
+安心|有你在，我就安心了。|Ada kamu, saya jadi tenang.
+白菜|媽媽用白菜煮了一鍋湯。|Ibu memasak sepanci sup dengan sawi putih.
+擺|請把椅子擺整齊。|Tolong tata kursinya dengan rapi.
+榜樣|哥哥是我學習的榜樣。|Kakak laki-laki adalah teladan saya.
+班機|我的班機晚上八點起飛。|Penerbangan saya berangkat pukul delapan malam.
+辦理|我去銀行辦理開戶。|Saya ke bank untuk mengurus pembukaan rekening.
+半天|我等了半天，他還沒來。|Saya sudah menunggu lama sekali, dia belum datang juga.
+包含|房租包含水電費嗎？|Apakah sewa rumah sudah termasuk biaya air dan listrik?
+寶貝|這隻小狗是她的寶貝。|Anak anjing ini kesayangannya.
+寶貴|謝謝你寶貴的意見。|Terima kasih atas masukanmu yang berharga.
+保守|我爸爸的想法比較保守。|Pemikiran ayah saya agak konservatif.
+保養|機器要定期保養。|Mesin harus dirawat secara berkala.
+保證|我保證明天會準時到。|Saya jamin besok akan datang tepat waktu.
+抱|媽媽抱著孩子回家。|Ibu menggendong anaknya pulang.
+抱怨|他常常抱怨工作太多。|Dia sering mengeluh pekerjaannya terlalu banyak.
+把握|我沒有把握能通過考試。|Saya tidak yakin bisa lulus ujian.
+北方|北方的冬天比較冷。|Musim dingin di utara lebih dingin.
+被動|他做事太被動了。|Dia terlalu pasif dalam bekerja.
+背後|不要在別人背後說壞話。|Jangan menjelek-jelekkan orang di belakangnya.
+背景|這張照片的背景是海。|Latar belakang foto ini adalah laut.
+輩子|我這輩子都不會忘記你。|Seumur hidup saya tidak akan melupakanmu.
+本人|請本人親自來辦理。|Mohon yang bersangkutan datang sendiri untuk mengurusnya.
+逼|父母不應該逼孩子念書。|Orang tua tidak seharusnya memaksa anak belajar.
+鞭炮|過年的時候到處都在放鞭炮。|Saat Imlek di mana-mana orang menyalakan petasan.
+變成|水在零度會變成冰。|Air pada nol derajat akan berubah menjadi es.
+變更|會議時間有變更，請注意。|Waktu rapat berubah, harap diperhatikan.
+變化|台北的天氣變化很大。|Cuaca di Taipei sangat berubah-ubah.
+便條|我在桌上留了一張便條給你。|Saya meninggalkan memo untukmu di atas meja.
+表面|鋼板的表面不可以有裂痕。|Permukaan pelat baja tidak boleh ada retakan.
+表示|他點頭表示同意。|Dia mengangguk tanda setuju.
+表現|她這次考試表現得很好。|Dia tampil sangat baik dalam ujian kali ini.
+畢竟|別怪他，他畢竟還是個孩子。|Jangan salahkan dia, bagaimanapun dia masih anak-anak.
+餅|中秋節大家都吃月餅。|Saat Festival Pertengahan Musim Gugur semua orang makan kue bulan.
+必要|沒有必要這麼緊張。|Tidak perlu setegang ini.
+播|電視正在播新聞。|Televisi sedang menyiarkan berita.
+博士|她在美國拿到了博士學位。|Dia meraih gelar doktor di Amerika.
+博物館|週末我們去故宮博物館。|Akhir pekan kami pergi ke Museum Istana.
+布|這塊布可以做一件衣服。|Kain ini bisa dibuat satu baju.
+不得不|下大雨，我們不得不取消活動。|Hujan deras, kami terpaksa membatalkan acara.
+不斷|他不斷地練習，終於成功了。|Dia terus-menerus berlatih dan akhirnya berhasil.
+不論|不論多忙，他都會運動。|Sesibuk apa pun, dia tetap berolahraga.
+不滿|客人對服務很不滿。|Tamu sangat tidak puas dengan pelayanannya.
+不如|坐公車不如坐捷運快。|Naik bus tidak secepat naik MRT.
+不少|這次來參加的人不少。|Yang datang kali ini tidak sedikit.
+不幸|他不幸在車禍中受傷了。|Malangnya dia terluka dalam kecelakaan.
+不用說|不用說，他一定又遲到了。|Tak perlu dikatakan, dia pasti terlambat lagi.
+不足|我們的人手不足。|Tenaga kerja kami kurang.
+擦|請用毛巾擦乾桌子。|Tolong lap meja sampai kering dengan handuk.
+猜|你猜我今天遇到誰？|Coba tebak siapa yang saya temui hari ini?
+材料|做這道菜需要哪些材料？|Hidangan ini butuh bahan apa saja?
+採用|公司決定採用新的方法。|Perusahaan memutuskan memakai metode baru.
+參考|這份報告可以給你參考。|Laporan ini bisa kamu jadikan referensi.
+草地|小朋友在草地上玩。|Anak-anak bermain di atas rumput.
+草原|草原上有很多牛和羊。|Di padang rumput ada banyak sapi dan domba.
+曾|我曾在台南住過一年。|Saya pernah tinggal setahun di Tainan.
+差點|我差點錯過了火車。|Saya hampir saja ketinggalan kereta.
+嘗試|我想嘗試新的工作。|Saya ingin mencoba pekerjaan baru.
+產生|溫度太高會產生問題。|Suhu terlalu tinggi akan menimbulkan masalah.
+超過|這個行李超過二十公斤了。|Bagasi ini melebihi dua puluh kilogram.
+超級|這家店的蛋糕超級好吃。|Kue di toko ini super enak.
+吵架|他們昨天又吵架了。|Kemarin mereka bertengkar lagi.
+差異|兩個國家的文化差異很大。|Perbedaan budaya kedua negara sangat besar.
+趁|趁天氣好，我們去爬山吧。|Selagi cuaca bagus, ayo kita mendaki gunung.
+襯衫|上班要穿襯衫。|Ke kantor harus memakai kemeja.
+成|請把這段話翻成中文。|Tolong terjemahkan kalimat ini ke bahasa Mandarin.
+成果|這是大家努力的成果。|Ini hasil kerja keras semua orang.
+成就|他在科學方面有很大的成就。|Dia punya prestasi besar di bidang sains.
+承認|他承認自己做錯了。|Dia mengakui dirinya salah.
+成熟|她比同年紀的人成熟。|Dia lebih dewasa daripada orang seusianya.
+吃喝玩樂|放假只想吃喝玩樂。|Saat libur hanya ingin makan, minum, dan bersenang-senang.
+蟲子|葉子上有一隻蟲子。|Ada seekor ulat di atas daun.
+充實|這個週末過得很充實。|Akhir pekan ini terasa sangat padat dan bermakna.
+重新|資料錯了，請重新填寫。|Datanya salah, silakan isi ulang.
+醜|這件衣服太醜了。|Baju ini jelek sekali.
+抽|這裡不可以抽菸。|Di sini dilarang merokok.
+初|我是初學者，請多指教。|Saya pemula, mohon bimbingannya.
+串|夜市的烤肉串很好吃。|Sate di pasar malam enak sekali.
+創造|我們要創造更好的未來。|Kita harus menciptakan masa depan yang lebih baik.
+出版|這本書是去年出版的。|Buku ini diterbitkan tahun lalu.
+出差|爸爸下星期要去高雄出差。|Minggu depan Ayah akan dinas ke Kaohsiung.
+出現|問題出現的時候要馬上報告。|Saat masalah muncul harus segera dilaporkan.
+出租|這間房子要出租。|Rumah ini akan disewakan.
+廚師|他是飯店的廚師。|Dia koki di hotel.
+吹|外面風吹得很大。|Di luar angin bertiup kencang.
+此|此處禁止停車。|Dilarang parkir di sini.
+刺激|坐雲霄飛車很刺激。|Naik roller coaster sangat seru.
+從不|他從不遲到。|Dia tidak pernah terlambat.
+從小|我從小就喜歡畫畫。|Sejak kecil saya suka menggambar.
+醋|吃餃子要沾一點醋。|Makan pangsit dicocol sedikit cuka.
+寸|這台電視是五十寸的。|Televisi ini berukuran lima puluh inci.
+存在|這個問題一直存在。|Masalah ini terus ada.
+挫折|遇到挫折不要放棄。|Jangan menyerah saat menghadapi kegagalan.
+達成|我們終於達成了目標。|Kami akhirnya mencapai target.
+打架|兩個孩子在學校打架。|Dua anak berkelahi di sekolah.
+大多數|大多數的人都同意這個計畫。|Sebagian besar orang setuju dengan rencana ini.
+大方|他很大方，常請大家吃飯。|Dia murah hati, sering mentraktir semua orang makan.
+大會|運動大會下個月舉行。|Pekan olahraga diadakan bulan depan.
+代表|紅色代表好運。|Warna merah melambangkan keberuntungan.
+代替|今天由王老師代替李老師上課。|Hari ini Guru Wang menggantikan Guru Li mengajar.
+帶領|經理帶領我們參觀工廠。|Manajer memimpin kami berkeliling pabrik.
+單純|她的想法很單純。|Pemikirannya sangat polos.
+淡|這道湯有點淡。|Sup ini agak hambar.
+當場|小偷當場被抓到了。|Pencurinya tertangkap di tempat.
+當面|這件事我想當面跟你說。|Hal ini ingin saya bicarakan langsung denganmu.
+當年|當年我們一起念大學。|Dulu kami kuliah bersama.
+當天|票只能在當天使用。|Tiket hanya bisa dipakai pada hari itu.
+當作|我把他當作自己的哥哥。|Saya menganggapnya seperti kakak sendiri.
+擔任|他擔任品管部門的主管。|Dia menjabat kepala bagian QC.
+單身|他三十歲了，還是單身。|Dia sudah tiga puluh tahun, masih lajang.
+島|綠島是一個很美的小島。|Pulau Hijau adalah pulau kecil yang sangat indah.
+倒|請幫我把垃圾倒掉。|Tolong buang sampahnya.
+導演|這位導演拍了很多好電影。|Sutradara ini membuat banyak film bagus.
+倒是|東西不貴，倒是很好用。|Barangnya tidak mahal, malah sangat berguna.
+道德|做人要有道德。|Sebagai manusia harus bermoral.
+道教|很多台灣人信道教。|Banyak orang Taiwan menganut Taoisme.
+道理|你說的話很有道理。|Kata-katamu sangat masuk akal.
+打聽|我去打聽一下他的消息。|Saya coba cari tahu kabarnya.
+大小|這雙鞋子大小剛好。|Ukuran sepatu ini pas.
+大約|從這裡到車站大約十分鐘。|Dari sini ke stasiun kira-kira sepuluh menit.
+打仗|爺爺年輕的時候去打仗。|Waktu muda Kakek pergi berperang.
+得意|他考了第一名，很得意。|Dia juara satu dan sangat bangga.
+等待|我們在等待檢驗結果。|Kami sedang menunggu hasil inspeksi.
+燈光|這家餐廳的燈光很溫暖。|Cahaya lampu di restoran ini terasa hangat.
+敵人|他把對手當作敵人。|Dia menganggap lawannya sebagai musuh.
+抵達|飛機將在十點抵達桃園。|Pesawat akan tiba di Taoyuan pukul sepuluh.
+地板|請不要在地板上跑。|Jangan berlari di atas lantai.
+地帶|這一地帶常常有地震。|Zona ini sering terjadi gempa.
+地理|我對台灣的地理不太熟。|Saya kurang paham geografi Taiwan.
+地球|我們只有一個地球。|Kita hanya punya satu bumi.
+地區|這個地區常常下雨。|Wilayah ini sering hujan.
+地攤|夜市有很多地攤。|Di pasar malam banyak lapak kaki lima.
+地位|女性的社會地位提高了。|Kedudukan sosial perempuan sudah meningkat.
+地下|停車場在地下二樓。|Tempat parkir ada di lantai bawah tanah dua.
+地形|台灣的地形多山。|Bentuk muka bumi Taiwan banyak pegunungan.
+電車|日本的電車很準時。|Kereta listrik di Jepang sangat tepat waktu.
+電池|遙控器的電池沒電了。|Baterai remote sudah habis.
+電燈|離開的時候請關電燈。|Saat pergi tolong matikan lampu.
+調查|公司正在調查事故的原因。|Perusahaan sedang menyelidiki penyebab kecelakaan.
+東北|東北季風來了，天氣變冷了。|Angin muson timur laut datang, cuaca jadi dingin.
+東南|印尼在東南亞。|Indonesia berada di Asia Tenggara.
+懂事|這個孩子很懂事。|Anak ini sangat pengertian.
+動物園|我們帶孩子去動物園看熊貓。|Kami membawa anak ke kebun binatang melihat panda.
+逗|他很會逗小孩子笑。|Dia pandai membuat anak kecil tertawa.
+都市|很多年輕人搬到都市工作。|Banyak anak muda pindah ke kota besar untuk bekerja.
+毒品|毒品對身體傷害很大。|Narkoba sangat merusak tubuh.
+獨特|這家店的設計很獨特。|Desain toko ini sangat unik.
+讀者|這本雜誌有很多讀者。|Majalah ini punya banyak pembaca.
+段|這段路很難走。|Ruas jalan ini sulit dilalui.
+堆|桌上有一堆文件。|Di meja ada setumpuk dokumen.
+對方|打電話的時候對方沒有回答。|Saat menelepon, pihak sana tidak menjawab.
+對話|請聽下面的對話。|Silakan dengarkan percakapan berikut.
+對了|對了，明天的會議改到下午。|Oh iya, rapat besok diubah ke sore.
+對象|你有結婚的對象了嗎？|Apakah kamu sudah punya calon pasangan?
+頓|我一天吃三頓飯。|Sehari saya makan tiga kali.
+多多少少|每個人多多少少都有壓力。|Setiap orang sedikit banyak punya tekanan.
+嗯|嗯，我知道了。|Hmm, saya mengerti.
+而|他聰明而努力。|Dia pintar dan rajin.
+兒童|這本書適合兒童看。|Buku ini cocok dibaca anak-anak.
+發|老師正在發考卷。|Guru sedang membagikan kertas ujian.
+發表|他在會議上發表了意見。|Dia menyampaikan pendapatnya dalam rapat.
+發財|過年的時候大家說「恭喜發財」。|Saat Imlek orang-orang mengucapkan "Semoga makmur".
+發出|機器發出奇怪的聲音。|Mesin mengeluarkan suara aneh.
+發達|台灣的交通很發達。|Transportasi di Taiwan sangat maju.
+發揮|在這裡你可以發揮你的能力。|Di sini kamu bisa mengembangkan kemampuanmu.
+發覺|我發覺他今天不太開心。|Saya menyadari hari ini dia kurang senang.
+發明|電燈是誰發明的？|Siapa yang menemukan lampu listrik?
+犯|每個人都會犯錯。|Setiap orang pasti pernah berbuat salah.
+反而|吃了藥，病反而更嚴重了。|Setelah minum obat, penyakitnya malah makin parah.
+方式|每個人學習的方式不一樣。|Cara belajar setiap orang berbeda.
+房客|這棟房子有三個房客。|Rumah ini punya tiga penyewa.
+訪問|記者訪問了那位明星。|Wartawan mewawancarai bintang itu.
+煩惱|不要為小事煩惱。|Jangan risau karena hal kecil.
+範圍|考試範圍是第一課到第五課。|Cakupan ujian dari pelajaran satu sampai lima.
+反應|他的反應很快。|Reaksinya sangat cepat.
+發脾氣|他一累就容易發脾氣。|Begitu lelah dia mudah marah.
+非|非工作人員請勿進入。|Selain petugas dilarang masuk.
+豐富|他的工作經驗很豐富。|Pengalaman kerjanya sangat banyak.
+風格|我喜歡這位作家的寫作風格。|Saya suka gaya menulis penulis ini.
+風俗|每個地方都有不同的風俗。|Setiap tempat punya adat istiadat berbeda.
+分開|請把好的和壞的分開放。|Tolong pisahkan yang bagus dan yang rusak.
+佛教|她信佛教，不吃肉。|Dia penganut Buddha dan tidak makan daging.
+否則|快走吧，否則會遲到。|Cepat berangkat, kalau tidak nanti terlambat.
+夫婦|那對夫婦結婚二十年了。|Pasangan suami istri itu sudah menikah dua puluh tahun.
+福利|這家公司的福利很好。|Kesejahteraan karyawan di perusahaan ini sangat baik.
+服裝|進工廠要穿安全服裝。|Masuk pabrik harus memakai pakaian keselamatan.
+腐敗|天氣熱，食物容易腐敗。|Cuaca panas, makanan mudah busuk.
+付出|他為家庭付出了很多。|Dia banyak berkorban untuk keluarganya.
+該|時間到了，我該走了。|Sudah waktunya, saya harus pergi.
+改進|我們要改進生產流程。|Kita harus memperbaiki alur produksi.
+改天|今天太忙了，我們改天再聊。|Hari ini terlalu sibuk, kita ngobrol lain hari saja.
+蓋|這裡要蓋一棟新大樓。|Di sini akan dibangun gedung baru.
+概念|這個概念不太容易懂。|Konsep ini tidak terlalu mudah dipahami.
+趕|我在趕報告，晚一點回你。|Saya sedang buru-buru menyelesaikan laporan, nanti saya balas.
+趕上|我們跑過去，終於趕上了公車。|Kami berlari ke sana dan akhirnya sempat naik bus.
+感想|看完這本書，你有什麼感想？|Setelah membaca buku ini, apa kesanmu?
+感興趣|我對中國歷史很感興趣。|Saya sangat tertarik dengan sejarah Tiongkok.
+鋼琴|她從五歲開始學鋼琴。|Dia belajar piano sejak usia lima tahun.
+高速|高速公路上車子開得很快。|Di jalan tol mobil melaju sangat kencang.
+搞|這件事被他搞砸了。|Urusan ini dikacaukan olehnya.
+歌曲|這首歌曲很好聽。|Lagu ini enak didengar.
+歌星|她是很有名的歌星。|Dia penyanyi yang sangat terkenal.
+隔壁|隔壁的鄰居很友善。|Tetangga sebelah sangat ramah.
+個人|這是我個人的意見。|Ini pendapat pribadi saya.
+個子|他個子很高。|Badannya tinggi.
+革命|工業革命改變了世界。|Revolusi industri mengubah dunia.
+根|我買了兩根香蕉。|Saya membeli dua buah pisang.
+根據|根據天氣預報，明天會下雨。|Menurut prakiraan cuaca, besok akan hujan.
+更加|聽了他的話，我更加生氣了。|Mendengar kata-katanya, saya semakin marah.
+各式各樣|夜市有各式各樣的小吃。|Di pasar malam ada beraneka ragam jajanan.
+各位|各位同學，早安！|Selamat pagi, para siswa!
+公尺|這條路長三百公尺。|Jalan ini panjangnya tiga ratus meter.
+公分|他的身高是一百七十五公分。|Tinggi badannya seratus tujuh puluh lima sentimeter.
+功夫|他學了很多年的中國功夫。|Dia belajar kungfu Tiongkok bertahun-tahun.
+公共|在公共場所不可以大聲說話。|Di tempat umum tidak boleh berbicara keras.
+公斤|這袋米有五公斤。|Karung beras ini beratnya lima kilogram.
+工具|修理機器需要什麼工具？|Memperbaiki mesin perlu alat apa?
+公克|一百公克的牛肉多少錢？|Seratus gram daging sapi berapa harganya?
+公里|我每天騎車上班，大概五公里。|Setiap hari saya naik motor ke kantor, kira-kira lima kilometer.
+功能|這支手機的功能很多。|Ponsel ini punya banyak fitur.
+工業|高雄是工業城市。|Kaohsiung adalah kota industri.
+共同|這是我們共同的目標。|Ini tujuan kita bersama.
+貢獻|他對公司的貢獻很大。|Kontribusinya bagi perusahaan sangat besar.
+購買|請在網路上購買車票。|Silakan beli tiket kereta secara online.
+姑娘|那位姑娘長得很漂亮。|Gadis itu sangat cantik.
+古|這是一座很古的廟。|Ini kuil yang sangat kuno.
+古代|古代的人用毛筆寫字。|Orang zaman kuno menulis dengan kuas.
+古蹟|台南有很多古蹟。|Di Tainan ada banyak situs bersejarah.
+古老|這是一個古老的傳說。|Ini legenda kuno.
+顧|我要在家顧小孩。|Saya harus menjaga anak di rumah.
+故意|對不起，我不是故意的。|Maaf, saya tidak sengaja.
+刮|颱風來了，風刮得很大。|Topan datang, angin bertiup sangat kencang.
+乖|這隻狗很乖。|Anjing ini sangat penurut.
+怪|這件事不能怪他。|Masalah ini tidak bisa menyalahkan dia.
+觀察|請仔細觀察鋼材的表面。|Silakan amati permukaan baja dengan teliti.
+觀點|每個人的觀點都不同。|Sudut pandang setiap orang berbeda.
+管|這件事你別管。|Urusan ini jangan kamu campuri.
+廣播|請注意車站的廣播。|Harap perhatikan pengumuman di stasiun.
+廣場|很多人在廣場上跳舞。|Banyak orang menari di alun-alun.
+廣告|電視上的廣告太多了。|Iklan di televisi terlalu banyak.
+觀念|他的觀念很新。|Gagasannya sangat baru.
+觀眾|觀眾都站起來鼓掌。|Para penonton berdiri dan bertepuk tangan.
+規矩|每個工廠都有自己的規矩。|Setiap pabrik punya aturannya sendiri.
+規模|這家公司的規模很大。|Skala perusahaan ini sangat besar.
+鬼|小時候我很怕鬼。|Waktu kecil saya sangat takut hantu.
+貴姓|請問您貴姓？|Maaf, siapa marga Anda?
+國內|這是國內最大的鋼鐵廠。|Ini pabrik baja terbesar di dalam negeri.
+國王|故事裡的國王很聰明。|Raja dalam cerita itu sangat pintar.
+國語|在台灣，大家都說國語。|Di Taiwan semua orang berbahasa Mandarin.
+過去|過去的事就不要再想了。|Hal yang sudah lalu jangan dipikirkan lagi.
+過日子|他們很節省地過日子。|Mereka menjalani hidup dengan sangat hemat.
+嗨|嗨，好久不見！|Hai, lama tidak bertemu!
+還要|吃完飯，我還要吃甜點。|Setelah makan, saya masih ingin makan pencuci mulut.
+海報|牆上貼著一張電影海報。|Di dinding tertempel sebuah poster film.
+海灘|夏天很多人去海灘玩。|Musim panas banyak orang bermain ke pantai.
+海洋|海洋裡有很多種魚。|Di samudra ada banyak jenis ikan.
+害|抽菸害人又害己。|Merokok merugikan orang lain dan diri sendiri.
+航空|他在航空公司上班。|Dia bekerja di maskapai penerbangan.
+漢語|我在台灣學漢語。|Saya belajar bahasa Mandarin di Taiwan.
+好好|你要好好休息。|Kamu harus istirahat baik-baik.
+好了|好了，我們開始上課吧。|Baiklah, mari kita mulai pelajaran.
+合|這雙鞋子很合腳。|Sepatu ini sangat pas di kaki.
+合唱|我們班參加了合唱比賽。|Kelas kami ikut lomba paduan suara.
+恨|我不恨他，只是很失望。|Saya tidak membencinya, hanya sangat kecewa.
+恨不得|我恨不得馬上回家。|Rasanya ingin sekali langsung pulang.
+紅豆|冬天我喜歡吃紅豆湯。|Saat musim dingin saya suka makan sup kacang merah.
+厚|這本字典很厚。|Kamus ini sangat tebal.
+忽然|忽然下起了大雨。|Tiba-tiba turun hujan deras.
+糊塗|我一時糊塗，忘了帶護照。|Saya sempat linglung dan lupa membawa paspor.
+互相|同事之間要互相幫忙。|Antarrekan kerja harus saling membantu.
+花心|她不喜歡花心的男人。|Dia tidak suka laki-laki mata keranjang.
+花園|奶奶在花園裡種了很多花。|Nenek menanam banyak bunga di taman.
+滑雪|我想去日本滑雪。|Saya ingin bermain ski ke Jepang.
+話題|我們換個話題吧。|Mari kita ganti topik.
+化妝品|她買了很多化妝品。|Dia membeli banyak kosmetik.
+回想|回想起小時候，我很開心。|Mengenang masa kecil, saya merasa senang.
+會場|請大家提早到會場。|Mohon semua orang datang lebih awal ke tempat acara.
+會話|我每天練習中文會話。|Setiap hari saya berlatih percakapan bahasa Mandarin.
+婚姻|他們的婚姻很幸福。|Pernikahan mereka sangat bahagia.
+混亂|地震後，現場一片混亂。|Setelah gempa, lokasi kejadian kacau balau.
+活|這隻魚還活著。|Ikan ini masih hidup.
+或許|或許他已經回家了。|Barangkali dia sudah pulang.
+基本|這是最基本的問題。|Ini masalah paling dasar.
+基礎|學語言要先打好基礎。|Belajar bahasa harus membangun fondasi yang kuat dulu.
+激動|聽到好消息，她激動得哭了。|Mendengar kabar baik, dia terharu sampai menangis.
+基督教|他的家人都信基督教。|Keluarganya semua beragama Kristen.
+積極|他工作態度很積極。|Sikap kerjanya sangat aktif.
+機器|這台機器需要修理。|Mesin ini perlu diperbaiki.
+及|請帶護照及照片。|Silakan bawa paspor dan foto.
+及時|幸好醫生及時趕到。|Untung dokter datang tepat waktu.
+記|請把電話號碼記下來。|Tolong catat nomor teleponnya.
+紀念|這張照片很有紀念價值。|Foto ini punya nilai kenangan.
+技巧|銲接需要很多技巧。|Pengelasan membutuhkan banyak teknik.
+繼續|休息一下，我們再繼續。|Istirahat sebentar, lalu kita lanjutkan.
+記憶|那是我最美好的記憶。|Itu kenangan terindah saya.
+記者|記者在現場報導新聞。|Wartawan melaporkan berita dari lokasi.
+架|書架上放滿了書。|Rak buku penuh dengan buku.
+肩|他拍拍我的肩說加油。|Dia menepuk bahu saya dan berkata semangat.
+肩膀|搬了一天東西，肩膀好痛。|Seharian mengangkat barang, bahu saya sakit sekali.
+剪|我想把頭髮剪短。|Saya ingin memotong rambut jadi pendek.
+將來|你將來想做什麼工作？|Di masa depan kamu ingin bekerja apa?
+講話|開會的時候請不要講話。|Saat rapat tolong jangan berbicara.
+講價|在夜市買東西可以講價。|Belanja di pasar malam boleh menawar harga.
+講究|他吃東西很講究。|Dia sangat pemilih soal makanan.
+醬油|請給我一點醬油。|Tolong beri saya sedikit kecap asin.
+堅強|遇到困難要堅強。|Saat menghadapi kesulitan harus tegar.
+減輕|運動可以減輕壓力。|Olahraga bisa meringankan stres.
+簡直|這裡的風景簡直像一幅畫。|Pemandangan di sini benar-benar seperti lukisan.
+建立|我們要和客戶建立好關係。|Kita harus membangun hubungan baik dengan pelanggan.
+建設|政府正在建設新的捷運線。|Pemerintah sedang membangun jalur MRT baru.
+驕傲|父母為他感到驕傲。|Orang tuanya merasa bangga padanya.
+交流|我常和台灣同學交流文化。|Saya sering bertukar budaya dengan teman Taiwan.
+郊區|他住在台北的郊區。|Dia tinggal di pinggiran kota Taipei.
+交友|上大學可以多交友。|Saat kuliah bisa banyak berteman.
+角度|從這個角度拍照比較好看。|Memotret dari sudut ini lebih bagus.
+教材|這本教材很適合初學者。|Bahan ajar ini sangat cocok untuk pemula.
+教導|謝謝老師的教導。|Terima kasih atas didikan Guru.
+教法|這位老師的教法很有趣。|Metode mengajar guru ini sangat menarik.
+教練|教練要我們每天跑步。|Pelatih menyuruh kami lari setiap hari.
+教師|她是一位國中教師。|Dia seorang guru SMP.
+教堂|星期天他們去教堂。|Hari Minggu mereka pergi ke gereja.
+教訓|這次失敗給了我很大的教訓。|Kegagalan kali ini memberi saya pelajaran besar.
+加強|我們要加強品質管理。|Kita harus memperkuat manajemen mutu.
+加入|歡迎你加入我們的團隊。|Selamat bergabung dengan tim kami.
+家鄉|我很想念我的家鄉。|Saya sangat merindukan kampung halaman.
+家長|明天學校要開家長會。|Besok sekolah mengadakan rapat orang tua murid.
+假如|假如明天下雨，我們就不去了。|Seandainya besok hujan, kita tidak jadi pergi.
+假裝|他假裝沒聽到。|Dia pura-pura tidak mendengar.
+價值|這幅畫的價值很高。|Nilai lukisan ini sangat tinggi.
+接觸|不要接觸危險的化學品。|Jangan bersentuhan dengan bahan kimia berbahaya.
+接受|我接受你的道歉。|Saya menerima permintaan maafmu.
+結|請幫我把繩子打個結。|Tolong buatkan simpul pada tali ini.
+節|今天有三節中文課。|Hari ini ada tiga jam pelajaran bahasa Mandarin.
+節目|這個電視節目很好笑。|Acara TV ini sangat lucu.
+結局|這部電影的結局很感人。|Akhir film ini sangat mengharukan.
+姊妹|她們姊妹感情很好。|Kakak beradik perempuan itu sangat akrab.
+斤|一斤蘋果多少錢？|Satu jin apel berapa harganya?
+金子|這條項鍊是金子做的。|Kalung ini terbuat dari emas.
+緊|這條褲子太緊了。|Celana ini terlalu ketat.
+僅|這個機會僅有一次。|Kesempatan ini hanya ada satu kali.
+僅僅|僅僅一天，他就學會了。|Hanya dalam sehari, dia sudah bisa.
+盡|我會盡力完成工作。|Saya akan berusaha sepenuhnya menyelesaikan pekerjaan.
+經|這件事要經主管同意。|Hal ini harus melalui persetujuan atasan.
+經費|活動的經費不夠。|Dana kegiatan tidak cukup.
+儘管|儘管很累，他還是去上班了。|Meskipun sangat lelah, dia tetap masuk kerja.
+進行|檢驗工作正在進行中。|Pekerjaan inspeksi sedang berlangsung.
+進一步|我們需要進一步討論。|Kita perlu berdiskusi lebih lanjut.
+酒吧|下班後他們去酒吧喝一杯。|Setelah kerja mereka minum segelas di bar.
+救|消防員救了一個小孩。|Petugas pemadam menyelamatkan seorang anak.
+就是|這就是我說的那家店。|Inilah toko yang saya ceritakan.
+就算|就算下雨，比賽也照常舉行。|Sekalipun hujan, pertandingan tetap diadakan.
+舅舅|我舅舅住在高雄。|Paman saya (saudara ibu) tinggal di Kaohsiung.
+舅媽|舅媽煮的菜很好吃。|Masakan bibi (istri paman) sangat enak.
+居住|這個城市適合居住。|Kota ini cocok untuk ditinggali.
+舉|有問題的人請舉手。|Yang punya pertanyaan silakan angkat tangan.
+舉辦|學校下個月舉辦運動會。|Bulan depan sekolah menyelenggarakan pekan olahraga.
+舉手|知道答案的同學請舉手。|Siswa yang tahu jawabannya silakan angkat tangan.
+聚|週末我們全家聚在一起吃飯。|Akhir pekan seluruh keluarga berkumpul makan bersama.
+距|學校距車站不遠。|Sekolah tidak jauh dari stasiun.
+距離|我家距離公司很近。|Jarak rumah saya ke kantor sangat dekat.
+劇本|演員正在看劇本。|Para aktor sedang membaca naskah.
+劇情|這部連續劇的劇情很複雜。|Alur cerita sinetron ini sangat rumit.
+具有|這種鋼材具有很高的強度。|Baja jenis ini memiliki kekuatan tinggi.
+絕對|我絕對不會告訴別人。|Saya sama sekali tidak akan memberi tahu orang lain.
+角色|他在電影裡演一個警察的角色。|Dalam film dia memerankan seorang polisi.
+軍隊|軍隊來幫忙救災。|Tentara datang membantu penanganan bencana.
+軍人|他爸爸是軍人。|Ayahnya seorang prajurit.
+卡車|卡車把鋼材運到工地。|Truk mengangkut baja ke lokasi proyek.
+開放|博物館每天早上九點開放。|Museum dibuka untuk umum setiap pagi pukul sembilan.
+開花|春天櫻花開花了。|Saat musim semi bunga sakura bermekaran.
+開朗|她的個性很開朗。|Kepribadiannya sangat ceria.
+看不起|不要看不起別人。|Jangan meremehkan orang lain.
+棵|院子裡有兩棵樹。|Di halaman ada dua pohon.
+科|他是外科醫生。|Dia dokter bedah.
+科學|科學讓生活更方便。|Ilmu pengetahuan membuat hidup lebih mudah.
+可|這裡可以停車嗎？|Apakah boleh parkir di sini?
+可靠|他是一個可靠的人。|Dia orang yang dapat diandalkan.
+可憐|這隻小貓好可憐。|Anak kucing ini kasihan sekali.
+渴望|他渴望有自己的家。|Dia mendambakan punya rumah sendiri.
+可惡|這個小偷真可惡！|Pencuri ini benar-benar menyebalkan!
+刻|現在是三點一刻。|Sekarang pukul tiga lewat seperempat.
+克|這種藥一天吃兩克。|Obat ini diminum dua gram sehari.
+課程|這個課程有十二週。|Program kursus ini berlangsung dua belas minggu.
+課堂|課堂上要認真聽講。|Di kelas harus mendengarkan dengan serius.
+課文|請大聲念課文。|Silakan baca teks pelajaran dengan keras.
+克服|她克服了很多困難。|Dia mengatasi banyak kesulitan.
+肯|他不肯告訴我原因。|Dia tidak mau memberi tahu saya alasannya.
+肯定|他肯定會來的。|Dia pasti akan datang.
+空間|這個房間空間很大。|Ruangan kamar ini sangat luas.
+空軍|他哥哥在空軍服役。|Kakaknya bertugas di angkatan udara.
+恐怕|恐怕今天做不完了。|Jangan-jangan hari ini tidak selesai.
+口味|這道菜很合我的口味。|Hidangan ini sangat cocok dengan selera saya.
+寬|這條馬路很寬。|Jalan raya ini sangat lebar.
+況且|天氣不好，況且我也累了。|Cuacanya buruk, lagi pula saya juga lelah.
+誇張|你說得太誇張了吧！|Kamu terlalu berlebihan!
+擴大|公司打算擴大生產線。|Perusahaan berencana memperluas lini produksi.
+拉肚子|我吃壞東西，拉肚子了。|Saya salah makan, jadi diare.
+來不及|快一點，要來不及了！|Cepat sedikit, nanti tidak sempat!
+浪漫|他們在海邊吃了一頓浪漫的晚餐。|Mereka makan malam romantis di tepi pantai.
+老公|她老公是工程師。|Suaminya seorang insinyur.
+老虎|動物園裡有兩隻老虎。|Di kebun binatang ada dua ekor harimau.
+老婆|他很愛他的老婆。|Dia sangat mencintai istrinya.
+老實|他是個老實人，不會說謊。|Dia orang jujur, tidak bisa berbohong.
+老是|你怎麼老是忘東忘西？|Kenapa kamu selalu lupa ini-itu?
+樂|聽到這個笑話，大家都樂了。|Mendengar lelucon ini, semua orang senang.
+樂觀|她對未來很樂觀。|Dia sangat optimis terhadap masa depan.
+樂趣|學中文給我帶來很多樂趣。|Belajar bahasa Mandarin memberi saya banyak kesenangan.
+淚|她流下了感動的淚。|Dia meneteskan air mata haru.
+冷淡|他對我的態度很冷淡。|Sikapnya kepada saya sangat dingin.
+力|他用力推開了門。|Dia mendorong pintu dengan tenaga.
+里|這條路有五里長。|Jalan ini panjangnya lima li.
+練|我每天練中文發音。|Setiap hari saya berlatih pelafalan bahasa Mandarin.
+戀愛|他們談戀愛三年了。|Mereka sudah berpacaran tiga tahun.
+亮|天亮了，該起床了。|Hari sudah terang, saatnya bangun.
+良好|他有良好的工作習慣。|Dia punya kebiasaan kerja yang baik.
+連續劇|媽媽每天晚上看連續劇。|Ibu menonton sinetron setiap malam.
+了不起|他一個人做完了，真了不起！|Dia menyelesaikannya sendirian, sungguh hebat!
+離婚|他們去年離婚了。|Mereka bercerai tahun lalu.
+裡邊|請到裡邊坐。|Silakan duduk di dalam.
+厲害|他的中文很厲害。|Bahasa Mandarinnya sangat hebat.
+理解|我能理解你的心情。|Saya bisa memahami perasaanmu.
+理論|理論和實際常常不一樣。|Teori dan praktik sering berbeda.
+禮堂|畢業典禮在禮堂舉行。|Upacara wisuda diadakan di aula.
+力量|團結就是力量。|Persatuan adalah kekuatan.
+領|我去郵局領包裹。|Saya ke kantor pos mengambil paket.
+領導|他是我們部門的領導。|Dia pemimpin departemen kami.
+靈魂|音樂是他的靈魂。|Musik adalah jiwanya.
+領域|她在醫學領域很有名。|Dia sangat terkenal di bidang kedokteran.
+令|這個結果令人失望。|Hasil ini membuat orang kecewa.
+留言|他不在，請你留言。|Dia tidak ada, silakan tinggalkan pesan.
+流血|他的手流血了。|Tangannya berdarah.
+理想|我的理想是當工程師。|Cita-cita saya menjadi insinyur.
+利益|公司要考慮客戶的利益。|Perusahaan harus mempertimbangkan kepentingan pelanggan.
+旅客|旅客請在這裡排隊。|Para penumpang silakan antre di sini.
+旅遊|我們打算去花蓮旅遊。|Kami berencana berwisata ke Hualien.
+律師|他請了一位律師。|Dia menyewa seorang pengacara.
+錄|請把這段話錄下來。|Tolong rekam bagian ini.
+錄取|他被台灣大學錄取了。|Dia diterima di Universitas Nasional Taiwan.
+錄音|這是老師的錄音。|Ini rekaman suara guru.
+露營|暑假我們去山上露營。|Liburan musim panas kami berkemah di gunung.
+龍|端午節有划龍舟比賽。|Saat Festival Perahu Naga ada lomba dayung perahu naga.
+輪胎|車子的輪胎破了。|Ban mobilnya bocor.
+嘛|這樣做比較好嘛。|Begini kan lebih baik.
+罵|媽媽罵他不寫功課。|Ibu memarahinya karena tidak mengerjakan PR.
+滿足|他對現在的生活很滿足。|Dia sangat puas dengan hidupnya sekarang.
+慢慢|你慢慢說，我在聽。|Bicaralah pelan-pelan, saya mendengarkan.
+慢用|菜來了，請慢用。|Hidangannya sudah datang, silakan dinikmati.
+毛筆|爺爺會用毛筆寫字。|Kakek bisa menulis dengan kuas.
+毛病|這台機器有點毛病。|Mesin ini ada sedikit masalah.
+貿易|台灣和印尼的貿易很多。|Perdagangan antara Taiwan dan Indonesia sangat banyak.
+馬桶|馬桶塞住了。|Klosetnya tersumbat.
+碼頭|船停在碼頭。|Kapal berlabuh di dermaga.
+螞蟻|桌上有很多螞蟻。|Di meja ada banyak semut.
+玫瑰|他送她一束玫瑰。|Dia memberinya seikat mawar.
+美好|祝你有美好的一天。|Semoga harimu indah.
+沒什麼|沒什麼，這是我應該做的。|Tidak apa-apa, ini sudah seharusnya saya lakukan.
+迷人|日月潭的風景很迷人。|Pemandangan Danau Matahari Bulan sangat memesona.
+密切|兩家公司合作很密切。|Kedua perusahaan bekerja sama dengan erat.
+面|我們見過一次面。|Kami pernah bertemu sekali.
+面積|這間工廠的面積很大。|Luas pabrik ini sangat besar.
+面前|他在大家面前唱歌。|Dia bernyanyi di depan semua orang.
+麵條|我中午吃了一碗麵條。|Siang tadi saya makan semangkuk mi.
+秒|請等我三十秒。|Tolong tunggu saya tiga puluh detik.
+描寫|這本小說描寫鄉下的生活。|Novel ini menggambarkan kehidupan di desa.
+米飯|我每天都吃米飯。|Setiap hari saya makan nasi.
+米粉|新竹的米粉很有名。|Bihun Hsinchu sangat terkenal.
+秘密|這是我們之間的秘密。|Ini rahasia di antara kita.
+明白|你明白我的意思嗎？|Apakah kamu mengerti maksud saya?
+名詞|「桌子」是一個名詞。|"Meja" adalah kata benda.
+民國|今年是民國一百一十五年。|Tahun ini tahun Minguo ke-115.
+明顯|他的進步很明顯。|Kemajuannya sangat jelas.
+明星|她想成為電影明星。|Dia ingin menjadi bintang film.
+命|醫生救了他一命。|Dokter menyelamatkan nyawanya.
+民族|台灣有很多不同的民族。|Di Taiwan ada banyak suku bangsa.
+摸|不要摸那台機器，很燙。|Jangan sentuh mesin itu, panas.
+某|某位同事幫我解決了問題。|Seorang rekan kerja membantu saya menyelesaikan masalah.
+木|這張桌子是木做的。|Meja ini terbuat dari kayu.
+目前|目前一切都很順利。|Saat ini semuanya berjalan lancar.
+木頭|這座橋是用木頭做的。|Jembatan ini dibuat dari kayu.
+奶|我的咖啡要加奶。|Kopi saya pakai susu.
+南方|南方的天氣比較熱。|Cuaca di selatan lebih panas.
+難怪|他昨天沒睡，難怪今天這麼累。|Kemarin dia tidak tidur, pantas saja hari ini begitu lelah.
+難看|這個顏色很難看。|Warna ini jelek.
+腦|多用腦可以預防老化。|Banyak menggunakan otak bisa mencegah penuaan.
+腦子|我的腦子一片空白。|Otak saya kosong melompong.
+拿手|牛肉麵是媽媽的拿手菜。|Mi daging sapi adalah masakan andalan Ibu.
+哪些|你去過台灣的哪些地方？|Kamu sudah pernah ke tempat mana saja di Taiwan?
+能夠|我希望能夠通過考試。|Saya berharap mampu lulus ujian.
+年代|這是八十年代的流行歌。|Ini lagu populer era delapan puluhan.
+年齡|請在這裡寫你的年齡。|Silakan tulis umurmu di sini.
+年年|我們年年都回老家過年。|Setiap tahun kami pulang kampung merayakan Imlek.
+牛仔褲|他喜歡穿牛仔褲。|Dia suka memakai celana jins.
+農業|這個地方以農業為主。|Daerah ini mengandalkan pertanian.
+女士|各位先生、各位女士，大家好。|Bapak-bapak dan ibu-ibu sekalian, selamat datang.
+喔|喔，原來是這樣。|Oh, ternyata begitu.
+哦|哦，我想起來了。|Oh, saya ingat sekarang.
+排|很多人在店門口排隊。|Banyak orang mengantre di depan toko.
+牌子|你的手機是什麼牌子的？|Ponselmu merek apa?
+盼望|孩子們盼望放暑假。|Anak-anak mengharapkan libur musim panas.
+培養|公司很重視培養新人。|Perusahaan sangat mementingkan pembinaan karyawan baru.
+配|這件襯衫配這條褲子很好看。|Kemeja ini cocok dipadukan dengan celana ini.
+配合|請大家配合檢查。|Mohon semua orang bekerja sama dalam pemeriksaan.
+碰|小心，不要碰到頭。|Hati-hati, jangan sampai kepalamu terbentur.
+碰到|我在路上碰到了老師。|Di jalan saya bertemu guru.
+碰上|出門就碰上大雨。|Begitu keluar langsung kehujanan deras.
+批評|他接受了老闆的批評。|Dia menerima kritik dari bos.
+皮|蘋果的皮也可以吃。|Kulit apel juga bisa dimakan.
+皮帶|他買了一條新皮帶。|Dia membeli ikat pinggang baru.
+皮膚|她的皮膚很好。|Kulitnya sangat bagus.
+篇|我寫了一篇文章。|Saya menulis sebuah artikel.
+騙子|小心網路上的騙子。|Hati-hati dengan penipu di internet.
+坪|這間公寓大約三十坪。|Apartemen ini kira-kira tiga puluh ping.
+平|這條路很平。|Jalan ini sangat datar.
+平安|祝你一路平安。|Semoga perjalananmu selamat.
+平等|男女應該平等。|Laki-laki dan perempuan seharusnya setara.
+平時|他平時很早起床。|Biasanya dia bangun sangat pagi.
+平原|嘉南平原種了很多稻米。|Di Dataran Chianan banyak ditanam padi.
+破壞|颱風破壞了很多房子。|Topan merusak banyak rumah.
+普遍|這種想法很普遍。|Pemikiran seperti ini sangat umum.
+期|這學期我修了五門課。|Semester ini saya mengambil lima mata kuliah.
+氣|他氣得說不出話來。|Dia marah sampai tidak bisa berkata-kata.
+鉛筆|考試要用鉛筆寫。|Ujian harus ditulis dengan pensil.
+謙虛|他很謙虛，從不炫耀。|Dia sangat rendah hati, tidak pernah pamer.
+強盜|強盜搶了銀行。|Perampok merampok bank.
+強調|主管一再強調安全第一。|Atasan berulang kali menekankan keselamatan nomor satu.
+搶|小偷搶了她的包包。|Pencuri merebut tasnya.
+欺負|不可以欺負弟弟。|Tidak boleh menindas adik.
+其次|首先要安全，其次是品質。|Pertama-tama keselamatan, kedua adalah kualitas.
+期間|實習期間我學到很多。|Selama magang saya belajar banyak.
+起飛|飛機已經起飛了。|Pesawat sudah lepas landas.
+親|媽媽親了一下孩子。|Ibu mencium anaknya.
+親切|這裡的人都很親切。|Orang-orang di sini sangat ramah.
+親手|這是我親手做的蛋糕。|Ini kue yang saya buat dengan tangan sendiri.
+親眼|我親眼看到車禍發生。|Saya melihat sendiri kecelakaan itu terjadi.
+親自|總經理親自來工廠看看。|Direktur utama datang sendiri melihat pabrik.
+清|這條河的水很清。|Air sungai ini sangat jernih.
+青年|他是一位有理想的青年。|Dia pemuda yang punya cita-cita.
+青少年|這本書很適合青少年看。|Buku ini sangat cocok dibaca remaja.
+晴|今天是晴天。|Hari ini cuacanya cerah.
+情|他們的友情很深。|Persahabatan mereka sangat dalam.
+情人|情人節他送她巧克力。|Saat Hari Valentine dia memberinya cokelat.
+請教|我想請教您一個問題。|Saya ingin meminta petunjuk Anda tentang satu pertanyaan.
+請求|公司同意了他的請求。|Perusahaan menyetujui permohonannya.
+窮|他小時候家裡很窮。|Waktu kecil keluarganya sangat miskin.
+求|我求你幫幫我。|Saya mohon, tolong bantu saya.
+球場|我們在球場打籃球。|Kami bermain basket di lapangan.
+球賽|昨天的球賽很精彩。|Pertandingan bola kemarin sangat seru.
+球員|那位球員跑得很快。|Pemain itu larinya sangat cepat.
+氣溫|今天的氣溫是三十度。|Suhu udara hari ini tiga puluh derajat.
+企業|他在一家大企業工作。|Dia bekerja di sebuah perusahaan besar.
+去世|他的爺爺去年去世了。|Kakeknya meninggal dunia tahun lalu.
+全球|全球的氣溫越來越高。|Suhu seluruh dunia makin lama makin tinggi.
+全身|我全身都在痛。|Seluruh badan saya sakit.
+取代|機器人不能完全取代人。|Robot tidak bisa sepenuhnya menggantikan manusia.
+卻|他很努力，卻沒有成功。|Dia sangat rajin, tetapi tidak berhasil.
+忍|我忍不住笑了出來。|Saya tidak bisa menahan tawa.
+認|我認不出他了。|Saya tidak mengenali dia lagi.
+認得|你還認得我嗎？|Kamu masih kenal saya?
+扔|請不要亂扔垃圾。|Tolong jangan membuang sampah sembarangan.
+仍|雨停了，天氣仍很冷。|Hujan sudah berhenti, cuaca masih sangat dingin.
+人家|人家都下班了，你還在忙。|Orang lain sudah pulang kerja, kamu masih sibuk.
+人間|這裡的風景美得像人間天堂。|Pemandangan di sini indah bagai surga di dunia.
+人類|人類需要保護環境。|Umat manusia perlu melindungi lingkungan.
+人們|過年時人們都回家團圓。|Saat Imlek orang-orang pulang berkumpul dengan keluarga.
+人民|政府應該為人民服務。|Pemerintah seharusnya melayani rakyat.
+人人|安全是人人的責任。|Keselamatan adalah tanggung jawab setiap orang.
+人數|今天參加的人數比較少。|Jumlah peserta hari ini agak sedikit.
+人物|他是歷史上很重要的人物。|Dia tokoh yang sangat penting dalam sejarah.
+忍耐|排隊的時候要有一點忍耐。|Saat mengantre harus sedikit bersabar.
+熱水|我想洗熱水澡。|Saya ingin mandi air panas.
+日出|我們早上四點起床看日出。|Kami bangun pukul empat pagi untuk melihat matahari terbit.
+日期|請在表上寫今天的日期。|Silakan tulis tanggal hari ini di formulir.
+如|事情不如我想的那麼簡單。|Masalahnya tidak sesederhana yang saya kira.
+如此|原來如此，我懂了。|Ternyata begitu, saya mengerti.
+如下|檢驗結果如下。|Hasil inspeksi sebagai berikut.
+如意|祝你新年快樂，萬事如意。|Selamat tahun baru, semoga semua sesuai harapan.
+弱|他的身體比較弱。|Tubuhnya agak lemah.
+森林|森林裡有很多動物。|Di hutan ada banyak binatang.
+失戀|她失戀了，心情很不好。|Dia patah hati, suasana hatinya sangat buruk.
+失去|他在車禍中失去了一條腿。|Dia kehilangan satu kakinya dalam kecelakaan.
+獅子|獅子是森林之王。|Singa adalah raja hutan.
+時代|時代不同了，想法也要改變。|Zaman sudah berubah, cara berpikir juga harus berubah.
+十分|我十分感謝你的幫忙。|Saya sangat berterima kasih atas bantuanmu.
+實話|請你跟我說實話。|Tolong katakan yang sejujurnya kepada saya.
+實際|這個計畫不太實際。|Rencana ini kurang realistis.
+時刻|請查一下火車的時刻表。|Tolong cek jadwal keberangkatan kereta.
+實力|他有實力拿冠軍。|Dia punya kemampuan untuk menjadi juara.
+石頭|路上有很多石頭。|Di jalan banyak batu.
+實行|公司開始實行新的規定。|Perusahaan mulai melaksanakan peraturan baru.
+石油|石油的價格又漲了。|Harga minyak bumi naik lagi.
+實在|這個問題實在太難了。|Soal ini sungguh terlalu sulit.
+使得|大雨使得交通很亂。|Hujan deras menyebabkan lalu lintas kacau.
+事業|他的事業越來越成功。|Kariernya makin lama makin sukses.
+事實|事實證明他是對的。|Fakta membuktikan dia benar.
+市長|市長參加了開幕典禮。|Wali kota menghadiri upacara pembukaan.
+殺|他連一隻雞都不敢殺。|Dia bahkan tidak berani menyembelih seekor ayam.
+晒|天氣好，把衣服拿出去晒吧。|Cuacanya bagus, ayo jemur pakaian di luar.
+傷害|說話不小心會傷害別人。|Berbicara tanpa hati-hati bisa melukai orang lain.
+商品|這家店的商品都很便宜。|Barang dagangan di toko ini semuanya murah.
+商業|台北的商業很發達。|Perdagangan di Taipei sangat maju.
+上當|小心，不要上當了。|Hati-hati, jangan sampai tertipu.
+上帝|他相信上帝。|Dia percaya kepada Tuhan.
+上街|很多人上街買年貨。|Banyak orang turun ke jalan membeli perlengkapan Imlek.
+山區|山區的晚上很冷。|Malam di daerah pegunungan sangat dingin.
+燒|他把舊信都燒了。|Dia membakar semua surat lama.
+蛇|山上可能有蛇，要小心。|Di gunung mungkin ada ular, hati-hati.
+設備|工廠買了新的檢驗設備。|Pabrik membeli peralatan inspeksi baru.
+設計|這座橋的設計很特別。|Desain jembatan ini sangat istimewa.
+升|太陽慢慢升起來了。|Matahari perlahan naik.
+生|她上個月生了一個女兒。|Bulan lalu dia melahirkan seorang anak perempuan.
+生產|這條線每天生產兩百噸鋼材。|Lini ini setiap hari memproduksi dua ratus ton baja.
+聲調|中文的聲調很重要。|Nada dalam bahasa Mandarin sangat penting.
+生動|老師講課很生動。|Guru mengajar dengan sangat hidup.
+生命|生命是最寶貴的。|Kehidupan adalah hal yang paling berharga.
+生字|這一課有二十個生字。|Pelajaran ini ada dua puluh kosakata baru.
+深入|我們需要深入了解問題。|Kita perlu memahami masalah secara mendalam.
+身上|我身上沒帶錢。|Saya tidak membawa uang.
+省|坐捷運可以省很多時間。|Naik MRT bisa menghemat banyak waktu.
+剩|冰箱裡只剩一顆蛋。|Di kulkas hanya tersisa satu butir telur.
+剩下|剩下的工作明天再做。|Pekerjaan yang tersisa dikerjakan besok saja.
+收穫|這次實習收穫很多。|Magang kali ini memberi banyak hasil.
+收音機|爺爺每天聽收音機。|Kakek mendengarkan radio setiap hari.
+首|我會唱這首歌。|Saya bisa menyanyikan lagu ini.
+受得了|這麼熱的天氣，你受得了嗎？|Cuaca sepanas ini, kamu tahan?
+輸|我們隊昨天輸了。|Tim kami kalah kemarin.
+舒適|這家旅館很舒適。|Hotel ini sangat nyaman.
+數字|請檢查這些數字對不對。|Tolong periksa apakah angka-angka ini benar.
+水餃|我們晚上吃水餃吧。|Malam ini kita makan pangsit rebus saja.
+水平|他的中文水平很高。|Taraf bahasa Mandarinnya sangat tinggi.
+睡著|我看書看到睡著了。|Saya membaca buku sampai tertidur.
+樹木|公園裡的樹木很多。|Di taman banyak pepohonan.
+順利|祝你考試順利。|Semoga ujianmu lancar.
+說法|我同意你的說法。|Saya setuju dengan pendapatmu.
+說明|請先看使用說明。|Silakan baca petunjuk penggunaan dulu.
+說起來|說起來容易，做起來難。|Mengatakannya mudah, melakukannya sulit.
+思考|遇到問題要先冷靜思考。|Saat ada masalah, berpikirlah dengan tenang dulu.
+思想|他的思想很開放。|Pemikirannya sangat terbuka.
+似乎|他似乎不太高興。|Dia seolah-olah kurang senang.
+寺廟|台灣到處都有寺廟。|Di Taiwan ada kuil di mana-mana.
+算了|算了，不要再吵了。|Sudahlah, jangan bertengkar lagi.
+隨時|有問題隨時打給我。|Kalau ada masalah, telepon saya kapan saja.
+所謂|這就是所謂的文化差異。|Inilah yang disebut perbedaan budaya.
+抬|請幫我把這張桌子抬起來。|Tolong bantu saya mengangkat meja ini.
+態度|他的工作態度很好。|Sikap kerjanya sangat baik.
+堂|我們今天有兩堂課。|Hari ini kami ada dua jam pelajaran.
+躺|他躺在沙發上看電視。|Dia berbaring di sofa menonton televisi.
+談話|經理想跟你談話。|Manajer ingin berbincang denganmu.
+特地|他特地從高雄來看我。|Dia sengaja datang dari Kaohsiung untuk menjenguk saya.
+特色|這家餐廳的特色是牛肉麵。|Ciri khas restoran ini adalah mi daging sapi.
+特殊|這種鋼材有特殊的用途。|Baja jenis ini punya kegunaan khusus.
+田|農夫在田裡工作。|Petani bekerja di sawah.
+天堂|這裡是吃貨的天堂。|Tempat ini surga bagi pecinta makanan.
+天天|他天天都去運動。|Dia berolahraga setiap hari.
+天下|天下沒有白吃的午餐。|Di dunia ini tidak ada makan siang gratis.
+題材|這部電影的題材很新。|Tema film ini sangat baru.
+提到|他在信裡提到了你。|Dalam suratnya dia menyebutkan dirimu.
+體會|只有自己去做，才能體會。|Hanya dengan melakukannya sendiri baru bisa memahami.
+體力|爬山需要很好的體力。|Mendaki gunung membutuhkan tenaga fisik yang baik.
+體貼|她的男朋友很體貼。|Pacarnya sangat perhatian.
+體重|我的體重增加了兩公斤。|Berat badan saya naik dua kilogram.
+貼|請把照片貼在這裡。|Silakan tempel foto di sini.
+鐵路|這條鐵路通到花蓮。|Rel kereta ini sampai ke Hualien.
+聽力|我要多練習聽力。|Saya harus lebih banyak berlatih menyimak.
+聽起來|這個計畫聽起來不錯。|Rencana ini kedengarannya bagus.
+聽眾|聽眾都很喜歡他的演講。|Para pendengar sangat menyukai pidatonya.
+挺|這件衣服挺好看的。|Baju ini cukup bagus.
+通|電話打不通。|Teleponnya tidak tersambung.
+同|我們是同一個公司的。|Kami dari perusahaan yang sama.
+同情|大家都很同情他的遭遇。|Semua orang bersimpati atas nasibnya.
+痛苦|生病的時候很痛苦。|Saat sakit sangat menderita.
+投|請投五十塊錢。|Silakan masukkan lima puluh dolar.
+投資|他把錢投資在股票上。|Dia menginvestasikan uangnya di saham.
+土|鞋子上都是土。|Sepatunya penuh tanah.
+團體|團體票比較便宜。|Tiket rombongan lebih murah.
+團圓|中秋節是家人團圓的日子。|Festival Pertengahan Musim Gugur adalah hari keluarga berkumpul.
+土地|這塊土地要蓋工廠。|Di lahan ini akan dibangun pabrik.
+推|門要用推的，不是拉的。|Pintunya didorong, bukan ditarik.
+推銷|他在推銷新產品。|Dia sedang memasarkan produk baru.
+退步|我的中文最近退步了。|Bahasa Mandarin saya belakangan ini mundur.
+兔子|小女孩養了一隻兔子。|Gadis kecil itu memelihara seekor kelinci.
+外邊|外邊下雨了。|Di luar hujan.
+外文|他在大學念外文系。|Dia kuliah di jurusan bahasa asing.
+外語|學外語要多說。|Belajar bahasa asing harus banyak berbicara.
+外祖父|我的外祖父今年八十歲。|Kakek saya (dari pihak ibu) tahun ini delapan puluh tahun.
+外祖母|外祖母很會做菜。|Nenek (dari pihak ibu) sangat pandai memasak.
+玩具|孩子的玩具丟得到處都是。|Mainan anak berserakan di mana-mana.
+萬一|萬一下雨怎麼辦？|Seandainya hujan bagaimana?
+網|我在網上買了一本書。|Saya membeli sebuah buku di internet.
+往往|著急的時候往往會出錯。|Saat panik sering kali melakukan kesalahan.
+娃娃|她很喜歡收集娃娃。|Dia sangat suka mengoleksi boneka.
+維持|請維持現場的秩序。|Tolong jaga ketertiban di lokasi.
+微笑|她對我微笑。|Dia tersenyum kepada saya.
+偉大|母親的愛很偉大。|Kasih ibu sangat agung.
+為|他為大家準備了晚餐。|Dia menyiapkan makan malam untuk semua orang.
+未來|我們對未來充滿希望。|Kami penuh harapan untuk masa depan.
+位置|請回到自己的位置。|Silakan kembali ke posisi masing-masing.
+溫暖|朋友的關心讓我很溫暖。|Perhatian teman membuat saya merasa hangat.
+溫柔|她說話很溫柔。|Dia berbicara dengan sangat lembut.
+文學|他對中國文學很有興趣。|Dia sangat tertarik pada sastra Tiongkok.
+文字|中文的文字很有意思。|Tulisan bahasa Mandarin sangat menarik.
+問好|請替我向你父母問好。|Tolong sampaikan salam saya kepada orang tuamu.
+問候|老同學打電話來問候我。|Teman lama menelepon menanyakan kabar saya.
+握手|他們見面時握了握手。|Saat bertemu mereka berjabat tangan.
+無|此處無人看管。|Tempat ini tidak ada yang menjaga.
+無法|我無法接受這個結果。|Saya tidak bisa menerima hasil ini.
+無論如何|無論如何，我都會支持你。|Bagaimanapun, saya akan tetap mendukungmu.
+無窮|知識是無窮的。|Ilmu pengetahuan tidak terbatas.
+無所謂|吃什麼都無所謂。|Makan apa pun tidak masalah.
+物價|台北的物價很高。|Harga barang di Taipei sangat tinggi.
+西北|西北風吹得很冷。|Angin barat laut bertiup sangat dingin.
+西餐|今天晚上我們吃西餐。|Malam ini kita makan masakan Barat.
+西方|西方人過聖誕節。|Orang Barat merayakan Natal.
+西南|颱風往西南方向走。|Topan bergerak ke arah barat daya.
+吸毒|吸毒是違法的。|Memakai narkoba melanggar hukum.
+犧牲|父母為孩子犧牲了很多。|Orang tua banyak berkorban demi anaknya.
+吸收|海綿很會吸收水。|Spons sangat mudah menyerap air.
+吸引|這裡的風景吸引了很多遊客。|Pemandangan di sini menarik banyak wisatawan.
+喜愛|這本書深受讀者喜愛。|Buku ini sangat disukai pembaca.
+細|這條線太細了。|Benang ini terlalu tipis.
+戲|今天晚上廟口有戲可以看。|Malam ini di depan kuil ada pertunjukan yang bisa ditonton.
+戲劇|她在大學學戲劇。|Dia belajar drama di universitas.
+系統|電腦系統出了問題。|Sistem komputer bermasalah.
+嚇|你突然出現，嚇了我一跳。|Kamu muncul tiba-tiba, membuat saya kaget.
+下來|請把重點寫下來。|Tolong tuliskan poin-poin pentingnya.
+線|捷運紅線到淡水。|MRT jalur merah sampai ke Tamsui.
+相對|這裡的房租相對便宜。|Sewa rumah di sini relatif murah.
+相反|他的意見和我相反。|Pendapatnya berlawanan dengan saya.
+相關|請準備相關的文件。|Silakan siapkan dokumen yang terkait.
+香水|她身上有香水的味道。|Di tubuhnya tercium bau parfum.
+詳細|請詳細說明問題。|Silakan jelaskan masalahnya secara terperinci.
+響|電話響了，快去接。|Teleponnya berbunyi, cepat angkat.
+想到|我突然想到一個好辦法。|Saya tiba-tiba teringat cara yang bagus.
+想像|我無法想像沒有手機的生活。|Saya tidak bisa membayangkan hidup tanpa ponsel.
+項|這次檢驗一共有十項。|Inspeksi kali ini totalnya ada sepuluh item.
+相聲|我很喜歡聽相聲。|Saya sangat suka mendengarkan lawak dialog.
+限|每人限買兩個。|Setiap orang dibatasi membeli dua buah.
+現實|現實和理想差很多。|Kenyataan dan cita-cita jauh berbeda.
+現象|這是很正常的現象。|Ini fenomena yang sangat normal.
+限制|這條路有速度限制。|Jalan ini ada batas kecepatan.
+小偷|小偷被警察抓到了。|Pencurinya ditangkap polisi.
+小組|我們分成四個小組討論。|Kami dibagi menjadi empat kelompok kecil untuk berdiskusi.
+效果|這個藥的效果很好。|Efek obat ini sangat bagus.
+笑話|他很會說笑話。|Dia pandai bercerita lelucon.
+孝順|他很孝順父母。|Dia sangat berbakti kepada orang tuanya.
+校長|校長在台上講話。|Kepala sekolah berbicara di atas panggung.
+嚇一跳|聽到這個消息，我嚇一跳。|Mendengar kabar ini, saya kaget.
+協助|謝謝你協助我完成工作。|Terima kasih sudah membantu saya menyelesaikan pekerjaan.
+血|他的手指流血了。|Jarinya mengeluarkan darah.
+謝|真不知道怎麼謝你。|Saya sungguh tidak tahu bagaimana berterima kasih padamu.
+心得|請寫一篇實習心得。|Silakan tulis refleksi pengalaman magang.
+心理|他在研究兒童心理。|Dia meneliti psikologi anak.
+心意|這是我的一點心意。|Ini sedikit tanda niat baik saya.
+欣賞|我很欣賞他的努力。|Saya sangat mengagumi usahanya.
+新生|新生明天開始上課。|Siswa baru mulai belajar besok.
+信心|我對自己很有信心。|Saya sangat percaya diri.
+行動|說了就要馬上行動。|Kalau sudah bilang, harus segera bertindak.
+形容|我不知道怎麼形容那種感覺。|Saya tidak tahu cara menggambarkan perasaan itu.
+行為|這種行為很不禮貌。|Perilaku seperti ini sangat tidak sopan.
+醒|我今天早上五點就醒了。|Pagi ini saya sudah bangun pukul lima.
+醒來|醒來的時候已經中午了。|Saat terbangun sudah siang.
+性別|請在表上填寫性別。|Silakan isi jenis kelamin di formulir.
+性格|他們兩個的性格很不一樣。|Watak mereka berdua sangat berbeda.
+幸好|幸好我帶了雨傘。|Untungnya saya membawa payung.
+幸虧|幸虧你提醒我，不然我就忘了。|Untung kamu mengingatkan, kalau tidak saya sudah lupa.
+幸運|能認識你是我的幸運。|Bisa mengenalmu adalah keberuntungan saya.
+兇|那隻狗看起來很兇。|Anjing itu kelihatannya galak.
+熊貓|台北動物園有熊貓。|Kebun Binatang Taipei punya panda.
+修|我的電腦壞了，要拿去修。|Komputer saya rusak, harus dibawa untuk diperbaiki.
+修改|這份報告需要修改。|Laporan ini perlu direvisi.
+需求|我們要了解客戶的需求。|Kita harus memahami kebutuhan pelanggan.
+學費|私立大學的學費比較貴。|Biaya kuliah universitas swasta lebih mahal.
+學會|我終於學會騎機車了。|Akhirnya saya bisa naik sepeda motor.
+學問|他是一個很有學問的人。|Dia orang yang sangat berilmu.
+尋找|警察正在尋找那個孩子。|Polisi sedang mencari anak itu.
+鴨子|湖裡有很多鴨子。|Di danau ada banyak bebek.
+牙|我每天刷兩次牙。|Saya menggosok gigi dua kali sehari.
+演|他在這部電影裡演醫生。|Dalam film ini dia memerankan dokter.
+演出|今天晚上的演出很成功。|Pertunjukan malam ini sangat sukses.
+羊|山上有很多羊。|Di gunung ada banyak kambing.
+陽光|今天陽光很好。|Hari ini sinar mataharinya bagus.
+樣樣|他樣樣都會做。|Dia bisa melakukan segala macam hal.
+煙火|跨年的時候我們去看一〇一的煙火。|Saat malam tahun baru kami menonton kembang api di Taipei 101.
+眼光|她挑衣服的眼光很好。|Seleranya dalam memilih baju sangat bagus.
+演講|他今天要在大學演講。|Hari ini dia akan berpidato di universitas.
+眼淚|她忍不住流下了眼淚。|Dia tidak bisa menahan air matanya.
+演員|她是很有名的演員。|Dia aktris yang sangat terkenal.
+咬|我被蚊子咬了。|Saya digigit nyamuk.
+要不然|快點走，要不然會遲到。|Cepat berangkat, kalau tidak nanti terlambat.
+要不是|要不是你幫忙，我做不完。|Kalau bukan karena bantuanmu, saya tidak bisa selesai.
+要緊|你的身體最要緊。|Kesehatanmu yang paling penting.
+也好|休息一下也好。|Istirahat sebentar juga baik.
+頁|請翻到第二十頁。|Silakan buka halaman dua puluh.
+夜裡|夜裡的溫度很低。|Suhu di malam hari sangat rendah.
+一般來說|一般來說，台灣的夏天很熱。|Umumnya musim panas di Taiwan sangat panas.
+一方面|我一方面工作，一方面學中文。|Di satu sisi saya bekerja, di sisi lain belajar bahasa Mandarin.
+衣櫃|衣櫃裡的衣服太多了。|Pakaian di lemari terlalu banyak.
+依靠|他不想一直依靠父母。|Dia tidak ingin terus bergantung pada orang tuanya.
+一連|一連下了三天雨。|Hujan turun tiga hari berturut-turut.
+一生|她一生都在幫助別人。|Seumur hidupnya dia membantu orang lain.
+一時|我一時想不起他的名字。|Saya sementara tidak bisa ingat namanya.
+一同|歡迎大家一同參加。|Silakan semuanya ikut bersama.
+一向|他一向很準時。|Dia selalu tepat waktu.
+以|請以安全為第一。|Utamakan keselamatan.
+以及|請帶護照、照片以及申請表。|Silakan bawa paspor, foto, serta formulir permohonan.
+以來|來台灣以來，我交了很多朋友。|Sejak datang ke Taiwan, saya punya banyak teman.
+以免|請戴手套，以免受傷。|Pakailah sarung tangan agar tidak terluka.
+藝術|這些作品很有藝術價值。|Karya-karya ini punya nilai seni tinggi.
+意義|這次旅行對我很有意義。|Perjalanan ini sangat bermakna bagi saya.
+陰|今天是陰天，可能會下雨。|Hari ini mendung, mungkin akan hujan.
+因此|他生病了，因此沒來上班。|Dia sakit, oleh karena itu tidak masuk kerja.
+音響|這台音響的聲音很好。|Suara pengeras suara ini sangat bagus.
+引起|小問題可能引起大事故。|Masalah kecil bisa menimbulkan kecelakaan besar.
+英俊|他長得很英俊。|Dia sangat tampan.
+贏|我們終於贏了比賽。|Akhirnya kami memenangkan pertandingan.
+影片|我在網路上看了一部影片。|Saya menonton sebuah video di internet.
+擁有|他擁有三間房子。|Dia memiliki tiga rumah.
+用法|這個詞的用法很多。|Kata ini punya banyak cara pemakaian.
+用品|超市裡有很多生活用品。|Di supermarket ada banyak perlengkapan sehari-hari.
+幽默|我們老師很幽默。|Guru kami sangat humoris.
+優秀|她是一個很優秀的學生。|Dia siswa yang sangat unggul.
+遊客|週末遊客特別多。|Di akhir pekan wisatawan sangat banyak.
+由於|由於下大雨，比賽取消了。|Karena hujan deras, pertandingan dibatalkan.
+有效|這張票三天內有效。|Tiket ini berlaku dalam tiga hari.
+友誼|我們的友誼很長久。|Persahabatan kami sangat lama.
+愉快|祝你週末愉快。|Semoga akhir pekanmu menyenangkan.
+噢|噢，我懂了。|Oh, saya paham.
+與|他與我是同事。|Dia dan saya adalah rekan kerja.
+玉|這個手環是玉做的。|Gelang ini terbuat dari giok.
+玉米|夜市的烤玉米很香。|Jagung bakar di pasar malam sangat harum.
+預備|預備，開始！|Bersiap, mulai!
+遇到|工作中遇到問題要馬上問。|Kalau menghadapi masalah saat bekerja harus segera bertanya.
+預習|上課前要先預習。|Sebelum kelas harus mempelajari materi terlebih dahulu.
+月餅|中秋節大家送月餅。|Saat Festival Pertengahan Musim Gugur orang saling memberi kue bulan.
+閱讀|我每天閱讀中文報紙。|Setiap hari saya membaca koran berbahasa Mandarin.
+樂團|他參加了學校的樂團。|Dia ikut band sekolah.
+雲|天上有很多白雲。|Di langit ada banyak awan putih.
+運氣|今天運氣真好！|Hari ini benar-benar beruntung!
+在意|別在意別人怎麼說。|Jangan peduli dengan apa kata orang.
+在於|成功在於努力。|Kesuksesan terletak pada usaha.
+早日|祝你早日康復。|Semoga cepat sembuh.
+早晚|他早晚會明白的。|Cepat atau lambat dia akan mengerti.
+造成|颱風造成很大的損失。|Topan menyebabkan kerugian besar.
+噪音|工廠的噪音很大，要戴耳塞。|Kebisingan pabrik sangat besar, harus memakai penyumbat telinga.
+知|我不知他今天會來。|Saya tidak tahu dia akan datang hari ini.
+之後|下班之後我們去吃飯吧。|Setelah pulang kerja ayo kita makan.
+之間|你們之間發生了什麼事？|Apa yang terjadi di antara kalian?
+之前|睡覺之前不要喝咖啡。|Sebelum tidur jangan minum kopi.
+直|一直往前走就到了。|Jalan lurus terus saja, nanti sampai.
+直到|他直到半夜才回家。|Dia baru pulang sampai tengah malam.
+值得|這本書值得一看。|Buku ini layak dibaca.
+殖民地|台灣曾經是日本的殖民地。|Taiwan pernah menjadi tanah jajahan Jepang.
+職員|這家公司有五百個職員。|Perusahaan ini punya lima ratus pegawai.
+指|他用手指了指門口。|Dia menunjuk ke arah pintu.
+只是|我只是想幫你。|Saya hanya ingin membantumu.
+只有|這裡只有我一個人。|Di sini hanya ada saya seorang.
+制度|公司的休假制度很好。|Sistem cuti di perusahaan ini sangat baik.
+智慧|老人的話很有智慧。|Kata-kata orang tua penuh kebijaksanaan.
+至於|至於價錢，我們可以再談。|Mengenai harga, kita bisa bicarakan lagi.
+摘|我們去果園摘草莓。|Kami pergi ke kebun memetik stroberi.
+暫時|這個問題暫時解決了。|Masalah ini untuk sementara sudah teratasi.
+戰爭|戰爭讓很多人失去了家。|Perang membuat banyak orang kehilangan rumah.
+掌握|他已經掌握了基本技術。|Dia sudah menguasai teknik dasar.
+障礙|語言不是問題，也不是障礙。|Bahasa bukan masalah, juga bukan hambatan.
+著急|別著急，慢慢來。|Jangan cemas, pelan-pelan saja.
+招待|謝謝你們熱情的招待。|Terima kasih atas sambutan hangat kalian.
+招牌|那家店的招牌很大。|Papan nama toko itu sangat besar.
+照|請照設計圖施工。|Silakan kerjakan sesuai gambar desain.
+珍貴|這是一張很珍貴的照片。|Ini foto yang sangat berharga.
+真理|他一生都在追求真理。|Seumur hidupnya dia mengejar kebenaran.
+真實|這是一個真實的故事。|Ini kisah nyata.
+真是|你真是一個好人。|Kamu sungguh orang yang baik.
+真心|我真心希望你幸福。|Saya tulus berharap kamu bahagia.
+真正|他是我真正的朋友。|Dia sahabat sejati saya.
+整齊|工具要放得很整齊。|Peralatan harus disimpan dengan rapi.
+證明|請帶在職證明來辦理。|Silakan bawa surat keterangan kerja untuk mengurusnya.
+證書|他拿到了銲接證書。|Dia mendapatkan sertifikat pengelasan.
+政治|我對政治沒有興趣。|Saya tidak tertarik pada politik.
+哲學|他在大學念哲學。|Dia kuliah filsafat di universitas.
+這樣子|你不能這樣子對他。|Kamu tidak boleh memperlakukannya seperti ini.
+中部|台中在台灣的中部。|Taichung terletak di bagian tengah Taiwan.
+中餐|你喜歡吃中餐還是西餐？|Kamu lebih suka masakan Tionghoa atau masakan Barat?
+重視|公司非常重視產品品質。|Perusahaan sangat mementingkan kualitas produk.
+周圍|工地周圍要放警告標誌。|Di sekeliling lokasi proyek harus dipasang rambu peringatan.
+煮|媽媽在廚房煮飯。|Ibu sedang memasak nasi di dapur.
+主動|他常常主動幫助同事。|Dia sering berinisiatif membantu rekan kerja.
+主婦|她是家庭主婦，每天很忙。|Dia ibu rumah tangga dan setiap hari sangat sibuk.
+主任|品管主任今天來檢查。|Kepala bagian QC datang memeriksa hari ini.
+主要|我來台灣的主要目的是學中文。|Tujuan utama saya datang ke Taiwan adalah belajar bahasa Mandarin.
+主意|這是個好主意。|Ini ide yang bagus.
+助|謝謝大家的幫助。|Terima kasih atas bantuan semua orang.
+祝福|給你最好的祝福。|Doa terbaik untukmu.
+助理|她是經理的助理。|Dia asisten manajer.
+著名|日月潭是著名的景點。|Danau Sun Moon adalah tempat wisata terkenal.
+狀態|機器現在的狀態正常。|Keadaan mesin saat ini normal.
+專心|上課要專心聽。|Di kelas harus fokus mendengarkan.
+專業|他是一位專業的工程師。|Dia seorang insinyur profesional.
+追求|每個人都在追求幸福。|Setiap orang mengejar kebahagiaan.
+資源|我們要節省資源。|Kita harus menghemat sumber daya.
+仔細|請仔細檢查每一個銲道。|Silakan periksa setiap jalur las dengan teliti.
+自從|自從來了台灣，我天天說中文。|Sejak datang ke Taiwan, saya berbicara bahasa Mandarin setiap hari.
+自動|門會自動打開。|Pintunya akan terbuka otomatis.
+自殺|自殺不能解決問題。|Bunuh diri tidak bisa menyelesaikan masalah.
+自在|在朋友家我覺得很自在。|Di rumah teman saya merasa sangat santai.
+總而言之|總而言之，安全最重要。|Singkatnya, keselamatan paling penting.
+總算|我總算把報告寫完了。|Akhirnya saya selesai menulis laporan.
+總統|總統在電視上發表談話。|Presiden menyampaikan pidato di televisi.
+總之|總之，明天一定要準時。|Pokoknya, besok harus tepat waktu.
+走走|吃完飯我們出去走走吧。|Setelah makan ayo kita jalan-jalan keluar.
+組|我們這一組有五個人。|Kelompok kami ada lima orang.
+祖父|我的祖父以前是老師。|Kakek saya dulu seorang guru.
+祖母|祖母每天早上去公園散步。|Nenek setiap pagi jalan-jalan di taman.
+祖先|過年的時候要拜祖先。|Saat Imlek harus bersembahyang kepada leluhur.
+醉|他喝醉了，不能開車。|Dia mabuk, tidak boleh menyetir.
+最初|最初我一句中文都不會說。|Mula-mula saya tidak bisa berbicara satu kalimat Mandarin pun.
+最多|這台電梯最多坐十個人。|Lift ini paling banyak memuat sepuluh orang.
+最佳|他得了最佳男演員獎。|Dia meraih penghargaan aktor terbaik.
+尊敬|我們很尊敬這位老師。|Kami sangat menghormati guru ini.
+作|他每天都在作畫。|Setiap hari dia membuat lukisan.
+做夢|我昨天晚上做夢夢到你。|Semalam saya bermimpi tentangmu.
+作品|這是他最有名的作品。|Ini karyanya yang paling terkenal.
+做人|做人要誠實。|Menjadi orang harus jujur.
+做事|他做事很認真。|Dia bekerja dengan sangat serius.
+作者|這本書的作者是台灣人。|Penulis buku ini orang Taiwan.
+拜|過年的時候我們去廟裡拜拜。|Saat Imlek kami pergi bersembahyang ke kuil.
+便利|台灣的生活很便利。|Hidup di Taiwan sangat praktis.
+病房|他住在三樓的病房。|Dia dirawat di bangsal lantai tiga.
+筆試|筆試通過了，下星期考口試。|Ujian tertulis lulus, minggu depan ujian lisan.
+出院|醫生說他明天可以出院。|Dokter bilang besok dia boleh keluar rumah sakit.
+錯字|你的作文有很多錯字。|Karanganmu banyak salah tulis.
+棟|這棟大樓有二十層。|Gedung ini ada dua puluh lantai.
+分數|這次考試我的分數很高。|Nilai ujian saya kali ini sangat tinggi.
+猴子|山上有很多猴子。|Di gunung ada banyak monyet.
+華人|印尼有很多華人。|Di Indonesia ada banyak orang Tionghoa.
+化妝|她出門前一定要化妝。|Sebelum keluar dia pasti berdandan.
+煎|早上我煎了兩個蛋。|Pagi ini saya menggoreng dua butir telur.
+交換|我們交換了電話號碼。|Kami bertukar nomor telepon.
+家事|週末我幫媽媽做家事。|Akhir pekan saya membantu Ibu mengerjakan pekerjaan rumah.
+機票|我已經買好回印尼的機票了。|Saya sudah membeli tiket pesawat pulang ke Indonesia.
+卡通|小孩子都喜歡看卡通。|Anak-anak semua suka menonton kartun.
+口試|口試的時候不要緊張。|Saat ujian lisan jangan gugup.
+弄錯|對不起，我弄錯了時間。|Maaf, saya keliru soal waktunya.
+強|他的工作能力很強。|Kemampuan kerjanya sangat hebat.
+牆|牆上掛著一張地圖。|Di dinding tergantung sebuah peta.
+簽約|我們下星期跟客戶簽約。|Minggu depan kami menandatangani kontrak dengan pelanggan.
+人員|非工作人員不可以進入工廠。|Selain petugas tidak boleh masuk ke pabrik.
+殺價|她很會殺價。|Dia pandai menawar habis-habisan.
+生肖|你的生肖是什麼？|Shio kamu apa?
+社區|我們社區有一個小公園。|Di lingkungan kami ada taman kecil.
+社團|他參加了學校的登山社團。|Dia bergabung dengan klub pendaki gunung di sekolah.
+束|我買了一束花送給媽媽。|Saya membeli seikat bunga untuk Ibu.
+屬|我屬龍，你呢？|Shio saya naga, kamu?
+鼠|今年是鼠年。|Tahun ini tahun tikus.
+攤子|他在夜市擺了一個攤子。|Dia membuka sebuah lapak di pasar malam.
+系|你是哪個系的學生？|Kamu mahasiswa jurusan apa?
+校友|他是我們學校的校友。|Dia alumni sekolah kami.
+下午茶|我們一起去喝下午茶吧。|Ayo kita minum teh sore bersama.
+演唱|她在晚會上演唱了兩首歌。|Dia menyanyikan dua lagu di pesta malam.
+研究所|他打算念研究所。|Dia berencana melanjutkan ke S2.
+飲食|生病的時候飲食要清淡。|Saat sakit makanan dan minuman harus ringan.
+再說|這件事我們明天再說。|Hal ini kita bicarakan besok saja.
+造句|請用這個詞造句。|Silakan buat kalimat dengan kata ini.
+竹子|熊貓喜歡吃竹子。|Panda suka makan bambu.
+大洋洲|澳洲在大洋洲。|Australia terletak di Oseania.
+燈籠|元宵節大家提燈籠。|Saat Festival Cap Go Meh orang-orang membawa lampion.
+健身|他每天下班後去健身。|Setiap pulang kerja dia pergi fitnes.
+健身房|公司附近有一家健身房。|Di dekat kantor ada sebuah pusat kebugaran.
+敬|我敬大家一杯！|Saya bersulang untuk semua!
+語法|中文的語法不太難。|Tata bahasa Mandarin tidak terlalu sulit.
+你好|你好，我叫明宇。|Halo, nama saya Mingyu.
+午安|老師，午安！|Selamat siang, Guru!
+英國|倫敦是英國的首都。|London adalah ibu kota Inggris.
+印尼|我是從印尼來的。|Saya berasal dari Indonesia.
+珍珠奶茶|珍珠奶茶是台灣有名的飲料。|Bubble tea adalah minuman terkenal dari Taiwan.
+自我介紹|請先做一下自我介紹。|Silakan perkenalkan diri dulu.
+點鐘|現在幾點鐘？|Sekarang jam berapa?
+幾點|你明天幾點上班？|Besok kamu masuk kerja jam berapa?
+沒問題|「可以幫我嗎？」「沒問題！」|"Bisa bantu saya?" "Tidak masalah!"
+明天見|今天就到這裡，明天見。|Sampai di sini dulu hari ini, sampai jumpa besok.
+晚飯|我們七點吃晚飯。|Kami makan malam pukul tujuh.
+午飯|你午飯吃了什麼？|Makan siangmu tadi apa?
+早飯|不吃早飯對身體不好。|Tidak sarapan tidak baik untuk tubuh.
+好看|這部電影很好看。|Film ini sangat bagus.
+想要|我想要一杯熱咖啡。|Saya ingin secangkir kopi panas.
+綠茶|我喜歡喝無糖綠茶。|Saya suka minum teh hijau tanpa gula.
+牛肉麵|台灣的牛肉麵很有名。|Mi daging sapi Taiwan sangat terkenal.
+咖啡廳|我們在咖啡廳見面吧。|Kita bertemu di kafe saja.
+沒空|對不起，我今天沒空。|Maaf, hari ini saya tidak sempat.
+曬太陽|冬天坐在外面曬太陽很舒服。|Saat musim dingin duduk berjemur di luar sangat nyaman.
+不要|上課的時候不要玩手機。|Saat pelajaran jangan main ponsel.
+畫畫|我妹妹很喜歡畫畫。|Adik perempuan saya sangat suka menggambar.
+有的時候|有的時候我走路去學校。|Kadang-kadang saya jalan kaki ke sekolah.
+韓國|她很喜歡韓國的音樂。|Dia sangat suka musik Korea.
+上車|請排隊上車。|Silakan antre naik kendaraan.
+下車|我在下一站下車。|Saya turun di halte berikutnya.
+期中考|下星期就是期中考了。|Minggu depan sudah ujian tengah semester.
+語言交換|我每週和台灣朋友做語言交換。|Setiap minggu saya tukar bahasa dengan teman Taiwan.
+接電話|我在開會，不能接電話。|Saya sedang rapat, tidak bisa mengangkat telepon.
+口罩|生病的時候要戴口罩。|Saat sakit harus memakai masker.
+手指|她的手指很長。|Jari-jarinya sangat panjang.
+卡片|我寫了一張生日卡片給她。|Saya menulis sebuah kartu ulang tahun untuknya.
+什麼時候|你什麼時候回國？|Kapan kamu pulang ke negaramu?
+護理師|護理師幫我量血壓。|Perawat mengukur tekanan darah saya.
+大聲|請大聲一點，我聽不到。|Tolong lebih keras sedikit, saya tidak dengar.
+進來|請進來坐。|Silakan masuk dan duduk.
+進去|你先進去，我馬上來。|Kamu masuk dulu, saya segera menyusul.
+就要|火車就要開了，快上車。|Kereta akan segera berangkat, cepat naik.
+世界上|世界上有很多種語言。|Di dunia ada banyak bahasa.
+圖片|請看這張圖片回答問題。|Silakan lihat gambar ini dan jawab pertanyaannya.
+忘了|我忘了帶錢包。|Saya lupa membawa dompet.
+網址|請把網址傳給我。|Tolong kirimkan alamat situsnya kepada saya.
+展|這個週末有一個書展。|Akhir pekan ini ada pameran buku.
+台北|台北是台灣最大的城市。|Taipei adalah kota terbesar di Taiwan.
+台北101|台北101以前是世界最高的大樓。|Taipei 101 dulu gedung tertinggi di dunia.
+晚會|公司年底有一個晚會。|Perusahaan mengadakan pesta malam di akhir tahun.
+演唱會|我們買了演唱會的票。|Kami membeli tiket konser.
+燈會|元宵節的燈會很漂亮。|Festival lampion saat Cap Go Meh sangat indah.
+好玩|墾丁很好玩。|Kenting sangat seru.
+越南|他的太太是越南人。|Istrinya orang Vietnam.
+菲律賓|菲律賓有很多美麗的海島。|Filipina punya banyak pulau yang indah.
+高雄|我要去高雄的鋼鐵廠實習。|Saya akan magang di pabrik baja di Kaohsiung.
+合歡山|冬天合歡山會下雪。|Saat musim dingin di Gunung Hehuan turun salju.
+荷蘭|荷蘭人以前來過台灣。|Orang Belanda dulu pernah datang ke Taiwan.
+花蓮|花蓮的海很漂亮。|Laut di Hualien sangat indah.
+日月潭|我們騎腳踏車繞日月潭。|Kami bersepeda mengelilingi Danau Sun Moon.
+上次|上次我們見面是去年。|Terakhir kali kami bertemu tahun lalu.
+太魯閣|太魯閣的山很高。|Pegunungan di Taroko sangat tinggi.
+台灣高鐵|坐台灣高鐵到高雄只要一個半小時。|Naik Kereta Cepat Taiwan ke Kaohsiung hanya satu setengah jam.
+小籠包|這家店的小籠包很好吃。|Xiaolongbao di toko ini sangat enak.
+下次|下次我請你吃飯。|Lain kali saya yang mentraktirmu makan.
+西子灣|在西子灣可以看到很美的夕陽。|Di Teluk Sizih bisa melihat matahari terbenam yang indah.
+這次|這次考試比上次難。|Ujian kali ini lebih sulit dari yang terakhir.
+中國大陸|他去中國大陸出差。|Dia dinas ke Tiongkok daratan.
+舞會|畢業舞會在星期六。|Pesta dansa kelulusan pada hari Sabtu.
+小學生|小學生都背著書包上學。|Murid SD semuanya ke sekolah membawa tas.
+一個人|他一個人住在台北。|Dia tinggal sendirian di Taipei.
+怎麼了|你怎麼了？看起來不太舒服。|Kamu kenapa? Kelihatannya kurang enak badan.
+擦乾|洗完手要擦乾。|Setelah cuci tangan harus dilap sampai kering.
+刀叉|吃西餐要用刀叉。|Makan masakan Barat memakai pisau dan garpu.
+哈哈哈|哈哈哈，你真好笑！|Hahaha, kamu lucu sekali!
+回去|時間不早了，我該回去了。|Sudah larut, saya harus pulang.
+垃圾桶|請把垃圾丟進垃圾桶。|Tolong buang sampah ke tempat sampah.
+沒辦法|雨太大了，沒辦法出門。|Hujannya terlalu deras, tidak bisa keluar.
+牆上|牆上掛著一個時鐘。|Di dinding tergantung sebuah jam.
+掃地|我每天早上掃地。|Setiap pagi saya menyapu lantai.
+碗筷|吃完飯請把碗筷洗乾淨。|Setelah makan tolong cuci bersih mangkuk dan sumpitnya.
+出來|你快出來，我在門口等你。|Cepat keluar, saya menunggumu di depan pintu.
+電費|夏天開冷氣，電費很貴。|Musim panas menyalakan AC, biaya listrik mahal.
+過來|你過來一下，我有話跟你說。|Sini sebentar, ada yang ingin saya katakan.
+好幾|我等了好幾個小時。|Saya menunggu beberapa jam.
+那邊|廁所在那邊。|Toiletnya di sebelah sana.
+上去|電梯壞了，我們走樓梯上去。|Liftnya rusak, kita naik lewat tangga.
+水費|水費兩個月繳一次。|Biaya air dibayar dua bulan sekali.
+這邊|請往這邊走。|Silakan lewat sini.
+租屋網站|我在租屋網站上找到了房子。|Saya menemukan rumah di situs sewa rumah.
+吃飽|我吃飽了，謝謝。|Saya sudah kenyang, terima kasih.
+臭豆腐|臭豆腐聞起來臭，吃起來香。|Tahu busuk baunya busuk, tapi rasanya enak.
+豆花|夏天我喜歡吃冰豆花。|Musim panas saya suka makan puding tahu dingin.
+蚵仔煎|蚵仔煎是夜市有名的小吃。|Telur dadar tiram adalah jajanan terkenal di pasar malam.
+華西街|華西街夜市在龍山寺附近。|Pasar malam Jalan Huaxi ada di dekat Kuil Longshan.
+加起來|兩個加起來一共三百塊。|Kalau dijumlahkan totalnya tiga ratus dolar.
+極了|今天天氣好極了。|Cuaca hari ini bagus sekali.
+雞排|這家的雞排比臉還大。|Ayam goreng tepung di sini lebih besar dari wajah.
+龍山寺|龍山寺是台北很老的寺廟。|Kuil Longshan adalah kuil yang sangat tua di Taipei.
+滷肉飯|滷肉飯又便宜又好吃。|Nasi babi kecap murah dan enak.
+芒果冰|夏天一定要吃芒果冰。|Musim panas wajib makan es serut mangga.
+特別是|我喜歡台灣小吃，特別是小籠包。|Saya suka jajanan Taiwan, terutama xiaolongbao.
+鹹酥雞|晚上我們去買鹹酥雞。|Malam ini kita beli ayam goreng popcorn.
+魷魚|我點了一份烤魷魚。|Saya memesan satu porsi cumi bakar.
+花香|公園裡到處都是花香。|Di taman harum bunga tercium di mana-mana.
+台北市|台北市的捷運很方便。|MRT di Kota Taipei sangat praktis.
+中秋節|中秋節大家一起烤肉。|Saat Festival Kue Bulan orang-orang barbekyu bersama.
+吃到飽|這家火鍋店是吃到飽的。|Restoran hotpot ini sistemnya makan sepuasnya.
+打分數|老師正在給考卷打分數。|Guru sedang memberi nilai kertas ujian.
+卡拉OK|週末我們去唱卡拉OK吧。|Akhir pekan ayo kita karaoke.
+平日|平日的票比假日便宜。|Tiket hari biasa lebih murah daripada hari libur.
+阿里山|阿里山的日出很有名。|Matahari terbit di Alishan sangat terkenal.
+阿里山小火車|我們坐阿里山小火車上山。|Kami naik Kereta Hutan Alishan ke atas gunung.
+趁著|趁著放假，我們去旅行。|Selagi libur, kami pergi berwisata.
+掉下來|小心，上面的東西會掉下來。|Hati-hati, barang di atas bisa jatuh.
+國家公園|墾丁是台灣第一個國家公園。|Kenting adalah taman nasional pertama di Taiwan.
+嘉義|嘉義的雞肉飯很有名。|Nasi ayam Chiayi sangat terkenal.
+記下來|請把會議的重點記下來。|Tolong catat poin penting rapat.
+明信片|我寄了一張明信片給家人。|Saya mengirim sebuah kartu pos kepada keluarga.
+民宿|我們在花蓮住民宿。|Di Hualien kami menginap di penginapan rumahan.
+內衣褲|出門旅行要多帶幾件內衣褲。|Bepergian harus membawa beberapa pakaian dalam lebih.
+蘇花公路|蘇花公路的風景很美。|Pemandangan Jalan Raya Suhua sangat indah.
+太魯閣號|太魯閣號的票很難買。|Tiket Taroko Express sangat sulit didapat.
+台灣鐵路局|台灣鐵路局有很多條路線。|Perusahaan Kereta Api Taiwan punya banyak jalur.
+台鐵|坐台鐵比高鐵便宜。|Naik kereta TRA lebih murah daripada kereta cepat.
+網頁|請打開學校的網頁。|Silakan buka halaman web sekolah.
+無線網路|這家咖啡廳有免費無線網路。|Kafe ini punya Wi-Fi gratis.
+遊樂區|森林遊樂區很適合全家去玩。|Area rekreasi hutan sangat cocok dikunjungi sekeluarga.
+愛上|我愛上了台灣的小吃。|Saya jatuh cinta pada jajanan Taiwan.
+打瞌睡|他上課的時候打瞌睡。|Dia terkantuk-kantuk saat pelajaran.
+跟上|請大家跟上，不要走散了。|Semua harap mengikuti, jangan sampai terpisah.
+韓劇|她每天晚上看韓劇。|Dia menonton drama Korea setiap malam.
+韓流|韓流在亞洲很受歡迎。|Gelombang Korea sangat populer di Asia.
+韓式|我們去吃韓式烤肉吧。|Ayo kita makan barbekyu gaya Korea.
+卡通人物|這個卡通人物很可愛。|Tokoh kartun ini sangat lucu.
+日劇|我是看日劇學日文的。|Saya belajar bahasa Jepang dari menonton drama Jepang.
+史努比|她的書包上有史努比。|Di tas sekolahnya ada Snoopy.
+貼紙|孩子把貼紙貼在書上。|Anak itu menempelkan stiker di buku.
+為了|為了學中文，我來到台灣。|Demi belajar bahasa Mandarin, saya datang ke Taiwan.
+想出來|我終於想出來一個好辦法。|Akhirnya saya menemukan cara yang bagus.
+吸引力|這份工作對我很有吸引力。|Pekerjaan ini sangat menarik bagi saya.
+一開始|一開始我聽不懂台灣人說話。|Awalnya saya tidak mengerti orang Taiwan berbicara.
+影集|這部美國影集有五季。|Serial TV Amerika ini ada lima musim.
+遊學|暑假他去日本遊學。|Liburan musim panas dia ikut studi wisata ke Jepang.
+華語文中心|我在大學的華語文中心上課。|Saya belajar di pusat bahasa Mandarin di universitas.
+期末|期末的時候大家都很忙。|Di akhir semester semua orang sangat sibuk.
+期末考|期末考考完就放寒假了。|Setelah ujian akhir semester langsung libur musim dingin.
+義大利|我想去義大利吃披薩。|Saya ingin ke Italia makan pizza.
+的話|明天下雨的話，我們就不去。|Kalau besok hujan, kita tidak jadi pergi.
+開夜車|明天考試，他今天要開夜車。|Besok ujian, malam ini dia mau begadang belajar.
+三餐|一天三餐要正常吃。|Tiga kali makan sehari harus teratur.
+睡午覺|他每天中午睡午覺。|Setiap siang dia tidur siang.
+薯條|我要一份薯條和可樂。|Saya mau satu porsi kentang goreng dan kola.
+脫下|進門前請脫下鞋子。|Sebelum masuk tolong lepas sepatu.
+運動服|體育課要穿運動服。|Pelajaran olahraga harus memakai pakaian olahraga.
+安養院|週末我們去安養院當志工。|Akhir pekan kami menjadi relawan di panti jompo.
+看出來|我看出來你今天心情不好。|Saya bisa melihat suasana hatimu hari ini buruk.
+社員|我們社團有三十個社員。|Klub kami punya tiga puluh anggota.
+談戀愛|上大學的時候他第一次談戀愛。|Saat kuliah dia pertama kali berpacaran.
+育幼院|他們捐錢給育幼院。|Mereka menyumbang uang ke panti asuhan.
+中華文化|我對中華文化很有興趣。|Saya sangat tertarik pada budaya Tionghoa.
+服務員|服務員，請給我菜單。|Pelayan, tolong berikan menunya.
+敬上|學生羅明宇敬上。|Hormat saya, murid Lo Mingyu.
+說真的|說真的，我不太喜歡這個工作。|Sejujurnya, saya kurang suka pekerjaan ini.
+自我推薦|面試的時候要自我推薦。|Saat wawancara harus mempromosikan diri.
+3C產品|光華商場賣很多3C產品。|Guanghua Digital Plaza menjual banyak produk elektronik.
+保證書|買電腦的時候要拿保證書。|Saat membeli komputer harus mengambil kartu garansi.
+筆電|我的筆電太舊了，想換新的。|Laptop saya sudah terlalu tua, ingin ganti baru.
+傳真機|辦公室的傳真機壞了。|Mesin faks di kantor rusak.
+光華商場|我們去光華商場買電腦。|Kami pergi ke Guanghua Digital Plaza membeli komputer.
+好用|這支手機很好用。|Ponsel ini enak dipakai.
+平板|我用平板看書。|Saya membaca buku dengan tablet.
+上班族|很多上班族在便利商店吃早餐。|Banyak pekerja kantoran sarapan di minimarket.
+有道理|你說得很有道理。|Perkataanmu sangat masuk akal.
+春聯|過年前我們在門上貼春聯。|Sebelum Imlek kami menempel bait Imlek di pintu.
+大吉大利|祝大家新年大吉大利！|Selamat tahun baru, semoga semua beruntung besar!
+發糕|過年的時候要吃發糕。|Saat Imlek harus makan kue mangkok.
+怪獸|這部電影裡有一隻大怪獸。|Dalam film ini ada seekor monster besar.
+蘿蔔|媽媽用蘿蔔煮湯。|Ibu memasak sup dengan lobak.
+蘿蔔糕|早餐店有賣蘿蔔糕。|Kedai sarapan menjual kue lobak.
+年糕|年糕吃起來黏黏的。|Kue keranjang rasanya lengket.
+年年高升|吃年糕代表年年高升。|Makan kue keranjang melambangkan naik jabatan setiap tahun.
+年年有餘|過年吃魚表示年年有餘。|Makan ikan saat Imlek melambangkan berlimpah setiap tahun.
+年夜飯|除夕晚上全家一起吃年夜飯。|Pada malam tahun baru Imlek seluruh keluarga makan malam bersama.
+平平安安|希望家人都平平安安。|Semoga seluruh keluarga selamat sentosa.
+教師節|教師節是九月二十八日。|Hari Guru jatuh pada tanggal 28 September.
+君王|古時候的君王住在宮殿裡。|Raja pada zaman dulu tinggal di istana.
+孔廟|台南的孔廟很有名。|Kuil Konfusius di Tainan sangat terkenal.
+孔子|孔子是很有名的教育家。|Konfusius adalah pendidik yang sangat terkenal.
+有禮貌|這個孩子很有禮貌。|Anak ini sangat sopan.
+子路|子路是孔子的學生。|Zilu adalah murid Konfusius.
+做人做事|老師教我們做人做事的道理。|Guru mengajarkan kami prinsip bersikap dan bekerja.
+得很|這裡的東西貴得很。|Barang di sini mahal sekali.
+笛子|他會吹笛子。|Dia bisa meniup seruling.
+納豆|日本人早餐常吃納豆。|Orang Jepang sering makan natto saat sarapan.
+拍手叫好|觀眾都拍手叫好。|Para penonton bertepuk tangan dan bersorak.
+披薩|我們叫外送披薩吧。|Ayo kita pesan antar pizza.
+世界文化日|學校舉辦了世界文化日活動。|Sekolah mengadakan acara Hari Apresiasi Budaya Dunia.
+鬆餅|這家店的鬆餅很好吃。|Wafel di toko ini sangat enak.
+五大洲|他的夢想是去五大洲旅行。|Impiannya berkeliling ke lima benua.
+中美洲|中美洲的國家大部分說西班牙文。|Negara-negara di Amerika Tengah kebanyakan berbahasa Spanyol.

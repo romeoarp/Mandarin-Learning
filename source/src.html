@@ -1565,7 +1565,9 @@ function next(){let i;
 function mkQ(i){const w=W[i],p=ws(i).p,t=['h2m','m2h'],x=rx(w);if(p>=1||Q.mode==='rev'){t.push('p2h');if(x.e.includes(w.h))t.push('cl','cl');if(canSay()&&!S.quiet)t.push('a2h')}
   const type=t[Math.floor(Math.random()*t.length)],len=[...w.h].length;
   const grp=x=>!!x.qc===!!w.qc;const near=x=>x.lv===w.lv;let pool=W.filter(x=>x.id!==i&&x.m!==w.m&&x.h!==w.h&&near(x)&&grp(x)&&(type==='h2m'||[...x.h].length===len));if(pool.length<3)pool=W.filter(x=>x.id!==i&&x.m!==w.m&&x.h!==w.h&&grp(x)&&(type==='h2m'||[...x.h].length===len));if(pool.length<3)pool=W.filter(x=>x.id!==i&&x.m!==w.m&&grp(x));if(pool.length<3)pool=W.filter(x=>x.id!==i&&x.m!==w.m);
-  return{i,type,x,ch:shuf([w,...shuf(pool).slice(0,3)]),done:false}}
+  let ds=shuf(pool).slice(0,3);if(HARD()){let cand=W.filter(z=>z.id!==i&&grp(z)&&!z.nt&&(type==='h2m'||[...z.h].length===len||(type!=='cl'&&Math.abs([...z.h].length-len)<=1))&&Math.abs((LVNUM[z.lv]||2.5)-(LVNUM[w.lv]||2.5))<=1.5).map(z=>z.id);
+    const pk=hardPick(i,cand,3,type==='h2m'||type==='m2h'?'h2m':type,type==='cl'?x.e:null);if(pk.length===3)ds=pk.map(j=>W[j])}
+  return{i,type,x,ch:shuf([w,...ds]),done:false}}
 const LAB={h2m:'Apa arti kata ini?',m2h:'Mana hanzi yang tepat?',p2h:'Pinyin ini kata yang mana?',a2h:'Dengarkan, lalu pilih kata yang tepat',cl:'Isi bagian yang kosong'};
 function drawQ(){const q=Q.cur,w=W[q.i];let big;
   if(q.type==='h2m')big=`<span class="w zh">${w.h}</span>`;
@@ -1631,6 +1633,28 @@ function zhNum(n){if(n<10)return NUMS[n];if(n<20)return '十'+(n%10?NUMS[n%10]:'
   const t=Math.floor(n/1000),r=n%1000;return (t===2?'兩':NUMS[t])+'千'+(r===0?'':r<100?'零'+zhNum(r):zhNum(r))}
 const pyOf=t=>{/* rough pinyin for generated text: per known word, else per char */let out=[];for(const tk of segT(t)){if(!HANR.test(tk)){out.push(tk);continue}const w=VIDX[tk]!=null?W[VIDX[tk]]:null;out.push(w?w.p.toLowerCase():GL[tk]?GL[tk][0]:[...tk].map(c=>CH[c]?CH[c][0]:c).join(' '))}return out.join(' ').replace(/\s+([，。？！、：,.?!])/g,'$1').replace(/，/g,', ').replace(/。/g,'. ').replace(/？/g,'? ').replace(/！/g,'! ').replace(/\s+/g,' ').trim()};
 const rnd=a=>a[Math.floor(Math.random()*a.length)];
+/* ---- similar-looking/sounding distractors ("Pilihan mirip") ---- */
+const HARD=()=>S.hard!==false;
+const toneless=p=>String(p||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ü/g,'v');
+function wsyl(w){if(w._sy)return w._sy;const t=toneless(w.p).replace(/[^a-zv' ]/g,' ');const n=[...w.h].length;let sy=t.split(/[\s']+/).filter(Boolean);
+  if(sy.length!==n){const one=sy.join('');sy=[];let r=one;const re=/^(zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?(iang|iong|uang|ueng|ang|eng|ing|ong|ian|iao|uai|uan|van|ai|ei|ao|ou|an|en|in|un|vn|ia|ie|iu|ua|uo|ui|ve|ue|er|a|o|e|i|u|v)(?![aeiouv])/;while(r){const m=r.match(re);if(!m)break;sy.push(m[0]);r=r.slice(m[0].length)}}
+  return w._sy=sy}
+const INI=x=>(x.match(/^(zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])/)||[''])[0],FIN=x=>x.slice(INI(x).length);
+const mwords=m=>new Set(String(m||'').toLowerCase().replace(/\(.*?\)/g,' ').split(/[^a-z\u00c0-\u024f]+/).filter(t=>t.length>2&&!['yang','dan','atau','untuk','dengan','dari','sangat','dalam','kata','bantu'].includes(t)));
+function simScore(w,x,type){const a=[...w.h],b=[...x.h];let sc=0;
+  a.forEach((c,k)=>{if(b.includes(c))sc+=3+(b[k]===c?1:0)});
+  const A=wsyl(w),B=wsyl(x);A.forEach((y,k)=>{if(B[k]===y)sc+=type==='a2h'||type==='p2h'||type==='lw'?3:1.5;else if(B[k]&&(INI(B[k])===INI(y)||FIN(B[k])===FIN(y)))sc+=.7});
+  if(a.length===b.length)sc+=2;if(w.pos&&x.pos&&w.pos===x.pos)sc+=type==='cl'?4:1.5;if(x.lv===w.lv)sc+=1;
+  return sc}
+/* pick n distractor ids for word i from candidate ids; avoids synonyms and identical pinyin */
+function hardPick(i,ids,n,type,sent){const w=W[i],mw=w._mw||(w._mw=mwords(w.m)),pw=toneless(w.p).replace(/\s/g,'');
+  const sc=[];for(const j of ids){const x=W[j];if(!x||j===i||x.h===w.h||x.m===w.m)continue;
+    if(sent&&sent.includes(x.h))continue;
+    if(type==='cl'&&[...x.h].some(c=>w.h.includes(c))&&(!w.pos||!x.pos||w.pos===x.pos))continue;/* avoid a second correct answer in fill-in */
+    if((type==='a2h'||type==='p2h'||type==='lw')&&toneless(x.p).replace(/\s/g,'')===pw&&x.p.replace(/\s/g,'')===w.p.replace(/\s/g,''))continue;
+    const mx=x._mw||(x._mw=mwords(x.m));let ov=0;mx.forEach(t=>{if(mw.has(t))ov++});if(ov&&ov>=Math.min(mw.size,mx.size)*.5)continue;
+    sc.push([simScore(w,x,type)+Math.random()*1.5,j])}
+  sc.sort((p,q)=>q[0]-p[0]);return shuf(sc.slice(0,Math.max(n*2,6)).map(z=>z[1])).slice(0,n)}
 const optSet=(right,wrongs)=>{const all=shuf([right,...wrongs.slice(0,3)]);return{opts:all,ans:all.indexOf(right)}};
 const zo=z=>({z,p:pyOf(z)});
 /* templated short dialogues (Band A): prices, times, days, counts, places */
@@ -1651,11 +1675,11 @@ function genLT(){const t=Math.floor(Math.random()*5);let lines,q,right,wr,ex,d=1
 /* hear a sentence, choose its meaning */
 function genLS(dmin,dmax){const pool=ORDER.filter(i=>{const w=W[i],d=LVNUM[w.lv]||2.5;return d>=dmin&&d<=dmax&&hasTr(w)});if(pool.length<4)return null;
   const i=rnd(pool),w=W[i],xs=w.xs.filter(x=>x.et&&x.e.includes(w.h)),x=rnd(xs);
-  const wr=shuf(pool.filter(j=>j!==i)).slice(0,3).map(j=>{const y=W[j].xs.find(z=>z.et);return y.et});const o=optSet(x.et,wr);
+  let dj=shuf(pool.filter(j=>j!==i)).slice(0,3);if(HARD()){const h=hardPick(i,pool,3,'h2m');if(h.length===3)dj=h}const wr=dj.map(j=>{const y=W[j].xs.find(z=>z.et);return y.et});const o=optSet(x.et,wr);
   return{sec:'L',k:'LS',d:LVNUM[w.lv]||2.5,seq:[{r:rnd(['F','M']),t:x.e}],lines:[['F',x.e]],q:'這句話是什麼意思？',opts:o.opts.map(t=>({t})),ans:o.ans,w:i,x,ex:`Kata kunci: <b class="zh">${w.h}</b> (${w.p}) = ${esc(w.m)}.`}}
 /* hear a word, choose its hanzi (Novice / A1) */
 function genLW(){const pool=ORDER.filter(i=>['N','A1'].includes(W[i].lv));const i=rnd(pool),w=W[i],len=[...w.h].length;
-  const ds=shuf(pool.filter(j=>j!==i&&[...W[j].h].length===len&&W[j].p!==w.p)).slice(0,3);const o=optSet(i,ds);
+  let ds=shuf(pool.filter(j=>j!==i&&[...W[j].h].length===len&&W[j].p!==w.p)).slice(0,3);if(HARD()){const h=hardPick(i,pool.filter(j=>[...W[j].h].length===len),3,'lw');if(h.length===3)ds=h}const o=optSet(i,ds);
   return{sec:'L',k:'LW',d:LVNUM[w.lv],seq:[{r:'F',t:w.h},{p:700},{r:'F',t:w.h}],lines:[['F',w.h]],q:'你聽到的是哪一個詞？',opts:o.opts.map(j=>({z:W[j].h,p:''})),ans:o.ans,w:i,ex:`<b class="zh">${w.h}</b> (${w.p}) = ${esc(w.m)}.`}}
 function fromLIS(d,k,lv){const o=shuf([0,1,2,3]);return{sec:'L',k,d:lv,seq:[...d.l.map(([w,z])=>({r:w,t:z})),{p:300},{r:'N',t:'請問：'+d.q}],lines:d.l.map(([w,z])=>[w,z]),q:d.q,qp:d.qp,opts:o.map(j=>({z:d.o[j],p:d.op[j]})),ans:o.indexOf(0),tr:d,ex:d.ex}}
 function fromRSP(d){const o=shuf([0,1,2,3]);return{sec:'L',k:'LP',d:2.5,seq:[{r:d.s[0],t:d.s[1]}],lines:[[d.s[0],d.s[1]]],q:'請選出最適當的回答',opts:o.map(j=>({z:d.o[j],p:d.op[j]})),ans:o.indexOf(0),rsp:d,ex:d.ex}}
@@ -1665,7 +1689,7 @@ function fromTalk(s,q,sec,lv){const o=shuf([0,1,2,3]),voice=s.v||rnd(['F','M']);
 function genRC(dmin,dmax){const pool=ORDER.filter(i=>{const w=W[i],d=LVNUM[w.lv]||2.5;return d>=dmin&&d<=dmax&&hasEx(w)&&!w.qc});if(pool.length<4)return null;
   const i=rnd(pool),w=W[i],x=rnd(w.xs.filter(z=>z.e.includes(w.h))),len=[...w.h].length,d=LVNUM[w.lv]||2.5;
   let ds=W.filter(z=>z.id!==i&&z.lv===w.lv&&[...z.h].length===len&&z.m!==w.m&&!x.e.includes(z.h));if(ds.length<3)ds=W.filter(z=>z.id!==i&&[...z.h].length===len&&z.m!==w.m);
-  const o=optSet(i,shuf(ds).slice(0,3).map(z=>z.id));
+  let dd=shuf(ds).slice(0,3).map(z=>z.id);if(HARD()){const h=hardPick(i,ds.map(z=>z.id),3,'cl',x.e);if(h.length===3)dd=h}const o=optSet(i,dd);
   return{sec:'R',k:'RC',d,psgT:x.e.split(w.h).join('＿＿'),q:'請選出最適合的詞',opts:o.opts.map(j=>({z:W[j].h,p:W[j].p})),ans:o.ans,w:i,x,ex:`<b class="zh">${w.h}</b> (${w.p}) = ${esc(w.m)}.`}}
 /* reading: grammar fill-in from the grammar bank */
 function genRG(){const items=[];GRM.forEach(g=>g.q.forEach(q=>{if(q.k==='f')items.push([g,q])}));if(!items.length)return null;const [g,q]=rnd(items);const o=optSet(q.o[0],q.o.slice(1));
@@ -2087,6 +2111,8 @@ let SYNC=false;
 function setHTML(){const vopt=(sel)=>ZV.map(v=>`<option value="${esc(vid(v))}" ${vid(v)===vid(sel)?'selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('');
   return `<p class="sec" style="margin-top:4px">Font hanzi</p><div class="seg s3">${[['hei','黑體','Semula'],['ming','明體','Cetak'],['kai','楷體','Kaishu']].map(([k,z,l])=>`<button data-zf="${k}" aria-pressed="${S.font===k}"><span class="zs" style="font-family:${k==='ming'?"'Noto Serif TC',serif":k==='kai'?"'LXGW WenKai TC',serif":"'Noto Sans TC',sans-serif"}">${z}</span>${l}</button>`).join('')}</div>
   <p class="hint">黑體 adalah tampilan semula. 明體 = gaya huruf cetak di buku dan lembar soal Taiwan. 楷體 = gaya tulisan tangan.</p>
+  <p class="sec">Pilihan jawaban</p><div class="seg s2">${[[1,'Mirip (sulit)'],[0,'Acak (mudah)']].map(([v,l])=>`<button data-hard="${v}" aria-pressed="${HARD()===!!v}">${l}</button>`).join('')}</div>
+  <p class="hint">Mode <b>Mirip</b>: pilihan A–D dibuat mirip dengan jawaban (huruf sama, bunyi mirip, jenis kata sama) supaya melatih ingatan yang teliti. Berlaku di kuis, isi kata, mock test, dan listening.</p>
   ${ZV.length?`<p class="sec">Suara wanita</p><select class="vs" id="selF">${vopt(VF)}</select><p class="sec">Suara pria</p><select class="vs" id="selM"><option value="" ${VM?'':'selected'}>Sama dengan suara wanita, nada sedikit lebih rendah</option>${vopt(VM)}</select>
   ${VM?'':`<p class="sec">Nada suara pria</p><div class="seg s3">${[[1,'Sama'],[.92,'Sedikit rendah'],[.85,'Rendah']].map(([v,l])=>`<button data-mp="${v}" aria-pressed="${S.mp===v}">${l}</button>`).join('')}</div>`}<button class="btn ghost wide" data-act="tdlg">Tes percakapan pria–wanita</button>
   <p class="hint">${VM?(/TW|Hant/i.test(VM.lang)?'Suara pria memakai suara Mandarin Taiwan.':'Suara pria memakai suara Mandarin daratan (logatnya sedikit berbeda dari Taiwan), karena HP ini tidak punya suara pria Taiwan.'):'HP ini hanya punya satu suara Mandarin, jadi pria dan wanita memakai suara yang sama dengan nada sedikit berbeda.'} Suara yang tersedia tergantung HP. Di Android kamu bisa menambah suara lewat Setelan → Text-to-speech → Google → Chinese (Taiwan).</p>`:''}
@@ -2233,7 +2259,8 @@ function matchTap(v){const P=PS2;if(!P||P.k!=='match')return;const c=P.cur,side=
 function clozeDraw(){const P=PS2;if(P.i>=P.q.length)return psEnd(`${P.ok}/${P.q.length}`,'kalimat benar di percobaan pertama.',P.miss);
   const i=P.q[P.i],w=W[i],x=(()=>{const c=w.xs.filter(z=>z.e.includes(w.h));return c[Math.floor(Math.random()*c.length)]})(),len=[...w.h].length;
   let ds=P.pool.filter(j=>j!==i&&W[j].h!==w.h&&W[j].m!==w.m&&[...W[j].h].length===len);if(ds.length<3)ds=ds.concat(shuf(W.filter(z=>z.id!==i&&z.lv===w.lv&&[...z.h].length===len&&z.m!==w.m).map(z=>z.id)).slice(0,6));
-  P.cur={i,x,ch:shuf([i,...shuf([...new Set(ds)]).slice(0,3)]),done:false};psProg(P.i,P.q.length);
+  let pk=shuf([...new Set(ds)]).slice(0,3);if(HARD()){const h=hardPick(i,W.filter(z=>[...z.h].length===len&&!z.nt&&!!z.qc===!!w.qc).map(z=>z.id),3,'cl',x.e);if(h.length===3)pk=h}
+  P.cur={i,x,ch:shuf([i,...pk]),done:false};psProg(P.i,P.q.length);
   ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Isi bagian yang kosong</p><div class="qbig"><span class="s zh">${esc(x.e).split(esc(w.h)).join('<span class="blank"></span>')}${x.et?`<span class="t trx">${x.et}</span>`:''}</span></div><div class="opts">${P.cur.ch.map((id,k)=>`<button class="opt zh" data-cz="${k}">${W[id].h}</button>`).join('')}</div><div id="fb"></div>`}
 function clozeAns(k){const P=PS2,c=P&&P.cur;if(!c||c.done)return;c.done=true;const w=W[c.i],ok=c.ch[k]===c.i;if(ok)P.ok++;else P.miss.push(c.i);grade(c.i,ok);
   document.querySelectorAll('[data-cz]').forEach((b,j)=>{b.classList.add('dn');b.dataset.wd=c.ch[j];if(c.ch[j]===c.i)b.classList.add('ok');else if(j===k)b.classList.add('no')});
@@ -2502,6 +2529,7 @@ document.addEventListener('click',e=>{const pop=$('#pop');if(!pop.hidden&&e.targ
   if(d.lv!=null){SEL=+d.lv;render();window.scrollTo({top:0,behavior:'smooth'});return}
   if(d.lvgo!=null){SEL=+d.lvgo;closeOv();openStudy();return}
   if(d.rlv!=null){openPractice('rev',shuf(LV[+d.rlv].ids),`Ulang ${lvName(+d.rlv)}`);return}
+  if(d.hard!=null){S.hard=d.hard==='1';save();if(ov.hidden)render();else ovin.innerHTML=setHTML();return}
   if(d.rate){S.rate=+d.rate;save();if(ov.hidden)render();else ovin.innerHTML=setHTML();say('你好');return}
   if(d.speakl!=null){const [k,ix]=d.speakl.split(':'),tok=++PT;try{synth&&synth.cancel()}catch(e){}playSeq(k==='P'?rspSeq(RSP[+ix],0):lisSeq(LIS[+ix],0),tok);return}
   if(d.lm){startLis(d.lm);return}

@@ -1489,8 +1489,8 @@ async function playSeq(seq,tok){for(const x of seq){if(tok!==PT)return false;if(
 function stopAudio(){PT++;try{synth&&synth.cancel()}catch(e){}try{TTS&&TTS.stop()}catch(e){}}
 const lisSeq=(d,num)=>{const q=[];if(num)q.push({r:'N',t:'第'+num+'題'},{p:600});d.l.forEach(([w,z])=>q.push({r:w,t:z},{p:500}));q.push({p:300},{r:'N',t:'請問：'+d.q});return q};
 if(synth){pickVoice();try{synth.addEventListener('voiceschanged',pickVoice)}catch(e){}}
-const sx=t=>(typeof SAYFIX!=='undefined'&&SAYFIX[String(t).trim()])||t;/* polyphone-safe TTS text (screen unchanged) */
-function say(t,force){if(S.quiet&&!force)return;PT++;t=sx(t);if(!canSynth()&&TTS){try{TTS.stop()}catch(e){}ttsSay(t).catch(()=>{});return}if(!synth)return;try{if(synth.speaking||synth.pending)synth.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='zh-TW';if(VOICE)u.voice=VOICE;u.rate=S.rate;synth.speak(u)}catch(e){}}
+const sx=(t,p)=>{if(typeof SAYFIX==='undefined')return t;t=String(t).trim();if(p){const k=t+'@'+String(p).replace(/\s/g,'').toLowerCase();if(k in SAYFIX)return SAYFIX[k]}if(SAYFIX[t])return SAYFIX[t];if(!sx.L)sx.L=Object.keys(SAYFIX).filter(k=>/[。？！]$/.test(k));for(const k of sx.L)if(t.includes(k))t=t.split(k).join(SAYFIX[k]);return t};/* polyphone-safe TTS text (screen unchanged) */
+function say(t,force,p){if(S.quiet&&!force)return;PT++;t=sx(t,p);if(!canSynth()&&TTS){try{TTS.stop()}catch(e){}ttsSay(t).catch(()=>{});return}if(!synth)return;try{if(synth.speaking||synth.pending)synth.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='zh-TW';if(VOICE)u.voice=VOICE;u.rate=S.rate;synth.speak(u)}catch(e){}}
 const spk=(t,c='')=>(synth||TTS)?`<button class="say ${c}" data-speak="${esc(t)}" aria-label="Dengarkan">${SPK}</button>`:'';
 /* look-up for every hanzi: text is split into words (precomputed for app text, greedy for chat text) */
 const LKW=W.filter(w=>[...w.h].length>=2).sort((a,b)=>b.h.length-a.h.length);
@@ -1549,7 +1549,7 @@ function openStudy(){MSET={ids:LV[SEL].ids,label:lvName(SEL)};studyIds(LV[SEL].i
 
 
 function card(i){const w=W[i],ch=[...w.h];return `<article class="card" data-w="${i}"><span class="tag">${lvTag(w)}</span><div class="tzw" style="--n:${ch.length}">${ch.map(c=>`<span class="tz">${c}</span>`).join('')}</div><div class="cpy">${w.p} ${spk(w.h)}</div>${stkBtn(w.h)}<div class="cmn">${w.m}</div>${w.xs.map(x=>exLine(w,x)).join('')}</article>`}
-function deckGo(dir){const d=$('#deck');if(!d)return;d.scrollBy({left:dir*(d.clientWidth+16),behavior:'smooth'});const k=Math.round(d.scrollLeft/(d.clientWidth+16))+dir,c=d.children[k];if(c&&c.dataset.w)setTimeout(()=>say(W[+c.dataset.w].h),300)}
+function deckGo(dir){const d=$('#deck');if(!d)return;d.scrollBy({left:dir*(d.clientWidth+16),behavior:'smooth'});const k=Math.round(d.scrollLeft/(d.clientWidth+16))+dir,c=d.children[k];if(c&&c.dataset.w)setTimeout(()=>say(W[+c.dataset.w].h,0,W[+c.dataset.w].p),300)}
 
 /* learn = master a level; rev = spaced review session (wrong answers come back until right) */
 function openPractice(mode,ids,label){MK=null;LP=null;
@@ -1571,11 +1571,11 @@ function drawQ(){const q=Q.cur,w=W[q.i];let big;
   if(q.type==='h2m')big=`<span class="w zh">${w.h}</span>`;
   else if(q.type==='m2h')big=`<span class="m">${w.m}</span>`;
   else if(q.type==='p2h')big=`<span class="p">${w.p}</span>`;
-  else if(q.type==='a2h')big=`<button class="say lg" data-speak="${esc(w.h)}" aria-label="Putar lagi">${SPK}</button>`;
+  else if(q.type==='a2h')big=`<button class="say lg" data-speak="${esc(w.h)}" data-sp="${esc(w.p)}" aria-label="Putar lagi">${SPK}</button>`;
   else big=`<span class="s zh">${q.x.e.split(w.h).join('<span class="blank"></span>')}<span class="t trx">${q.x.et}</span></span>`;
   const isM=q.type==='h2m',again=Q.mode==='rev'&&Q.wr.has(q.i);
   ovin.innerHTML=`<p class="qlab">${Q.mode!=='learn'?esc(Q.label)+' · ':''}${LAB[q.type]}${again?' <span class="tagw">ulang</span>':''}</p><div class="qbig">${big}</div><div class="opts">${q.ch.map((c,k)=>`<button class="opt${isM?'':' zh'}" data-c="${k}">${isM?c.m:c.h}</button>`).join('')}</div><div id="fb"></div>`;
-  ov.scrollTop=0;if(q.type==='a2h')setTimeout(()=>say(w.h),250)}
+  ov.scrollTop=0;if(q.type==='a2h')setTimeout(()=>say(w.h,0,w.p),250)}
 function answer(k){const q=Q&&Q.cur;if(!q||q.done)return;q.done=true;const w=W[q.i],ok=q.ch[k].id===q.i,s={...ws(q.i)},now=Date.now();let title;
   if(Q.mode==='rev'){const first=!Q.asked.has(q.i);Q.asked.add(q.i);
     if(ok){Q.clear.add(q.i);if(first)Q.ok++;
@@ -1587,7 +1587,7 @@ function answer(k){const q=Q&&Q.cur;if(!q||q.done)return;q.done=true;const w=W[q
   S.w[q.i]=s;if(Q.mode!=='rev')LV.forEach((L2,n)=>{if(!S.lvd[n]&&L2.ids.includes(q.i)&&L2.ids.every(x=>ws(x).m))S.lvd[n]=true});markAct();save();
   document.querySelectorAll('.opt').forEach((b,j)=>{b.classList.add('dn');b.dataset.wd=q.ch[j].id;if(q.ch[j].id===q.i)b.classList.add('ok');else if(j===k)b.classList.add('no')});
   $('#fb').innerHTML=`<div class="fb ${ok?'good':'bad'}"><h4>${title}</h4><div class="line"><span class="zh">${w.h}</span><span class="py">${w.p}</span>${spk(w.h)}${stkBtn(w.h,'sm')}</div><div>${w.m}</div>${exLine(w,q.x)}<p class="taph">Ketuk (atau arahkan kursor ke) hanzi mana pun untuk melihat arti dan mendengar suaranya.</p><button class="btn primary next" data-act="next">Lanjut</button></div>`;
-  say(w.h);prog();setTimeout(()=>{const n=document.querySelector('.next');if(n){n.scrollIntoView({block:'nearest',behavior:'smooth'});n.focus({preventScroll:true})}},80)}
+  say(w.h,0,w.p);prog();setTimeout(()=>{const n=document.querySelector('.next');if(n){n.scrollIntoView({block:'nearest',behavior:'smooth'});n.focus({preventScroll:true})}},80)}
 function finish(){pb.style.width='100%';
   if(Q.mode==='set'){pt.textContent='Selesai';ovin.innerHTML=`<div class="end"><div class="zs big2">過關了！</div><p>${esc(Q.label)}: semua ${Q.pool.length} kata sudah khatam.</p><button class="btn primary wide" data-modes="again">Latihan mode lain</button><button class="btn ghost wide" data-act="close">Selesai</button></div>`;return}
   if(Q.mode==='rev'){pt.textContent='Selesai';const wr=[...Q.wr],more=due().length;
@@ -2100,7 +2100,7 @@ function openSet(){Q=null;pt.textContent='Pengaturan';pb.style.width='0';ovin.in
 
 /* ---------- word lookup sheet ---------- */
 function lookupW(i){const w=W[i];if(!w)return;const x=rx(w),s=ws(i);
-  showPop(`<div class="line"><span class="zh pz">${w.h}</span>${spk(w.h)}<span class="tag">${lvTag(w)}</span></div><p class="pyl" style="font-size:18px">${w.p}</p><p class="pm">${w.m}</p>${stkBtn(w.h)}<div style="text-align:left">${exLine(w,x)}</div><p class="hint" style="margin:8px 0 0">${s.m?'Sudah khatam ✓':(()=>{const n=LV.findIndex(L=>L.ids.includes(i));const bs=BOOKS.map((B,k)=>{const l=B.ls.find(b=>b.w.includes(i));return l?`Buku ${k+1} pelajaran ${l.n}`:''}).filter(Boolean).join(', ');return (n>=0?'Ada di '+lvName(n):'')+(bs?(n>=0?' · ':'')+bs:'')})()}</p>${charBreak(w.h)}`);say(w.h)}
+  showPop(`<div class="line"><span class="zh pz">${w.h}</span>${spk(w.h)}<span class="tag">${lvTag(w)}</span></div><p class="pyl" style="font-size:18px">${w.p}</p><p class="pm">${w.m}</p>${stkBtn(w.h)}<div style="text-align:left">${exLine(w,x)}</div><p class="hint" style="margin:8px 0 0">${s.m?'Sudah khatam ✓':(()=>{const n=LV.findIndex(L=>L.ids.includes(i));const bs=BOOKS.map((B,k)=>{const l=B.ls.find(b=>b.w.includes(i));return l?`Buku ${k+1} pelajaran ${l.n}`:''}).filter(Boolean).join(', ');return (n>=0?'Ada di '+lvName(n):'')+(bs?(n>=0?' · ':'')+bs:'')})()}</p>${charBreak(w.h)}`);say(w.h,0,w.p)}
 function lookupP(zh,py){const found=[...new Set(segT(zh).filter(t=>HANR.test(t)))].map(gInfo).filter(Boolean);
   showPop(`<div class="line"><span class="zh pz">${esc(zh)}</span>${spk(zh)}</div>${py?`<p class="pyl" style="font-size:17px">${esc(py)}</p>`:''}${found.length?`<p class="sec" style="margin:12px 0 6px">Arti per kata</p>${found.map(w=>`<button class="pw" data-g="${esc(w.zh)}"><span class="zh">${esc(w.zh)}</span> <span class="pyl" style="display:inline">${esc(w.py)}</span> · ${esc(w.m)}</button>`).join('')}`:''}`);say(zh)}
 /* per-character meaning + other words that use the same character */
@@ -2208,7 +2208,7 @@ const exLine=(w,x)=>x&&x.e?`<div class="cex"><p class="ex zh">${hl(w,x)} ${spk(x
 function cardDraw(enter){const P=PS2;if(!P.q.length)return psEnd(`${P.known.size}/${P.n}`,`kata sudah kamu hafal.${P.miss.size?' Kata yang sempat lupa sudah diulang sampai hafal.':''}`,[...P.miss]);
   const i=P.q[0],w=W[i],x=rx(w);P.x=x;P.busy=false;psProg(P.known.size,P.n,`${P.known.size}/${P.n} hafal`);
   ovin.innerHTML=`<p class="qlab">${esc(P.label)} · Kartu</p><div class="fcwrap${enter?' in':''}"><button class="fcard3${P.flip?' on':''}" data-fc="flip" aria-label="Balik kartu"><span class="fcf fr"><span class="w zh">${w.h}</span><span class="hint">Ketuk untuk membalik</span></span><span class="fcf bk"><span class="w zh sm">${w.h}</span><span class="fpy">${w.p}</span><span class="fmn">${esc(w.m)}</span></span></button></div><div id="fcx">${fcBelow(P,w,x)}</div>`;
-  if(P.flip)say(w.h)}
+  if(P.flip)say(w.h,0,w.p)}
 function fcBelow(P,w,x){return P.flip?`<div class="fcin"><div class="line" style="justify-content:center;margin:8px 0">${spk(w.h)}${stkBtn(w.h,'sm')}</div>${exLine(w,x)}<div class="crow" style="margin-top:12px"><button class="btn ghost" data-fc="no">✗ Belum hafal</button><button class="btn primary" data-fc="yes">✓ Sudah hafal</button></div></div>`:`<button class="btn primary wide" data-fc="flip">Balik kartu</button>`}
 function cardAct(a){const P=PS2;if(!P||P.k!=='card'||P.busy)return;
   if(a==='flip'){P.flip=!P.flip;const c=$('.fcard3'),f=$('#fcx');if(!c||!f)return cardDraw();c.classList.toggle('on',P.flip);f.innerHTML=fcBelow(P,W[P.q[0]],P.x);if(P.flip)say(W[P.q[0]].h);return}
@@ -2222,7 +2222,7 @@ function matchRender(){const P=PS2,c=P.cur;
 function matchTap(v){const P=PS2;if(!P||P.k!=='match')return;const c=P.cur,side=v[0],i=+v.slice(1);
   /* update the buttons in place, so the screen does not redraw (and blink) on every tap */
   const btn=k=>document.querySelector(`[data-mt="${k}"]`);
-  if(side==='L'){c.sel=i;document.querySelectorAll('.mt [data-mt^="L"]').forEach(b=>b.classList.toggle('sel',b.dataset.mt==='L'+i));say(W[i].h);return}
+  if(side==='L'){c.sel=i;document.querySelectorAll('.mt [data-mt^="L"]').forEach(b=>b.classList.toggle('sel',b.dataset.mt==='L'+i));say(W[i].h,0,W[i].p);return}
   if(c.sel==null)return;
   if(i===c.sel||W[i].m===W[c.sel].m){const l=c.sel;c.done.add(l);if(!P.miss.has(l))grade(l,true);c.sel=null;
     [btn('L'+l),btn('R'+i)].forEach(b=>{if(b){b.classList.remove('sel');b.classList.add('ok','mpop');b.disabled=true}});
@@ -2248,18 +2248,18 @@ function pyKey(s){/* -> {bare:'nihao', tones:'34'} from either marks (nǐhǎo) o
 function typeDraw(){const P=PS2;if(P.i>=P.q.length)return psEnd(`${P.ok}/${P.q.length}`,P.k==='type'?'pinyin benar.':'hanzi benar.',P.miss);
   const i=P.q[P.i],w=W[i];P.cur={i,done:false};psProg(P.i,P.q.length);const aud=canSay()&&!S.quiet;
   const prompt=P.k==='type'?`<div class="qbig"><span class="w zh">${w.h}</span><span class="t trx">${esc(w.m)}</span></div>`
-    :`<div class="qbig">${aud?`<button class="say lg" data-speak="${esc(w.h)}" aria-label="Putar lagi">${SPK}</button>`:''}${aud?'':`<span class="t"><b class="pyl" style="font-size:24px">${w.p}</b></span>`}</div>`;
+    :`<div class="qbig">${aud?`<button class="say lg" data-speak="${esc(w.h)}" data-sp="${esc(w.p)}" aria-label="Putar lagi">${SPK}</button>`:''}${aud?'':`<span class="t"><b class="pyl" style="font-size:24px">${w.p}</b></span>`}</div>`;
   ovin.innerHTML=`<p class="qlab">${esc(P.label)} · ${P.k==='type'?'Ketik pinyin kata ini':(aud?'Dengarkan, lalu ketik hanzinya':'Baca pinyin, lalu ketik hanzinya')}</p>${prompt}
   <form class="tin" data-tf="1" autocomplete="off"><input id="ti" ${P.k==='type'?'autocapitalize="off" spellcheck="false" inputmode="text" placeholder="contoh: ni3hao3 atau nihao"':'lang="zh-TW" placeholder="ketik hanzi…"'} aria-label="Jawaban"><button class="btn primary" type="submit">Cek</button></form>
   <button class="linkb" data-ty="skip">Tidak tahu, lihat jawaban</button><div id="fb"></div>`;
-  setTimeout(()=>{const t=$('#ti');if(t)t.focus()},60);if(P.k==='dict'&&aud)setTimeout(()=>say(w.h),250)}
+  setTimeout(()=>{const t=$('#ti');if(t)t.focus()},60);if(P.k==='dict'&&aud)setTimeout(()=>say(w.h,0,w.p),250)}
 function typeCheck(skip){const P=PS2,c=P&&P.cur;if(!c||c.done)return;const w=W[c.i],inp=$('#ti'),v=inp?inp.value.trim():'';if(!v&&!skip)return;c.done=true;
   let ok=false,note='';
   if(P.k==='type'){const a=pyKey(v),b=pyKey(w.p);ok=!skip&&a.bare===b.bare;if(ok&&a.tones&&a.tones.replace(/0/g,'')!==b.tones.replace(/0/g,''))note=`Hurufnya benar, tapi nadanya belum: yang benar <b>${w.p}</b>.`}
   else{const forms=[w.h,...W.filter(z=>z.p===w.p).map(z=>z.h)];ok=!skip&&forms.includes(v.replace(/\s/g,''))}
   if(ok)P.ok++;else P.miss.push(c.i);grade(c.i,ok);if(inp)inp.disabled=true;
   $('#fb').innerHTML=`<div class="fb ${ok?'good':'bad'}"><h4>${ok?'Benar!':skip?'Jawabannya:':'Belum tepat'}</h4>${!ok&&v?`<p class="hint" style="margin:0 0 6px">Jawabanmu: ${esc(v)}</p>`:''}${note?`<p class="hint" style="margin:0 0 6px">${note}</p>`:''}<div class="line"><span class="zh">${w.h}</span><span class="py">${w.p}</span>${spk(w.h)}${stkBtn(w.h,'sm')}</div><div>${w.m}</div>${exLine(w,rx(w))}<button class="btn primary next" data-ty="next">Lanjut</button></div>`;
-  say(w.h);P.i++;setTimeout(()=>{const n=document.querySelector('[data-ty=next]');if(n)n.focus()},80)}
+  say(w.h,0,w.p);P.i++;setTimeout(()=>{const n=document.querySelector('[data-ty=next]');if(n)n.focus()},80)}
 /* writing with Hanzi Writer quizzes */
 function writeDraw(){const P=PS2;if(P.i>=P.q.length)return psEnd(`${P.ok}/${P.q.length}`,'kata ditulis tanpa banyak kesalahan.',P.miss);
   const i=P.q[P.i],w=W[i],chars=[...w.h].filter(c=>HANR.test(c));psProg(P.i,P.q.length);
@@ -2270,7 +2270,7 @@ function writeDraw(){const P=PS2;if(P.i>=P.q.length)return psEnd(`${P.ok}/${P.q.
   const ws_=chars.map((c,k)=>HanziWriter.create('wq'+k,c,{width:size,height:size,padding:6,showOutline:false,showCharacter:false,strokeColor:ink,drawingColor:'#c8102e',highlightColor:'#ffc72c',outlineColor:'rgba(140,120,120,.22)',drawingWidth:Math.max(14,size/9),charDataLoader:hwLoader}));
   P.wr={ws:ws_,chars,i};
   const go=k=>{if(!PS2||PS2.wr!==P.wr)return;const h=$('#wqh');if(h)h.textContent=`Tulis huruf ke-${k+1} dari ${chars.length}.`;
-    ws_[k].quiz({showHintAfterMisses:2,onMistake:()=>{miss++},onComplete:()=>{if(k+1<chars.length)go(k+1);else{const ok=miss<=chars.length*2;if(ok)P.ok++;else P.miss.push(i);grade(i,ok);say(w.h);
+    ws_[k].quiz({showHintAfterMisses:2,onMistake:()=>{miss++},onComplete:()=>{if(k+1<chars.length)go(k+1);else{const ok=miss<=chars.length*2;if(ok)P.ok++;else P.miss.push(i);grade(i,ok);say(w.h,0,w.p);
       const hh=$('#wqh');if(hh)hh.innerHTML=`${ok?'Bagus!':'Selesai, tapi masih banyak yang salah.'} ${w.h} (${w.p})`;P.i++;setTimeout(()=>{if(PS2===P&&P.wr&&P.wr.i===i)writeDraw()},1300)}}})};
   go(0)}
 function writeAct(a){const P=PS2;if(!P||!P.wr)return;if(a==='show'){P.wr.ws.forEach(x=>{try{x.cancelQuiz();x.showCharacter();x.animateCharacter()}catch(e){}});setTimeout(()=>{if(PS2===P)writeDraw()},2600);return}
@@ -2489,12 +2489,12 @@ document.addEventListener('click',e=>{const pop=$('#pop');if(!pop.hidden&&e.targ
   if(d.stk!=null){strokePop(d.stk);return}
   if(d.act==='stk-play'){stkPlay();return}
   if(d.act==='stk-quiz'){stkQuiz(0);return}
-  if(d.speak!=null){say(d.speak,true);return}
+  if(d.speak!=null){say(d.speak,true,d.sp);return}
   const answered=(d.c!=null&&Q&&Q.cur&&Q.cur.done)||(d.lc!=null&&LP&&LP.done)||(d.c==null&&d.lc==null&&d.m==null);
   if(answered&&d.g!=null){lookupG(d.g);return}
   if(answered&&d.wd!=null){lookupW(+d.wd);return}
   if(answered&&d.pz!=null){lookupP(d.pz,d.pp||'');return}
-  if(d.speak!=null){say(d.speak,true);return}
+  if(d.speak!=null){say(d.speak,true,d.sp);return}
   if(click6(t,d))return;
   if(d.c!=null){answer(+d.c);return}
   if(d.tab){TAB=d.tab;render();window.scrollTo(0,0);return}
@@ -2523,7 +2523,7 @@ document.addEventListener('click',e=>{const pop=$('#pop');if(!pop.hidden&&e.targ
   if(d.tog){S[d.tog]=!S[d.tog];save();applyTog();return}
   if(d.plays){S.plays=+d.plays;save();render();return}
   if(d.lc!=null){lpAns(+d.lc);return}
-  if(d.say!=null){say(W[+d.say].h);t.classList.add('pulse');setTimeout(()=>t.classList.remove('pulse'),200);return}
+  if(d.say!=null){say(W[+d.say].h,0,W[+d.say].p);t.classList.add('pulse');setTimeout(()=>t.classList.remove('pulse'),200);return}
   switch(d.act){
     case 'study':openStudy();break;
     case 'practice':openPractice('learn');break;
@@ -2572,7 +2572,7 @@ document.addEventListener('submit',e=>{if(e.target.dataset&&e.target.dataset.tf)
 document.addEventListener('keydown',e=>{
   if(e.key==='Enter'&&e.target.id==='cmsg'){e.preventDefault();const b=document.querySelector('[data-act=csend]');if(b&&!b.disabled)b.click();return}
   if(e.target.id==='cmsg')return;
-  if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.say!=null){say(W[+e.target.dataset.say].h);return}
+  if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.say!=null){say(W[+e.target.dataset.say].h,0,W[+e.target.dataset.say].p);return}
   if(ov.hidden)return;
   if(e.key==='Escape'){if(!$('#pop').hidden){hidePop();return}closeOv();return}
   if($('#deck')&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){deckGo(e.key==='ArrowRight'?1:-1);return}

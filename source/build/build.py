@@ -280,7 +280,7 @@ import sayfix
 _allc=set(''.join(h for h,*_ in RAWW)+''.join(w[0] for w in W2)+''.join(CH.keys()))
 _SUB=sayfix.build_subs(_allc);SAYFIX={}
 def _sf(h,p):
-  if h in SAYFIX or not any(c in sayfix.POLY for c in h): return
+  if h in SAYFIX or '一' in h or '不' in h or not any(c in sayfix.POLY or c in sayfix.AUTO for c in h): return
   sy=split_py(p.replace(' ',''),len(h)) if len(h)>1 else [p.split()[0]] if p else None
   r=sayfix.fix(h,sy,_SUB)
   if r: SAYFIX[h]=r
@@ -289,6 +289,37 @@ for w in W2: _sf(w[0],w[1])
 for w,v in GL.items(): _sf(w,v[0])
 for c,v in CH.items():
   if v[0]: _sf(c,v[0].split()[0] if ' ' in v[0] else v[0])
+_dup={}
+for h,p in [(h,p) for h,p,*_ in RAWW]+[(w[0],w[1]) for w in W2]: _dup.setdefault(h,set()).add(p.replace(' ','').lower())
+for h,ps in _dup.items():
+  if len(ps)>1:
+    SAYFIX.pop(h,None)
+    for p in ps:
+      sy=split_py(p,len(h)) if len(h)>1 else [p]
+      r=sayfix.fix(h,sy,_SUB)
+      if r: SAYFIX[h+'@'+p]=r
+    print('heteronym words',h,{k:v for k,v in SAYFIX.items() if k.startswith(h+'@')})
+# sentence level: replace only polyphones whose reading here differs from the bare-character default
+from pyengine import syl as _syl
+from pypinyin import pinyin as _pp
+_dflt={}
+def _sfs(t):
+  if not t or len(t)<4 or t in SAYFIX: return
+  try: out=_syl(t)
+  except Exception: return
+  ch=False;res=[]
+  for c,p,hz in out:
+    if hz and c in sayfix.POLY and c not in '一不' and sayfix.tone(p):
+      d=_dflt.get(c) or _dflt.setdefault(c,_pp(c)[0][0])
+      if p!=d and p in _SUB and _SUB[p]!=c: res.append(_SUB[p]);ch=True;continue
+    res.append(c)
+  if ch: SAYFIX[t]=''.join(res)
+_n0=len(SAYFIX)
+for k,v in EXT.items():
+  for x in v: _sfs(x[0])
+for h,p,m,lv in RAWW: pass
+for t in set(re.findall(r'[\u4e00-\u9fff][^"`|\n]{3,200}?[。？！]', data)): _sfs(t)
+print('sentence sayfix',len(SAYFIX)-_n0)
 print('sayfix',len(SAYFIX),[(k,SAYFIX[k]) for k in ['房間','銀行','長大','重新','還','快樂','音樂','覺得','睡覺','頭髮'] if k in SAYFIX])
 data+='\nconst SAYFIX='+json.dumps(SAYFIX,ensure_ascii=False)+';'
 data+='\nconst CH='+json.dumps(CH,ensure_ascii=False)+';\nconst WPY='+json.dumps(WPY,ensure_ascii=False)+';'

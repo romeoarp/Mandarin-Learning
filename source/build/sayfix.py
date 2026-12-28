@@ -11,14 +11,34 @@ def tone(s):
   for ch in s:
     if ch in TONE: return TONE[ch][1]
   return 0
+_RD=None
+def _load():
+  global _RD
+  from pyengine import num2mark
+  _RD={}
+  for l in open('node_modules/hanzi/lib/data/cedict_ts.u8.js',encoding='utf-8'):
+    m=re.match(r'(\S) \S \[([^\]]+)\] /(.*)/',l)
+    if not m: continue
+    c,py,df=m.groups()
+    if py[:1].isupper(): continue
+    ds=[d for d in df.split('/') if d and not re.match(r'(old |archaic |)(variant of|surname|used in|see )',d)]
+    if not ds: continue
+    _RD.setdefault(c,set()).add(num2mark(py.lower()))
 def readings(c):
+  """common readings of a single character (CC-CEDICT, names/variants ignored)"""
+  if _RD is None: _load()
+  r=_RD.get(c)
+  if r: return sorted(r)
   try: return sorted(set(pinyin(c,heteronym=True,style=Style.TONE)[0]))
   except Exception: return []
+AUTO=set()
 def build_subs(chars):
   """syllable(with tone mark) -> most common unambiguous traditional char"""
   best={}
   for c in chars:
-    if c in POLY: continue
+    if len([x for x in readings(c) if tone(x)])>1: AUTO.add(c)
+  for c in chars:
+    if c in POLY or c in AUTO or c in '一不': continue
     r=readings(c)
     if len(r)!=1: continue
     s=r[0]
@@ -33,7 +53,7 @@ def fix(word,syls,SUB):
   out=[];chg=False
   for c,s in zip(word,syls):
     s=s.lower().strip()
-    if c in POLY and tone(s) and s in SUB and SUB[s]!=c:
+    if (c in POLY or c in AUTO) and tone(s) and s in SUB and SUB[s]!=c:
       out.append(SUB[s]);chg=True
     else: out.append(c)
   return ''.join(out) if chg else None

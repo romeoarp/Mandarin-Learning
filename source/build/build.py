@@ -276,6 +276,21 @@ data='const EXX='+json.dumps(expy,ensure_ascii=False)+';\nconst LIS='+json.dumps
 data+='\nconst W2RAW='+json.dumps(W2S,ensure_ascii=False)+';\nconst TLV='+json.dumps(TLV)+';\nconst EXT='+json.dumps(EXT,ensure_ascii=False)+';'
 data+='\nconst BOOKS='+json.dumps(BK,ensure_ascii=False)+';\nconst RAD='+json.dumps(RAD,ensure_ascii=False)+';'
 data+='\nconst PSG='+json.dumps(PS,ensure_ascii=False)+';\nconst DLG='+json.dumps(DL,ensure_ascii=False)+';'
+import sayfix
+_allc=set(''.join(h for h,*_ in RAWW)+''.join(w[0] for w in W2)+''.join(CH.keys()))
+_SUB=sayfix.build_subs(_allc);SAYFIX={}
+def _sf(h,p):
+  if h in SAYFIX or not any(c in sayfix.POLY for c in h): return
+  sy=split_py(p.replace(' ',''),len(h)) if len(h)>1 else [p.split()[0]] if p else None
+  r=sayfix.fix(h,sy,_SUB)
+  if r: SAYFIX[h]=r
+for h,p,*_ in RAWW: _sf(h,p)
+for w in W2: _sf(w[0],w[1])
+for w,v in GL.items(): _sf(w,v[0])
+for c,v in CH.items():
+  if v[0]: _sf(c,v[0].split()[0] if ' ' in v[0] else v[0])
+print('sayfix',len(SAYFIX),[(k,SAYFIX[k]) for k in ['房間','銀行','長大','重新','還','快樂','音樂','覺得','睡覺','頭髮'] if k in SAYFIX])
+data+='\nconst SAYFIX='+json.dumps(SAYFIX,ensure_ascii=False)+';'
 data+='\nconst CH='+json.dumps(CH,ensure_ascii=False)+';\nconst WPY='+json.dumps(WPY,ensure_ascii=False)+';'
 data+='\nconst STO='+json.dumps(ST,ensure_ascii=False)+';'
 data+='\nconst SEG='+json.dumps(SEG,ensure_ascii=False)+';\nconst GL='+json.dumps(GL,ensure_ascii=False)+';'

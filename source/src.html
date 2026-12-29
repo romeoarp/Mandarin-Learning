@@ -97,6 +97,10 @@ main{max-width:640px;margin:0 auto;padding:18px max(4vw,14px) 110px}
 .qbig .t{display:block;font:14px/1.4 'Plus Jakarta Sans',sans-serif;color:var(--mute);margin-top:8px}
 .blank{display:inline-block;width:2.2em;border-bottom:3px solid var(--red);margin:0 3px;vertical-align:-2px}
 .opts{display:grid;gap:10px}
+.cup{color:var(--ok);font-weight:700}.cdn{color:var(--red);font-weight:700}.cpath{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 2px}.cpath span{font-size:12px;font-weight:700;padding:3px 7px;border-radius:8px;background:var(--okbg);color:var(--ok)}.cpath span.x{background:var(--badbg);color:var(--bad)}
+.opts.pics{grid-template-columns:1fr 1fr}.opt.pic{padding:6px;min-height:0;display:flex;flex-direction:column;align-items:center;position:relative}.opt.pic .pz{width:100%;height:auto;max-height:120px;color:var(--ink)}.opt.pic .pl{position:absolute;left:10px;top:6px;font-size:14px;font-weight:800;color:var(--mute)}
+.picq{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:6px;margin:0 0 10px;color:var(--ink)}.picq .pz{display:block;width:100%;max-height:180px}.picq.sm .pz{max-height:110px}.rvpic{display:inline-block;width:72px;vertical-align:middle;margin-right:6px;color:var(--ink)}.rvpic .pz{width:100%}
+
 .opt{min-height:58px;text-align:left;padding:12px 16px;border-radius:14px;border:2px solid var(--line);background:var(--card);font-size:17px;font-weight:600}
 .opt.zh{font-size:26px;text-align:center;font-weight:500}
 .opt.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok)}
@@ -1625,7 +1629,7 @@ function bandScore(band,sec,p){const c=CUT[sec];
     :band==='B'?[[0,c[2]-30],[.3,c[3]],[.5,c[4]],[.75,c[5]],[1,c[6]-1]]
     :[[0,c[4]-30],[.3,c[5]],[.5,c[6]],[.75,c[7]],[1,c[7]+45]];
   return Math.round(lerp(pts,p))}
-function catScore(sec,th){const c=CUT[sec];return Math.round(lerp([[0,c[0]-40],[.4,c[0]],[.75,c[1]],[1,c[2]],[2,c[3]],[3,c[4]],[4,c[5]],[5,c[6]],[5.7,c[7]],[6.2,c[7]+45]],th))}
+function catScore(sec,th){const c=CUT[sec];return Math.round(lerp([[0,c[0]-40],[.5,c[0]],[.75,c[1]],[1,c[2]],[1.8,c[3]],[2.8,c[4]],[3.5,c[5]],[4.5,c[6]],[5,c[7]],[5.3,c[7]+30]],th))}
 
 /* ---------- item generators: every item = {sec,k,d,seq|null,read,q,qp,opts:[{z,p}|{t}],ans,rv,ex} ---------- */
 const NUMS='零一二三四五六七八九';
@@ -1708,29 +1712,68 @@ function genRT(){const t=Math.floor(Math.random()*2);
   return{sec:'R',k:'RT',d:2.5,psgT:psg,q:`王先生要在${ft(need)}以前到${dest}，但他${ft(rows[0][0]+5)}才到車站，他應該坐哪一班車？`,opts:o.opts.map(z=>({z,p:''})),ans:o.ans,ex:`801 sudah berangkat (${f(rows[0][0])}) saat ia tiba (${f(rows[0][0]+5)}). 803 tiba ${f(rows[1][1])}, sebelum ${f(need)}. 805 tiba terlambat (${f(rows[2][1])}).`}}
 function fromREA(d){const o=shuf([0,1,2,3]);return{sec:'R',k:'RR',d:d.t.length>60?3:2,psgT:d.t,psgP:d.tp,psgI:d.ti,q:d.q,qp:d.qp,opts:o.map(j=>({z:d.o[j],p:d.op[j]})),ans:o.indexOf(0),ex:d.ex}}
 
+/* ---------- picture questions (看圖) : SVG / emoji drawn in-app, fully offline ---------- */
+const SV=(b,vb='0 0 120 90')=>`<svg class="pz" viewBox="${vb}" role="img" aria-hidden="true">${b}</svg>`;
+const EMJ=(e,x,y,s=26)=>`<text x="${x}" y="${y}" font-size="${s}" text-anchor="middle" dominant-baseline="central">${e}</text>`;
+function clockSVG(h,m){const a=(h%12+m/60)*30*Math.PI/180,b=m*6*Math.PI/180,cx=60,cy=45;
+  let t='';for(let k=0;k<12;k++){const r=k*30*Math.PI/180,l=k%3?3:6;t+=`<line x1="${cx+Math.sin(r)*(36-l)}" y1="${cy-Math.cos(r)*(36-l)}" x2="${cx+Math.sin(r)*36}" y2="${cy-Math.cos(r)*36}" stroke="currentColor" stroke-width="${k%3?1.5:3}"/>`}
+  return SV(`<circle cx="${cx}" cy="${cy}" r="40" fill="var(--card)" stroke="currentColor" stroke-width="3"/>${t}<line x1="${cx}" y1="${cy}" x2="${cx+Math.sin(a)*20}" y2="${cy-Math.cos(a)*20}" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><line x1="${cx}" y1="${cy}" x2="${cx+Math.sin(b)*31}" y2="${cy-Math.cos(b)*31}" stroke="var(--red)" stroke-width="3" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="3.5" fill="currentColor"/>`)}
+const hz=h=>zhNum(h).replace(/^二$/,'兩');
+const tzh=(h,m)=>hz(h)+'點'+(m===0?'':m===30?'半':m===15?'十五分':m===45?'四十五分':zhNum(m)+'分');
+function countSVG(e,n){let b='';const cols=n<=3?n:Math.ceil(n/2),rows=n<=3?1:2;for(let k=0;k<n;k++){const r=Math.floor(k/cols),c=k%cols;b+=EMJ(e,60+(c-(cols-1)/2)*28,45+(r-(rows-1)/2)*30,24)}return SV(b)}
+function posSVG(p){const tbl=`<rect x="34" y="44" width="52" height="6" rx="2" fill="currentColor"/><rect x="38" y="50" width="5" height="30" fill="currentColor"/><rect x="77" y="50" width="5" height="30" fill="currentColor"/>`,chair=`<rect x="94" y="56" width="20" height="4" fill="currentColor" opacity=".55"/><rect x="110" y="34" width="4" height="46" fill="currentColor" opacity=".55"/><rect x="95" y="60" width="3" height="20" fill="currentColor" opacity=".55"/>`;
+  const cat={on:[60,32],under:[60,68],side:[18,66],chair:[104,46]}[p];return SV(tbl+chair+`<line x1="4" y1="81" x2="116" y2="81" stroke="currentColor" stroke-width="1.5" opacity=".4"/>`+EMJ('🐱',cat[0],cat[1],22))}
+function wxSVG(e,t){return SV(EMJ(e,42,45,40)+`<text x="92" y="47" font-size="22" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="currentColor">${t}°C</text>`)}
+function bigSVG(e){return SV(EMJ(e,60,45,52))}
+function tagSVG(e,n){return SV(EMJ(e,32,45,38)+`<path d="M64 26h38a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6H64l-10-19z" fill="var(--card)" stroke="currentColor" stroke-width="2.5"/><circle cx="63" cy="45" r="2.5" fill="currentColor"/><text x="86" y="46" font-size="15" font-weight="800" text-anchor="middle" dominant-baseline="central" fill="currentColor">$${n}</text>`)}
+const PIC_COUNT=[['🍎','蘋果','個'],['🍌','香蕉','根'],['☕','咖啡','杯'],['🐱','貓','隻'],['🐟','魚','條'],['🚗','車','輛'],['🌳','樹','棵'],['✏️','鉛筆','枝'],['🎈','氣球','個'],['📘','書','本']];
+const PIC_ACT=[[['🏊','游泳'],['🚴','騎腳踏車'],['🏃','跑步'],['⚽','踢足球'],['🏀','打籃球']],[['📖','看書'],['😴','睡覺'],['📺','看電視'],['💻','用電腦'],['📞','打電話']],[['🍜','吃麵'],['☕','喝咖啡'],['🍳','做飯'],['🛒','買東西'],['🎤','唱歌']],[['🚌','坐公車'],['🚕','坐計程車'],['✈️','坐飛機'],['🚆','坐火車'],['🛵','騎機車']]];
+const PIC_PLACE=[['🏥','醫院','看病'],['🏦','銀行','換錢'],['🏫','學校','上課'],['🏪','便利商店','買飲料'],['📮','郵局','寄信'],['🚉','車站','坐火車'],['📚','圖書館','借書'],['🍽️','餐廳','吃飯']];
+const PIC_WX=[['☀️','晴天','天氣很好，是晴天'],['🌧️','下雨','在下雨'],['☁️','陰天','是陰天'],['❄️','下雪','在下雪']];
+const PIC_CLOTH=[['👕','這件衣服'],['👟','這雙鞋子'],['🎒','這個書包'],['☂️','這把雨傘'],['🧢','這頂帽子']];
+/* one picture task: {d, say (sentence), right:{img,txt}, wrongs:[{img,txt}x3]} */
+function picTask(){const t=Math.floor(Math.random()*7);
+  if(t===0){const h=1+Math.floor(Math.random()*11),m=rnd([0,15,30,45]),h2=h%12+1,m2=(m+30)%60;
+    const W3=[[h2,m],[h,m2],[h2,m2]].map(([a,b])=>({img:clockSVG(a,b),txt:`現在${tzh(a,b)}。`}));return{d:1,say:`現在${tzh(h,m)}。`,right:{img:clockSVG(h,m),txt:`現在${tzh(h,m)}。`},wrongs:W3}}
+  if(t===1){const [e,nm,cl]=rnd(PIC_COUNT),n=2+Math.floor(Math.random()*4),[e2,nm2,cl2]=rnd(PIC_COUNT.filter(x=>x[1]!==nm));const s=(k,a,b)=>`桌上有${hz(k)}${b}${a}。`;
+    return{d:.5,say:s(n,nm,cl),right:{img:countSVG(e,n),txt:s(n,nm,cl)},wrongs:[{img:countSVG(e,n+1),txt:s(n+1,nm,cl)},{img:countSVG(e,n-1),txt:s(n-1,nm,cl)},{img:countSVG(e2,n),txt:s(n,nm2,cl2)}]}}
+  if(t===2){const P=[['on','小貓在桌子上面。'],['under','小貓在桌子下面。'],['side','小貓在桌子旁邊。'],['chair','小貓在椅子上面。']],k=Math.floor(Math.random()*4);
+    return{d:1,say:P[k][1],right:{img:posSVG(P[k][0]),txt:P[k][1]},wrongs:P.filter((x,j)=>j!==k).map(([p,s])=>({img:posSVG(p),txt:s}))}}
+  if(t===3){const R={'☀️':[26,28,30,33,35],'🌧️':[14,16,18,20,23],'☁️':[17,19,21,24,26],'❄️':[0,1,2,3,5]};const [e,,s]=rnd(PIC_WX),[e2,,s2]=rnd(PIC_WX.filter(x=>x[0]!==e)),two=a=>shuf(R[a]).slice(0,2);const [tp,tp2]=two(e),[u,u2]=two(e2);const S2=(a,b)=>`今天${a}，${zhNum(b)}度。`;
+    return{d:1.5,say:S2(s,tp),right:{img:wxSVG(e,tp),txt:S2(s,tp)},wrongs:[{img:wxSVG(e,tp2),txt:S2(s,tp2)},{img:wxSVG(e2,u),txt:S2(s2,u)},{img:wxSVG(e2,u2),txt:S2(s2,u2)}]}}
+  if(t===4){const g=rnd(PIC_ACT),z=shuf(g).slice(0,4),who=rnd(['他','她','哥哥','妹妹','王先生']),S2=a=>`${who}現在在${a}。`;
+    return{d:.8,say:S2(z[0][1]),right:{img:bigSVG(z[0][0]),txt:S2(z[0][1])},wrongs:z.slice(1).map(([e,a])=>({img:bigSVG(e),txt:S2(a)}))}}
+  if(t===5){const z=shuf(PIC_PLACE).slice(0,4),S2=([,p,a])=>`我要去${p}${a}。`;
+    return{d:1,say:S2(z[0]),right:{img:bigSVG(z[0][0]),txt:S2(z[0])},wrongs:z.slice(1).map(x=>({img:bigSVG(x[0]),txt:S2(x)}))}}
+  const [e,it]=rnd(PIC_CLOTH),n=rnd([120,150,180,250,320,450,680,890]),alt=[n+100,Math.max(50,n-30),parseInt(String(n).split('').reverse().join(''))||n+10].filter(x=>x!==n);while(alt.length<3)alt.push(n+200);
+  const S2=k=>`${it}${zhNum(k)}塊。`;return{d:1.5,say:S2(n),right:{img:tagSVG(e,n),txt:S2(n)},wrongs:alt.slice(0,3).map(k=>({img:tagSVG(e,k),txt:S2(k)}))}}
+/* listening: hear a sentence, pick the picture */
+function genLI(){const p=picTask(),o=optSet(p.right,p.wrongs);return{sec:'L',k:'LI',d:p.d,seq:[{r:rnd(['F','M']),t:p.say},{p:500},{r:'N',t:'請選出正確的圖片。'}],lines:[['F',p.say]],q:'請選出正確的圖片',opts:o.opts.map(x=>({img:x.img,cap:x.txt})),ans:o.ans,ex:`Kalimatnya: <span class="zh">${esc(p.say)}</span> (${esc(pyOf(p.say))}).`}}
+/* reading: look at the picture, pick the sentence */
+function genRI(){const p=picTask(),o=optSet(p.right,p.wrongs);return{sec:'R',k:'RI',d:p.d+.3,img:p.right.img,q:'請選出跟圖片最符合的句子',opts:o.opts.map(x=>zo(x.txt)),ans:o.ans,ex:`Gambar sesuai dengan <span class="zh">${esc(p.right.txt)}</span>.`}}
 /* pool for one section; each item gets a difficulty d (0.5 Novice … 5 C) */
 function mockPool(sec){const P=[];const take=(n,f)=>{for(let k=0;k<n;k++){const it=f();if(it)P.push(it)}};
   const stoLv=s=>({1:1,2:2,3:3,4:3.5}[s.lv]);
-  if(sec==='L'){take(10,genLW);take(16,genLT);take(14,()=>genLS(.5,1.5));take(14,()=>genLS(2,2.5));take(14,()=>genLS(3,3));take(10,()=>genLS(4,5));
+  if(sec==='L'){take(14,genLI);take(10,genLW);take(16,genLT);take(14,()=>genLS(.5,1.5));take(14,()=>genLS(2,2.5));take(14,()=>genLS(3,3));take(10,()=>genLS(4,5));
     LIS.forEach(d=>P.push(fromLIS(d,'LD',d.l.reduce((a,x)=>a+x[1].length,0)>40?3:2.5)));RSP.forEach(d=>P.push(fromRSP(d)));DLG.forEach(d=>P.push(fromLIS(d,'LD',d.lv==='B'?3.5:5)));
     STO.forEach(s=>s.qs.forEach(q=>P.push(fromTalk(s,q,'L',stoLv(s)))));PSG.forEach(s=>s.qs.forEach(q=>P.push(fromTalk(s,q,'L',s.lv==='B'?3.8:5))))}
-  else{take(14,()=>genRC(.5,1));take(14,()=>genRC(2,2));take(14,()=>genRC(3,3));take(12,()=>genRC(4,5));take(10,genRT);take(12,genRG);
+  else{take(12,genRI);take(14,()=>genRC(.5,1));take(14,()=>genRC(2,2));take(14,()=>genRC(3,3));take(12,()=>genRC(4,5));take(10,genRT);take(12,genRG);
     REA.forEach(d=>P.push(fromREA(d)));STO.forEach(s=>s.qs.forEach(q=>P.push(fromTalk(s,q,'R',stoLv(s)))));PSG.forEach(s=>s.qs.forEach(q=>P.push(fromTalk(s,q,'R',s.lv==='B'?3.6:5))))}
   return P}
 const BANDR={A:[.4,2.5],B:[2.5,4],C:[3.6,5.2]};
 function pickBand(pool,band,n){const [lo,hi]=BANDR[band],seenK=new Set(S.seen.MQ||[]),key=it=>it.k+':'+(it.q||'')+':'+(it.psgT||'')+':'+(it.w==null?'':it.w);
   let c=shuf(pool.filter(it=>it.d>=lo&&it.d<=hi));const fresh=c.filter(it=>!seenK.has(key(it)));c=[...fresh,...c.filter(it=>seenK.has(key(it)))];
   /* keep variety: at most a few of each kind, one question per passage */
-  const lim={LT:8,LW:6,LS:9,LP:6,LD:12,LG:10,RC:13,RT:6,RG:6,RR:8,RP:14},cnt={},out=[],used=new Set();
+  const lim={LI:6,RI:5,LT:8,LW:6,LS:9,LP:6,LD:12,LG:10,RC:13,RT:6,RG:6,RR:8,RP:14},cnt={},out=[],used=new Set();
   for(const it of c){if(out.length>=n)break;if((cnt[it.k]||0)>=(lim[it.k]||10))continue;const pk=it.psg?it.psg.t:null;if(pk&&used.has(pk)&&band!=='C')continue;if(pk)used.add(pk);cnt[it.k]=(cnt[it.k]||0)+1;out.push(it)}
   for(const it of c){if(out.length>=n)break;if(!out.includes(it))out.push(it)}
   S.seen.MQ=[...(S.seen.MQ||[]),...out.map(key)].slice(-600);
-  const ord={LW:0,LT:1,LS:2,LP:3,LD:4,LG:5,RC:0,RG:1,RT:2,RR:3,RP:4};return out.sort((a,b)=>(ord[a.k]-ord[b.k])||(a.d-b.d))}
+  const ord={LI:-1,LW:0,LT:1,LS:2,LP:3,LD:4,LG:5,RI:-1,RC:0,RG:1,RT:2,RR:3,RP:4};return out.sort((a,b)=>(ord[a.k]-ord[b.k])||(a.d-b.d))}
 
 /* ---------- running a test ---------- */
 const MKN={full:[35,60],short:[12,20]};
 function startMock2(type,secs,len){stopAudio();clearInterval(MT);Q=null;LP=null;PS2=null;const [n,min]=MKN[len]||MKN.full;
-  const parts=secs.split('').map(sec=>{const pool=mockPool(sec);return{sec,n,min,pool,items:type==='CAT'?[]:pickBand(pool,type,n),th:2,step:1.2,ths:[],used:new Set(),end:0}});
+  const parts=secs.split('').map(sec=>{const pool=mockPool(sec);return{sec,n,min,pool,items:type==='CAT'?[]:pickBand(pool,type,n),th:1.3,li:1,ths:[],path:[],used:new Set(),end:0}});
   MK={type,len,parts,pi:0,i:-1,sel:null,fin:false,ans:[]};S.mk={type,secs,len};save();pb.style.width='0';openOv();mIntro2();MT=setInterval(tick2,1000)}
 const curPart=()=>MK.parts[MK.pi];
 function mIntro2(){const P=curPart(),L=P.sec==='L',cat=MK.type==='CAT';
@@ -1740,8 +1783,9 @@ function mIntro2(){const P=curPart(),L=P.sec==='L',cat=MK.type==='CAT';
 function tick2(){if(!MK||MK.fin)return;const P=curPart(),n=P.n,done=MK.ans.filter(a=>a&&a.pi===MK.pi).length;pb.style.width=done/n*100+'%';
   const s=P.end?Math.max(0,Math.round((P.end-Date.now())/1000)):P.min*60;pt.textContent=`${P.sec==='L'?'聽':'讀'} ${Math.min(n,Math.max(1,MK.i+1))}/${n} · ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
   if(P.end&&s<=0){P.timeout=true;nextPart()}}
-function catPick(P){let best=null,bd=9;const cand=shuf(P.pool.filter((it,k)=>!P.used.has(k)));
-  for(const it of cand){const dd=Math.abs(it.d-P.th)+(P.items.some(x=>x.k===it.k&&P.items.slice(-2).includes(x))?.4:0);if(dd<bd){bd=dd;best=it}}
+const CATL=[.5,1.3,2.3,3.1,4,5];/* N, A1, A2, B1, B2, C: one rung up when right, one down when wrong */
+function catPick(P){let best=null,bd=99;const cand=shuf(P.pool.filter((it,k)=>!P.used.has(k))),last=P.items[P.items.length-1];
+  for(const it of cand){const dd=Math.abs(it.d-P.th)*2+(last&&last.k===it.k?.6:0)+(it.psg&&P.items.some(x=>x.psg===it.psg)?3:0);if(dd<bd){bd=dd;best=it}}
   if(best)P.used.add(P.pool.indexOf(best));return best}
 function mGo(){const P=curPart();if(!P.end)P.end=Date.now()+P.min*60000;mShow2(MK.i+1)}
 function mShow2(i){const P=curPart();if(i>=P.n)return nextPart();
@@ -1749,12 +1793,12 @@ function mShow2(i){const P=curPart();if(i>=P.n)return nextPart();
   const it=P.items[i];if(!it)return nextPart();MK.i=i;MK.sel=null;const last=i===P.n-1&&MK.pi===MK.parts.length-1;
   const L=it.sec==='L',rd=L&&(S.quiet||it.read);if(rd){it.read=true;MK.readUsed=true}
   let top='';
-  if(L){const head=it.k==='LP'?`<p class="q2"><span class="zh">請選出最適當的回答</span> <span class="hint">· Pilih respons yang paling tepat</span></p>`:it.k==='LS'?`<p class="q2"><span class="zh">這句話是什麼意思？</span> <span class="hint">· Apa arti kalimat yang kamu dengar?</span></p>`:it.k==='LW'?`<p class="q2"><span class="zh">你聽到的是哪一個詞？</span> <span class="hint">· Kata mana yang kamu dengar?</span></p>`:'';
+  if(L){const head=it.k==='LP'?`<p class="q2"><span class="zh">請選出最適當的回答</span> <span class="hint">· Pilih respons yang paling tepat</span></p>`:it.k==='LS'?`<p class="q2"><span class="zh">這句話是什麼意思？</span> <span class="hint">· Apa arti kalimat yang kamu dengar?</span></p>`:it.k==='LI'?`<p class="q2"><span class="zh">請選出正確的圖片</span> <span class="hint">· Pilih gambar yang sesuai</span></p>`:it.k==='LW'?`<p class="q2"><span class="zh">你聽到的是哪一個詞？</span> <span class="hint">· Kata mana yang kamu dengar?</span></p>`:'';
     top=head+(rd?`<div class="psg">${it.lines.map(([w,z])=>`<p class="tl">${WHO[w]?`<span class="who">${WHO[w]}：</span>`:''}<span class="zh">${esc(z)}</span></p>`).join('')}${['LD','LT','LG'].includes(it.k)?`<p class="tl"><span class="who">問：</span><span class="zh">${esc(it.q)}</span></p>`:''}</div>`:AUDBOX('Audio tidak bisa diulang, seperti ujian.').replace('data-act="m-read"','data-act="m-read2"'))
       +(!rd&&['LD','LT','LG'].includes(it.k)?`<p class="q2 zh mq">${esc(it.q)}</p>`:'')}
-  else top=`${it.psgT?`<div class="psg zh psgt">${esc(it.psgT).replace(/＿＿/g,'<span class="blank"></span>').replace(/\n/g,'<br>')}</div>`:''}${it.psg?`<div class="psg zh">${lk(it.psg.t)}</div>`:''}<p class="q2 zh">${esc(it.q)}</p>`;
-  const opts=it.opts.map((o,k)=>o.t!=null?`<button class="opt mk" data-m2="${k}">${esc(o.t)}</button>`:`<button class="opt zh mk" data-m2="${k}">${esc(o.z)}${o.p?`<span class="pyl pyx">${esc(o.p)}</span>`:''}</button>`).join('');
-  ovin.innerHTML=`<p class="sect">${it.sec==='L'?'聽力 Listening':'閱讀 Membaca'} · 第 ${i+1} 題${MK.type==='CAT'?` · <span class="hint">tingkat ${lvShort(it.d)}</span>`:''}</p>${top}<div class="opts">${opts}</div><button class="btn primary next" data-act="mnext2" id="mn" disabled>${last?'Selesai & lihat hasil':'Berikutnya'}</button>`;
+  else top=`${it.img?`<div class="picq">${it.img}</div>`:''}${it.psgT?`<div class="psg zh psgt">${esc(it.psgT).replace(/＿＿/g,'<span class="blank"></span>').replace(/\n/g,'<br>')}</div>`:''}${it.psg?`<div class="psg zh">${lk(it.psg.t)}</div>`:''}<p class="q2 zh">${esc(it.q)}</p>`;
+  const opts=it.opts.map((o,k)=>o.img?`<button class="opt mk pic" data-m2="${k}" aria-label="Gambar ${'ABCD'[k]}"><span class="pl">${'ABCD'[k]}</span>${o.img}</button>`:o.t!=null?`<button class="opt mk" data-m2="${k}">${esc(o.t)}</button>`:`<button class="opt zh mk" data-m2="${k}">${esc(o.z)}${o.p?`<span class="pyl pyx">${esc(o.p)}</span>`:''}</button>`).join('');
+  ovin.innerHTML=`<p class="sect">${it.sec==='L'?'聽力 Listening':'閱讀 Membaca'} · 第 ${i+1} 題${MK.type==='CAT'?` · <span class="hint">tingkat <b>${lvShort(it.d)}</b>${P.path.length?(P.path[P.path.length-1].ok?(P.li===CATL.length-1&&lvShort(P.path[P.path.length-1].d)===lvShort(it.d)?' <span class="cup">▲ tingkat tertinggi</span>':' <span class="cup">▲ lebih sulit</span>'):(P.li===0&&lvShort(P.path[P.path.length-1].d)===lvShort(it.d)?' <span class="cdn">▼ tingkat terendah</span>':' <span class="cdn">▼ lebih mudah</span>')):''}</span>`:''}</p>${top}<div class="opts${it.opts[0].img?' pics':''}">${opts}</div><button class="btn primary next" data-act="mnext2" id="mn" disabled>${last?'Selesai & lihat hasil':'Berikutnya'}</button>`;
   ov.scrollTop=0;tick2();if(L&&!rd)playMock2(it)}
 const lvShort=d=>d<1?'Novice':d<1.8?'A1':d<2.8?'A2':d<3.5?'B1':d<4.5?'B2':'C';
 async function playMock2(it){const tok=++PT;try{synth&&synth.cancel()}catch(e){}
@@ -1765,12 +1809,12 @@ async function playMock2(it){const tok=++PT;try{synth&&synth.cancel()}catch(e){}
 function mSel2(k){if(!MK||MK.fin)return;MK.sel=k;document.querySelectorAll('[data-m2]').forEach(b=>b.classList.toggle('sel',+b.dataset.m2===k));const n=$('#mn');if(n)n.disabled=false}
 function mNext2(){if(!MK||MK.fin)return;const P=curPart(),it=P.items[MK.i],ok=MK.sel!=null&&MK.sel===it.ans;stopAudio();
   MK.ans.push({pi:MK.pi,i:MK.i,a:MK.sel,ok});
-  if(MK.type==='CAT'){P.ths.push(P.th);P.th=Math.max(0,Math.min(6.2,P.th+(ok?P.step:-P.step)));P.step=Math.max(.3,P.step*.82)}
+  if(MK.type==='CAT'){P.ths.push(it.d);P.path.push({d:it.d,ok});P.li=Math.max(0,Math.min(CATL.length-1,P.li+(ok?1:-1)));P.th=CATL[P.li]}
   if(MK.i+1>=P.n)return nextPart();mShow2(MK.i+1)}
 function nextPart(){if(!MK||MK.fin)return;stopAudio();const P=curPart();P.done=true;
   if(MK.pi+1<MK.parts.length){MK.pi++;MK.i=-1;mIntro2();return}finishMock2()}
 function partScore(P,k){const res=MK.ans.filter(a=>a.pi===k),ok=res.filter(a=>a.ok).length;
-  if(MK.type==='CAT'){const tail=P.ths.slice(-10).concat([P.th]),th=tail.reduce((a,b)=>a+b,0)/tail.length;return{ok,n:P.n,th,score:catScore(P.sec,th)}}
+  if(MK.type==='CAT'){const tail=P.ths.slice(Math.min(4,Math.floor(P.ths.length/3))).concat([P.th]),th=tail.reduce((a,b)=>a+b,0)/tail.length;return{ok,n:P.n,th,score:catScore(P.sec,th),path:P.path}}
   return{ok,n:P.n,score:bandScore(MK.type,P.sec,ok/P.n)}}
 function finishMock2(){if(!MK||MK.fin)return;clearInterval(MT);stopAudio();MK.fin=true;
   const R=MK.parts.map((P,k)=>Object.assign({sec:P.sec},partScore(P,k)));const g=sec=>R.find(r=>r.sec===sec);
@@ -1778,7 +1822,7 @@ function finishMock2(){if(!MK||MK.fin)return;clearInterval(MT);stopAudio();MK.fi
   pt.textContent='Hasil';pb.style.width='100%';
   const lvs=R.map(r=>lvOfScore(r.sec,r.score)),overall=Math.min(...lvs);
   const card=r=>{const k=lvOfScore(r.sec,r.score),c=CUT[r.sec],mx=c[7]+60,pos=Math.min(100,r.score/mx*100);
-    return `<div class="scard"><p class="sect" style="margin:0"><span class="zh">${r.sec==='L'?'聽力':'閱讀'}</span> ${r.sec==='L'?'Listening':'Membaca'}</p><div class="sbig">${r.score}</div><p class="slv">${lvLabel(k)}</p><p class="hint" style="margin:2px 0 8px">${r.ok}/${r.n} benar${MK.type==='CAT'?` · kemampuan ≈ ${lvShort(r.th)}`:''}</p>
+    return `<div class="scard"><p class="sect" style="margin:0"><span class="zh">${r.sec==='L'?'聽力':'閱讀'}</span> ${r.sec==='L'?'Listening':'Membaca'}</p><div class="sbig">${r.score}</div><p class="slv">${lvLabel(k)}</p><p class="hint" style="margin:2px 0 8px">${r.ok}/${r.n} benar${MK.type==='CAT'?` · kemampuan ≈ ${lvShort(r.th)}`:''}</p>${r.path&&r.path.length?`<p class="hint" style="margin:0">Jalur CAT (tingkat soal, ✓ benar → naik, ✗ salah → turun):</p><div class="cpath">${r.path.map(p=>`<span class="${p.ok?'':'x'}">${lvShort(p.d)}${p.ok?'✓':'✗'}</span>`).join('')}</div>`:''}
     <div class="sscale">${c.map((x,i)=>`<i style="left:${x/mx*100}%" title="${LVN[i]} ${x}"></i>`).join('')}<b style="left:${pos}%"></b></div><div class="sscl">${c.map((x,i)=>`<span class="${i%2?'lo':''}" style="left:${x/mx*100}%">${LVN[i].replace('Novice ','N')}</span>`).join('')}</div></div>`};
   const wrong=MK.ans.filter(a=>!a.ok).length;
   ovin.innerHTML=`<div class="end" style="padding:10px 0 2px"><p class="sect">${MK.type==='CAT'?'CAT · tes adaptif':'Band '+MK.type} · ${MK.len==='short'?'versi singkat':'versi penuh'}</p><div class="zs big2">${R.length>1?lvLabel(overall):lvLabel(lvs[0])}</div><p>${R.length>1?'Level keseluruhan (diambil dari bagian yang lebih rendah)':'Perkiraan level'}</p></div>
@@ -1787,14 +1831,15 @@ function finishMock2(){if(!MK||MK.fin)return;clearInterval(MT);stopAudio();MK.fi
   <div class="chips" style="margin:4px 0 10px"><button data-rvf="all" aria-pressed="true">Semua soal</button><button data-rvf="no" aria-pressed="false">Hanya yang salah (${wrong})</button></div>
   <div id="rvl">${MK.ans.map((a,k)=>rv2(a,k)).join('')}</div>
   <button class="btn primary wide" data-mk="${MK.type}|${MK.parts.map(p=>p.sec).join('')}|${MK.len}">Ulangi dengan soal baru</button><button class="btn ghost wide" data-act="close">Selesai</button>`;ov.scrollTop=0;countUp()}
-function rv2(a,k){const it=MK.parts[a.pi].items[a.i],o=x=>x==null?'—':it.opts[x].t!=null?esc(it.opts[x].t):`<span class="zh">${esc(it.opts[x].z)}</span>`;
+function rv2(a,k){const it=MK.parts[a.pi].items[a.i],o=x=>x==null?'—':it.opts[x].img?`<span class="rvpic">${it.opts[x].img}</span><span class="zh">${esc(it.opts[x].cap||'')}</span>`:it.opts[x].t!=null?esc(it.opts[x].t):`<span class="zh">${esc(it.opts[x].z)}</span>`;
   let body='';
   if(it.sec==='L'){const play=`<button class="btn ghost" style="min-height:40px;margin:4px 0" data-mp2="${a.pi}:${a.i}">Putar audio</button>`;
     body=play+it.lines.map(([w,z])=>`<p class="tl">${WHO[w]?`<span class="who">${WHO[w]}：</span>`:''}<span class="zh">${lk(z)}</span>${it.tr||it.psg||it.x?'':`<span class="pyl pyx">${esc(pyOf(z))}</span>`}</p>`).join('');
     if(it.tr)body=play+trans(it.tr);if(it.rsp)body=play+transP(it.rsp);
     if(it.x&&it.x.ep)body+=`<p class="pyl pyx">${it.x.ep}</p><p class="ext trx">${esc(it.x.et)}</p>`;
     if(it.psg)body+=`<p class="pyl pyx">${it.psg.tp}</p><p class="ext trx">${esc(it.psg.ti)}</p>`}
-  else{if(it.psg)body=`<p class="tl zh">${lk(it.psg.t)}</p><p class="pyl pyx">${it.psg.tp}</p><p class="ext trx">${esc(it.psg.ti)}</p>`;
+  else{if(it.img)body=`<div class="picq sm">${it.img}</div>`;
+    if(it.psg)body=`<p class="tl zh">${lk(it.psg.t)}</p><p class="pyl pyx">${it.psg.tp}</p><p class="ext trx">${esc(it.psg.ti)}</p>`;
     else if(it.x)body=`<p class="ex zh">${hl(W[it.w],it.x)}</p><p class="pyl pyx">${it.x.ep}</p>${it.x.et?`<p class="ext trx">${esc(it.x.et)}</p>`:''}`;
     else if(it.full)body=`<p class="ex zh">${lk(it.full)}</p><p class="pyl pyx">${it.fullp}</p>`;
     else if(it.psgT)body=`<p class="tl zh">${esc(it.psgT).replace(/\n/g,'<br>')}</p>${it.psgP?`<p class="pyl pyx">${it.psgP}</p><p class="ext trx">${esc(it.psgI)}</p>`:''}`}

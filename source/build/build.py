@@ -6,6 +6,23 @@ import segm
 from pypinyin import pinyin, Style
 from mock import LISTEN, READ, RESP, STORY
 from mock2 import PASS, DLG
+from optfix import FIX as _OF
+def _apply_fix():
+  n=0
+  def put(key,o):
+    nonlocal n
+    v=_OF.get(key) or _OF.get(key.rsplit('|',1)[0] if key.endswith('|None') else key)
+    if v: assert len(v)==3,key; o[1:4]=v; n+=1
+  for i,x in enumerate(LISTEN): put(f'LISTEN|{i}|None',x['opts'])
+  for i,x in enumerate(READ): put(f'READ|{i}|None',x['opts'])
+  for i,x in enumerate(RESP): put(f'RESP|{i}',x['opts'])
+  for i,s in enumerate(STORY):
+    for k,q in enumerate(s['qs']): put(f'STORY|{i}|{k}',q['opts'])
+  for i,s in enumerate(PASS):
+    for k,q in enumerate(s['qs']): put(f'PASS|{i}|{k}',q['opts'])
+  for i,x in enumerate(DLG): put(f'DLG|{i}|None',x['opts'])
+  print('option fixes',n,'of',len(_OF))
+_apply_fix()
 from grammar import G as GR
 HAN=re.compile(r'[\u4e00-\u9fff]')
 D='build/data/'

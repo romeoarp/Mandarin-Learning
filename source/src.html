@@ -1606,6 +1606,7 @@ const transP=d=>`<p class="tl"><span class="who">${WHO[d.s[0]]}：</span><span c
 const exBox=t=>`<div class="exb"><b>Penjelasan</b><p>${t}</p></div>`;
 const wordEx=w=>`<b class="zh">${w.h}</b> (${w.p}) = ${w.m}.`;
 const rspSeq=(d,num)=>{const q=[];if(num)q.push({r:'N',t:'第'+num+'題'},{p:600});q.push({r:d.s[0],t:d.s[1]});return q};
+const AUDBOX=(t2)=>`<div class="aud on" id="aud"><span class="say lg" aria-hidden="true">${SPK}</span><div><b id="audT">Mendengarkan…</b><span class="s2">${t2}</span></div></div><button class="linkb" data-act="m-read">Tidak bisa mendengar sekarang? Ganti jadi teks</button>`;
 function setAud(on,txt){const a=$('#aud');if(!a)return;a.classList.toggle('on',on);$('#audT').textContent=txt}
 /* pick questions not seen recently, so every session is different */
 function pickFresh(key,len,n){const seen=new Set(S.seen[key]||[]);let fr=shuf([...Array(len).keys()].filter(i=>!seen.has(i)));
